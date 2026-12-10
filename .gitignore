@@ -1,0 +1,17 @@
+# rahasia
+.env
+
+# data mentah ber-ID asli dan berisi teks tweet, tidak dibagikan
+raw/
+state/
+processed/tweets.csv
+processed/users.csv
+processed/edges_events.csv
+llm/peta_id.csv
+
+# lingkungan Python dan file sementara
+.venv/
+__pycache__/
+*.pyc
+~$*
+.DS_Store

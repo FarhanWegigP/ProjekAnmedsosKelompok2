@@ -1,0 +1,442 @@
+# Konfigurasi pipeline penarikan data X (Twitter) via twitterapi.io
+# Kasus: polemik Bridgeplay (fork NotProton) oleh Raymond Chin, Oktober 2026.
+# Semua waktu di file ini dalam WIB (Asia/Jakarta) kecuali disebut lain.
+
+api:
+  base_url: "https://api.twitterapi.io"
+  timeout_seconds: 60
+  max_retries: 6            # untuk 429 dan 5xx
+  backoff_base_seconds: 10  # jeda retry: 10, 20, 40, ... detik
+
+timezone: "Asia/Jakarta"
+
+# Query utama (dijalankan per jendela waktu).
+query: 'bridgeplay OR notproton OR "raymond chin" OR raymondchins'
+
+# Query tambahan: dijalankan sebagai search TERPISAH (found_via = search_tambahan).
+# Alasan pemilihan (untuk Bab III):
+query_tambahan:
+  # Penulisan nama tanpa spasi. Query utama hanya memuat "raymond chin" (frasa
+  # berspasi) dan handle raymondchins, sehingga tagar/penyebutan #raymondchin
+  # atau "raymondchin" (tanpa s) tidak tertangkap.
+  - name: raymondchin
+    query: 'raymondchin'
+  # Salah ketik nama yang umum di percakapan informal ("Raymon" tanpa d).
+  - name: raymon_chin
+    query: '"raymon chin"'
+  # Label "tekbro/techbro" dipakai warganet untuk menyindir figur yang terlibat.
+  # Kata ini sangat umum dan dipakai di banyak topik lain, jadi TIDAK dipakai
+  # sendirian, melainkan wajib dikombinasikan dengan nama aktor/produk.
+  - name: techbro_raymond
+    query: '(tekbro OR techbro) (raymond OR bridgeplay)'
+  # Penulisan nama proyek dengan spasi. "not proton" sangat ambigu dalam bahasa
+  # Inggris, sehingga dibatasi ke tweet berbahasa Indonesia (lang:id).
+  # CATATAN: X memakai kode bahasa "in" untuk Indonesia; "lang:id" selalu kosong.
+  - name: not_proton_id
+    query: '"not proton" lang:in'
+  # --- Ditambahkan 13 Nov 2026 berdasarkan analisis kata pada tweet sesuai topik:
+  # 68% tweet sesuai topik tidak menyebut nama produk/aktor; kata yang paling khas
+  # di tweet tersebut: GPL, open source + fork/lisensi/etika, CodeWeavers/CrossOver.
+  # (Dijalankan dengan jendela 24 jam untuk menghemat kredit.)
+  # Hasilnya BISING ("GPL" = liga Ghana/pinjol/"gak pake lama"; "Raymond" = atlet/politisi
+  # lain), jadi manual_filter: true -> hanya tweet di manual_include_ids yang diambil.
+  # Dari 219 tweet baru, 21 dibaca & dinilai sesuai topik.
+  - name: gpl_in
+    query: '(gpl OR gplv3 OR "gpl-3" OR "gpl 3") lang:in'
+    manual_filter: true
+  - name: codeweavers
+    query: 'codeweavers OR (crossover wine)'
+    manual_filter: true
+  - name: opensource_etika_in
+    query: '"open source" (fork OR lisensi OR etika OR etis OR timpa OR nimpa) lang:in'
+    manual_filter: true
+  - name: raymond_teknis_in
+    query: 'raymond (fork OR clone OR github OR repo OR lisensi OR "open source") lang:in -chin -raymondchins'
+    manual_filter: true
+  - name: raymond_saja_in
+    query: 'raymond lang:in -chin -raymondchins -raymondchin'   # hanya 21-27 Okt, 1 halaman/hari
+    manual_filter: true
+  # --- Putaran 2 (13 Nov 2026, 3 key baru, dijalankan paralel). Dasar pemilihan:
+  # "open source" paling tepat di uji pertama (6 dari 7 tweet baru sesuai topik);
+  # "fork" dalam bahasa Indonesia hampir selalu bermakna git (alat makan = "garpu");
+  # "raymond" dibatasi dengan istilah teknis/kasus karena "raymond" saja ~96% bising;
+  # CrossOver/Wine + Mac/Steam menangkap diskusi sisi produk tanpa menyebut nama.
+  - name: opensource_in
+    query: '("open source" OR opensource OR "open-source") lang:in'
+    manual_filter: true
+  - name: fork_in
+    query: '(fork OR ngefork OR forking OR difork OR forkan) lang:in'
+    manual_filter: true
+  - name: raymond_kasus_in
+    query: 'raymond (fork OR clone OR github OR repo OR lisensi OR timpa OR nimpa OR etika OR etis OR crossover OR wine OR steam OR coding OR koding OR kode OR code OR vibe OR vibecoding OR developer OR dev) lang:in -chin -raymondchins -raymondchin'
+    manual_filter: true
+  - name: crossover_wine_in
+    query: '(crossover OR wine OR winecx) (mac OR macbook OR steam OR game OR gaming) lang:in'
+    manual_filter: true
+  - name: timpa_teknis_in
+    query: '(nimpa OR timpa OR ditimpa OR penimpa) (github OR repo OR fork OR commit OR kode OR code OR coding OR koding OR project OR projek OR proyek) lang:in'
+    manual_filter: true
+  - name: ternakuang_teknis
+    query: '"ternak uang" (fork OR github OR coding OR koding OR "open source" OR timpa OR nimpa OR ai)'
+    manual_filter: true
+  - name: rujak_raymond
+    query: '"rujak raymond" OR "rujakan raymond" OR (rujak raymond)'
+    manual_filter: true
+  # Tweet yang menautkan repo/situs (bisa tanpa menyebut nama di teks).
+  - name: crossover_fork_en
+    query: '(crossover OR codeweavers OR wine OR whisky) (fork OR "open source" OR forked) (mac OR steam OR macos) lang:en'
+    manual_filter: true
+  - name: url_repo
+    query: 'url:bridgeplay OR url:notproton OR url:raymondchins'
+    manual_filter: true
+  # --- Putaran 4 (13 Nov 2026): istilah/meme khas yang muncul di tweet sesuai topik yang
+  # tidak menyebut nama ("kalo nimpa dipikir mas", "penimpa handal", "overclaim", "tekbro",
+  # "vibe coder", alumni "Ternak Uang", sindiran "spiker di GDG", sapaan "ko ray").
+  # Jendela 24 jam, 22-30 Okt (rentang ramai). Semua manual_filter.
+  - name: nimpa_in
+    query: '(nimpa OR penimpa OR "tukang timpa" OR "kang timpa" OR ditimpa OR "timpa brutal") lang:in'
+    manual_filter: true
+  - name: overclaim_in
+    query: '(overclaim OR overclaiming OR "over claim") lang:in'
+    manual_filter: true
+  - name: tekbro_in
+    query: '(tekbro OR techbro OR "tech bro" OR techbros OR tekbros) lang:in'
+    manual_filter: true
+  - name: vibecoder_in
+    query: '("vibe coder" OR vibecoder OR vibecoding OR "vibe coding") (fork OR claim OR klaim OR timpa OR nimpa OR rebrand OR etika OR etis OR "open source" OR github OR influencer) lang:in'
+    manual_filter: true
+  - name: ternakuang_in
+    query: '"ternak uang" lang:in'
+    manual_filter: true
+  - name: gdg_devfest
+    query: '(gdg OR devfest) (raymond OR timpa OR nimpa OR penimpa OR "open source" OR fork OR speaker OR spiker) lang:in'
+    manual_filter: true
+  - name: sapaan_ray
+    query: '("ko ray" OR "koh ray" OR "ko raymond" OR "koh raymond" OR "bang raymond" OR "mas raymond" OR "pak raymond") lang:in'
+    manual_filter: true
+  - name: rebrand_in
+    query: '(rebrand OR rebranding OR reupload OR "re-upload" OR "ganti nama") (github OR repo OR project OR projek OR proyek OR app OR aplikasi) lang:in'
+    manual_filter: true
+  - name: aislop_in
+    query: '("ai slop" OR slopfork OR "slop fork" OR "pake AI" OR "pakai AI") (reply OR bales OR balas OR balesan OR issue OR github OR dev OR developer) lang:in'
+    manual_filter: true
+  # Hasil putaran 4: 322 tweet baru, 5 sesuai topik ("nimpa dipikir" ternyata meme umum
+  # soal edit foto/hoaks; "overclaim" = stevia/K-pop). Probe ejaan (notprotonnot, winecx,
+  # "bridge play"): 0 baru sesuai topik. quoted_tweet_id:/url: untuk quote yang hilang: 0 baru.
+  # --- Putaran 5-6 (13 Nov 2026): label fromusers3_* (245 akun baru, istilah kasus) dan
+  # timeline*_ = SELURUH tweet non-reply ('-filter:replies', tanpa kata kunci) dari 346 penulis
+  # berbahasa Indonesia paling aktif di kasus, jendela 24 jam. timeline_ 24-27 Okt: 65 dari
+  # 2.271 tweet baru sesuai topik; timeline2_/4_ 21-23 & 27-30 Okt: 2 dari 3.926 (kredit habis
+  # di 92/115 jendela). Semua manual_filter (prefix fromusers/timeline di scraper.py).
+  # --- Putaran 8 (13 Nov 2026, sisa ~15rb kredit): salah eja nama, singkatan "RC" + istilah kasus,
+  # dan meme "hey claude ... make no mistake" yang berulang di tweet sesuai topik.
+  - name: salaheja_nama
+    query: '"raimon chin" OR "reimond chin" OR "remon chin" OR "raymond chins" OR "ray chin" OR "raimond chin" OR "raymon chins" OR reymond'
+    manual_filter: true
+  - name: rc_kasus_in
+    query: '(rc OR "si rc" OR "ko rc") (timpa OR nimpa OR fork OR github OR overclaim OR rujak OR claude OR vibe OR vibecoding OR repo OR etika OR etis OR maling OR klaim OR notproton OR open) lang:in'
+    manual_filter: true
+  - name: meme_claude
+    query: '("make no mistake" OR "make no mistakes" OR "hey claude" OR "claude tolong") (fork OR rebrand OR replace OR ganti OR timpa OR repo OR notproton OR bridgeplay) lang:in'
+    manual_filter: true
+  # Hasil putaran 7 (3 key baru, 30rb kredit): 12 dari 1.515 tweet baru sesuai topik.
+  # Hasil putaran 8: salaheja_nama 200 tweet (aktor Cauã Reymond, blog Prancis) 0 sesuai;
+  # rc_kasus_in 17 (akun Telugu/Tamil) 0; meme_claude 2, sudah ada semua. Probe
+  # conversation_id:<tweet utama> (label convo_*): 55 tweet, 0 baru (2 yang muncul memang
+  # sudah dibuang sebagai reply nyasar) -> cakupan reply dinilai lengkap.
+  # --- Putaran 9 (13 Nov 2026): meme/ejekan khas kasus tanpa nama aktor (pilihan pengguna).
+  - name: meme_programmer_handal
+    query: '"programmer handal" (enggan OR ogah OR males OR malas) lang:in'
+    manual_filter: true
+  - name: script_kiddie
+    query: '("script kiddie" OR "script kiddies" OR "skrip kiddie") lang:in'
+    manual_filter: true
+  - name: larper_in
+    query: '(larper OR larping OR larp) lang:in'
+    manual_filter: true
+  # Hasil putaran 9: meme_programmer_handal 2 (sudah ada), script_kiddie 1 (sudah ada),
+  # larper_in 148 baru 0 sesuai; quoteof_* 8 tweet ramai lain 0 baru sesuai (quote dari 2 tweet
+  # non-kasus dihapus dari raw); timeline6_* (413 akun reply-only, 26 Okt) 2 dari 445.
+  # Hasil putaran 2-3: opensource_in 166 baru/5 sesuai; fork_in 73/4; raymond_kasus_in 2/2;
+  # timpa_teknis_in 6/3; crossover_wine_in, ternakuang_teknis, rujak_raymond, url_repo,
+  # crossover_fork_en: 0 sesuai. raymond_saja_in semua halaman 21-28 Okt: +220 baru, 0 sesuai
+  # (atlet bulu tangkis, politisi Kenya, dll.) -> cakupan dinilai jenuh.
+  # --- Putaran 3 (13 Nov 2026): penelusuran akun yang sudah terlibat. Label fromusers_NNN
+  # (dibuat otomatis, ~15 akun per query karena batas 512 karakter) =
+  # (from:akun1 OR ... ) (raymond OR rc OR timpa OR nimpa OR penimpa OR overclaim OR crossover
+  # OR codeweavers OR gpl OR lisensi OR rujak OR ngefork OR clone OR "open source"), 20 Okt-4 Nov.
+  # Akun = penulis tweet berbahasa Indonesia + retweeter di data. Selalu manual_filter.
+  # --- PROBE (13 Nov 2026), TIDAK DIPAKAI: 'to:raymondchins' (34 tweet), 'from:raymondchins'
+  # (1 tweet), '"gen ai labs" OR genailabs' (7 tweet). Ketiganya 0 tweet baru: semua
+  # sudah terambil lewat query utama + replies/quotes, menandakan cakupan sudah jenuh.
+  # TIDAK DIJALANKAN: 'raymond lang:id' (nama depan saja terlalu umum; sisa kredit
+  # 13 Nov hanya ~7.500 sehingga diprioritaskan ke probe yang lebih terarah).
+  # PROBE lanjutan (13 Nov 2026, dengan lang:in), TIDAK DIPAKAI:
+  #   'raymond lang:in -chin -raymondchins -raymondchin' (21-27 Okt): 140 tweet, 0 baru.
+  #   '("not proton" OR "bridge play" OR notprotonnot) lang:in': 0 tweet.
+  #   '(nimpa OR timpa OR penimpa ...) lang:in': mayoritas di luar topik (meme "timpa" umum).
+  # DIBUANG (13 Nov 2026): '"bridge play" lang:id', 'from:raymondchins (...isu...)',
+  # '(fork OR "open source" ...) (raymond OR "ray chin") lang:id'. Ketiganya tidak
+  # menambah satu pun tweet di luar hasil query utama pada rentang 20 Okt-4 Nov.
+
+# Tweet dari query manual_filter yang lolos baca manual (sesuai topik).
+manual_include_ids: [
+  # putaran 9 (meme/larper/script kiddie: 0; quote tweet ramai: 0; tweet lengkap 413 akun reply-only 26 Okt): 2 dari 445
+  "2114549410013368444", "2114524138702508259",
+  # putaran 7 (key baru 13 Nov: sisa jendela timeline, 413 penulis reply-only 24-25 Okt, fromusers4): 12 dari 1.515 tweet baru
+  "2113789878190391770", "2113805042553933977", "2113745932949078446", "2113755596205981875",
+  "2113956447197540470", "2113864114976289203", "2113763279529300306", "2114191486904594853",
+  "2113911456903340229", "2113936720756674913", "2114920540561612899", "2113999716799426845",
+  # putaran 6 (tweet non-reply 346 penulis, 21-23 & 27-30 Okt; kredit habis di 92/115 jendela): 2 dari 3.926 tweet baru
+  "2113663968246104472", "2113660655530397812",
+  # putaran 5 (akun baru + seluruh tweet non-reply 346 penulis, 24-27 Okt): 65 dari 2.271 tweet baru
+  "2113961353681699133", "2113960948507787617", "2114647570186379303", "2114638552743268611",
+  "2114118332806988036", "2114019394666008810", "2113940937034584362", "2113842361314967705",
+  "2114001407401771355", "2113963560607055938", "2113854180222021846", "2114236134826123396",
+  "2113943489117671829", "2113990383147667923", "2114362410819875155", "2114294837549900016",
+  "2114125878338920906", "2114058562750275621", "2113682297190765044", "2113823786697187408",
+  "2114580832715440141", "2114027743298085272", "2114512996781490640", "2114245134279954609",
+  "2113879341692318074", "2113820387952017493", "2114194869325623670", "2113999907183051175",
+  "2114716261443920150", "2113999483382247424", "2114312314820411719", "2114191087946641733",
+  "2113830617695822257", "2113817948175642903", "2113814049645645856", "2113810006361690130",
+  "2113807334841659525", "2113697517993132181", "2114233244216651778", "2114180933285024179",
+  "2114698357725974740", "2114154065261420592", "2114002326520582219", "2113965099593736590",
+  "2113962378828394596", "2113942930369270068", "2113798955578581258", "2114652604235923735",
+  "2114001703137865864", "2114296166364103107", "2113809063146651991", "2113979494256263466",
+  "2113809208965783733", "2113806911275688190", "2114033851991568659", "2114032236018421873",
+  "2114233714876293195", "2113972859064537401", "2114535843180449908", "2114172669990244858",
+  "2113998944821002593", "2113939411880800608", "2113752294055616672", "2114566025991844283",
+  "2114236839020368253",
+  # putaran 4 (nimpa/overclaim/tekbro/ternak uang/AI slop): 5 dari 322 tweet baru
+  "2113766617633128472", "2113667991804207299", "2113879411124830244", "2116173408992170415", "2116198609926701080",
+  "2113646623092093435", "2113938312297869769", "2113978855694475451", "2114178375329915094",
+  "2114203324602040566", "2114247033456574894", "2113938509870637081", "2113951443359293711",
+  "2114126480464851091", "2114555927080927645", "2113956425328365641", "2113958199229575204",
+  "2116558145246118351", "2114146572095324443", "2114146918242894037", "2114226764344156466",
+  "2114732652637073843", "2113940609182695831", "2113976921084068162", "2113997211281543576",
+  "2114260052194513103",
+  # putaran 2 (14 dari 250 tweet baru)
+  "2114290349862777182", "2114345947954389397", "2113853419832463495", "2114153555749961771",
+  "2114578254824882662", "2113688006142124081", "2113879342480826616", "2113988436415934506",
+  "2114143787383726574", "2113995442342269196", "2116862263487594562", "2113820029150171180",
+  "2113889218527388007", "2114306940255830038",
+  # putaran 3: penelusuran akun terlibat (fromusers_*), 113 dari 757 tweet baru
+  "2113643423945396464", "2113665472973672589", "2113668426162147796", "2113679014401613850",
+  "2113693559291539877", "2113706124314857782", "2113759129991025035", "2117119243917599172",
+  "2117165404191928348", "2117165454720639357", "2117268439622672765", "2114532101609619591",
+  "2114539236670267767", "2114544512131621363", "2114562223276519876", "2114579568120287534",
+  "2114599370092126586", "2114618664007938360", "2114654156384538957", "2114681131580928372",
+  "2114682606193410404", "2114734301476757791", "2113786571594051703", "2113801087123968084",
+  "2113805001474887794", "2113805003798495505", "2113809464134610954", "2113818903633883159",
+  "2113821876833378644", "2113821968307024079", "2113822801761329382", "2113835474766713308",
+  "2113839506055156207", "2113844388359258173", "2113855522655072610", "2113865327755063796",
+  "2113866839369580792", "2113870438069899680", "2113871139550437671", "2113871430894952842",
+  "2113876889186279624", "2113877474644004977", "2113877711961850349", "2113886764960206909",
+  "2113889747894755501", "2113890021132693516", "2113892792460333374", "2113894470454567393",
+  "2113896974256603162", "2113897473689465099", "2113898388915954062", "2113905247068569889",
+  "2113912603919450296", "2113913711476007357", "2113913999696044382", "2113915917130191108",
+  "2113917085458051346", "2113918322106642874", "2113918894650040605", "2113926268513378333",
+  "2113937199150629353", "2113937196663378414", "2113937201340010549", "2113937283992912251",
+  "2113938562865672610", "2113939475223195780", "2113943404602437867", "2113950995365646417",
+  "2113954738853351844", "2113955577361826047", "2113959774236840251", "2113961936769683647",
+  "2113957676136972478", "2113968680694600014", "2113969494851010732", "2113970445141913657",
+  "2113976258556301410", "2113979785454264642", "2114006641775726911", "2114008053351866716",
+  "2114009200028475541", "2114011667478741272", "2114021221063184884", "2114045153270976770",
+  "2114053165599658018", "2114053306217902497", "2114057323396440207", "2114100685201670389",
+  "2114118444950200726", "2114146451316166689", "2114151224035746241", "2114152365976875384",
+  "2114154931909521717", "2114155123920589208", "2114211516572651787", "2114230961475146027",
+  "2114231063522464130", "2114238322562474412", "2114239585484153339", "2114257008128090578",
+  "2114297997479776338", "2114335688967733472", "2114356692435816518", "2114360044129263932",
+  "2114375969859649601", "2115685502863187998", "2117449618636366001", "2114942818393473246",
+  "2114943297169015029", "2114943428803043735", "2114962804742697110", "2114975789464891751",
+  "2115116281502540079"]
+
+lang: ""          # "" = semua bahasa (tidak menambahkan operator lang:)
+query_type: "Latest"
+
+search:
+  start: "2026-10-20 00:00"   # WIB, inklusif
+  end: "2026-11-04 00:00"     # WIB, eksklusif. Hasil search di luar rentang ini (sempat diambil 13 Nov) diabaikan saat select-top/build.
+  window_hours: 6
+  max_pages_per_window: 200
+
+select_top:
+  min_created_at: "2026-10-20 00:00"   # WIB; tweet utama sebelum ini tidak dipilih
+  min_interactions: 1                  # reply + quote + retweet minimal
+  top_n: null                          # null = semua yang lolos kriteria
+
+conversations:
+  kinds: [replies, quotes, retweeters]
+  replies_query_type: "Latest"
+  max_pages_per_tweet: 25
+
+fill_gaps:
+  gap_threshold: 1      # ambil ulang bila (hitungan API - yang terambil) >= 1
+  max_rounds: 8         # putaran pendalaman percakapan (reply dari reply, quote dari quote, dst.)
+  kinds: [replies, quotes]   # retweeters lapis dalam: fill-gaps --kinds retweeters
+
+# Akun publik: ID dan username TIDAK di-hash / tidak dikosongkan.
+public_accounts:
+  - raymondchins
+
+# Tweet yang dibuang BESERTA seluruh reply, quote, dan retweeter-nya
+# (dicocokkan juga lewat conversation_id dan quoted_tweet_id).
+exclude_tweet_ids:
+  # --- Filter manual 13 Nov 2026 (baca 1.269 tweet tanpa kata kunci kasus) ---
+  - "2114485188663165026"   # G1 sepak bola (Mourinho)
+  - "2114535415319560598"   # G1 sepak bola (Mourinho)
+  - "2113906511550570620"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113909476227199322"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113914182693474786"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113919753911955764"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113926121578459375"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113926147071504515"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113931166629708154"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113936089409032327"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113942589967851597"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113946686125211732"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113958688549753343"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113965860612362366"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113966190582231444"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2113966404407799942"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2114017253092126730"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2114020195157102927"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2114020311901352227"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2114020839297360033"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2114021003747639305"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2114021257276748132"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2114022293470847363"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2114028134559563873"   # G2 obrolan EN index/CS degree di bawah tweet link
+  - "2114234145736196601"   # G3 harness engineering
+  - "2114152103983870152"   # G4 reply kripto Oktobear
+  - "2114154294312325456"   # G4 reply kripto Oktobear
+  - "2114221611654201543"   # G4 reply kripto Oktobear
+  - "2114365563241971983"   # G4 reply kripto Oktobear
+  - "2114365621131760066"   # G4 reply kripto Oktobear
+  - "2114218350587084827"   # G4 reply kripto Oktobear
+  - "2116173421986132183"   # G5 link/promo di bawah tweet hackathon
+  - "2116173434460033376"   # G5 link/promo di bawah tweet hackathon
+  - "2116173449777615009"   # G5 link/promo di bawah tweet hackathon
+  - "2116173463446753595"   # G5 link/promo di bawah tweet hackathon
+  - "2116333814951665971"   # G5 link/promo di bawah tweet hackathon
+  - "2116801904651227408"   # thread komplain tiket DevFest Jakarta (di luar topik)
+  - "2116815585455788228"   # tweet DevFest/GDG (di luar topik)
+  # --- Review topik 13 Nov 2026 (opsi 2: A+B+C+D+E+E-ragu+F) ---
+  # A akar luar topik, B cabang melenceng, C #PamerAjaDulu/GitHub, D reply nyasar,
+  # E thread luar topik dari strategi fromusers, E-ragu, F di luar periode 20 Okt-4 Nov
+  - "2113250281916113140"   # A MSCI standalone (ekonomi)
+  - "2113422023036948501"   # A Raymond tanggapi Prabowo soal SMCI
+  - "2114269381907947831"   # A pendiri Ternak Uang
+  - "2113576608242266539"   # A promo MetroTV 23 Okt
+  - "2114595232763498627"   # A promo MetroTV 26 Okt
+  - "2114954892825841841"   # A promo MetroTV 27 Okt
+  - "2113294217262874962"   # A edit video pakai Claude 'ala Raymond'
+  - "2113255941592256765"   # A (dikutip) edit video pakai Claude
+  - "2114019875463266521"   # A SCeLE/Zayyan
+  - "2114194894940250219"   # B perlu ngerti kode? rekrutmen (petanikode)
+  - "2114032563073536295"   # B bikin konten video AI
+  - "2113937359960174598"   # B update versi Nouride
+  - "2114062750167322727"   # B workflow agent Nouride
+  - "2113852937357422913"   # B (nested) link Nouride
+  - "2113904935536587112"   # B cerita kerja di Juniper/HPE
+  - "2113954837553635597"   # B nostalgia Crystal Report
+  - "2114013626055204884"   # B kenangan tech talk React -> khotbah/nix
+  - "2114325365158269128"   # B desain UI
+  - "2115064119133077678"   # C #PamerAjaDulu kontribusi GitHub (quote tweet Raymond)
+  - "2115069817723957424"   # C
+  - "2115228200221773851"   # C
+  - "2115275799180030228"   # C
+  - "2115279768476340494"   # C
+  - "2115366363267293658"   # C
+  - "2115247296493539458"   # C
+  - "2115304128125796465"   # C
+  - "2113647307933819058"   # D
+  - "2113750899390882198"   # D
+  - "2113803717749444837"   # D
+  - "2113881112393248945"   # D
+  - "2113891305378259279"   # D
+  - "2113891359275032849"   # D
+  - "2113891434520854880"   # D
+  - "2113891467802587616"   # D
+  - "2113891547821519250"   # D
+  - "2115504259777396747"   # D
+  - "2115639116289528215"   # D
+  - "2115713342698660271"   # D
+  - "2115725577156198672"   # D
+  - "2115725721217941877"   # D
+  - "2114595438523478156"   # D
+  - "2113980159414218837"   # D
+  - "2114008651413553201"   # D
+  - "2114316384343876084"   # D
+  - "2114317462217085048"   # D
+  - "2114324877008367869"   # D
+  - "2113928983146537413"   # E
+  - "2114231970867929376"   # E
+  - "2114256478219714583"   # E
+  - "2114240534890041750"   # E
+  - "2114245065204027483"   # E
+  - "2114283396478419131"   # E
+  - "2114284727733744018"   # E
+  - "2114285697490198701"   # E
+  - "2114392329096458260"   # E
+  - "2114403255002308710"   # E
+  - "2114413155216708014"   # E
+  - "2114526076999541188"   # E
+  - "2114544775454163345"   # E
+  - "2114904568010293673"   # E
+  - "2115660899617067091"   # E
+  - "2116500288467321058"   # E
+  - "2116500732765737354"   # E
+  - "2117093942155944391"   # E
+  - "2117417882477039894"   # E
+  - "2118534284340568303"   # E
+  - "2119080222385643638"   # E
+  - "2120545591361171909"   # E
+  - "2117104412824944848"   # E
+  - "2114332828326580447"   # E
+  - "2114062946301272306"   # E
+  - "2113687517564371360"   # E
+  - "2113923724915458418"   # E
+  - "2114153425227366576"   # E
+  - "2113879342480826616"   # E-ragu
+  - "2114340952756363403"   # E-ragu
+  - "2113988436415934506"   # E-ragu
+  - "1862673377137512800"   # F tweet lama yang dikutip
+  - "1952442469217648673"   # F tweet lama yang dikutip
+  - "2085209794890387488"   # F tweet lama yang dikutip
+  - "2109262337500705094"   # F tweet lama yang dikutip
+  # TODO: tweet Timothy Ronald soal demo mahasiswa (di luar topik) - ID dicari
+  #       setelah search selesai (python scraper.py find ...), lalu dikonfirmasi.
+
+budget:
+  max_credits: 400000     # kumulatif ledger; batas atas, berhenti utama = saldo 3 key habis (HTTP 402)
+
+rate_limit:
+  min_interval_seconds: 5.2 # akun belum top-up: 1 request / 5 detik
+
+cost:                       # perkiraan untuk ledger (kredit)
+  per_tweet: 15
+  per_user: 18              # retweeters: harga per user tidak tercantum di docs; asumsi konservatif
+  min_per_request: 15
+
+anonymize:
+  hash_length: 16
+  # Ganti @handle di kolom text menjadi @user (kecuali public_accounts), supaya
+  # hashing ID tidak sia-sia karena username tetap terbaca di teks.
+  mask_mentions_in_text: true
+
+analysis:
+  seed: 42                 # seed Leiden (dan Louvain pembanding), jaringan acak, simulasi IC
+  louvain_seed: 42         # lama; dipakai bila 'seed' tidak ada
+  baseline_reps: 20        # jumlah configuration model untuk skor z modularitas
+  extra_seeds: 10          # Leiden pada 10 seed lain untuk NMI
+  ic_simulations: 10000    # simulasi Independent Cascade per akun
+  # Lapis untuk sentralitas & komunitas per akun (RQ1-RQ2): tanpa retweet.
+  node_layer: reply_quote_mention
+  # Komunitas < ini dianggap kecil/terisolasi (tidak dibahas satu per satu).
+  min_community_size: 10
+
+llm:
+  # Folder lembar Excel pelabelan LLM: <folder>/<claude|gpt|gemini>/lembar_anotasi_llm.xlsx (di luar repo),
+  # relatif terhadap folder data/.
+  folder_anotasi: "../../projekanmedsossem7_anotasi_llm"
