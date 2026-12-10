@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2112776691433250916",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2112776691433250916",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:31:10Z",
+  "n_items": 2
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1548580667990036480",
+    "name": "Rayhan muhammad",
+    "userName": "Rayhanm59674599",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 8,
+    "following": 240,
+    "favouritesCount": 75823,
+    "statusesCount": 9956,
+    "mediaCount": 2,
+    "createdAt": "2022-07-17T08:10:04.000000Z",
+    "coverPicture": "",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1548580783526273024/R1zl14bE_normal.png",
+    "canDm": false
+   },
+   {
+    "id": "1794672659986530304",
+    "name": "Dika/Azzam/ ディカ",
+    "userName": "hamardikan",
+    "location": "",
+    "url": "https://t.co/6j84VnWe65",
+    "description": "Full-stack engineer → SRE .\n \nWriting about automation, reliability, and systems learning in public.\n \nOpinions are my own.\n\nFather of 4 cats.",
+    "protected": false,
+    "verified": false,
+    "followers": 1207,
+    "following": 358,
+    "favouritesCount": 43558,
+    "statusesCount": 7619,
+    "mediaCount": 385,
+    "createdAt": "2024-05-26T10:11:28.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1794672659986530304/1763550464",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2119656785535799296/YAyPwjIy_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiU290R0J6NlBabGpRQUFBPT0="
+ }
+}

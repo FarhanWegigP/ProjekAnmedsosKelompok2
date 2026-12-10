@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "fork_in_20261027T0000",
+  "label": "fork_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((fork OR ngefork OR forking OR difork OR forkan) lang:in) since_time:1793034000 until_time:1793120400",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:49:01Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114777770962108824",
+    "url": "https://x.com/awholelottery01/status/2114777770962108824",
+    "twitterUrl": "https://twitter.com/awholelottery01/status/2114777770962108824",
+    "text": "Ndokukara shaaaa 🎶🎶🎶. Okay Fusion 🥹👐",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 5,
+    "quoteCount": 0,
+    "viewCount": 513,
+    "createdAt": "Mon Oct 26 17:54:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114777770962108824",
+    "displayTextRange": [
+     0,
+     36
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "awholelottery01",
+     "url": "https://x.com/awholelottery01",
+     "twitterUrl": "https://twitter.com/awholelottery01",
+     "id": "1114106583267540993",
+     "name": "Adulting°Is°Soup°And°Im°A°Fork°",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2112263626237112320/NuxiiP7Q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1114106583267540993/1789758670",
+     "description": "",
+     "location": "Earth",
+     "followers": 26974,
+     "following": 15077,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Apr 05 10:04:43 +0000 2019",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 117113,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6620,
+     "statusesCount": 92014,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2115695953827049912"
+     ],
+     "profile_bio": {
+      "description": "A Not So Retired Yapper. I'm funny too.",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVkzLZkWwZgKAAIdWTMtmRbBmAAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_5a8QAnEAoABh1v_lrw_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRXVE10bVJiQm1BPT0AAA"
+ }
+}

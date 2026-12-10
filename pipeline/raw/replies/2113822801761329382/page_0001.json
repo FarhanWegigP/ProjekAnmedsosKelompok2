@@ -1,0 +1,893 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113822801761329382",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113822801761329382",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:35:42Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113750833548668933",
+    "url": "https://x.com/Silberschatzz/status/2113750833548668933",
+    "twitterUrl": "https://twitter.com/Silberschatzz/status/2113750833548668933",
+    "text": "jujur gw respect dia bet as finance + personal growth influencer, tp soal ini dia blunder maksimum sih, ini mah timpa brutal dan overclaiming 🫠 keknya dia ke-skip matkul socio informatika pas di binus https://t.co/jwtqAJQDp1",
+    "source": "",
+    "retweetCount": 73,
+    "replyCount": 34,
+    "likeCount": 700,
+    "quoteCount": 28,
+    "viewCount": 49300,
+    "createdAt": "Fri Oct 23 21:54:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 116,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113750833548668933",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Silberschatzz",
+     "url": "https://x.com/Silberschatzz",
+     "twitterUrl": "https://twitter.com/Silberschatzz",
+     "id": "1197578858825830400",
+     "name": "Cello and 14652 others",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1907298981149020160/nu8qc53y_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1197578858825830400/1634665117",
+     "description": "🇮🇩🇯🇵 | comp science grads @ITB | 📸 taking shots with my fuji | math is not a sin but can cos a tan of problem",
+     "location": "Tokyo-to, Japan",
+     "followers": 284,
+     "following": 204,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Nov 21 18:13:54 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "linkedin.com/in/marcello-fa…",
+         "expanded_url": "https://www.linkedin.com/in/marcello-faria",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/8UdpB5zuF6"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4894,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 399,
+     "statusesCount": 3001,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2101660066633928818"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/jwtqAJQDp1",
+       "expanded_url": "https://x.com/Silberschatzz/status/2113750833548668933/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 71,
+           "w": 71,
+           "x": 729,
+           "y": 1871
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 42,
+           "w": 42,
+           "x": 427,
+           "y": 1096
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 92,
+           "w": 92,
+           "x": 934,
+           "y": 2396
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 23,
+           "w": 23,
+           "x": 242,
+           "y": 621
+          }
+         ]
+        }
+       },
+       "id_str": "2113750829056589824",
+       "indices": [
+        201,
+        224
+       ],
+       "media_key": "3_2113750829056589824",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113750829056589824"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVWNLg2bAAAASx6.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 675,
+          "w": 1206,
+          "x": 0,
+          "y": 1039
+         },
+         {
+          "h": 1206,
+          "w": 1206,
+          "x": 0,
+          "y": 773
+         },
+         {
+          "h": 1375,
+          "w": 1206,
+          "x": 0,
+          "y": 689
+         },
+         {
+          "h": 2412,
+          "w": 1206,
+          "x": 0,
+          "y": 170
+         },
+         {
+          "h": 2622,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2622,
+        "width": 1206
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 942
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 552
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 313
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/jwtqAJQDp1"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/jwtqAJQDp1",
+       "expanded_url": "https://x.com/Silberschatzz/status/2113750833548668933/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113750829043994624",
+       "indices": [
+        201,
+        224
+       ],
+       "media_key": "3_2113750829043994624",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113750829043994624"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVWNLgza0AA4R_R.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 675,
+          "w": 1206,
+          "x": 0,
+          "y": 1170
+         },
+         {
+          "h": 1206,
+          "w": 1206,
+          "x": 0,
+          "y": 904
+         },
+         {
+          "h": 1375,
+          "w": 1206,
+          "x": 0,
+          "y": 820
+         },
+         {
+          "h": 2412,
+          "w": 1206,
+          "x": 0,
+          "y": 210
+         },
+         {
+          "h": 2622,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2622,
+        "width": 1206
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 942
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 552
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 313
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/jwtqAJQDp1"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/jwtqAJQDp1",
+       "expanded_url": "https://x.com/Silberschatzz/status/2113750833548668933/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 71,
+           "w": 71,
+           "x": 729,
+           "y": 1871
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 42,
+           "w": 42,
+           "x": 427,
+           "y": 1096
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 92,
+           "w": 92,
+           "x": 934,
+           "y": 2396
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 23,
+           "w": 23,
+           "x": 242,
+           "y": 621
+          }
+         ]
+        }
+       },
+       "id_str": "2113750829056589824",
+       "indices": [
+        201,
+        224
+       ],
+       "media_key": "3_2113750829056589824",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113750829056589824"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVWNLg2bAAAASx6.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 675,
+          "w": 1206,
+          "x": 0,
+          "y": 1039
+         },
+         {
+          "h": 1206,
+          "w": 1206,
+          "x": 0,
+          "y": 773
+         },
+         {
+          "h": 1375,
+          "w": 1206,
+          "x": 0,
+          "y": 689
+         },
+         {
+          "h": 2412,
+          "w": 1206,
+          "x": 0,
+          "y": 170
+         },
+         {
+          "h": 2622,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2622,
+        "width": 1206
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 942
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 552
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 313
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/jwtqAJQDp1"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/jwtqAJQDp1",
+       "expanded_url": "https://x.com/Silberschatzz/status/2113750833548668933/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113750829043994624",
+       "indices": [
+        201,
+        224
+       ],
+       "media_key": "3_2113750829043994624",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113750829043994624"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVWNLgza0AA4R_R.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 675,
+          "w": 1206,
+          "x": 0,
+          "y": 1170
+         },
+         {
+          "h": 1206,
+          "w": 1206,
+          "x": 0,
+          "y": 904
+         },
+         {
+          "h": 1375,
+          "w": 1206,
+          "x": 0,
+          "y": 820
+         },
+         {
+          "h": 2412,
+          "w": 1206,
+          "x": 0,
+          "y": 210
+         },
+         {
+          "h": 2622,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2622,
+        "width": 1206
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 942
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 552
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 313
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/jwtqAJQDp1"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113822801761329382",
+    "url": "https://x.com/Silberschatzz/status/2113822801761329382",
+    "twitterUrl": "https://twitter.com/Silberschatzz/status/2113822801761329382",
+    "text": "@khelli2002 yeah licenseny NotProtonNot itu pk GPL-3.0 dan setw gw bisa di resdistribute commerically, tapi ada requirement kek nyantumin credit dll explicitly dmn dia baru cantumin I think setelah diciduk ama mrk WKWK gw ga dalemin kasusnya bgt si, tapi seems unethical bgt aja so far https://t.co/cCM0WMRIP6",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 131,
+    "createdAt": "Sat Oct 24 02:40:03 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113783834693296555",
+    "conversationId": "2113750833548668933",
+    "inReplyToUserId": "1544906438786822144",
+    "inReplyToUsername": "khelli2002",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Silberschatzz",
+     "url": "https://x.com/Silberschatzz",
+     "twitterUrl": "https://twitter.com/Silberschatzz",
+     "id": "1197578858825830400",
+     "name": "Cello and 14652 others",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1907298981149020160/nu8qc53y_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1197578858825830400/1634665117",
+     "description": "🇮🇩🇯🇵 | comp science grads @ITB | 📸 taking shots with my fuji | math is not a sin but can cos a tan of problem",
+     "location": "Tokyo-to, Japan",
+     "followers": 284,
+     "following": 204,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Nov 21 18:13:54 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "linkedin.com/in/marcello-fa…",
+         "expanded_url": "https://www.linkedin.com/in/marcello-faria",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/8UdpB5zuF6"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4894,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 399,
+     "statusesCount": 3001,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2101660066633928818"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/cCM0WMRIP6",
+       "expanded_url": "https://x.com/Silberschatzz/status/2113822801761329382/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 71,
+           "w": 71,
+           "x": 729,
+           "y": 1871
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 42,
+           "w": 42,
+           "x": 427,
+           "y": 1096
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 92,
+           "w": 92,
+           "x": 934,
+           "y": 2396
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 23,
+           "w": 23,
+           "x": 242,
+           "y": 621
+          }
+         ]
+        }
+       },
+       "id_str": "2113822794853335040",
+       "indices": [
+        286,
+        309
+       ],
+       "media_key": "3_2113822794853335040",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113822794853335040"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXOoeVbQAAw0lI.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 675,
+          "w": 1206,
+          "x": 0,
+          "y": 777
+         },
+         {
+          "h": 1206,
+          "w": 1206,
+          "x": 0,
+          "y": 511
+         },
+         {
+          "h": 1375,
+          "w": 1206,
+          "x": 0,
+          "y": 427
+         },
+         {
+          "h": 2412,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2622,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2622,
+        "width": 1206
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 942
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 552
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 313
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/cCM0WMRIP6"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/cCM0WMRIP6",
+       "expanded_url": "https://x.com/Silberschatzz/status/2113822801761329382/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 71,
+           "w": 71,
+           "x": 729,
+           "y": 1871
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 42,
+           "w": 42,
+           "x": 427,
+           "y": 1096
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 92,
+           "w": 92,
+           "x": 934,
+           "y": 2396
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 23,
+           "w": 23,
+           "x": 242,
+           "y": 621
+          }
+         ]
+        }
+       },
+       "id_str": "2113822794853335040",
+       "indices": [
+        286,
+        309
+       ],
+       "media_key": "3_2113822794853335040",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113822794853335040"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXOoeVbQAAw0lI.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 675,
+          "w": 1206,
+          "x": 0,
+          "y": 777
+         },
+         {
+          "h": 1206,
+          "w": 1206,
+          "x": 0,
+          "y": 511
+         },
+         {
+          "h": 1375,
+          "w": 1206,
+          "x": 0,
+          "y": 427
+         },
+         {
+          "h": 2412,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2622,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2622,
+        "width": 1206
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 942
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 552
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 313
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/cCM0WMRIP6"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1544906438786822144",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Maria Khelli",
+       "screen_name": "khelli2002"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAJCcM__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZjNmpnUnJnNWgxVnF6TEcyMkdySFZXTkx4bGFzQVU9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

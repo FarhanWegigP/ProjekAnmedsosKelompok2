@@ -1,0 +1,2548 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114478267860484255",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114478267860484255",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T13:44:51Z",
+  "n_items": 22
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114478267860484255",
+    "url": "https://x.com/realwillreil/status/2114478267860484255",
+    "twitterUrl": "https://twitter.com/realwillreil/status/2114478267860484255",
+    "text": "It’s actually impressive how unlikable this guy is, it has to be a bit at this point. https://t.co/f79M6GwAID",
+    "source": "",
+    "retweetCount": 7,
+    "replyCount": 24,
+    "likeCount": 677,
+    "quoteCount": 5,
+    "viewCount": 45174,
+    "createdAt": "Sun Oct 25 22:04:38 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 133,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "realwillreil",
+     "url": "https://x.com/realwillreil",
+     "twitterUrl": "https://twitter.com/realwillreil",
+     "id": "1199754209148723201",
+     "name": "Will",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2119753469125074944/TGHD5jKP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1199754209148723201/1792891016",
+     "description": "wannabe hardware guy assembling electronics in Canada | https://t.co/kFmnshhqk1",
+     "location": "Canada",
+     "followers": 14185,
+     "following": 892,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Nov 27 18:17:59 +0000 2019",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "reilindustrial.com",
+         "expanded_url": "http://reilindustrial.com",
+         "indices": [
+          56,
+          79
+         ],
+         "url": "https://t.co/kFmnshhqk1"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 62537,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3740,
+     "statusesCount": 22954,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1973835929446912379"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/f79M6GwAID",
+       "expanded_url": "https://x.com/realwillreil/status/2114478267860484255/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114478262088773632",
+       "indices": [
+        86,
+        109
+       ],
+       "media_key": "3_2114478262088773632",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114478262088773632"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVgixsEWMAASV3k.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1144,
+          "w": 2042,
+          "x": 0,
+          "y": 400
+         },
+         {
+          "h": 2042,
+          "w": 2042,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2048,
+          "w": 1796,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2048,
+          "w": 1024,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2048,
+          "w": 2042,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2048,
+        "width": 2042
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 2042
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 1196
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 678
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/f79M6GwAID"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/f79M6GwAID",
+       "expanded_url": "https://x.com/realwillreil/status/2114478267860484255/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 188,
+           "w": 188,
+           "x": 316,
+           "y": 309
+          },
+          {
+           "h": 529,
+           "w": 529,
+           "x": 615,
+           "y": 386
+          },
+          {
+           "h": 588,
+           "w": 588,
+           "x": 578,
+           "y": 80
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 187,
+           "w": 187,
+           "x": 314,
+           "y": 307
+          },
+          {
+           "h": 526,
+           "w": 526,
+           "x": 611,
+           "y": 384
+          },
+          {
+           "h": 585,
+           "w": 585,
+           "x": 575,
+           "y": 79
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 188,
+           "w": 188,
+           "x": 316,
+           "y": 309
+          },
+          {
+           "h": 529,
+           "w": 529,
+           "x": 615,
+           "y": 386
+          },
+          {
+           "h": 588,
+           "w": 588,
+           "x": 578,
+           "y": 80
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 106,
+           "w": 106,
+           "x": 178,
+           "y": 174
+          },
+          {
+           "h": 298,
+           "w": 298,
+           "x": 346,
+           "y": 217
+          },
+          {
+           "h": 331,
+           "w": 331,
+           "x": 325,
+           "y": 45
+          }
+         ]
+        }
+       },
+       "id_str": "2114478262088769537",
+       "indices": [
+        86,
+        109
+       ],
+       "media_key": "3_2114478262088769537",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114478262088769537"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVgixsEWIAE5-K_.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 675,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1005,
+          "w": 1005,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1005,
+          "w": 882,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1005,
+          "w": 503,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1005,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1005,
+        "width": 1206
+       },
+       "sizes": {
+        "large": {
+         "h": 1005,
+         "resize": "fit",
+         "w": 1206
+        },
+        "medium": {
+         "h": 1000,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 567,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/f79M6GwAID"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/f79M6GwAID",
+       "expanded_url": "https://x.com/realwillreil/status/2114478267860484255/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114478262088773632",
+       "indices": [
+        86,
+        109
+       ],
+       "media_key": "3_2114478262088773632",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114478262088773632"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVgixsEWMAASV3k.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1144,
+          "w": 2042,
+          "x": 0,
+          "y": 400
+         },
+         {
+          "h": 2042,
+          "w": 2042,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2048,
+          "w": 1796,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2048,
+          "w": 1024,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2048,
+          "w": 2042,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2048,
+        "width": 2042
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 2042
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 1196
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 678
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/f79M6GwAID"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/f79M6GwAID",
+       "expanded_url": "https://x.com/realwillreil/status/2114478267860484255/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 188,
+           "w": 188,
+           "x": 316,
+           "y": 309
+          },
+          {
+           "h": 529,
+           "w": 529,
+           "x": 615,
+           "y": 386
+          },
+          {
+           "h": 588,
+           "w": 588,
+           "x": 578,
+           "y": 80
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 187,
+           "w": 187,
+           "x": 314,
+           "y": 307
+          },
+          {
+           "h": 526,
+           "w": 526,
+           "x": 611,
+           "y": 384
+          },
+          {
+           "h": 585,
+           "w": 585,
+           "x": 575,
+           "y": 79
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 188,
+           "w": 188,
+           "x": 316,
+           "y": 309
+          },
+          {
+           "h": 529,
+           "w": 529,
+           "x": 615,
+           "y": 386
+          },
+          {
+           "h": 588,
+           "w": 588,
+           "x": 578,
+           "y": 80
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 106,
+           "w": 106,
+           "x": 178,
+           "y": 174
+          },
+          {
+           "h": 298,
+           "w": 298,
+           "x": 346,
+           "y": 217
+          },
+          {
+           "h": 331,
+           "w": 331,
+           "x": 325,
+           "y": 45
+          }
+         ]
+        }
+       },
+       "id_str": "2114478262088769537",
+       "indices": [
+        86,
+        109
+       ],
+       "media_key": "3_2114478262088769537",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114478262088769537"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVgixsEWIAE5-K_.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 675,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1005,
+          "w": 1005,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1005,
+          "w": 882,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1005,
+          "w": 503,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1005,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1005,
+        "width": 1206
+       },
+       "sizes": {
+        "large": {
+         "h": 1005,
+         "resize": "fit",
+         "w": 1206
+        },
+        "medium": {
+         "h": 1000,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 567,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/f79M6GwAID"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2114401080876667198",
+     "url": "https://x.com/justinplaygame/status/2114401080876667198",
+     "twitterUrl": "https://twitter.com/justinplaygame/status/2114401080876667198",
+     "text": "@CheeseXMR caught stealing? it's an esp32 dev board with completely different red-eyes toon dragon artwork that i designed myself lol",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 6,
+     "likeCount": 17,
+     "quoteCount": 2,
+     "viewCount": 50563,
+     "createdAt": "Sun Oct 25 16:57:56 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 3,
+     "isReply": true,
+     "inReplyToId": "2114397694643126590",
+     "conversationId": "2114153425227366576",
+     "inReplyToUserId": "765014816721342464",
+     "inReplyToUsername": "CheeseXMR",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "justinplaygame",
+      "url": "https://x.com/justinplaygame",
+      "twitterUrl": "https://twitter.com/justinplaygame",
+      "id": "1780680319068508160",
+      "name": "Justin Kim",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2099720160898854912/kBUK_oPf_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1780680319068508160/1785988595",
+      "description": "Open Sourcing Hardware\n\nBuilding @heypcbai",
+      "location": "",
+      "followers": 3232,
+      "following": 1023,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Wed Apr 17 19:30:57 +0000 2024",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "heypcb.ai",
+          "expanded_url": "http://heypcb.ai",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/zMPWmKkEch"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 3323,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 72,
+      "statusesCount": 1304,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2103955275640447314"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "user_mentions": [
+       {
+        "id_str": "765014816721342464",
+        "indices": [
+         0,
+         10
+        ],
+        "name": "Cheese",
+        "screen_name": "CheeseXMR"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114785022888796236",
+    "url": "https://x.com/FifteenCharacto/status/2114785022888796236",
+    "twitterUrl": "https://twitter.com/FifteenCharacto/status/2114785022888796236",
+    "text": "@realwillreil \"imitation is the sincerest form of flattery\" Don't bite too hard 😅",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 134,
+    "createdAt": "Mon Oct 26 18:23:34 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "FifteenCharacto",
+     "url": "https://x.com/FifteenCharacto",
+     "twitterUrl": "https://twitter.com/FifteenCharacto",
+     "id": "1468296665673125891",
+     "name": "Dan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1664269704641531906/UbAXpCql_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1468296665673125891/1640353143",
+     "description": "Builder, maker, CNC, van conversion, off grid, solar, 3D printing, joinery. I just never seem stop making things.",
+     "location": "South East, England",
+     "followers": 773,
+     "following": 2136,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Dec 07 19:10:58 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 20961,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 659,
+     "statusesCount": 10037,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114748865098527065",
+    "url": "https://x.com/jeffsperand3o/status/2114748865098527065",
+    "twitterUrl": "https://twitter.com/jeffsperand3o/status/2114748865098527065",
+    "text": "@realwillreil Rage baiting",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 89,
+    "createdAt": "Mon Oct 26 15:59:54 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "jeffsperand3o",
+     "url": "https://x.com/jeffsperand3o",
+     "twitterUrl": "https://twitter.com/jeffsperand3o",
+     "id": "2105860240914735105",
+     "name": "Jeff Sperandeo",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2105881122676641792/XmZvNHDr_normal.png",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2105860240914735105/1791175516",
+     "description": "For from him and through him and to him are all things. To him be glory forever. Amen.",
+     "location": "",
+     "followers": 63,
+     "following": 27,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Oct 02 03:26:53 +0000 2026",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "jeffsperandeo.com",
+         "expanded_url": "http://jeffsperandeo.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/JYKvq1jq1K"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1503,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 457,
+     "statusesCount": 1040,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2106530476345413769"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114693661220913297",
+    "url": "https://x.com/TallyPosm/status/2114693661220913297",
+    "twitterUrl": "https://twitter.com/TallyPosm/status/2114693661220913297",
+    "text": "@realwillreil To be completely honest you’re both insufferable",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 56,
+    "createdAt": "Mon Oct 26 12:20:32 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TallyPosm",
+     "url": "https://x.com/TallyPosm",
+     "twitterUrl": "https://twitter.com/TallyPosm",
+     "id": "2091515494641602560",
+     "name": "Tally",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091516452016738304/BROdYIiG_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2091515494641602560/1787491806",
+     "description": "certified opossum oproblem.\nnsfw on main.",
+     "location": "",
+     "followers": 43,
+     "following": 93,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Aug 23 13:19:30 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 15327,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 80,
+     "statusesCount": 1134,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114686488810262561",
+    "url": "https://x.com/macjshiggins/status/2114686488810262561",
+    "twitterUrl": "https://twitter.com/macjshiggins/status/2114686488810262561",
+    "text": "@realwillreil I think they teach them this at @fdotinc",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 1236,
+    "createdAt": "Mon Oct 26 11:52:02 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "macjshiggins",
+     "url": "https://x.com/macjshiggins",
+     "twitterUrl": "https://twitter.com/macjshiggins",
+     "id": "2211876986",
+     "name": "MacCallister Higgins",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1658891460115144704/i67NOpJd_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2211876986/1720036835",
+     "description": "robotics software @pipedream_labs, cofounded @voyage, drones @amazon & the army. hyperspectral sensing enthusiast. EPCOT originalist.",
+     "location": "fl, dc, sometimes tx",
+     "followers": 15676,
+     "following": 3879,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 24 04:43:08 +0000 2013",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "mjshiggins.github.io",
+         "expanded_url": "http://mjshiggins.github.io",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/uXmpwOU1Yj"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113381,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1420,
+     "statusesCount": 12132,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1887919790783938967"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      },
+      {
+       "id_str": "1230404765827256320",
+       "indices": [
+        46,
+        54
+       ],
+       "name": "Founders Inc",
+       "screen_name": "fdotinc"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114685977507877146",
+    "url": "https://x.com/dpjanes/status/2114685977507877146",
+    "twitterUrl": "https://twitter.com/dpjanes/status/2114685977507877146",
+    "text": "@realwillreil Just block him man, he'll keep stealing your time just like he stole your design",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 539,
+    "createdAt": "Mon Oct 26 11:50:00 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "dpjanes",
+     "url": "https://x.com/dpjanes",
+     "twitterUrl": "https://twitter.com/dpjanes",
+     "id": "1213671",
+     "name": "David",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090220670143635456/9EwGu1rQ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1213671/1707698857",
+     "description": "… the stars will belong to us.",
+     "location": "Toronto, Ontario",
+     "followers": 1704,
+     "following": 1255,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu Mar 15 10:33:01 +0000 2007",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "playinfive.classicd20.com",
+         "expanded_url": "https://playinfive.classicd20.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CqAI9859UR"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 55164,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3257,
+     "statusesCount": 49256,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1854291357176922395"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114670198045241814",
+    "url": "https://x.com/rodasapc/status/2114670198045241814",
+    "twitterUrl": "https://twitter.com/rodasapc/status/2114670198045241814",
+    "text": "@realwillreil well if he's actually retarded he won't respond to logic init",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 177,
+    "createdAt": "Mon Oct 26 10:47:18 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rodasapc",
+     "url": "https://x.com/rodasapc",
+     "twitterUrl": "https://twitter.com/rodasapc",
+     "id": "2387857340",
+     "name": "rodasapc",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1704193598680449024/iELV5XKw_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2387857340/1744566587",
+     "description": "I'm not living a life. I'm improvising a lifestyle.\n\nof a bear.",
+     "location": "Portugal",
+     "followers": 47,
+     "following": 347,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Thu Mar 13 20:40:40 +0000 2014",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2178,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 66,
+     "statusesCount": 2017,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114663025030672456",
+    "url": "https://x.com/ihwylie/status/2114663025030672456",
+    "twitterUrl": "https://twitter.com/ihwylie/status/2114663025030672456",
+    "text": "@realwillreil \"artwork that I designed myself\" is diabolical when you're (both) using pre-existing intellectual property for the dragon artwork",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 30,
+    "quoteCount": 0,
+    "viewCount": 1560,
+    "createdAt": "Mon Oct 26 10:18:48 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ihwylie",
+     "url": "https://x.com/ihwylie",
+     "twitterUrl": "https://twitter.com/ihwylie",
+     "id": "371556396",
+     "name": "Ian Wylie Hedrick",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091224519738560512/rtuSkbvx_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/371556396/1788679285",
+     "description": "hello, i’m leading the biggest revolution in agriculture since the invention of agriculture ✝️",
+     "location": "SF Bay Area",
+     "followers": 1865,
+     "following": 1465,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 11 02:44:36 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "cityfarmers.xyz",
+         "expanded_url": "https://cityfarmers.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/eGZdI0LuU7"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 87408,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1149,
+     "statusesCount": 9126,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114552787606417831",
+    "url": "https://x.com/baseduart/status/2114552787606417831",
+    "twitterUrl": "https://twitter.com/baseduart/status/2114552787606417831",
+    "text": "@realwillreil the best part is the led silkscreen he totally didnt copy and didnt put a led there",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 24,
+    "quoteCount": 0,
+    "viewCount": 1825,
+    "createdAt": "Mon Oct 26 03:00:45 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "baseduart",
+     "url": "https://x.com/baseduart",
+     "twitterUrl": "https://twitter.com/baseduart",
+     "id": "1463143322646581256",
+     "name": "I2CFrank",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2117732112576966656/Ohy8KK1k_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 1587,
+     "following": 782,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Nov 23 13:52:17 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6990,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 714,
+     "statusesCount": 5281,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114550519557423473",
+    "url": "https://x.com/TheHatman9/status/2114550519557423473",
+    "twitterUrl": "https://twitter.com/TheHatman9/status/2114550519557423473",
+    "text": "@realwillreil It's a 2 custom silk screens from a children's card game, is this something I'm too autistic to realize that I should care about?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 373,
+    "createdAt": "Mon Oct 26 02:51:44 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TheHatman9",
+     "url": "https://x.com/TheHatman9",
+     "twitterUrl": "https://twitter.com/TheHatman9",
+     "id": "342268915",
+     "name": "Hatman9",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/996954826759069696/2zk0C4Vj_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/342268915/1676949998",
+     "description": "I am an amateur comedian because my code is a joke. Actually a hardware dev, but no one know what that is.\n\nBy law I have to tell you sir, I am a Jew.",
+     "location": "Texas",
+     "followers": 299,
+     "following": 1245,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Jul 25 18:59:47 +0000 2011",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 389002,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 433,
+     "statusesCount": 4542,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114520533882593353",
+    "url": "https://x.com/Scott_Holmes/status/2114520533882593353",
+    "twitterUrl": "https://twitter.com/Scott_Holmes/status/2114520533882593353",
+    "text": "@realwillreil You’ve started a trend",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 164,
+    "createdAt": "Mon Oct 26 00:52:35 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Scott_Holmes",
+     "url": "https://x.com/Scott_Holmes",
+     "twitterUrl": "https://twitter.com/Scott_Holmes",
+     "id": "67449581",
+     "name": "Scott Holmes",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/984866779263578112/AQnVsEfo_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/67449581/1523492943",
+     "description": "Engineer, practical designer of electronics. Past projects include the Patriot missile system, firefighting SCBAs, IR HUDs, medical devices, etc...",
+     "location": "Hobe Sound, FL",
+     "followers": 593,
+     "following": 674,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Thu Aug 20 22:49:53 +0000 2009",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7655,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 759,
+     "statusesCount": 6802,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2094055230874718567"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114520301648134351",
+    "url": "https://x.com/vbar_io/status/2114520301648134351",
+    "twitterUrl": "https://twitter.com/vbar_io/status/2114520301648134351",
+    "text": "@realwillreil told you the eyes were important",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 1261,
+    "createdAt": "Mon Oct 26 00:51:40 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "vbar_io",
+     "url": "https://x.com/vbar_io",
+     "twitterUrl": "https://twitter.com/vbar_io",
+     "id": "1759402323703472129",
+     "name": "Vladimir Baranov",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120265895402504192/xu_-64CJ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1759402323703472129/1746558148",
+     "description": "continual learning LLM research: https://t.co/hAMh5DDNpB, robot embodiment and sensorimotor tool/interface development",
+     "location": "",
+     "followers": 1899,
+     "following": 262,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Feb 19 02:19:42 +0000 2024",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "github.com/vbario",
+         "expanded_url": "http://github.com/vbario",
+         "indices": [
+          33,
+          56
+         ],
+         "url": "https://t.co/hAMh5DDNpB"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "vbar.io",
+         "expanded_url": "http://vbar.io",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/kw1VVPN1wD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9106,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 388,
+     "statusesCount": 3727,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2111158920639094942"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114519577422069889",
+    "url": "https://x.com/Connor62000986/status/2114519577422069889",
+    "twitterUrl": "https://twitter.com/Connor62000986/status/2114519577422069889",
+    "text": "@realwillreil ok but at the end of the day it's an esp32 dev board... be fr",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 165,
+    "createdAt": "Mon Oct 26 00:48:47 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Connor62000986",
+     "url": "https://x.com/Connor62000986",
+     "twitterUrl": "https://twitter.com/Connor62000986",
+     "id": "1174843862105432069",
+     "name": "conor",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1923932317531205632/YwoXXfl8_normal.jpg",
+     "coverPicture": "",
+     "description": "🥖",
+     "location": "",
+     "followers": 3,
+     "following": 157,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Sep 20 00:33:13 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 30642,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 0,
+     "statusesCount": 29,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114519559873175932",
+    "url": "https://x.com/VlasakLv30/status/2114519559873175932",
+    "twitterUrl": "https://twitter.com/VlasakLv30/status/2114519559873175932",
+    "text": "@realwillreil He should be in jail. But he is probably too dumb to even realize what he is doing so they would just let him go.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 410,
+    "createdAt": "Mon Oct 26 00:48:43 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "VlasakLv30",
+     "url": "https://x.com/VlasakLv30",
+     "twitterUrl": "https://twitter.com/VlasakLv30",
+     "id": "1612730159785721856",
+     "name": "Gopher",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1612730446000832514/Ybl-yZPa_normal.png",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1612730159785721856/1744386247",
+     "description": "",
+     "location": "",
+     "followers": 44,
+     "following": 45,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Jan 10 08:37:55 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9887,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 11,
+     "statusesCount": 1785,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114512979337338889",
+    "url": "https://x.com/Vassteel/status/2114512979337338889",
+    "twitterUrl": "https://twitter.com/Vassteel/status/2114512979337338889",
+    "text": "@realwillreil is it theft? i doubt the guy registered the trademark in the first place",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 921,
+    "createdAt": "Mon Oct 26 00:22:34 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Vassteel",
+     "url": "https://x.com/Vassteel",
+     "twitterUrl": "https://twitter.com/Vassteel",
+     "id": "46965391",
+     "name": "Vassteel",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2083728935767171072/rU6mObuV_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/46965391/1742353131",
+     "description": "I am a human that exists. That is all you need to know.",
+     "location": "I'm just over yonder",
+     "followers": 64,
+     "following": 1390,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Jun 13 21:17:27 +0000 2009",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 825,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 49,
+     "statusesCount": 934,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114500737715859749",
+    "url": "https://x.com/BuildingCache/status/2114500737715859749",
+    "twitterUrl": "https://twitter.com/BuildingCache/status/2114500737715859749",
+    "text": "@realwillreil That’s the worst part of this whole scene. I’ve been dealing with that all day. Trying to revamp my app to differentiate it from the copy cats that have popped up since I launched it. Problem is, the copy cats are all in other countries and there’s zero recourse.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 437,
+    "createdAt": "Sun Oct 25 23:33:56 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "BuildingCache",
+     "url": "https://x.com/BuildingCache",
+     "twitterUrl": "https://twitter.com/BuildingCache",
+     "id": "2044619088358772736",
+     "name": "building with cache",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110355695795392512/gVx8mr2l_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2044619088358772736/1791172571",
+     "description": "“building with cache” is a new developer-focused brand creating tech-inspired content. Built for builders, coders, and creators who ship ideas into reality.",
+     "location": "CA",
+     "followers": 22,
+     "following": 159,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Apr 16 03:30:22 +0000 2026",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "hilltopsoftwarellc.com",
+         "expanded_url": "http://hilltopsoftwarellc.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/oroRbZ7nt0"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 397,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 13,
+     "statusesCount": 113,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114500127784341598",
+    "url": "https://x.com/kcchutes/status/2114500127784341598",
+    "twitterUrl": "https://twitter.com/kcchutes/status/2114500127784341598",
+    "text": "@realwillreil Unsurprising that the Patels in the comments don’t see the issue",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 192,
+    "createdAt": "Sun Oct 25 23:31:30 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kcchutes",
+     "url": "https://x.com/kcchutes",
+     "twitterUrl": "https://twitter.com/kcchutes",
+     "id": "1941190935364370434",
+     "name": "kacey",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1964300413580328960/AGALLwND_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1941190935364370434/1790740426",
+     "description": "accreting",
+     "location": "Alberta",
+     "followers": 81,
+     "following": 428,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Jul 04 17:43:41 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2781,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 379,
+     "statusesCount": 2972,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114496497119330433",
+    "url": "https://x.com/palaceofhats/status/2114496497119330433",
+    "twitterUrl": "https://twitter.com/palaceofhats/status/2114496497119330433",
+    "text": "@realwillreil was the \"original\" silkscreen art AI?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 727,
+    "createdAt": "Sun Oct 25 23:17:05 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "palaceofhats",
+     "url": "https://x.com/palaceofhats",
+     "twitterUrl": "https://twitter.com/palaceofhats",
+     "id": "178442112",
+     "name": "Palace Of Hats",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1102937366/1267626800276_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/178442112/1468449762",
+     "description": "",
+     "location": "",
+     "followers": 40,
+     "following": 249,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Aug 14 19:41:28 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 227,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 56,
+     "statusesCount": 751,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114493984794182089",
+    "url": "https://x.com/darshpatel469/status/2114493984794182089",
+    "twitterUrl": "https://twitter.com/darshpatel469/status/2114493984794182089",
+    "text": "@realwillreil I get that you worked hard on your design, but when you post it online, you can’t get mad at someone using Claude to one shot your PCB design. At this level of complexity, it’s not like it’s hard",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 6,
+    "quoteCount": 0,
+    "viewCount": 953,
+    "createdAt": "Sun Oct 25 23:07:06 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "darshpatel469",
+     "url": "https://x.com/darshpatel469",
+     "twitterUrl": "https://twitter.com/darshpatel469",
+     "id": "1501397262953504773",
+     "name": "Darsh Patel",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108121285033099264/ukF4GgAq_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1501397262953504773/1791901411",
+     "description": "EE @ Texas A&M, I work on robots, design PCBs, and build hardware.",
+     "location": "College Station, TX",
+     "followers": 37,
+     "following": 579,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Mar 09 03:19:51 +0000 2022",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "darshpatel.xyz",
+         "expanded_url": "http://www.darshpatel.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/U8cVGKzdVF"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1577,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 17,
+     "statusesCount": 127,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114493447503556736",
+    "url": "https://x.com/topindowntown/status/2114493447503556736",
+    "twitterUrl": "https://twitter.com/topindowntown/status/2114493447503556736",
+    "text": "@realwillreil this guy does not understand art",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 487,
+    "createdAt": "Sun Oct 25 23:04:57 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "topindowntown",
+     "url": "https://x.com/topindowntown",
+     "twitterUrl": "https://twitter.com/topindowntown",
+     "id": "2082105722779860992",
+     "name": "yes you",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2083208176728784897/GSn3OESs_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2082105722779860992/1786888598",
+     "description": "e/narc  | cs/finance, systems. thoughts and hopium",
+     "location": "🏜",
+     "followers": 57,
+     "following": 89,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Jul 28 14:11:29 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2902,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 121,
+     "statusesCount": 1983,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114490223497277476",
+    "url": "https://x.com/darshpatel469/status/2114490223497277476",
+    "twitterUrl": "https://twitter.com/darshpatel469/status/2114490223497277476",
+    "text": "@realwillreil It’s not that deep. This is literally JUST an ESP32 dev board.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 10,
+    "quoteCount": 0,
+    "viewCount": 1581,
+    "createdAt": "Sun Oct 25 22:52:09 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "darshpatel469",
+     "url": "https://x.com/darshpatel469",
+     "twitterUrl": "https://twitter.com/darshpatel469",
+     "id": "1501397262953504773",
+     "name": "Darsh Patel",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108121285033099264/ukF4GgAq_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1501397262953504773/1791901411",
+     "description": "EE @ Texas A&M, I work on robots, design PCBs, and build hardware.",
+     "location": "College Station, TX",
+     "followers": 37,
+     "following": 579,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Mar 09 03:19:51 +0000 2022",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "darshpatel.xyz",
+         "expanded_url": "http://www.darshpatel.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/U8cVGKzdVF"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1577,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 17,
+     "statusesCount": 127,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114488145861640607",
+    "url": "https://x.com/MattiaFiumara/status/2114488145861640607",
+    "twitterUrl": "https://twitter.com/MattiaFiumara/status/2114488145861640607",
+    "text": "@realwillreil Aiii",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 591,
+    "createdAt": "Sun Oct 25 22:43:53 +0000 2026",
+    "lang": "und",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114478267860484255",
+    "conversationId": "2114478267860484255",
+    "inReplyToUserId": "1199754209148723201",
+    "inReplyToUsername": "realwillreil",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MattiaFiumara",
+     "url": "https://x.com/MattiaFiumara",
+     "twitterUrl": "https://twitter.com/MattiaFiumara",
+     "id": "1496942848150851587",
+     "name": "Mattia",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2078159679159468033/l0T21b_M_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1496942848150851587/1785274980",
+     "description": "founding engineer @Schematikio | actual EE building hardware & software | https://t.co/CZFOtMeeoa | ...",
+     "location": "Amsterdam, the Netherlands",
+     "followers": 2349,
+     "following": 625,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Thu Feb 24 20:19:41 +0000 2022",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "gibbousapp.com",
+         "expanded_url": "http://gibbousapp.com",
+         "indices": [
+          74,
+          97
+         ],
+         "url": "https://t.co/CZFOtMeeoa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2281,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 254,
+     "statusesCount": 1526,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2082128829514924269"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1199754209148723201",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Will",
+       "screen_name": "realwillreil"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAmmS8__ysLAAIAAAEIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJZZFdFSlovbHJnQ1IxWk9jWVJtbUJNSFZoSVZpVGJJWHdkV0VrQzJoYkF6eDFZWkg2QjFvRnhIVmpSVjFPWGNkWWRXUmpqYlZ1eFdSMVlTRm82MmdDQkhWaG1qcFFYc2FjZFdDdkQvOXVCbngxWU0xeHRtd0NCSFZnd2xtSlhNSUFkV04reFJOdFJHaDFZNXE1RjE4Q1JIVmd4RTN0Ymdja2RXRGFwd2hxUVhoMVlMYWU4bDNBa0hWamdLRkRha0NFZFdFazQ3RmRnU1IxWXl0RTZtekJJSFZnM044VGE4U1VkV0NMSUdSdUFudz09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

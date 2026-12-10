@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "rc_kasus_in_20261026T0000",
+  "label": "rc_kasus_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((rc OR \"si rc\" OR \"ko rc\") (timpa OR nimpa OR fork OR github OR overclaim OR rujak OR claude OR vibe OR vibecoding OR repo OR etika OR etis OR maling OR klaim OR notproton OR open) lang:in) since_time:1792947600 until_time:1793034000",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T15:31:00Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114754849292345590",
+    "url": "https://x.com/TKalidhass58758/status/2114754849292345590",
+    "twitterUrl": "https://twitter.com/TKalidhass58758/status/2114754849292345590",
+    "text": "@agalya22devi andha moliya apadiye kasai pulinchi sappi edukalama inbox open",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 50,
+    "createdAt": "Mon Oct 26 16:23:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114747541271302242",
+    "conversationId": "2114747541271302242",
+    "displayTextRange": [
+     14,
+     76
+    ],
+    "inReplyToUserId": "1507399708897325056",
+    "inReplyToUsername": "agalya22devi",
+    "author": {
+     "type": "user",
+     "userName": "TKalidhass58758",
+     "url": "https://x.com/TKalidhass58758",
+     "twitterUrl": "https://twitter.com/TKalidhass58758",
+     "id": "1840409225802985472",
+     "name": "RC. Kalidhass",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2051716073435860992/uspUGzWK_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 147,
+     "following": 573,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 29 15:12:26 +0000 2024",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6177,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 600,
+     "statusesCount": 1702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Information technology coordinator",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1507399708897325056",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Agalya Devi",
+       "screen_name": "agalya22devi"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVkeVLsa4PYKAAIdWR5Uuxrg9gAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcD7l2UAnEAoABh1wPuXZP9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRXUjVVdXhyZzlnPT0AAA"
+ }
+}

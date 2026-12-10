@@ -1,0 +1,695 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113696988940402991",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113696988940402991",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:19:37Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113653327330410954",
+    "url": "https://x.com/overclocked_cat/status/2113653327330410954",
+    "twitterUrl": "https://twitter.com/overclocked_cat/status/2113653327330410954",
+    "text": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+    "source": "",
+    "retweetCount": 142,
+    "replyCount": 76,
+    "likeCount": 1345,
+    "quoteCount": 69,
+    "viewCount": 209504,
+    "createdAt": "Fri Oct 23 15:26:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 361,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "overclocked_cat",
+     "url": "https://x.com/overclocked_cat",
+     "twitterUrl": "https://twitter.com/overclocked_cat",
+     "id": "1677339551491297285",
+     "name": "zay",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+     "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+     "location": "",
+     "followers": 474,
+     "following": 375,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "youtu.be/HPOcLm0fMws",
+         "expanded_url": "https://youtu.be/HPOcLm0fMws",
+         "indices": [
+          25,
+          48
+         ],
+         "url": "https://t.co/5KxN4pLLMi"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "sunflair.dev",
+         "expanded_url": "https://sunflair.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/bgsY3Y6t2V"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5540,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 740,
+     "statusesCount": 6320,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1985737673873768807"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/DHb75K7Jb1",
+       "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113652989508591616",
+       "indices": [
+        245,
+        268
+       ],
+       "media_key": "3_2113652989508591616",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113652989508591616"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 166,
+          "w": 296,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 166,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 146,
+          "x": 37,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 83,
+          "x": 69,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 883,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 166,
+        "width": 883
+       },
+       "sizes": {
+        "large": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "medium": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "small": {
+         "h": 128,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DHb75K7Jb1"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/DHb75K7Jb1",
+       "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113652989508591616",
+       "indices": [
+        245,
+        268
+       ],
+       "media_key": "3_2113652989508591616",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113652989508591616"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 166,
+          "w": 296,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 166,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 146,
+          "x": 37,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 83,
+          "x": 69,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 883,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 166,
+        "width": 883
+       },
+       "sizes": {
+        "large": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "medium": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "small": {
+         "h": 128,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DHb75K7Jb1"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+       "indices": [
+        25,
+        48
+       ],
+       "url": "https://t.co/2BZIgAGYao"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113696677278405045",
+    "url": "https://x.com/SifNoiraeth/status/2113696677278405045",
+    "twitterUrl": "https://twitter.com/SifNoiraeth/status/2113696677278405045",
+    "text": "@overclocked_cat https://t.co/gNi0vT5r3w\nKena timpa loh ya",
+    "source": "",
+    "retweetCount": 25,
+    "replyCount": 22,
+    "likeCount": 244,
+    "quoteCount": 30,
+    "viewCount": 50702,
+    "createdAt": "Fri Oct 23 18:18:53 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 30,
+    "isReply": true,
+    "inReplyToId": "2113653327330410954",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1677339551491297285",
+    "inReplyToUsername": "overclocked_cat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "SifNoiraeth",
+     "url": "https://x.com/SifNoiraeth",
+     "twitterUrl": "https://twitter.com/SifNoiraeth",
+     "id": "2101518134603894784",
+     "name": "Sif Noiraeth",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101518319421648896/R7l5c_W4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2101518134603894784/1789876530",
+     "description": "sleeb",
+     "location": "beep boop",
+     "followers": 6,
+     "following": 40,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 20 03:46:15 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 174,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 138,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "https://github.com/raymondchins/Bridgeplay/commit/fc16c08866db430a4e5d5ed7ddbd2ba952ddd2c4",
+       "indices": [
+        17,
+        40
+       ],
+       "url": "https://t.co/gNi0vT5r3w"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113696988940402991",
+    "url": "https://x.com/overclocked_cat/status/2113696988940402991",
+    "twitterUrl": "https://twitter.com/overclocked_cat/status/2113696988940402991",
+    "text": "@SifNoiraeth WKWKKWKW JUJUR INI LUCU",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 30,
+    "quoteCount": 0,
+    "viewCount": 18149,
+    "createdAt": "Fri Oct 23 18:20:07 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113696677278405045",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "2101518134603894784",
+    "inReplyToUsername": "SifNoiraeth",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "overclocked_cat",
+     "url": "https://x.com/overclocked_cat",
+     "twitterUrl": "https://twitter.com/overclocked_cat",
+     "id": "1677339551491297285",
+     "name": "zay",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+     "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+     "location": "",
+     "followers": 474,
+     "following": 375,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "youtu.be/HPOcLm0fMws",
+         "expanded_url": "https://youtu.be/HPOcLm0fMws",
+         "indices": [
+          25,
+          48
+         ],
+         "url": "https://t.co/5KxN4pLLMi"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "sunflair.dev",
+         "expanded_url": "https://sunflair.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/bgsY3Y6t2V"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5540,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 740,
+     "statusesCount": 6320,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1985737673873768807"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2101518134603894784",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Sif Noiraeth",
+       "screen_name": "SifNoiraeth"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113842437080883556",
+    "url": "https://x.com/bakwanlover/status/2113842437080883556",
+    "twitterUrl": "https://twitter.com/bakwanlover/status/2113842437080883556",
+    "text": "@overclocked_cat @SifNoiraeth Biadab bro, bukan LUCU 😭",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 115,
+    "createdAt": "Sat Oct 24 03:58:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113696988940402991",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1677339551491297285",
+    "inReplyToUsername": "overclocked_cat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bakwanlover",
+     "url": "https://x.com/bakwanlover",
+     "twitterUrl": "https://twitter.com/bakwanlover",
+     "id": "1504844760946995200",
+     "name": "King Bakwan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1731479480202661889/O229OQVW_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1504844760946995200/1701597365",
+     "description": "",
+     "location": "",
+     "followers": 42,
+     "following": 121,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Mar 18 15:39:00 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 261,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 323,
+     "statusesCount": 8637,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      },
+      {
+       "id_str": "2101518134603894784",
+       "indices": [
+        17,
+        29
+       ],
+       "name": "Sif Noiraeth",
+       "screen_name": "SifNoiraeth"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113697616622145620",
+    "url": "https://x.com/SifNoiraeth/status/2113697616622145620",
+    "twitterUrl": "https://twitter.com/SifNoiraeth/status/2113697616622145620",
+    "text": "@overclocked_cat Dari deskripsi commitnya ada \"sparkle\"\nAi yang dia pake pasti https://t.co/3EgzgJdYc2",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 359,
+    "createdAt": "Fri Oct 23 18:22:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113696988940402991",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1677339551491297285",
+    "inReplyToUsername": "overclocked_cat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "SifNoiraeth",
+     "url": "https://x.com/SifNoiraeth",
+     "twitterUrl": "https://twitter.com/SifNoiraeth",
+     "id": "2101518134603894784",
+     "name": "Sif Noiraeth",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101518319421648896/R7l5c_W4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2101518134603894784/1789876530",
+     "description": "sleeb",
+     "location": "beep boop",
+     "followers": 6,
+     "following": 40,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 20 03:46:15 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 174,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 138,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "sparkle.ai",
+       "expanded_url": "https://sparkle.ai/",
+       "indices": [
+        79,
+        102
+       ],
+       "url": "https://t.co/3EgzgJdYc2"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-y9St__9ULAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFZWdzJiSnNCTHgxVlhNaVJXbEJVSFZVMGdLbmFBY29kVmVCL05Wb2haQjFWVyszY0dsRzEIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

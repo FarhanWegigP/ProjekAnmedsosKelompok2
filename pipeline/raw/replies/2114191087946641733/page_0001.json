@@ -1,0 +1,716 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114191087946641733",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114191087946641733",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T14:36:26Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114191087946641733",
+    "url": "https://x.com/Pip1902/status/2114191087946641733",
+    "twitterUrl": "https://twitter.com/Pip1902/status/2114191087946641733",
+    "text": "https://t.co/7TKKUmtEjI",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 98,
+    "createdAt": "Sun Oct 25 03:03:29 +0000 2026",
+    "lang": "zxx",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114191087946641733",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Pip1902",
+     "url": "https://x.com/Pip1902",
+     "twitterUrl": "https://twitter.com/Pip1902",
+     "id": "826328089198096384",
+     "name": "🇵🇸🍉 قادينلر سلطنتى",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2076040851499958272/qhf5QrAn_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/826328089198096384/1776702374",
+     "description": "ᠹᠧᠪᠦᠷᠢ ᠾᠧᠷᠢᠢ ᠰᠡᠲᠢᠶᠶᠠᠸᠠᠨ |\nBeni hiçbir ateş yakamaz, çünkü ben ateşin ta kendisiyim\n(Kadınlar Saltanatı 👑🐦‍🔥)",
+     "location": "",
+     "followers": 205,
+     "following": 528,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Jan 31 07:15:43 +0000 2017",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2967,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 3553,
+     "statusesCount": 9070,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/7TKKUmtEjI",
+       "expanded_url": "https://x.com/Pip1902/status/2114191087946641733/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 37,
+           "w": 37,
+           "x": 382,
+           "y": 68
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 37,
+           "w": 37,
+           "x": 382,
+           "y": 68
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 37,
+           "w": 37,
+           "x": 382,
+           "y": 68
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 29,
+           "w": 29,
+           "x": 300,
+           "y": 53
+          }
+         ]
+        }
+       },
+       "id_str": "2114191081802010624",
+       "indices": [
+        0,
+        23
+       ],
+       "media_key": "3_2114191081802010624",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114191081802010624"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVcdlmIbkAAN9M1.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 363,
+          "w": 648,
+          "x": 0,
+          "y": 503
+         },
+         {
+          "h": 648,
+          "w": 648,
+          "x": 0,
+          "y": 218
+         },
+         {
+          "h": 739,
+          "w": 648,
+          "x": 0,
+          "y": 127
+         },
+         {
+          "h": 866,
+          "w": 433,
+          "x": 195,
+          "y": 0
+         },
+         {
+          "h": 866,
+          "w": 648,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 866,
+        "width": 648
+       },
+       "sizes": {
+        "large": {
+         "h": 866,
+         "resize": "fit",
+         "w": 648
+        },
+        "medium": {
+         "h": 866,
+         "resize": "fit",
+         "w": 648
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 509
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/7TKKUmtEjI"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/7TKKUmtEjI",
+       "expanded_url": "https://x.com/Pip1902/status/2114191087946641733/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 37,
+           "w": 37,
+           "x": 382,
+           "y": 68
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 37,
+           "w": 37,
+           "x": 382,
+           "y": 68
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 37,
+           "w": 37,
+           "x": 382,
+           "y": 68
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 29,
+           "w": 29,
+           "x": 300,
+           "y": 53
+          }
+         ]
+        }
+       },
+       "id_str": "2114191081802010624",
+       "indices": [
+        0,
+        23
+       ],
+       "media_key": "3_2114191081802010624",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114191081802010624"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVcdlmIbkAAN9M1.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 363,
+          "w": 648,
+          "x": 0,
+          "y": 503
+         },
+         {
+          "h": 648,
+          "w": 648,
+          "x": 0,
+          "y": 218
+         },
+         {
+          "h": 739,
+          "w": 648,
+          "x": 0,
+          "y": 127
+         },
+         {
+          "h": 866,
+          "w": 433,
+          "x": 195,
+          "y": 0
+         },
+         {
+          "h": 866,
+          "w": 648,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 866,
+        "width": 648
+       },
+       "sizes": {
+        "large": {
+         "h": 866,
+         "resize": "fit",
+         "w": 648
+        },
+        "medium": {
+         "h": 866,
+         "resize": "fit",
+         "w": 648
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 509
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/7TKKUmtEjI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113814399945527381",
+     "url": "https://x.com/ariaghora/status/2113814399945527381",
+     "twitterUrl": "https://twitter.com/ariaghora/status/2113814399945527381",
+     "text": "https://t.co/RYjqosx9j9",
+     "source": "",
+     "retweetCount": 3,
+     "replyCount": 2,
+     "likeCount": 19,
+     "quoteCount": 2,
+     "viewCount": 1132,
+     "createdAt": "Sat Oct 24 02:06:40 +0000 2026",
+     "lang": "zxx",
+     "bookmarkCount": 0,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113814399945527381",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "ariaghora",
+      "url": "https://x.com/ariaghora",
+      "twitterUrl": "https://twitter.com/ariaghora",
+      "id": "998978248477298688",
+      "name": "Aria",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2108870380035436544/7yf7GZ7E_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/998978248477298688/1790764206",
+      "description": "",
+      "location": "Tokyo",
+      "followers": 8205,
+      "following": 891,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Tue May 22 17:25:49 +0000 2018",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "ghora.net",
+          "expanded_url": "http://ghora.net",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/V7P3MifvH8"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 3856,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 3665,
+      "statusesCount": 39222,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/RYjqosx9j9",
+        "expanded_url": "https://x.com/ariaghora/status/2113814399945527381/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113814396032155648",
+        "indices": [
+         0,
+         23
+        ],
+        "media_key": "3_2113814396032155648",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113814396032155648"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXG_mSagAAmbSK.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 279,
+           "w": 498,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 389,
+           "w": 389,
+           "x": 109,
+           "y": 0
+          },
+          {
+           "h": 389,
+           "w": 341,
+           "x": 157,
+           "y": 0
+          },
+          {
+           "h": 389,
+           "w": 195,
+           "x": 303,
+           "y": 0
+          },
+          {
+           "h": 389,
+           "w": 498,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 389,
+         "width": 498
+        },
+        "sizes": {
+         "large": {
+          "h": 389,
+          "resize": "fit",
+          "w": 498
+         },
+         "medium": {
+          "h": 389,
+          "resize": "fit",
+          "w": 498
+         },
+         "small": {
+          "h": 389,
+          "resize": "fit",
+          "w": 498
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/RYjqosx9j9"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/RYjqosx9j9",
+        "expanded_url": "https://x.com/ariaghora/status/2113814399945527381/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113814396032155648",
+        "indices": [
+         0,
+         23
+        ],
+        "media_key": "3_2113814396032155648",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113814396032155648"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXG_mSagAAmbSK.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 279,
+           "w": 498,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 389,
+           "w": 389,
+           "x": 109,
+           "y": 0
+          },
+          {
+           "h": 389,
+           "w": 341,
+           "x": 157,
+           "y": 0
+          },
+          {
+           "h": 389,
+           "w": 195,
+           "x": 303,
+           "y": 0
+          },
+          {
+           "h": 389,
+           "w": 498,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 389,
+         "width": 498
+        },
+        "sizes": {
+         "large": {
+          "h": 389,
+          "resize": "fit",
+          "w": 498
+         },
+         "medium": {
+          "h": 389,
+          "resize": "fit",
+          "w": 498
+         },
+         "small": {
+          "h": 389,
+          "resize": "fit",
+          "w": 498
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/RYjqosx9j9"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114214330187313473",
+    "url": "https://x.com/BukanYahya/status/2114214330187313473",
+    "twitterUrl": "https://twitter.com/BukanYahya/status/2114214330187313473",
+    "text": "@Pip1902 Cape ajig main OSS indonesia ma.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 40,
+    "createdAt": "Sun Oct 25 04:35:51 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114191087946641733",
+    "conversationId": "2114191087946641733",
+    "inReplyToUserId": "826328089198096384",
+    "inReplyToUsername": "Pip1902",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "BukanYahya",
+     "url": "https://x.com/BukanYahya",
+     "twitterUrl": "https://twitter.com/BukanYahya",
+     "id": "85872053",
+     "name": "Yahya Focking A.",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2050228416344186880/K_oe_i5L_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/85872053/1752848986",
+     "description": "OSS https://t.co/5FKrIjFpHE | Computerphile | Neurodivergent | eldest son of @iwansumantri | and love @yvf_45 4&☀ so much\n\nkang bacot\n\nkang ngoprek\n\ndays 200 of 🛹",
+     "location": "Bandung",
+     "followers": 2956,
+     "following": 849,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Oct 28 17:56:58 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "git.io/JT9zv",
+         "expanded_url": "http://git.io/JT9zv",
+         "indices": [
+          4,
+          27
+         ],
+         "url": "https://t.co/5FKrIjFpHE"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "yggdrasil.id",
+         "expanded_url": "http://yggdrasil.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/yEtpmVBfgI"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4422,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1046,
+     "statusesCount": 10647,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118333362406588899"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "826328089198096384",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "🇵🇸🍉 قادينلر سلطنتى",
+       "screen_name": "Pip1902"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAyaDP___MLAAIAAAAwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFJZFZ4MlgwRnN4UlIxWE1ydFIydkZCCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

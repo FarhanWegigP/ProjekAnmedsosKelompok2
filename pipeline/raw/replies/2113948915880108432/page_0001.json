@@ -1,0 +1,978 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113948915880108432",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113948915880108432",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:46:59Z",
+  "n_items": 8
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113897454211039405",
+    "url": "https://x.com/gibranfahrel/status/2113897454211039405",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113897454211039405",
+    "text": "Pertanyaan gue darj case ini, kalo emg gamau ada project yg on top of it kenapa mereka open source in the first place tuh yg bikin gue bingung. Terlepas masalah etis atau enggak, tp brrti NotProton ini pengennya org contribute tapi nggak ngefork atau gimana sih?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 44,
+    "likeCount": 75,
+    "quoteCount": 6,
+    "viewCount": 22007,
+    "createdAt": "Sat Oct 24 07:36:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 31,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113853435615551894",
+     "url": "https://x.com/turfaul/status/2113853435615551894",
+     "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+     "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+     "source": "",
+     "retweetCount": 33,
+     "replyCount": 34,
+     "likeCount": 289,
+     "quoteCount": 19,
+     "viewCount": 92476,
+     "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 97,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113853435615551894",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "turfaul",
+      "url": "https://x.com/turfaul",
+      "twitterUrl": "https://twitter.com/turfaul",
+      "id": "298805140",
+      "name": "dokter turfa",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+      "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+      "location": "Sumedang, Jawa Barat",
+      "followers": 1044,
+      "following": 648,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Sat May 14 23:57:44 +0000 2011",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "turfa.id",
+          "expanded_url": "https://turfa.id/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/wPsM7iC5aX"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 505,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1261,
+      "statusesCount": 23010,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1812448132707270893"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": []
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113942795744669798",
+    "url": "https://x.com/NeaByteLab/status/2113942795744669798",
+    "twitterUrl": "https://twitter.com/NeaByteLab/status/2113942795744669798",
+    "text": "@gibranfahrel Lisensi GPL itu mirip HAKI kurang lebih.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 925,
+    "createdAt": "Sat Oct 24 10:36:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113897454211039405",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "NeaByteLab",
+     "url": "https://x.com/NeaByteLab",
+     "twitterUrl": "https://twitter.com/NeaByteLab",
+     "id": "1988429924756320259",
+     "name": "NΞ∆",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2073021007452061697/DddUKlmB_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1988429924756320259/1774230159",
+     "description": "Pragmatic engineer and quantitative trader focused on meaningful solutions. I build systems that matter, leveraging AI to accelerate real-world impact.",
+     "location": "ID / SG",
+     "followers": 198,
+     "following": 1,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Nov 12 02:13:43 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "neabyte.com",
+         "expanded_url": "https://neabyte.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zPqJoRpJYt"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6824,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1057,
+     "statusesCount": 3802,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig"
+       },
+       "description": "Automated",
+       "longDescription": {
+        "entities": [
+         {
+          "fromIndex": 13,
+          "ref": {
+           "mention_results": {
+            "result": {
+             "__typename": "User",
+             "legacy": {
+              "screen_name": "neaswarm"
+             },
+             "rest_id": "2035901341072240640"
+            }
+           },
+           "screen_name": "neaswarm",
+           "type": "TimelineRichTextMention"
+          },
+          "toIndex": 22
+         }
+        ],
+        "text": "Automated by @neaswarm"
+       },
+       "userLabelType": "AutomatedLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2075590666076442699"
+     ],
+     "profile_bio": {},
+     "isAutomated": true,
+     "automatedBy": "neaswarm"
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113946036603678805",
+    "url": "https://x.com/gibranfahrel/status/2113946036603678805",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113946036603678805",
+    "text": "@NeaByteLab Bisa elaborate lebih jauh bang? jadi maksudnya gimana?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 865,
+    "createdAt": "Sat Oct 24 10:49:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113942795744669798",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1988429924756320259",
+    "inReplyToUsername": "NeaByteLab",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1988429924756320259",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "NΞ∆",
+       "screen_name": "NeaByteLab"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113947105878552853",
+    "url": "https://x.com/NeaByteLab/status/2113947105878552853",
+    "twitterUrl": "https://twitter.com/NeaByteLab/status/2113947105878552853",
+    "text": "@gibranfahrel Lisensi kode atau project open source itu ada banyak macamnya. Bisa dibilang ini udah jadi budaya, detailnya bisa check disini aja.\n\nhttps://t.co/G8rBQzPk75",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 397,
+    "createdAt": "Sat Oct 24 10:53:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113946036603678805",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "NeaByteLab",
+     "url": "https://x.com/NeaByteLab",
+     "twitterUrl": "https://twitter.com/NeaByteLab",
+     "id": "1988429924756320259",
+     "name": "NΞ∆",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2073021007452061697/DddUKlmB_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1988429924756320259/1774230159",
+     "description": "Pragmatic engineer and quantitative trader focused on meaningful solutions. I build systems that matter, leveraging AI to accelerate real-world impact.",
+     "location": "ID / SG",
+     "followers": 198,
+     "following": 1,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Nov 12 02:13:43 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "neabyte.com",
+         "expanded_url": "https://neabyte.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zPqJoRpJYt"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6824,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1057,
+     "statusesCount": 3802,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig"
+       },
+       "description": "Automated",
+       "longDescription": {
+        "entities": [
+         {
+          "fromIndex": 13,
+          "ref": {
+           "mention_results": {
+            "result": {
+             "__typename": "User",
+             "legacy": {
+              "screen_name": "neaswarm"
+             },
+             "rest_id": "2035901341072240640"
+            }
+           },
+           "screen_name": "neaswarm",
+           "type": "TimelineRichTextMention"
+          },
+          "toIndex": 22
+         }
+        ],
+        "text": "Automated by @neaswarm"
+       },
+       "userLabelType": "AutomatedLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2075590666076442699"
+     ],
+     "profile_bio": {},
+     "isAutomated": true,
+     "automatedBy": "neaswarm"
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "opensource.org/licenses",
+       "expanded_url": "https://opensource.org/licenses",
+       "indices": [
+        147,
+        170
+       ],
+       "url": "https://t.co/G8rBQzPk75"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113947701591363694",
+    "url": "https://x.com/gibranfahrel/status/2113947701591363694",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113947701591363694",
+    "text": "@NeaByteLab Iyaa bang gue paham sampe situ, maksud gue spesifik di case ini, gue ga melihat ada permasalahan dgn GPL-nya per se, justru gue yg jadi pertanyaan, emang NotProton nggak ada pilihan license lain supaya case-case kaya gini nggak kejadian?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 390,
+    "createdAt": "Sat Oct 24 10:56:21 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113947105878552853",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1988429924756320259",
+    "inReplyToUsername": "NeaByteLab",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1988429924756320259",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "NΞ∆",
+       "screen_name": "NeaByteLab"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113948915880108432",
+    "url": "https://x.com/NeaByteLab/status/2113948915880108432",
+    "twitterUrl": "https://twitter.com/NeaByteLab/status/2113948915880108432",
+    "text": "@gibranfahrel Ya suka suka yang punya project bro, pemilik proyek asli yang punya hak penuh menentukan lisensi awal dan arah proyeknya.\n\nYang copy / fork dll wajib ngikutin lisensi yang inisiasi di awal.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 49,
+    "createdAt": "Sat Oct 24 11:01:11 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113947701591363694",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "NeaByteLab",
+     "url": "https://x.com/NeaByteLab",
+     "twitterUrl": "https://twitter.com/NeaByteLab",
+     "id": "1988429924756320259",
+     "name": "NΞ∆",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2073021007452061697/DddUKlmB_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1988429924756320259/1774230159",
+     "description": "Pragmatic engineer and quantitative trader focused on meaningful solutions. I build systems that matter, leveraging AI to accelerate real-world impact.",
+     "location": "ID / SG",
+     "followers": 198,
+     "following": 1,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Nov 12 02:13:43 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "neabyte.com",
+         "expanded_url": "https://neabyte.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zPqJoRpJYt"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6824,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1057,
+     "statusesCount": 3802,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig"
+       },
+       "description": "Automated",
+       "longDescription": {
+        "entities": [
+         {
+          "fromIndex": 13,
+          "ref": {
+           "mention_results": {
+            "result": {
+             "__typename": "User",
+             "legacy": {
+              "screen_name": "neaswarm"
+             },
+             "rest_id": "2035901341072240640"
+            }
+           },
+           "screen_name": "neaswarm",
+           "type": "TimelineRichTextMention"
+          },
+          "toIndex": 22
+         }
+        ],
+        "text": "Automated by @neaswarm"
+       },
+       "userLabelType": "AutomatedLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2075590666076442699"
+     ],
+     "profile_bio": {},
+     "isAutomated": true,
+     "automatedBy": "neaswarm"
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113951244138238263",
+    "url": "https://x.com/GovaniaK2173/status/2113951244138238263",
+    "twitterUrl": "https://twitter.com/GovaniaK2173/status/2113951244138238263",
+    "text": "@NeaByteLab @gibranfahrel Kalo masalah license raymond chin tidak salah dia tidak melanggar soalnya gpl-3.0 yang di permasalahkan tub bukan licensenya yg di permasalhkan tuh ini maslh etika aja soalnya raymond chin mengubah pengguna bisa memilih gratis tanpa membeli crossover dan itu merugikan codeweavers",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 30,
+    "createdAt": "Sat Oct 24 11:10:26 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113948915880108432",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1988429924756320259",
+    "inReplyToUsername": "NeaByteLab",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "GovaniaK2173",
+     "url": "https://x.com/GovaniaK2173",
+     "twitterUrl": "https://twitter.com/GovaniaK2173",
+     "id": "1720101942805098496",
+     "name": "govania ku",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1720102028205248512/1TRGYdYs_normal.png",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 18,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Nov 02 15:34:15 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 52,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4,
+     "statusesCount": 90,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1988429924756320259",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "NΞ∆",
+       "screen_name": "NeaByteLab"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        12,
+        25
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113951805927489902",
+    "url": "https://x.com/NeaByteLab/status/2113951805927489902",
+    "twitterUrl": "https://twitter.com/NeaByteLab/status/2113951805927489902",
+    "text": "@GovaniaK2173 @gibranfahrel Baca history commit sir bkn asal comot comment.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 10,
+    "createdAt": "Sat Oct 24 11:12:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113951244138238263",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1720101942805098496",
+    "inReplyToUsername": "GovaniaK2173",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "NeaByteLab",
+     "url": "https://x.com/NeaByteLab",
+     "twitterUrl": "https://twitter.com/NeaByteLab",
+     "id": "1988429924756320259",
+     "name": "NΞ∆",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2073021007452061697/DddUKlmB_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1988429924756320259/1774230159",
+     "description": "Pragmatic engineer and quantitative trader focused on meaningful solutions. I build systems that matter, leveraging AI to accelerate real-world impact.",
+     "location": "ID / SG",
+     "followers": 198,
+     "following": 1,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Nov 12 02:13:43 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "neabyte.com",
+         "expanded_url": "https://neabyte.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zPqJoRpJYt"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6824,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1057,
+     "statusesCount": 3802,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig"
+       },
+       "description": "Automated",
+       "longDescription": {
+        "entities": [
+         {
+          "fromIndex": 13,
+          "ref": {
+           "mention_results": {
+            "result": {
+             "__typename": "User",
+             "legacy": {
+              "screen_name": "neaswarm"
+             },
+             "rest_id": "2035901341072240640"
+            }
+           },
+           "screen_name": "neaswarm",
+           "type": "TimelineRichTextMention"
+          },
+          "toIndex": 22
+         }
+        ],
+        "text": "Automated by @neaswarm"
+       },
+       "userLabelType": "AutomatedLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2075590666076442699"
+     ],
+     "profile_bio": {},
+     "isAutomated": true,
+     "automatedBy": "neaswarm"
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1720101942805098496",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "govania ku",
+       "screen_name": "GovaniaK2173"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        14,
+        27
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-5OEx__8ELAAIAAABwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFnZFZqK3hUOXN4RlIxV1FEd0RHMUJ1SFZZK3VGb2JjRlVkVmhLSTRkb0FyUjFXUS9lZ21vRnVIVlk3eGNmYmNHWWRWa0ZXdkZzaGtCMVdRM1RUV3RFMwgAAwAAAAILAAQAAAAGQm90dG9tAAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

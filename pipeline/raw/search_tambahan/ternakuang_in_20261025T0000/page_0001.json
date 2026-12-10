@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "ternakuang_in_20261025T0000",
+  "label": "ternakuang_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "\"ternak uang\" lang:in since_time:1792861200 until_time:1792947600",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T13:49:59Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114269381907947831",
+    "url": "https://x.com/GuitarsCute/status/2114269381907947831",
+    "twitterUrl": "https://twitter.com/GuitarsCute/status/2114269381907947831",
+    "text": "@Sperfidelis @inganggita sama pendiri ternak uang juga raymond chin",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 0,
+    "likeCount": 13,
+    "quoteCount": 0,
+    "viewCount": 427,
+    "createdAt": "Sun Oct 25 08:14:36 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114262854475841608",
+    "conversationId": "2114250435922153496",
+    "displayTextRange": [
+     25,
+     67
+    ],
+    "inReplyToUserId": "504231236",
+    "inReplyToUsername": "Sperfidelis",
+    "author": {
+     "type": "user",
+     "userName": "GuitarsCute",
+     "url": "https://x.com/GuitarsCute",
+     "twitterUrl": "https://twitter.com/GuitarsCute",
+     "id": "777774752337309696",
+     "name": "gitar imut",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1567299329878274049/boHBEPY9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/777774752337309696/1662508255",
+     "description": "",
+     "location": "Antarctica",
+     "followers": 144,
+     "following": 83,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Sep 19 07:42:06 +0000 2016",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 63034,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 824,
+     "statusesCount": 22796,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "bekas akun dibajak era Elon Musk dah balik lagi",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "504231236",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "冯英雄",
+       "screen_name": "Sperfidelis"
+      },
+      {
+       "id_str": "67848433",
+       "indices": [
+        13,
+        24
+       ],
+       "name": "ꦇꦁ ∞",
+       "screen_name": "inganggita"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVdkzQwboTcKAAIdV2TNDBuhNwAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcCfGNkAnEAoABh1wJ8Y2P9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRWMlROREJ1aE53PT0AAA"
+ }
+}

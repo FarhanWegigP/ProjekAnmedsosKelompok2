@@ -1,0 +1,696 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113874622571761864",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113874622571761864",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T04:54:20Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113874622571761864",
+    "url": "https://x.com/snagkakala/status/2113874622571761864",
+    "twitterUrl": "https://twitter.com/snagkakala/status/2113874622571761864",
+    "text": "Barusan cek, CodeWeavers devs contribute 2/3 dari Wine commits.\nWine is a very complex translation layer, and it's harder now that Apple plans to phase out Rosetta. I hope you're aware that undercutting CrossOver carries a real sustainability risk for Mac gaming.",
+    "source": "",
+    "retweetCount": 12,
+    "replyCount": 3,
+    "likeCount": 195,
+    "quoteCount": 2,
+    "viewCount": 10228,
+    "createdAt": "Sat Oct 24 06:05:58 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 17,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113874622571761864",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "snagkakala",
+     "url": "https://x.com/snagkakala",
+     "twitterUrl": "https://twitter.com/snagkakala",
+     "id": "140368033",
+     "name": "👨‍🦯👨‍🦯",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1980582426410618880/DKgzbl1b_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/140368033/1581615834",
+     "description": "ni tiene salida, ni tiene mi perdón",
+     "location": "Bangkok, Thailand",
+     "followers": 1743,
+     "following": 462,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed May 05 09:31:15 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 17101,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1835,
+     "statusesCount": 36708,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322221,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+      "location": "",
+      "followers": 75017,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "genesis.ceo",
+          "expanded_url": "http://genesis.ceo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/WodhkSPBdY"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114154664568700981",
+    "url": "https://x.com/ardashir_313/status/2114154664568700981",
+    "twitterUrl": "https://twitter.com/ardashir_313/status/2114154664568700981",
+    "text": "@snagkakala Kalau kayak gini harusnya pakai lisensi BSL, bukan GPLv3 atau semacamnya. https://t.co/N8yCNVycFw",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 276,
+    "createdAt": "Sun Oct 25 00:38:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113874622571761864",
+    "conversationId": "2113874622571761864",
+    "inReplyToUserId": "140368033",
+    "inReplyToUsername": "snagkakala",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ardashir_313",
+     "url": "https://x.com/ardashir_313",
+     "twitterUrl": "https://twitter.com/ardashir_313",
+     "id": "1119481285",
+     "name": "Rofi",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2112739252396318720/RJcqVY47_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1119481285/1792551277",
+     "description": "In the Name of God, the Beneficent, the Merciful | Pro the Oppressed",
+     "location": "West Borneo, Indonesia",
+     "followers": 5288,
+     "following": 371,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Jan 25 14:39:02 +0000 2013",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "al-islam.org",
+         "expanded_url": "https://al-islam.org/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/i4LLHTxCmT"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 44141,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1675,
+     "statusesCount": 16900,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/N8yCNVycFw",
+       "expanded_url": "https://x.com/ardashir_313/status/2114154664568700981/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114154598382604288",
+       "indices": [
+        86,
+        109
+       ],
+       "media_key": "3_2114154598382604288",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114154598382604288"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVb8Z-zakAAAFC-.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 194,
+          "w": 346,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 194,
+          "w": 194,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 194,
+          "w": 170,
+          "x": 5,
+          "y": 0
+         },
+         {
+          "h": 194,
+          "w": 97,
+          "x": 42,
+          "y": 0
+         },
+         {
+          "h": 194,
+          "w": 726,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 194,
+        "width": 726
+       },
+       "sizes": {
+        "large": {
+         "h": 194,
+         "resize": "fit",
+         "w": 726
+        },
+        "medium": {
+         "h": 194,
+         "resize": "fit",
+         "w": 726
+        },
+        "small": {
+         "h": 182,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/N8yCNVycFw"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/N8yCNVycFw",
+       "expanded_url": "https://x.com/ardashir_313/status/2114154664568700981/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114154598382604288",
+       "indices": [
+        86,
+        109
+       ],
+       "media_key": "3_2114154598382604288",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114154598382604288"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVb8Z-zakAAAFC-.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 194,
+          "w": 346,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 194,
+          "w": 194,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 194,
+          "w": 170,
+          "x": 5,
+          "y": 0
+         },
+         {
+          "h": 194,
+          "w": 97,
+          "x": 42,
+          "y": 0
+         },
+         {
+          "h": 194,
+          "w": 726,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 194,
+        "width": 726
+       },
+       "sizes": {
+        "large": {
+         "h": 194,
+         "resize": "fit",
+         "w": 726
+        },
+        "medium": {
+         "h": 194,
+         "resize": "fit",
+         "w": 726
+        },
+        "small": {
+         "h": 182,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/N8yCNVycFw"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "140368033",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "👨‍🦯👨‍🦯",
+       "screen_name": "snagkakala"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113934169684492579",
+    "url": "https://x.com/numenor08/status/2113934169684492579",
+    "twitterUrl": "https://twitter.com/numenor08/status/2113934169684492579",
+    "text": "@snagkakala Dia itu cloning gk sih bukan fork? Masa \"forking\" modal tulisan deskripsi tanpa pake fitur dari git keitung forking",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 5,
+    "likeCount": 11,
+    "quoteCount": 0,
+    "viewCount": 1636,
+    "createdAt": "Sat Oct 24 10:02:35 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113874622571761864",
+    "conversationId": "2113874622571761864",
+    "inReplyToUserId": "140368033",
+    "inReplyToUsername": "snagkakala",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "numenor08",
+     "url": "https://x.com/numenor08",
+     "twitterUrl": "https://twitter.com/numenor08",
+     "id": "1842915315996667905",
+     "name": "test",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1842916324458340352/2vkP0zxP_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 2,
+     "following": 23,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Oct 06 13:10:43 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5285,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 393,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "140368033",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "👨‍🦯👨‍🦯",
+       "screen_name": "snagkakala"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113876303866933682",
+    "url": "https://x.com/snagkakala/status/2113876303866933682",
+    "twitterUrl": "https://twitter.com/snagkakala/status/2113876303866933682",
+    "text": "To be fair: secara lisensi GPL, nge-fork itu 100% sah. Paham juga kalau gak semua user gratisan itu \"lost sale\" CrossOver, dan Wine gak bakal langsung mati besok pagi.\nTapi, legal secara lisensi ≠ sehat buat ekosistem jangka panjang.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 24,
+    "quoteCount": 0,
+    "viewCount": 1458,
+    "createdAt": "Sat Oct 24 06:12:39 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113874622571761864",
+    "conversationId": "2113874622571761864",
+    "inReplyToUserId": "140368033",
+    "inReplyToUsername": "snagkakala",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "snagkakala",
+     "url": "https://x.com/snagkakala",
+     "twitterUrl": "https://twitter.com/snagkakala",
+     "id": "140368033",
+     "name": "👨‍🦯👨‍🦯",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1980582426410618880/DKgzbl1b_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/140368033/1581615834",
+     "description": "ni tiene salida, ni tiene mi perdón",
+     "location": "Bangkok, Thailand",
+     "followers": 1743,
+     "following": 462,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed May 05 09:31:15 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 17101,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1835,
+     "statusesCount": 36708,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113877845768573331",
+    "url": "https://x.com/snagkakala/status/2113877845768573331",
+    "twitterUrl": "https://twitter.com/snagkakala/status/2113877845768573331",
+    "text": "Udah ada kasus serupa sebelumnya juga. Mohon belajar lah dari sini. https://t.co/JcMSaJsDPx",
+    "source": "",
+    "retweetCount": 2,
+    "replyCount": 1,
+    "likeCount": 12,
+    "quoteCount": 0,
+    "viewCount": 1414,
+    "createdAt": "Sat Oct 24 06:18:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 3,
+    "isReply": true,
+    "inReplyToId": "2113876303866933682",
+    "conversationId": "2113874622571761864",
+    "inReplyToUserId": "140368033",
+    "inReplyToUsername": "snagkakala",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "snagkakala",
+     "url": "https://x.com/snagkakala",
+     "twitterUrl": "https://twitter.com/snagkakala",
+     "id": "140368033",
+     "name": "👨‍🦯👨‍🦯",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1980582426410618880/DKgzbl1b_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/140368033/1581615834",
+     "description": "ni tiene salida, ni tiene mi perdón",
+     "location": "Bangkok, Thailand",
+     "followers": 1743,
+     "following": 462,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed May 05 09:31:15 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 17101,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1835,
+     "statusesCount": 36708,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "appleinsider.com/articles/25/04…",
+       "expanded_url": "https://appleinsider.com/articles/25/04/16/whisky-development-ends-on-macos-to-help-wine-flourish",
+       "indices": [
+        68,
+        91
+       ],
+       "url": "https://t.co/JcMSaJsDPx"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-tK7T__98LAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFZnQ3piNXFSa3gxVi9jVDZHbERJSFZYL1RHOGFzYklkVmpQdFhwckJJeDFXL0hkVjJrQTEIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

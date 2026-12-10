@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114269381907947831",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114269381907947831",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:26:38Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1360106704520679424",
+    "name": "King Charles Enthusiast💫",
+    "userName": "KingCharles_DK",
+    "location": "Argentina. Chelsea. Inter.",
+    "url": "",
+    "description": "asbun page (assalamualaikum yorobun)",
+    "protected": false,
+    "verified": false,
+    "followers": 886,
+    "following": 4707,
+    "favouritesCount": 246703,
+    "statusesCount": 212207,
+    "mediaCount": 1237,
+    "createdAt": "2021-02-12T06:01:31.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1360106704520679424/1751740769",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2050909127384379392/Yft-De4c_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJibW43bjE0NDJUbHpRQUFBPT0="
+ }
+}

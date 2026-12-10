@@ -1,0 +1,601 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113749221119832425",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113749221119832425",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T04:33:03Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113653327330410954",
+    "url": "https://x.com/overclocked_cat/status/2113653327330410954",
+    "twitterUrl": "https://twitter.com/overclocked_cat/status/2113653327330410954",
+    "text": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+    "source": "",
+    "retweetCount": 142,
+    "replyCount": 76,
+    "likeCount": 1346,
+    "quoteCount": 69,
+    "viewCount": 209504,
+    "createdAt": "Fri Oct 23 15:26:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 361,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "overclocked_cat",
+     "url": "https://x.com/overclocked_cat",
+     "twitterUrl": "https://twitter.com/overclocked_cat",
+     "id": "1677339551491297285",
+     "name": "zay",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+     "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+     "location": "",
+     "followers": 474,
+     "following": 375,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "youtu.be/HPOcLm0fMws",
+         "expanded_url": "https://youtu.be/HPOcLm0fMws",
+         "indices": [
+          25,
+          48
+         ],
+         "url": "https://t.co/5KxN4pLLMi"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "sunflair.dev",
+         "expanded_url": "https://sunflair.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/bgsY3Y6t2V"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5540,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 740,
+     "statusesCount": 6320,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1985737673873768807"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/DHb75K7Jb1",
+       "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113652989508591616",
+       "indices": [
+        245,
+        268
+       ],
+       "media_key": "3_2113652989508591616",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113652989508591616"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 166,
+          "w": 296,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 166,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 146,
+          "x": 37,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 83,
+          "x": 69,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 883,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 166,
+        "width": 883
+       },
+       "sizes": {
+        "large": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "medium": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "small": {
+         "h": 128,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DHb75K7Jb1"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/DHb75K7Jb1",
+       "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113652989508591616",
+       "indices": [
+        245,
+        268
+       ],
+       "media_key": "3_2113652989508591616",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113652989508591616"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 166,
+          "w": 296,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 166,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 146,
+          "x": 37,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 83,
+          "x": 69,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 883,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 166,
+        "width": 883
+       },
+       "sizes": {
+        "large": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "medium": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "small": {
+         "h": 128,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DHb75K7Jb1"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+       "indices": [
+        25,
+        48
+       ],
+       "url": "https://t.co/2BZIgAGYao"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113749221119832425",
+    "url": "https://x.com/mraka__/status/2113749221119832425",
+    "twitterUrl": "https://twitter.com/mraka__/status/2113749221119832425",
+    "text": "@overclocked_cat Jadi ini proyek yg sedang ramai itu https://t.co/QIWXTZrskD",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 3368,
+    "createdAt": "Fri Oct 23 21:47:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113653327330410954",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1677339551491297285",
+    "inReplyToUsername": "overclocked_cat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "mraka__",
+     "url": "https://x.com/mraka__",
+     "twitterUrl": "https://twitter.com/mraka__",
+     "id": "244397064",
+     "name": "Raka",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2095472677377150976/lXzRImnX_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/244397064/1560932891",
+     "description": "Noob. Just another average guy.",
+     "location": "Bumi",
+     "followers": 667,
+     "following": 898,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Jan 29 06:17:25 +0000 2011",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4210,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 822,
+     "statusesCount": 7972,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/raymondchins/s…",
+       "expanded_url": "https://x.com/raymondchins/status/2112734042231906525?s=20",
+       "indices": [
+        53,
+        76
+       ],
+       "url": "https://t.co/QIWXTZrskD"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322219,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+      "location": "",
+      "followers": 75017,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "genesis.ceo",
+          "expanded_url": "http://genesis.ceo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/WodhkSPBdY"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113865221081022895",
+    "url": "https://x.com/ZacharyIndy/status/2113865221081022895",
+    "twitterUrl": "https://twitter.com/ZacharyIndy/status/2113865221081022895",
+    "text": "@mraka__ @overclocked_cat https://t.co/6sREqQVqmB",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 16,
+    "createdAt": "Sat Oct 24 05:28:37 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113749221119832425",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "244397064",
+    "inReplyToUsername": "mraka__",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ZacharyIndy",
+     "url": "https://x.com/ZacharyIndy",
+     "twitterUrl": "https://twitter.com/ZacharyIndy",
+     "id": "852928428",
+     "name": "Zachary Indy",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1302589681867997184/Gac6f0j1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/852928428/1599396536",
+     "description": "Pro Bono Publicieo",
+     "location": "",
+     "followers": 120,
+     "following": 144,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Sep 29 14:02:09 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13924,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 793,
+     "statusesCount": 11857,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/ZacharyIndy/st…",
+       "expanded_url": "https://x.com/ZacharyIndy/status/2113864855056679382",
+       "indices": [
+        26,
+        49
+       ],
+       "url": "https://t.co/6sREqQVqmB"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "244397064",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Raka",
+       "screen_name": "mraka__"
+      },
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        9,
+        25
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-oTDp__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZmVTRCWlpCcngxVmk3ZXRHekZwSFZVMGdLbmFBY289CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

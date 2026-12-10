@@ -1,0 +1,669 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113946878442352847",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113946878442352847",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:28:26Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113840486138188004",
+    "url": "https://x.com/aptabeenhere/status/2113840486138188004",
+    "twitterUrl": "https://twitter.com/aptabeenhere/status/2113840486138188004",
+    "text": "ini namanya bukan contribute ke open-source community mas, ini sih lu fork repository orang terus lu ganti namanya dengan nama produk lu sendiri.\n\nkalo nimpa dipikir mas @raymondchins https://t.co/QwWbZcJ7ww",
+    "source": "",
+    "retweetCount": 157,
+    "replyCount": 42,
+    "likeCount": 1019,
+    "quoteCount": 23,
+    "viewCount": 39965,
+    "createdAt": "Sat Oct 24 03:50:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 108,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "aptabeenhere",
+     "url": "https://x.com/aptabeenhere",
+     "twitterUrl": "https://twitter.com/aptabeenhere",
+     "id": "1290115182287441920",
+     "name": "Magistra Apta",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1777021875962691584/WJnAC1aT_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1290115182287441920/1775275116",
+     "description": "Pemerhati Software",
+     "location": "",
+     "followers": 2007,
+     "following": 866,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 03 02:40:15 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11732,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 997,
+     "statusesCount": 10173,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2030245502227517553"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/QwWbZcJ7ww",
+       "expanded_url": "https://x.com/aptabeenhere/status/2113840486138188004/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113840479569858560",
+       "indices": [
+        184,
+        207
+       ],
+       "media_key": "3_2113840479569858560",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113840479569858560"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXet3CaUAA5saG.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 672,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 685,
+          "x": 47,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 601,
+          "x": 89,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 343,
+          "x": 218,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 685,
+        "width": 1200
+       },
+       "sizes": {
+        "large": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "medium": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 388,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/QwWbZcJ7ww"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/QwWbZcJ7ww",
+       "expanded_url": "https://x.com/aptabeenhere/status/2113840486138188004/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113840479569858560",
+       "indices": [
+        184,
+        207
+       ],
+       "media_key": "3_2113840479569858560",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113840479569858560"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXet3CaUAA5saG.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 672,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 685,
+          "x": 47,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 601,
+          "x": 89,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 343,
+          "x": 218,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 685,
+        "width": 1200
+       },
+       "sizes": {
+        "large": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "medium": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 388,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/QwWbZcJ7ww"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "3021558506",
+       "indices": [
+        170,
+        183
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113946878442352847",
+    "url": "https://x.com/ftl_ftl/status/2113946878442352847",
+    "twitterUrl": "https://twitter.com/ftl_ftl/status/2113946878442352847",
+    "text": "@aptabeenhere @raymondchins Lha memang harus begitu, kan dia ngubah behavior/business logic code nya. Kalo sama namanya malah tidak etis lah",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1515,
+    "createdAt": "Sat Oct 24 10:53:05 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113840486138188004",
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "1290115182287441920",
+    "inReplyToUsername": "aptabeenhere",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ftl_ftl",
+     "url": "https://x.com/ftl_ftl",
+     "twitterUrl": "https://twitter.com/ftl_ftl",
+     "id": "942307770",
+     "name": "call me vin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1159347940923588610/Kdjk_vpx_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 154,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 11 21:56:29 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 844,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 828,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1563860866633592832"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1290115182287441920",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Magistra Apta",
+       "screen_name": "aptabeenhere"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        14,
+        27
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113996087673639361",
+    "url": "https://x.com/ren_fury/status/2113996087673639361",
+    "twitterUrl": "https://twitter.com/ren_fury/status/2113996087673639361",
+    "text": "@ftl_ftl @aptabeenhere @raymondchins apa yg diubah?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 44,
+    "createdAt": "Sat Oct 24 14:08:38 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113946878442352847",
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "942307770",
+    "inReplyToUsername": "ftl_ftl",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ren_fury",
+     "url": "https://x.com/ren_fury",
+     "twitterUrl": "https://twitter.com/ren_fury",
+     "id": "1159680007720951808",
+     "name": "RenFury",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1301140769147813890/TbYX6Wzm_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1159680007720951808/1603686099",
+     "description": "",
+     "location": "Indonesia",
+     "followers": 4,
+     "following": 309,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Aug 09 04:17:14 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 330,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 243,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "942307770",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "call me vin",
+       "screen_name": "ftl_ftl"
+      },
+      {
+       "id_str": "1290115182287441920",
+       "indices": [
+        9,
+        22
+       ],
+       "name": "Magistra Apta",
+       "screen_name": "aptabeenhere"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        23,
+        36
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113968331044860384",
+    "url": "https://x.com/aptabeenhere/status/2113968331044860384",
+    "twitterUrl": "https://twitter.com/aptabeenhere/status/2113968331044860384",
+    "text": "@ftl_ftl @raymondchins which line?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1288,
+    "createdAt": "Sat Oct 24 12:18:20 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113946878442352847",
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "942307770",
+    "inReplyToUsername": "ftl_ftl",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "aptabeenhere",
+     "url": "https://x.com/aptabeenhere",
+     "twitterUrl": "https://twitter.com/aptabeenhere",
+     "id": "1290115182287441920",
+     "name": "Magistra Apta",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1777021875962691584/WJnAC1aT_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1290115182287441920/1775275116",
+     "description": "Pemerhati Software",
+     "location": "",
+     "followers": 2007,
+     "following": 866,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 03 02:40:15 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11732,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 997,
+     "statusesCount": 10173,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2030245502227517553"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "942307770",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "call me vin",
+       "screen_name": "ftl_ftl"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        9,
+        22
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114004119287734562",
+    "url": "https://x.com/ftl_ftl/status/2114004119287734562",
+    "twitterUrl": "https://twitter.com/ftl_ftl/status/2114004119287734562",
+    "text": "@aptabeenhere @raymondchins Ga perlu lihat line, udah dijelasin sama si NotProton mana yang diubah",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 350,
+    "createdAt": "Sat Oct 24 14:40:32 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113968331044860384",
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "1290115182287441920",
+    "inReplyToUsername": "aptabeenhere",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ftl_ftl",
+     "url": "https://x.com/ftl_ftl",
+     "twitterUrl": "https://twitter.com/ftl_ftl",
+     "id": "942307770",
+     "name": "call me vin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1159347940923588610/Kdjk_vpx_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 154,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 11 21:56:29 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 844,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 828,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1563860866633592832"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1290115182287441920",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Magistra Apta",
+       "screen_name": "aptabeenhere"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        14,
+        27
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-0-Yq__98LAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFZtdzl4bHBSd1IxVjNyajRHeERrSFZaUy95NWFzZUFkVmo5OFc1b3d6eDFXYzR2SDI2RWkIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

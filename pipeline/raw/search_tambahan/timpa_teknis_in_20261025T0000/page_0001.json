@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "timpa_teknis_in_20261025T0000",
+  "label": "timpa_teknis_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((nimpa OR timpa OR ditimpa OR penimpa) (github OR repo OR fork OR commit OR kode OR code OR coding OR koding OR project OR projek OR proyek) lang:in) since_time:1792861200 until_time:1792947600",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:45:16Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114306940255830038",
+    "url": "https://x.com/KlobberGoober/status/2114306940255830038",
+    "twitterUrl": "https://twitter.com/KlobberGoober/status/2114306940255830038",
+    "text": "Influencer tidur dulu, besok nimpa proyek orang lain lagi 😹",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 7,
+    "quoteCount": 0,
+    "viewCount": 292,
+    "createdAt": "Sun Oct 25 10:43:51 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114306940255830038",
+    "displayTextRange": [
+     0,
+     59
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "KlobberGoober",
+     "url": "https://x.com/KlobberGoober",
+     "twitterUrl": "https://twitter.com/KlobberGoober",
+     "id": "1642564411356508160",
+     "name": "Klob",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108936923339513856/g8zdxitu_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1642564411356508160/1791125441",
+     "description": "",
+     "location": "somewhere △",
+     "followers": 589,
+     "following": 1147,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Apr 02 16:27:49 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 101120,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1571,
+     "statusesCount": 23559,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Toge goreng\nspiritually a cat (and toge)",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVeG9cgXgBYKAAIdV4b1yBeAFgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_1-noAnEAoABh1v_X6ef9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRWNGIxeUJlQUZnPT0AAA"
+ }
+}

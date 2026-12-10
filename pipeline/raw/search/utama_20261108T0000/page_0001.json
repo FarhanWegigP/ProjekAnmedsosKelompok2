@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "kind": "search",
+  "job_id": "utama_20261108T0000",
+  "label": "utama",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(bridgeplay OR notproton OR \"raymond chin\" OR raymondchins) since_time:1794070800 until_time:1794092400",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:15:18Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2119152889734283309",
+    "url": "https://x.com/scottjohnson/status/2119152889734283309",
+    "twitterUrl": "https://twitter.com/scottjohnson/status/2119152889734283309",
+    "text": "Pretty wild how well Bridgeplay works.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 1238,
+    "createdAt": "Sat Nov 07 19:39:55 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2119152889734283309",
+    "displayTextRange": [
+     0,
+     38
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "scottjohnson",
+     "url": "https://x.com/scottjohnson",
+     "twitterUrl": "https://twitter.com/scottjohnson",
+     "id": "761290",
+     "name": "Scott Johnson",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1753973204580786176/SxTiShcd_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/761290/1692819197",
+     "description": "",
+     "location": "A very strange place.",
+     "followers": 47490,
+     "following": 1594,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Feb 09 20:41:46 +0000 2007",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 37109,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 24290,
+     "statusesCount": 172851,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116576920502681803"
+     ],
+     "profile_bio": {
+      "description": "Posting comics daily on https://t.co/OgM0thj7X6\n\nRecording podcasts daily on https://t.co/juuwsXgyRr",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "newduck.com",
+          "expanded_url": "http://newduck.com",
+          "indices": [
+           24,
+           47
+          ],
+          "url": "https://t.co/OgM0thj7X6"
+         },
+         {
+          "display_url": "frogpants.com",
+          "expanded_url": "http://frogpants.com",
+          "indices": [
+           77,
+           100
+          ],
+          "url": "https://t.co/juuwsXgyRr"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "frogpants.com",
+          "expanded_url": "http://frogpants.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/juuwsXgyRr"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHWi-U1FawC0KAAIdaL5TUVrALQAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb7-z18AnEAoABh1vv7PXv9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRhTDVUVVZyQUxRPT0AAA"
+ }
+}

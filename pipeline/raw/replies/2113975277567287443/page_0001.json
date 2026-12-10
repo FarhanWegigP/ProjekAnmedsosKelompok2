@@ -1,0 +1,957 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113975277567287443",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113975277567287443",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:38:30Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113945970572660805",
+    "url": "https://x.com/MorphoMenelausX/status/2113945970572660805",
+    "twitterUrl": "https://twitter.com/MorphoMenelausX/status/2113945970572660805",
+    "text": "\"The license I opted to use gives them the right to do what they are doing\"\n\nudah kelar. there is no problem in here. \n\nkalau secara legal udah bener ya secara etis udah bener. dasar dari hukum itu ya etika.",
+    "source": "",
+    "retweetCount": 2,
+    "replyCount": 10,
+    "likeCount": 26,
+    "quoteCount": 3,
+    "viewCount": 5662,
+    "createdAt": "Sat Oct 24 10:49:29 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 6,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MorphoMenelausX",
+     "url": "https://x.com/MorphoMenelausX",
+     "twitterUrl": "https://twitter.com/MorphoMenelausX",
+     "id": "1397729807564111873",
+     "name": "Yuki Anastasya 🦋",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101979904300703744/e9-5Yqf9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1397729807564111873/1789822366",
+     "description": "✨ Always Learning | ✍️ Writing smut stories on https://t.co/GVpIobOHgM | 🎨 Locally Generated Art with Stable Diffusion",
+     "location": "Capital of Internet City",
+     "followers": 9304,
+     "following": 1649,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu May 27 01:45:23 +0000 2021",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "JanitorAI.com",
+         "expanded_url": "http://JanitorAI.com",
+         "indices": [
+          47,
+          70
+         ],
+         "url": "https://t.co/GVpIobOHgM"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "discord.gg/eRhtXCfnY9",
+         "expanded_url": "https://discord.gg/eRhtXCfnY9",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/rlp5UTj2oh"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 15968,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2754,
+     "statusesCount": 48193,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1986825422454300991"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113846579136455132",
+     "url": "https://x.com/baliboyish/status/2113846579136455132",
+     "twitterUrl": "https://twitter.com/baliboyish/status/2113846579136455132",
+     "text": "@adith_wp \"Gw bikin\" - Raymond Chin https://t.co/8QQy0cuS4N",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 1,
+     "likeCount": 35,
+     "quoteCount": 3,
+     "viewCount": 8221,
+     "createdAt": "Sat Oct 24 04:14:32 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 6,
+     "isReply": true,
+     "inReplyToId": "2113793159012733078",
+     "conversationId": "2113793159012733078",
+     "inReplyToUserId": "246398684",
+     "inReplyToUsername": "adith_wp",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "baliboyish",
+      "url": "https://x.com/baliboyish",
+      "twitterUrl": "https://twitter.com/baliboyish",
+      "id": "3901305445",
+      "name": "Bali",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2072532636304863232/fr2-At1-_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3901305445/1774232369",
+      "description": "Here you are checking my re/post - likes, hoping to find something horrible in me.",
+      "location": "Miami, FL",
+      "followers": 188,
+      "following": 343,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Thu Oct 15 09:24:47 +0000 2015",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 4136,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 3710,
+      "statusesCount": 10781,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2037245445559509165"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/8QQy0cuS4N",
+        "expanded_url": "https://x.com/baliboyish/status/2113846579136455132/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 75,
+            "w": 75,
+            "x": 18,
+            "y": 205
+           },
+           {
+            "h": 71,
+            "w": 71,
+            "x": 479,
+            "y": 277
+           }
+          ]
+         }
+        },
+        "id_str": "2113846573256060928",
+        "indices": [
+         36,
+         59
+        ],
+        "media_key": "3_2113846573256060928",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113846573256060928"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXkQjyasAA7J4s.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 604,
+           "w": 1079,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 979,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 859,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 490,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 1079,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 979,
+         "width": 1079
+        },
+        "sizes": {
+         "large": {
+          "h": 979,
+          "resize": "fit",
+          "w": 1079
+         },
+         "medium": {
+          "h": 979,
+          "resize": "fit",
+          "w": 1079
+         },
+         "small": {
+          "h": 617,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/8QQy0cuS4N"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/8QQy0cuS4N",
+        "expanded_url": "https://x.com/baliboyish/status/2113846579136455132/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 75,
+            "w": 75,
+            "x": 18,
+            "y": 205
+           },
+           {
+            "h": 71,
+            "w": 71,
+            "x": 479,
+            "y": 277
+           }
+          ]
+         }
+        },
+        "id_str": "2113846573256060928",
+        "indices": [
+         36,
+         59
+        ],
+        "media_key": "3_2113846573256060928",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113846573256060928"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXkQjyasAA7J4s.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 604,
+           "w": 1079,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 979,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 859,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 490,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 1079,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 979,
+         "width": 1079
+        },
+        "sizes": {
+         "large": {
+          "h": 979,
+          "resize": "fit",
+          "w": 1079
+         },
+         "medium": {
+          "h": 979,
+          "resize": "fit",
+          "w": 1079
+         },
+         "small": {
+          "h": 617,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/8QQy0cuS4N"
+       }
+      ],
+      "user_mentions": [
+       {
+        "id_str": "246398684",
+        "indices": [
+         0,
+         9
+        ],
+        "name": "AWP 🇵🇸",
+        "screen_name": "adith_wp"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113967750561607724",
+    "url": "https://x.com/anjasnat/status/2113967750561607724",
+    "twitterUrl": "https://twitter.com/anjasnat/status/2113967750561607724",
+    "text": "@MorphoMenelausX yg nyefonk kokoh sunda ini banyak amat yak wkwkw",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 873,
+    "createdAt": "Sat Oct 24 12:16:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113945970572660805",
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "1397729807564111873",
+    "inReplyToUsername": "MorphoMenelausX",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "anjasnat",
+     "url": "https://x.com/anjasnat",
+     "twitterUrl": "https://twitter.com/anjasnat",
+     "id": "1455308360287285253",
+     "name": "Anjas Natrium",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1493424466487300097/CQ4MV2DR_normal.jpg",
+     "coverPicture": "",
+     "description": "cek hp pacarmu pasti ada aku",
+     "location": "",
+     "followers": 5,
+     "following": 11,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Nov 01 22:59:07 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1782,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 87,
+     "statusesCount": 1893,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1715556755051258322"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1397729807564111873",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Yuki Anastasya 🦋",
+       "screen_name": "MorphoMenelausX"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113975277567287443",
+    "url": "https://x.com/Mjellyo/status/2113975277567287443",
+    "twitterUrl": "https://twitter.com/Mjellyo/status/2113975277567287443",
+    "text": "@anjasnat @MorphoMenelausX karena basically mereka ga paham concern utamanya. At some point open source maintainer bakal begah sama beginian, bikin closed-source, baru deh teriak2 nanti.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 271,
+    "createdAt": "Sat Oct 24 12:45:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113967750561607724",
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "1455308360287285253",
+    "inReplyToUsername": "anjasnat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Mjellyo",
+     "url": "https://x.com/Mjellyo",
+     "twitterUrl": "https://twitter.com/Mjellyo",
+     "id": "1244810653522513920",
+     "name": "Jello",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1976530015614615552/m1YBQJpq_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1244810653522513920/1767156913",
+     "description": "Retweeting cat memes all day long",
+     "location": "",
+     "followers": 88,
+     "following": 122,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Mar 31 02:16:10 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2168,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 220,
+     "statusesCount": 2921,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1455308360287285253",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Anjas Natrium",
+       "screen_name": "anjasnat"
+      },
+      {
+       "id_str": "1397729807564111873",
+       "indices": [
+        10,
+        26
+       ],
+       "name": "Yuki Anastasya 🦋",
+       "screen_name": "MorphoMenelausX"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114010415470682598",
+    "url": "https://x.com/ftl_ftl/status/2114010415470682598",
+    "twitterUrl": "https://twitter.com/ftl_ftl/status/2114010415470682598",
+    "text": "@Mjellyo @anjasnat @MorphoMenelausX Ya memang si NotProton ini harusnya dibikin closed source aja kalo ga mau code nya dicopy dan diubah",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 55,
+    "createdAt": "Sat Oct 24 15:05:34 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113975277567287443",
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "1244810653522513920",
+    "inReplyToUsername": "Mjellyo",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ftl_ftl",
+     "url": "https://x.com/ftl_ftl",
+     "twitterUrl": "https://twitter.com/ftl_ftl",
+     "id": "942307770",
+     "name": "call me vin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1159347940923588610/Kdjk_vpx_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 154,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 11 21:56:29 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 844,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 828,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1563860866633592832"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1244810653522513920",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Jello",
+       "screen_name": "Mjellyo"
+      },
+      {
+       "id_str": "1455308360287285253",
+       "indices": [
+        9,
+        18
+       ],
+       "name": "Anjas Natrium",
+       "screen_name": "anjasnat"
+      },
+      {
+       "id_str": "1397729807564111873",
+       "indices": [
+        19,
+        35
+       ],
+       "name": "Yuki Anastasya 🦋",
+       "screen_name": "MorphoMenelausX"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114011660948291616",
+    "url": "https://x.com/Mjellyo/status/2114011660948291616",
+    "twitterUrl": "https://twitter.com/Mjellyo/status/2114011660948291616",
+    "text": "@ftl_ftl @anjasnat @MorphoMenelausX jir skip ada buzzer penyefong.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 50,
+    "createdAt": "Sat Oct 24 15:10:31 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114010415470682598",
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "942307770",
+    "inReplyToUsername": "ftl_ftl",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Mjellyo",
+     "url": "https://x.com/Mjellyo",
+     "twitterUrl": "https://twitter.com/Mjellyo",
+     "id": "1244810653522513920",
+     "name": "Jello",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1976530015614615552/m1YBQJpq_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1244810653522513920/1767156913",
+     "description": "Retweeting cat memes all day long",
+     "location": "",
+     "followers": 88,
+     "following": 122,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Mar 31 02:16:10 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2168,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 220,
+     "statusesCount": 2921,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "942307770",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "call me vin",
+       "screen_name": "ftl_ftl"
+      },
+      {
+       "id_str": "1455308360287285253",
+       "indices": [
+        9,
+        18
+       ],
+       "name": "Anjas Natrium",
+       "screen_name": "anjasnat"
+      },
+      {
+       "id_str": "1397729807564111873",
+       "indices": [
+        19,
+        35
+       ],
+       "name": "Yuki Anastasya 🦋",
+       "screen_name": "MorphoMenelausX"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113979644743704960",
+    "url": "https://x.com/atmikaw_chii/status/2113979644743704960",
+    "twitterUrl": "https://twitter.com/atmikaw_chii/status/2113979644743704960",
+    "text": "@Mjellyo @anjasnat @MorphoMenelausX makanya pada tutup pr juga soalnya pada asal submit pr tanpa baca wkwkowko",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 96,
+    "createdAt": "Sat Oct 24 13:03:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113975277567287443",
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "1244810653522513920",
+    "inReplyToUsername": "Mjellyo",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "atmikaw_chii",
+     "url": "https://x.com/atmikaw_chii",
+     "twitterUrl": "https://twitter.com/atmikaw_chii",
+     "id": "752852268",
+     "name": "Chii",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1316039805399044096/GLxqBMvT_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 23,
+     "following": 193,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Aug 12 10:12:56 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5567,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 189,
+     "statusesCount": 6871,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1468436960217686016"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1244810653522513920",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Jello",
+       "screen_name": "Mjellyo"
+      },
+      {
+       "id_str": "1455308360287285253",
+       "indices": [
+        9,
+        18
+       ],
+       "name": "Anjas Natrium",
+       "screen_name": "anjasnat"
+      },
+      {
+       "id_str": "1397729807564111873",
+       "indices": [
+        19,
+        35
+       ],
+       "name": "Yuki Anastasya 🦋",
+       "screen_name": "MorphoMenelausX"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_FAwB__9ULAAIAAABcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFZZFZubEZ1WnNoNWgxV2VtZTEyMEFnSFZZK3FQcGFFRVVkVmxKNEJ0c3dMQjFXV1ZDTFd5Q1RIVlpkU1Z0YTRZQT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

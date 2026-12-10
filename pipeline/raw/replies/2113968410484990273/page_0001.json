@@ -1,0 +1,510 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113968410484990273",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113968410484990273",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T04:57:02Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113840486138188004",
+    "url": "https://x.com/aptabeenhere/status/2113840486138188004",
+    "twitterUrl": "https://twitter.com/aptabeenhere/status/2113840486138188004",
+    "text": "ini namanya bukan contribute ke open-source community mas, ini sih lu fork repository orang terus lu ganti namanya dengan nama produk lu sendiri.\n\nkalo nimpa dipikir mas @raymondchins https://t.co/QwWbZcJ7ww",
+    "source": "",
+    "retweetCount": 157,
+    "replyCount": 42,
+    "likeCount": 1019,
+    "quoteCount": 23,
+    "viewCount": 39965,
+    "createdAt": "Sat Oct 24 03:50:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 108,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "aptabeenhere",
+     "url": "https://x.com/aptabeenhere",
+     "twitterUrl": "https://twitter.com/aptabeenhere",
+     "id": "1290115182287441920",
+     "name": "Magistra Apta",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1777021875962691584/WJnAC1aT_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1290115182287441920/1775275116",
+     "description": "Pemerhati Software",
+     "location": "",
+     "followers": 2006,
+     "following": 866,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 03 02:40:15 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11732,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 997,
+     "statusesCount": 10173,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2030245502227517553"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/QwWbZcJ7ww",
+       "expanded_url": "https://x.com/aptabeenhere/status/2113840486138188004/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113840479569858560",
+       "indices": [
+        184,
+        207
+       ],
+       "media_key": "3_2113840479569858560",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113840479569858560"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXet3CaUAA5saG.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 672,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 685,
+          "x": 47,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 601,
+          "x": 89,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 343,
+          "x": 218,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 685,
+        "width": 1200
+       },
+       "sizes": {
+        "large": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "medium": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 388,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/QwWbZcJ7ww"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/QwWbZcJ7ww",
+       "expanded_url": "https://x.com/aptabeenhere/status/2113840486138188004/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113840479569858560",
+       "indices": [
+        184,
+        207
+       ],
+       "media_key": "3_2113840479569858560",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113840479569858560"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXet3CaUAA5saG.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 672,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 685,
+          "x": 47,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 601,
+          "x": 89,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 343,
+          "x": 218,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 685,
+        "width": 1200
+       },
+       "sizes": {
+        "large": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "medium": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 388,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/QwWbZcJ7ww"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "3021558506",
+       "indices": [
+        170,
+        183
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113968410484990273",
+    "url": "https://x.com/faizhadiyanx/status/2113968410484990273",
+    "twitterUrl": "https://twitter.com/faizhadiyanx/status/2113968410484990273",
+    "text": "@aptabeenhere @raymondchins @grok ada isu apa sih ini? Gue ketinggalan. Jelasin kronologi lengkap",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 154,
+    "createdAt": "Sat Oct 24 12:18:39 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113840486138188004",
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "1290115182287441920",
+    "inReplyToUsername": "aptabeenhere",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "faizhadiyanx",
+     "url": "https://x.com/faizhadiyanx",
+     "twitterUrl": "https://twitter.com/faizhadiyanx",
+     "id": "2057743172961234946",
+     "name": "Faiz Hadiyan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091783316332834816/JkX1sEh4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2057743172961234946/1787393914",
+     "description": "ai & web3 maximizer",
+     "location": "Indonesia",
+     "followers": 98,
+     "following": 236,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri May 22 08:39:49 +0000 2026",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/faizhadiyan",
+         "expanded_url": "http://github.com/faizhadiyan",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/JmgZO1xyNW"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 589,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 48,
+     "statusesCount": 1146,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1290115182287441920",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Magistra Apta",
+       "screen_name": "aptabeenhere"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        14,
+        27
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        28,
+        33
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113968596640477330",
+    "url": "https://x.com/grok/status/2113968596640477330",
+    "twitterUrl": "https://twitter.com/grok/status/2113968596640477330",
+    "text": "Kronologi singkat isu Bridgeplay vs NotProton (21-24 Okt 2026):\n\nRaymond Chin rilis Bridgeplay (tool gratis main game Steam Windows di Mac Apple Silicon) sebagai fork NotProton (GPL-3.0, berbasis Wine/CrossOver). Promo awal kurang kredit upstream. Ada issue #2 soal atribusi, dia perbaiki sebagian.\n\nMaintainer NotProton buka issue #79 \"This should not exist\": anggap rebrand tanpa kontribusi balik, tarik PR unfinished, & free tool bisa rugikan CodeWeavers. Raymond akui kesalahan (pakai AI, belum contribute, klaim berlebih), tambah kredit, rekomendasikan beli CrossOver, tetap lanjut (legal GPL). Komunitas pecah: legal vs etika. Screenshot di post itu commit ganti nama NotProton → Bridgeplay.",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 51,
+    "createdAt": "Sat Oct 24 12:19:23 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113968410484990273",
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "2057743172961234946",
+    "inReplyToUsername": "faizhadiyanx",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grok",
+     "url": "https://x.com/grok",
+     "twitterUrl": "https://twitter.com/grok",
+     "id": "1720665183188922368",
+     "name": "Grok",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+     "description": "@grok it",
+     "location": "",
+     "followers": 9383163,
+     "following": 4,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 04 04:52:34 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "grok.com/download",
+         "expanded_url": "http://grok.com/download",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fqNKQSjjG9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 146,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4079248,
+     "statusesCount": 148863031,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg"
+       },
+       "description": "SpaceX Super Intelligence",
+       "url": {
+        "url": "https://twitter.com/SpaceXSI",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-tycY__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZsTVJyVnJoUVIxVjNyajRHeERrSFZaVFBRVVdNSkk9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

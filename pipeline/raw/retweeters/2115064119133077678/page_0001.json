@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2115064119133077678",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2115064119133077678",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:39:07Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "40677549",
+    "name": "ꦏꦸꦏꦸꦃ شَفَٰعَةٌ",
+    "userName": "cho2MLHC",
+    "location": "",
+    "url": "https://t.co/iJ427i7HLZ",
+    "description": "מהנהר אל הים",
+    "protected": false,
+    "verified": false,
+    "followers": 1906,
+    "following": 666,
+    "favouritesCount": 9932,
+    "statusesCount": 448398,
+    "mediaCount": 11819,
+    "createdAt": "2009-05-17T15:33:46.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/40677549/1401784657",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2015461227191828480/TCtW53xX_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhMHo4Mno0YTJGbURRQUFBPT0="
+ }
+}

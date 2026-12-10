@@ -1,0 +1,465 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113922975464575327",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113922975464575327",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:16:29Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113853435615551894",
+    "url": "https://x.com/turfaul/status/2113853435615551894",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+    "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+    "source": "",
+    "retweetCount": 33,
+    "replyCount": 34,
+    "likeCount": 289,
+    "quoteCount": 19,
+    "viewCount": 92477,
+    "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 97,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322221,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+      "location": "",
+      "followers": 75020,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "genesis.ceo",
+          "expanded_url": "http://genesis.ceo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/WodhkSPBdY"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113922975464575327",
+    "url": "https://x.com/coin_juragan/status/2113922975464575327",
+    "twitterUrl": "https://twitter.com/coin_juragan/status/2113922975464575327",
+    "text": "@turfaul Kemaren lantang bersuara soal orang yang nge-abuse sistem Claude, eh ujung-ujungnya kelakuannya kek gini juga. Lucu sih Raymond chin ini",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 1491,
+    "createdAt": "Sat Oct 24 09:18:06 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113853435615551894",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "coin_juragan",
+     "url": "https://x.com/coin_juragan",
+     "twitterUrl": "https://twitter.com/coin_juragan",
+     "id": "1398605044774150153",
+     "name": "Nick Szabo",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1641433357555990528/6xpMcw3f_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1398605044774150153/1680102410",
+     "description": "Questioning about everything.\n\n'20\\02'",
+     "location": "",
+     "followers": 97,
+     "following": 564,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat May 29 11:40:12 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 33063,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 231,
+     "statusesCount": 6463,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1712058921232544020"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114022616797512091",
+    "url": "https://x.com/MichaelEstebah/status/2114022616797512091",
+    "twitterUrl": "https://twitter.com/MichaelEstebah/status/2114022616797512091",
+    "text": "@coin_juragan @turfaul Yah muncul lagi",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 35,
+    "createdAt": "Sat Oct 24 15:54:03 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113922975464575327",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1398605044774150153",
+    "inReplyToUsername": "coin_juragan",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MichaelEstebah",
+     "url": "https://x.com/MichaelEstebah",
+     "twitterUrl": "https://twitter.com/MichaelEstebah",
+     "id": "2108571451636977664",
+     "name": "Michael Estebah",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108571697234456576/49e2eEp0_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 38,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Oct 09 14:53:31 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 12,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 0,
+     "statusesCount": 3,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1398605044774150153",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Nick Szabo",
+       "screen_name": "coin_juragan"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        14,
+        22
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113923522330542460",
+    "url": "https://x.com/turfaul/status/2113923522330542460",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113923522330542460",
+    "text": "@coin_juragan \"Kek gini\" tuh gimana?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 1193,
+    "createdAt": "Sat Oct 24 09:20:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113922975464575327",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1398605044774150153",
+    "inReplyToUsername": "coin_juragan",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1398605044774150153",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Nick Szabo",
+       "screen_name": "coin_juragan"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-yPZL__98LAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZpbytWdHJCZkIxV2hGNlJXNEdiSFZYcWdBRWFvWllkVmltL0F4cFJYdz09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

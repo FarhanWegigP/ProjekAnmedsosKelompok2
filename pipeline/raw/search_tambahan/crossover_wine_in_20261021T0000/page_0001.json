@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "crossover_wine_in_20261021T0000",
+  "label": "crossover_wine_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((crossover OR wine OR winecx) (mac OR macbook OR steam OR game OR gaming) lang:in) since_time:1792515600 until_time:1792602000",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:46:35Z",
+  "n_items": 0
+ },
+ "response": {
+  "tweets": [],
+  "has_next_page": false,
+  "next_cursor": null
+ }
+}

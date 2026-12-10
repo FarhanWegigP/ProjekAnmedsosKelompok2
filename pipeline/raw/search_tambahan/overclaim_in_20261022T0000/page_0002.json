@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "overclaim_in_20261022T0000",
+  "label": "overclaim_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((overclaim OR overclaiming OR \"over claim\") lang:in) since_time:1792602000 until_time:1792688400",
+   "queryType": "Latest",
+   "cursor": "DAADDAABCgABHVO45IBbUS4KAAIdUxsfG9rBYAAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcCg9hsAnEAoABh1wKD2Gv9jwCwAHAAAAMEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBSWRVeHNmRzlyQllCMVR1T1NBVzFFdQAA"
+  },
+  "page": 2,
+  "fetched_at_utc": "2026-11-13T13:52:06Z",
+  "n_items": 0
+ },
+ "response": {
+  "tweets": [],
+  "has_next_page": false,
+  "next_cursor": null
+ }
+}

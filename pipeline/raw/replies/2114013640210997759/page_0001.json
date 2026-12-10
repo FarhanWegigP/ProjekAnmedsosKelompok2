@@ -1,0 +1,529 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114013640210997759",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114013640210997759",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T02:17:47Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113983196841074795",
+    "url": "https://x.com/AAidityas/status/2113983196841074795",
+    "twitterUrl": "https://twitter.com/AAidityas/status/2113983196841074795",
+    "text": "4 Bulan kurang lebih gua ngurusin komunitas Gen AI Labs punya @raymondchin, ga pernah sama sekali gua dapat kompensasi dari itu orang. Dan sekarang malah bikin masalah, let me explain…",
+    "source": "",
+    "retweetCount": 42,
+    "replyCount": 16,
+    "likeCount": 457,
+    "quoteCount": 10,
+    "viewCount": 45019,
+    "createdAt": "Sat Oct 24 13:17:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 130,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113983196841074795",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AAidityas",
+     "url": "https://x.com/AAidityas",
+     "twitterUrl": "https://twitter.com/AAidityas",
+     "id": "1635111694686101505",
+     "name": "Aidityas Adhakim",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1871121388779737088/gl6IyNyc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1635111694686101505/1718726277",
+     "description": "ab esse ad posse.",
+     "location": "",
+     "followers": 1275,
+     "following": 339,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 13 02:53:09 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1165,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 124,
+     "statusesCount": 1033,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "18681992",
+       "indices": [
+        62,
+        74
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchin"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114013640210997759",
+    "url": "https://x.com/passcodediagram/status/2114013640210997759",
+    "twitterUrl": "https://twitter.com/passcodediagram/status/2114013640210997759",
+    "text": "@AAidityas @raymondchin malah disuruh masuk discord buat menuhin quota https://t.co/2BKIMBrKuo",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 59,
+    "quoteCount": 0,
+    "viewCount": 4766,
+    "createdAt": "Sat Oct 24 15:18:22 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113983196841074795",
+    "conversationId": "2113983196841074795",
+    "inReplyToUserId": "1635111694686101505",
+    "inReplyToUsername": "AAidityas",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "passcodediagram",
+     "url": "https://x.com/passcodediagram",
+     "twitterUrl": "https://twitter.com/passcodediagram",
+     "id": "1228233935726891009",
+     "name": "ccc",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1906866443121250304/AVoucgve_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1228233935726891009/1777028880",
+     "description": "You came here because you're mad at me lol • reversing game I like",
+     "location": "",
+     "followers": 15,
+     "following": 81,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Feb 14 08:26:16 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 225,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 246,
+     "statusesCount": 1180,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1245461158246547456"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/2BKIMBrKuo",
+       "expanded_url": "https://x.com/passcodediagram/status/2114013640210997759/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114013614835400704",
+       "indices": [
+        71,
+        94
+       ],
+       "media_key": "13_2114013614835400704",
+       "media_results": {
+        "result": {
+         "media_key": "13_2114013614835400704"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114013614835400704/img/3TL39w-nLjR3IW_q.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 360,
+        "width": 360
+       },
+       "sizes": {
+        "large": {
+         "h": 360,
+         "resize": "fit",
+         "w": 360
+        },
+        "medium": {
+         "h": 360,
+         "resize": "fit",
+         "w": 360
+        },
+        "small": {
+         "h": 360,
+         "resize": "fit",
+         "w": 360
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/2BKIMBrKuo",
+       "video_info": {
+        "aspect_ratio": [
+         1,
+         1
+        ],
+        "duration_millis": 3645,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2114013614835400704/pl/Tc9TeMxcBQbrSbCF.m3u8?tag=14"
+         },
+         {
+          "bitrate": 432000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114013614835400704/vid/avc1/360x360/H48oDT3pjaooBd1J.mp4?tag=14"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/2BKIMBrKuo",
+       "expanded_url": "https://x.com/passcodediagram/status/2114013640210997759/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114013614835400704",
+       "indices": [
+        71,
+        94
+       ],
+       "media_key": "13_2114013614835400704",
+       "media_results": {
+        "result": {
+         "media_key": "13_2114013614835400704"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114013614835400704/img/3TL39w-nLjR3IW_q.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 360,
+        "width": 360
+       },
+       "sizes": {
+        "large": {
+         "h": 360,
+         "resize": "fit",
+         "w": 360
+        },
+        "medium": {
+         "h": 360,
+         "resize": "fit",
+         "w": 360
+        },
+        "small": {
+         "h": 360,
+         "resize": "fit",
+         "w": 360
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/2BKIMBrKuo",
+       "video_info": {
+        "aspect_ratio": [
+         1,
+         1
+        ],
+        "duration_millis": 3645,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2114013614835400704/pl/Tc9TeMxcBQbrSbCF.m3u8?tag=14"
+         },
+         {
+          "bitrate": 432000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114013614835400704/vid/avc1/360x360/H48oDT3pjaooBd1J.mp4?tag=14"
+         }
+        ]
+       }
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1635111694686101505",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Aidityas Adhakim",
+       "screen_name": "AAidityas"
+      },
+      {
+       "id_str": "18681992",
+       "indices": [
+        11,
+        23
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchin"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114044222940819595",
+    "url": "https://x.com/88BOSZ88/status/2114044222940819595",
+    "twitterUrl": "https://twitter.com/88BOSZ88/status/2114044222940819595",
+    "text": "@passcodediagram @AAidityas @raymondchin Bikin aja ni Space di X, ngapain join2 discord WKWKWK lawak",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 41,
+    "createdAt": "Sat Oct 24 17:19:54 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114013640210997759",
+    "conversationId": "2113983196841074795",
+    "inReplyToUserId": "1228233935726891009",
+    "inReplyToUsername": "passcodediagram",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "88BOSZ88",
+     "url": "https://x.com/88BOSZ88",
+     "twitterUrl": "https://twitter.com/88BOSZ88",
+     "id": "1995826750857846784",
+     "name": "88₿OSS⚡️🟧🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2001302534175232001/w7kn9YF7_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1995826750857846784/1764678759",
+     "description": "yea right",
+     "location": "",
+     "followers": 84,
+     "following": 446,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Dec 02 12:08:28 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6152,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 406,
+     "statusesCount": 4631,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118495452375253144"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1228233935726891009",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "ccc",
+       "screen_name": "passcodediagram"
+      },
+      {
+       "id_str": "1635111694686101505",
+       "indices": [
+        17,
+        27
+       ],
+       "name": "Aidityas Adhakim",
+       "screen_name": "AAidityas"
+      },
+      {
+       "id_str": "18681992",
+       "indices": [
+        28,
+        40
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchin"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114015944519594358",
+    "url": "https://x.com/AAidityas/status/2114015944519594358",
+    "twitterUrl": "https://twitter.com/AAidityas/status/2114015944519594358",
+    "text": "@passcodediagram @raymondchin Trus lu mau apa? Call langsung si RC? Emang bisa?\n\nDah gua buatin stage biar lu bisa kata2in langsung depan orangnya",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 3878,
+    "createdAt": "Sat Oct 24 15:27:32 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114013640210997759",
+    "conversationId": "2113983196841074795",
+    "inReplyToUserId": "1228233935726891009",
+    "inReplyToUsername": "passcodediagram",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AAidityas",
+     "url": "https://x.com/AAidityas",
+     "twitterUrl": "https://twitter.com/AAidityas",
+     "id": "1635111694686101505",
+     "name": "Aidityas Adhakim",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1871121388779737088/gl6IyNyc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1635111694686101505/1718726277",
+     "description": "ab esse ad posse.",
+     "location": "",
+     "followers": 1275,
+     "following": 339,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 13 02:53:09 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1165,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 124,
+     "statusesCount": 1033,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1228233935726891009",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "ccc",
+       "screen_name": "passcodediagram"
+      },
+      {
+       "id_str": "18681992",
+       "indices": [
+        17,
+        29
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchin"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-JVsh__98LAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZwZ0ZJOXF3aXgxV1lJUmsyMkJySFZaK1RRNmFNWFlkVm53MGl4dGgvdz09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

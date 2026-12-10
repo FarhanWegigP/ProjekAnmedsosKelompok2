@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114029397716222447",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114029397716222447",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:35:18Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1259033406333059073",
+    "name": "Ekky Erdiansyah",
+    "userName": "ekky1995",
+    "location": "𝕏",
+    "url": "https://t.co/ji5ufdeVxc",
+    "description": "Sedikit bicara, banyak mengetik.",
+    "protected": false,
+    "verified": false,
+    "followers": 1575,
+    "following": 410,
+    "favouritesCount": 40940,
+    "statusesCount": 98860,
+    "mediaCount": 5676,
+    "createdAt": "2020-05-09T08:12:20.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1259033406333059073/1786114079",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2047661226298417152/Omp2mqH8_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhTXJjYU9sWmlTbHpRQUFBPT0="
+ }
+}

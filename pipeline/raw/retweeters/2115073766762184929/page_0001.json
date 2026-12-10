@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2115073766762184929",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2115073766762184929",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:26:59Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "2058146363482030080",
+    "name": "telur",
+    "userName": "telurisme",
+    "location": "",
+    "url": "",
+    "description": "cuma sebutir telur🥚 jangan didebat, nanti pecah.",
+    "protected": false,
+    "verified": false,
+    "followers": 2524,
+    "following": 2028,
+    "favouritesCount": 9855,
+    "statusesCount": 9298,
+    "mediaCount": 243,
+    "createdAt": "2026-05-23T11:23:05.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/2058146363482030080/1780063405",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2117590824951427072/3beff-Kw_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhYzdyM0xwTWJzbHpRQUFBPT0="
+ }
+}

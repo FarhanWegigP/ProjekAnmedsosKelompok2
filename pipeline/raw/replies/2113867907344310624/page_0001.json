@@ -1,0 +1,826 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113867907344310624",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113867907344310624",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:35:33Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113769218017792106",
+    "url": "https://x.com/junwatu/status/2113769218017792106",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113769218017792106",
+    "text": "Ini pada aware gak sih kenapa NotProton jd angry?\n\nMasalahnya gak seremeh nyantumin tribute to atau sejenisnya ketika forking tapi ini lebih ke terancamnya fondasional ekosistem perkembangan Wine itu sendiri.\n\n\"Without CodeWeavers, we would not have Wine on macOS, it's as simple as that.\"\n\nBagi yg belum tahu:\n\nKontributor korporat terbesar Wine adalah CodeWeavers. Sehingga pengembangan Wine guaranteed akan selalu berjalan karena ada support finansial yg besar.\n\nYang selama ini dilakukan oleh NotProton:\n\nSteam → NotProton → CrossOver (paid) → Wine\n\nNah, project porkingan baru itu memotong komponen paid CrossOver di flow:\n\nSteam → Bridgeplay (fork of NotProton) → Free Wine-based engine\n\nApa efek kedepannya?\n\nKeberadaan bridgeplay itu sangat berpotensi untuk mematikan finansial support dari Wine development, karena ya pake akal sehat aja ya, common people pasti mikir:\n\n\"kalau ada yg free ngapain harus bayar CrossOver di Mac?\"\n\nJaman AI itu memang mudah untuk melakukan hal baru tapi tolonglah dilihat juga kenapa projek tersebut ada, apa dampaknya kalau begini begitu, jangan terlalu ignorance.",
+    "source": "",
+    "retweetCount": 131,
+    "replyCount": 52,
+    "likeCount": 1066,
+    "quoteCount": 8,
+    "viewCount": 47301,
+    "createdAt": "Fri Oct 23 23:07:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 237,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5141,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38136,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21931,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121037388562801133"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113653327330410954",
+     "url": "https://x.com/overclocked_cat/status/2113653327330410954",
+     "twitterUrl": "https://twitter.com/overclocked_cat/status/2113653327330410954",
+     "text": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+     "source": "",
+     "retweetCount": 142,
+     "replyCount": 76,
+     "likeCount": 1345,
+     "quoteCount": 69,
+     "viewCount": 209506,
+     "createdAt": "Fri Oct 23 15:26:37 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 361,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113653327330410954",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "overclocked_cat",
+      "url": "https://x.com/overclocked_cat",
+      "twitterUrl": "https://twitter.com/overclocked_cat",
+      "id": "1677339551491297285",
+      "name": "zay",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+      "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+      "location": "",
+      "followers": 474,
+      "following": 375,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "youtu.be/HPOcLm0fMws",
+          "expanded_url": "https://youtu.be/HPOcLm0fMws",
+          "indices": [
+           25,
+           48
+          ],
+          "url": "https://t.co/5KxN4pLLMi"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "sunflair.dev",
+          "expanded_url": "https://sunflair.dev/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/bgsY3Y6t2V"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 5540,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 740,
+      "statusesCount": 6320,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1985737673873768807"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "github.com/raymondchins/B…",
+        "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+        "indices": [
+         25,
+         48
+        ],
+        "url": "https://t.co/2BZIgAGYao"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113867907344310624",
+    "url": "https://x.com/yornfifty/status/2113867907344310624",
+    "twitterUrl": "https://twitter.com/yornfifty/status/2113867907344310624",
+    "text": "@junwatu ngapa pada ribut, cepat atau lambat, software bakal jadi se-remeh itu\nsekarang memang udah remeh kok \n\nprogrammer\" tua pun kok pada sok banget ya, junior\" lu tuh noh, modal $20 udah bisa bikin code lebih bagus dari lu lu pada😆\n\nsoftware is dead🥀🥀",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 204,
+    "createdAt": "Sat Oct 24 05:39:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "yornfifty",
+     "url": "https://x.com/yornfifty",
+     "twitterUrl": "https://twitter.com/yornfifty",
+     "id": "1789232279442935808",
+     "name": "Yorn Fifty",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1983572006290575360/hKWJh9cK_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1789232279442935808/1761756686",
+     "description": "i hate everyone equally, including myself",
+     "location": "",
+     "followers": 44,
+     "following": 320,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat May 11 09:53:17 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 275,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 513,
+     "statusesCount": 1893,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1973454708674314326"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113897997163737514",
+    "url": "https://x.com/4tahunlulusamin/status/2113897997163737514",
+    "twitterUrl": "https://twitter.com/4tahunlulusamin/status/2113897997163737514",
+    "text": "@yornfifty @junwatu 3 kata lucu, software is dead\n\n😂😂😂😂😂😂😂",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 62,
+    "createdAt": "Sat Oct 24 07:38:51 +0000 2026",
+    "lang": "ro",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113867907344310624",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1789232279442935808",
+    "inReplyToUsername": "yornfifty",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "4tahunlulusamin",
+     "url": "https://x.com/4tahunlulusamin",
+     "twitterUrl": "https://twitter.com/4tahunlulusamin",
+     "id": "1065232742248415234",
+     "name": "pulstek depeloper",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1826487172536696832/Mrwj7DIC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1065232742248415234/1645219005",
+     "description": "ga jago ngoding",
+     "location": "Indonesia",
+     "followers": 44,
+     "following": 57,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Nov 21 13:17:31 +0000 2018",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18969,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 297,
+     "statusesCount": 5890,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1689303704682614784"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1789232279442935808",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Yorn Fifty",
+       "screen_name": "yornfifty"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        11,
+        19
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2117518808823001409",
+    "url": "https://x.com/yornfifty/status/2117518808823001409",
+    "twitterUrl": "https://twitter.com/yornfifty/status/2117518808823001409",
+    "text": "@4tahunlulusamin @junwatu ga bisa nerima kenyataan?\n\nhttps://t.co/zQvoxuITlN",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 13,
+    "createdAt": "Tue Nov 03 07:26:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113897997163737514",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1065232742248415234",
+    "inReplyToUsername": "4tahunlulusamin",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "yornfifty",
+     "url": "https://x.com/yornfifty",
+     "twitterUrl": "https://twitter.com/yornfifty",
+     "id": "1789232279442935808",
+     "name": "Yorn Fifty",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1983572006290575360/hKWJh9cK_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1789232279442935808/1761756686",
+     "description": "i hate everyone equally, including myself",
+     "location": "",
+     "followers": 44,
+     "following": 320,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat May 11 09:53:17 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 275,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 513,
+     "statusesCount": 1893,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1973454708674314326"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/levelsio/statu…",
+       "expanded_url": "https://x.com/levelsio/status/2109262337500705094",
+       "indices": [
+        53,
+        76
+       ],
+       "url": "https://t.co/zQvoxuITlN"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1065232742248415234",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "pulstek depeloper",
+       "screen_name": "4tahunlulusamin"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        17,
+        25
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2109262337500705094",
+     "url": "https://x.com/levelsio/status/2109262337500705094",
+     "twitterUrl": "https://twitter.com/levelsio/status/2109262337500705094",
+     "text": "Software is dead\n\nIt's now the era of personal software and everyone just builds what they need whenever they need it I think",
+     "source": "",
+     "retweetCount": 370,
+     "replyCount": 369,
+     "likeCount": 5864,
+     "quoteCount": 755,
+     "viewCount": 2201107,
+     "createdAt": "Sun Oct 11 12:38:24 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 1627,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2109262337500705094",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "levelsio",
+      "url": "https://x.com/levelsio",
+      "twitterUrl": "https://twitter.com/levelsio",
+      "id": "1577241403",
+      "name": "@levelsio",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2077111020305162240/PwddgOau_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1577241403/1665964220",
+      "description": "💸https://t.co/sQ0aiU7v02\n📸https://t.co/lAyoqmSBRX $68K/m\n🎮https://t.co/tF49atJ396 $44K/m\n🏡https://t.co/1oqUgfD6CZ $23K/m\n👙@X $20K/m\n🌍https://t.co/UXK5AFqCaQ $7K/m\n🏩https://t.co/4p4dzTDVN6 $3K/m\n💾@pieter\n📝https://t.co/8VnHmB3uah",
+      "location": "📕My book $4K/m 👉",
+      "followers": 991618,
+      "following": 3273,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Mon Jul 08 09:31:59 +0000 2013",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "levels.vc",
+          "expanded_url": "http://levels.vc",
+          "indices": [
+           1,
+           24
+          ],
+          "url": "https://t.co/sQ0aiU7v02"
+         },
+         {
+          "display_url": "PhotoAI.com",
+          "expanded_url": "http://PhotoAI.com",
+          "indices": [
+           26,
+           49
+          ],
+          "url": "https://t.co/lAyoqmSBRX"
+         },
+         {
+          "display_url": "VibeJam.com",
+          "expanded_url": "http://VibeJam.com",
+          "indices": [
+           58,
+           81
+          ],
+          "url": "https://t.co/tF49atJ396"
+         },
+         {
+          "display_url": "InteriorAI.com",
+          "expanded_url": "http://InteriorAI.com",
+          "indices": [
+           90,
+           113
+          ],
+          "url": "https://t.co/1oqUgfD6CZ"
+         },
+         {
+          "display_url": "Nomads.com",
+          "expanded_url": "http://Nomads.com",
+          "indices": [
+           133,
+           156
+          ],
+          "url": "https://t.co/UXK5AFqCaQ"
+         },
+         {
+          "display_url": "Hotelist.com",
+          "expanded_url": "http://Hotelist.com",
+          "indices": [
+           164,
+           187
+          ],
+          "url": "https://t.co/4p4dzTDVN6"
+         },
+         {
+          "display_url": "levels.io",
+          "expanded_url": "http://levels.io",
+          "indices": [
+           204,
+           227
+          ],
+          "url": "https://t.co/8VnHmB3uah"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "readMAKE.com",
+          "expanded_url": "https://readMAKE.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/6RM0RsUXfe"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 188455,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 20012,
+      "statusesCount": 182797,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2116843791214629021"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {},
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-2mpl__-kLAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZoTUhURnF4cWgxVjk2bDNXeUZnSFdMd0l6VWFjVUVkVlozbmtSc1FhZz09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

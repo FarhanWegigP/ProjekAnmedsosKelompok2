@@ -1,0 +1,1103 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114237225307345093",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114237225307345093",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:48:01Z",
+  "n_items": 11
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113954815676154269",
+    "url": "https://x.com/grandestatista/status/2113954815676154269",
+    "twitterUrl": "https://twitter.com/grandestatista/status/2113954815676154269",
+    "text": "Debatnya menurutku tentang: \n\n1. Doing right things vs doing things right\n\n2. Dan bukan masalah itu di fork, tapi masalah forknya bypassing paid toolsnya code weavers.\n\nMental modelnya beda.",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 4,
+    "likeCount": 19,
+    "quoteCount": 2,
+    "viewCount": 1725,
+    "createdAt": "Sat Oct 24 11:24:38 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grandestatista",
+     "url": "https://x.com/grandestatista",
+     "twitterUrl": "https://twitter.com/grandestatista",
+     "id": "45155230",
+     "name": "Bara E. Brahmantika",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1904825877218942981/YXBwnHbP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/45155230/1532154517",
+     "description": "Co-host and founder of @TheSpicyTalks Podcast. || ex-AFS, YLI, HI UGM || All opinions are my own, not my company. Product Manager at a Super app.",
+     "location": "ÜT: -7.7538824,110.3829134",
+     "followers": 1050,
+     "following": 1173,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 06 15:57:42 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "anchor.fm/spicytalks",
+         "expanded_url": "http://anchor.fm/spicytalks",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/LzUJ6Q3g4w"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 304,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 476,
+     "statusesCount": 25702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113897454211039405",
+     "url": "https://x.com/gibranfahrel/status/2113897454211039405",
+     "twitterUrl": "https://twitter.com/gibranfahrel/status/2113897454211039405",
+     "text": "Pertanyaan gue darj case ini, kalo emg gamau ada project yg on top of it kenapa mereka open source in the first place tuh yg bikin gue bingung. Terlepas masalah etis atau enggak, tp brrti NotProton ini pengennya org contribute tapi nggak ngefork atau gimana sih?",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 44,
+     "likeCount": 75,
+     "quoteCount": 6,
+     "viewCount": 22007,
+     "createdAt": "Sat Oct 24 07:36:42 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 31,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113897454211039405",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "gibranfahrel",
+      "url": "https://x.com/gibranfahrel",
+      "twitterUrl": "https://twitter.com/gibranfahrel",
+      "id": "1083647508604022784",
+      "name": "Fahrel Gibran",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+      "description": "A builder on a journey to make history.",
+      "location": "",
+      "followers": 661,
+      "following": 1106,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "fahrelgibran.com",
+          "expanded_url": "https://fahrelgibran.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/zEYPSecYrE"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 19196,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1138,
+      "statusesCount": 7343,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {},
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114050739467436118",
+    "url": "https://x.com/MarcelioDA/status/2114050739467436118",
+    "twitterUrl": "https://twitter.com/MarcelioDA/status/2114050739467436118",
+    "text": "@grandestatista Selama legal dan sesuai lisensi ya fair. GPLv3 itu kontrak kebebasan, CodeWeaver kehilangan duit itu udah konsekuensi dari model bisnis mereka, jangan salahin orang yang pakai haknya sesuai lisensi.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 223,
+    "createdAt": "Sat Oct 24 17:45:48 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113954815676154269",
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "45155230",
+    "inReplyToUsername": "grandestatista",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MarcelioDA",
+     "url": "https://x.com/MarcelioDA",
+     "twitterUrl": "https://twitter.com/MarcelioDA",
+     "id": "361867259",
+     "name": "Marcelio",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2097551288510849024/cgGW0inf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/361867259/1720033078",
+     "description": "Problem exist between keyboard and chair.",
+     "location": "Indonesia",
+     "followers": 82,
+     "following": 201,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 25 13:29:02 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "marcelio.web.id",
+         "expanded_url": "https://marcelio.web.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/KPNdXlagmQ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18278,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 29,
+     "statusesCount": 3265,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "45155230",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "Bara E. Brahmantika",
+       "screen_name": "grandestatista"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114135068625268916",
+    "url": "https://x.com/grandestatista/status/2114135068625268916",
+    "twitterUrl": "https://twitter.com/grandestatista/status/2114135068625268916",
+    "text": "@MarcelioDA Sure, kan argumennya bukan apakah ini ilegal atau enggak. \n\nDebat utamanya itu mana arah yg bener untuk keberlangsukan ekosistem. \n\nApakah legal pake koneksi paman di MK untuk ganti aturan supaya bisa jadi capres? Yes legal. Apakah ethical dan preseden yg bagus? Arguably no.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 1,
+    "viewCount": 182,
+    "createdAt": "Sat Oct 24 23:20:53 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114050739467436118",
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "361867259",
+    "inReplyToUsername": "MarcelioDA",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grandestatista",
+     "url": "https://x.com/grandestatista",
+     "twitterUrl": "https://twitter.com/grandestatista",
+     "id": "45155230",
+     "name": "Bara E. Brahmantika",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1904825877218942981/YXBwnHbP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/45155230/1532154517",
+     "description": "Co-host and founder of @TheSpicyTalks Podcast. || ex-AFS, YLI, HI UGM || All opinions are my own, not my company. Product Manager at a Super app.",
+     "location": "ÜT: -7.7538824,110.3829134",
+     "followers": 1050,
+     "following": 1173,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 06 15:57:42 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "anchor.fm/spicytalks",
+         "expanded_url": "http://anchor.fm/spicytalks",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/LzUJ6Q3g4w"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 304,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 476,
+     "statusesCount": 25702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "361867259",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Marcelio",
+       "screen_name": "MarcelioDA"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114135789185683954",
+    "url": "https://x.com/grandestatista/status/2114135789185683954",
+    "twitterUrl": "https://twitter.com/grandestatista/status/2114135789185683954",
+    "text": "@MarcelioDA Btw concern utamanya bukan CodeWeavers kehilangan duit, tapi apa impact dari CW kehilangan duit. \n\nFork kayak gt dikhawatirkan, bikin CW berhenti buat developing Wine, dan develop something close source, yg berarti less nice things for the public.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 111,
+    "createdAt": "Sat Oct 24 23:23:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114135068625268916",
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "45155230",
+    "inReplyToUsername": "grandestatista",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grandestatista",
+     "url": "https://x.com/grandestatista",
+     "twitterUrl": "https://twitter.com/grandestatista",
+     "id": "45155230",
+     "name": "Bara E. Brahmantika",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1904825877218942981/YXBwnHbP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/45155230/1532154517",
+     "description": "Co-host and founder of @TheSpicyTalks Podcast. || ex-AFS, YLI, HI UGM || All opinions are my own, not my company. Product Manager at a Super app.",
+     "location": "ÜT: -7.7538824,110.3829134",
+     "followers": 1050,
+     "following": 1173,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 06 15:57:42 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "anchor.fm/spicytalks",
+         "expanded_url": "http://anchor.fm/spicytalks",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/LzUJ6Q3g4w"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 304,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 476,
+     "statusesCount": 25702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "361867259",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Marcelio",
+       "screen_name": "MarcelioDA"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114224031587324226",
+    "url": "https://x.com/MarcelioDA/status/2114224031587324226",
+    "twitterUrl": "https://twitter.com/MarcelioDA/status/2114224031587324226",
+    "text": "@grandestatista Analogi MK gak nyambung. Yang dilakukan MK itu ubah aturan pake koneksi, yang dilakukan RC dia gak ada ubah aturan apapun, semuanya sesuai dengan aturan lisensi yang udah ada.\n\nKalo keberlangsungan CW cuma bergantung pada paksaan beli CrossOver, berarti model bisnisnya jelek.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 54,
+    "createdAt": "Sun Oct 25 05:14:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114135789185683954",
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "45155230",
+    "inReplyToUsername": "grandestatista",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MarcelioDA",
+     "url": "https://x.com/MarcelioDA",
+     "twitterUrl": "https://twitter.com/MarcelioDA",
+     "id": "361867259",
+     "name": "Marcelio",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2097551288510849024/cgGW0inf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/361867259/1720033078",
+     "description": "Problem exist between keyboard and chair.",
+     "location": "Indonesia",
+     "followers": 82,
+     "following": 201,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 25 13:29:02 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "marcelio.web.id",
+         "expanded_url": "https://marcelio.web.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/KPNdXlagmQ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18278,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 29,
+     "statusesCount": 3265,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "45155230",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "Bara E. Brahmantika",
+       "screen_name": "grandestatista"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114224089842045221",
+    "url": "https://x.com/MarcelioDA/status/2114224089842045221",
+    "twitterUrl": "https://twitter.com/MarcelioDA/status/2114224089842045221",
+    "text": "@grandestatista Kalo CW berhenti karena kalah sama fork gratis dan milih closed-source, itu hak mereka dan udah konsekuensi pasar, GPLv3 udah ngejamin kode Wine yang ada tetap open.\n\nEkosistem open source nggak mati cuma gara-gara satu perusahaan berhenti. Masih ada Valve, ada komunitas.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 66,
+    "createdAt": "Sun Oct 25 05:14:38 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114224031587324226",
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "361867259",
+    "inReplyToUsername": "MarcelioDA",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MarcelioDA",
+     "url": "https://x.com/MarcelioDA",
+     "twitterUrl": "https://twitter.com/MarcelioDA",
+     "id": "361867259",
+     "name": "Marcelio",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2097551288510849024/cgGW0inf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/361867259/1720033078",
+     "description": "Problem exist between keyboard and chair.",
+     "location": "Indonesia",
+     "followers": 82,
+     "following": 201,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 25 13:29:02 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "marcelio.web.id",
+         "expanded_url": "https://marcelio.web.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/KPNdXlagmQ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18278,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 29,
+     "statusesCount": 3265,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "45155230",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "Bara E. Brahmantika",
+       "screen_name": "grandestatista"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114226939690946661",
+    "url": "https://x.com/grandestatista/status/2114226939690946661",
+    "twitterUrl": "https://twitter.com/grandestatista/status/2114226939690946661",
+    "text": "@MarcelioDA Maksud dari analogi MK itu cuman mau bilang bahwa yang legal belum tentu etis, dan yang legal belum tentu bener. Hanya karena boleh bukan berarti benar jg. \n\nIni diskusi masalah risk aja, karena Valve pun skrng masih pake CW buat contribute ke Wine",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 51,
+    "createdAt": "Sun Oct 25 05:25:57 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114224089842045221",
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "361867259",
+    "inReplyToUsername": "MarcelioDA",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grandestatista",
+     "url": "https://x.com/grandestatista",
+     "twitterUrl": "https://twitter.com/grandestatista",
+     "id": "45155230",
+     "name": "Bara E. Brahmantika",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1904825877218942981/YXBwnHbP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/45155230/1532154517",
+     "description": "Co-host and founder of @TheSpicyTalks Podcast. || ex-AFS, YLI, HI UGM || All opinions are my own, not my company. Product Manager at a Super app.",
+     "location": "ÜT: -7.7538824,110.3829134",
+     "followers": 1050,
+     "following": 1173,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 06 15:57:42 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "anchor.fm/spicytalks",
+         "expanded_url": "http://anchor.fm/spicytalks",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/LzUJ6Q3g4w"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 304,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 476,
+     "statusesCount": 25702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "361867259",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Marcelio",
+       "screen_name": "MarcelioDA"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114227379522658424",
+    "url": "https://x.com/grandestatista/status/2114227379522658424",
+    "twitterUrl": "https://twitter.com/grandestatista/status/2114227379522658424",
+    "text": "@MarcelioDA Apakah WineHQ akan berhenti, atau stalling who knows, maybe not. \n\nIni cuman mostly diskusi dan debat apakah forknya Raymond itu net positif atau net negatif buat wineHQ ecosystem as a whole.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 64,
+    "createdAt": "Sun Oct 25 05:27:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114226939690946661",
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "45155230",
+    "inReplyToUsername": "grandestatista",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grandestatista",
+     "url": "https://x.com/grandestatista",
+     "twitterUrl": "https://twitter.com/grandestatista",
+     "id": "45155230",
+     "name": "Bara E. Brahmantika",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1904825877218942981/YXBwnHbP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/45155230/1532154517",
+     "description": "Co-host and founder of @TheSpicyTalks Podcast. || ex-AFS, YLI, HI UGM || All opinions are my own, not my company. Product Manager at a Super app.",
+     "location": "ÜT: -7.7538824,110.3829134",
+     "followers": 1050,
+     "following": 1173,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 06 15:57:42 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "anchor.fm/spicytalks",
+         "expanded_url": "http://anchor.fm/spicytalks",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/LzUJ6Q3g4w"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 304,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 476,
+     "statusesCount": 25702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "361867259",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Marcelio",
+       "screen_name": "MarcelioDA"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114237225307345093",
+    "url": "https://x.com/MarcelioDA/status/2114237225307345093",
+    "twitterUrl": "https://twitter.com/MarcelioDA/status/2114237225307345093",
+    "text": "@grandestatista Paham kok sama poinnya. Tapi kalau bicara etika dan net positive/negative di ranah FOSS, standar etika FOSS itu dari dulu satu, yaitu user freedom.\n\nMengganti komponen berbayar dengan opsi free justru esensi etika FOSS.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 78,
+    "createdAt": "Sun Oct 25 06:06:49 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114227379522658424",
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "45155230",
+    "inReplyToUsername": "grandestatista",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MarcelioDA",
+     "url": "https://x.com/MarcelioDA",
+     "twitterUrl": "https://twitter.com/MarcelioDA",
+     "id": "361867259",
+     "name": "Marcelio",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2097551288510849024/cgGW0inf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/361867259/1720033078",
+     "description": "Problem exist between keyboard and chair.",
+     "location": "Indonesia",
+     "followers": 82,
+     "following": 201,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 25 13:29:02 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "marcelio.web.id",
+         "expanded_url": "https://marcelio.web.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/KPNdXlagmQ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18278,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 29,
+     "statusesCount": 3265,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "45155230",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "Bara E. Brahmantika",
+       "screen_name": "grandestatista"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114237280823148649",
+    "url": "https://x.com/MarcelioDA/status/2114237280823148649",
+    "twitterUrl": "https://twitter.com/MarcelioDA/status/2114237280823148649",
+    "text": "@grandestatista Kalau software open-source disandera buat jadi corong jualan CrossOver, itu yang justru kontradiktif sama etika lisensinya.\n\nSebelum Bridgeplay, proyek lain kaya Whisky dan Porting Kit udah lama nge-bundle WineCX tanpa lisensi CrossOver, WineHQ tetap aman sampai sekarang.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 71,
+    "createdAt": "Sun Oct 25 06:07:03 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114237225307345093",
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "361867259",
+    "inReplyToUsername": "MarcelioDA",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MarcelioDA",
+     "url": "https://x.com/MarcelioDA",
+     "twitterUrl": "https://twitter.com/MarcelioDA",
+     "id": "361867259",
+     "name": "Marcelio",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2097551288510849024/cgGW0inf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/361867259/1720033078",
+     "description": "Problem exist between keyboard and chair.",
+     "location": "Indonesia",
+     "followers": 82,
+     "following": 201,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 25 13:29:02 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "marcelio.web.id",
+         "expanded_url": "https://marcelio.web.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/KPNdXlagmQ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18278,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 29,
+     "statusesCount": 3265,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "45155230",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "Bara E. Brahmantika",
+       "screen_name": "grandestatista"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114240720051855806",
+    "url": "https://x.com/grandestatista/status/2114240720051855806",
+    "twitterUrl": "https://twitter.com/grandestatista/status/2114240720051855806",
+    "text": "@MarcelioDA Yep, at this point sebenernya ini diskusinya tentang risk aja. \n\nWhich direction has greater risk ke sustainability of the project. \n\nSkrng g ada yang legally bisa ngelarang forknya juga kan, tapi despite idealnya, realitanya banyak project struggling juga without corp support.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 29,
+    "createdAt": "Sun Oct 25 06:20:43 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114237280823148649",
+    "conversationId": "2113954815676154269",
+    "inReplyToUserId": "361867259",
+    "inReplyToUsername": "MarcelioDA",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grandestatista",
+     "url": "https://x.com/grandestatista",
+     "twitterUrl": "https://twitter.com/grandestatista",
+     "id": "45155230",
+     "name": "Bara E. Brahmantika",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1904825877218942981/YXBwnHbP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/45155230/1532154517",
+     "description": "Co-host and founder of @TheSpicyTalks Podcast. || ex-AFS, YLI, HI UGM || All opinions are my own, not my company. Product Manager at a Super app.",
+     "location": "ÜT: -7.7538824,110.3829134",
+     "followers": 1050,
+     "following": 1173,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 06 15:57:42 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "anchor.fm/spicytalks",
+         "expanded_url": "http://anchor.fm/spicytalks",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/LzUJ6Q3g4w"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 304,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 476,
+     "statusesCount": 25702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "361867259",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Marcelio",
+       "screen_name": "MarcelioDA"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-5dUd__6MLAAIAAACQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFzZFYwZWE3bG9BYVIxWFNydXdXMkcrSFZjK016TFhFR1VkVnV0TWtWcFI4aDFXbmZKakc4QldIVmM3amhwYlVVSWRWMGVPQVZvUXhSMVhQcG1hMm1CNEhWWkd0R09hZ1owZFZ6dWJxcHZSSlIxVzZxVE1tdkMwCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

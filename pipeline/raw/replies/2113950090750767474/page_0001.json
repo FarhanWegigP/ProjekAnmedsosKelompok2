@@ -1,0 +1,494 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113950090750767474",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113950090750767474",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:19:26Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113849767998673110",
+    "url": "https://x.com/ezash/status/2113849767998673110",
+    "twitterUrl": "https://twitter.com/ezash/status/2113849767998673110",
+    "text": "Yg bingung sama case Raymond Chins, kurang lebih analoginya ini biar gampang dimengerti:\n\nNotProton: “Bro, gue bikin ini app buat main game di Mac. Bebas dipake, tapi support ya biar gue tetep bisa ngasih support tim yang bikin enginenya 😊\"\n\nRC: “Sip, etapi gue abis bikin versi modifnya pake AI, terus gue gratisin ke semua orang woohoo! 🗣️\"\n\nNP: “Sianj...... Udah ga ngasih kredit, terus pake AI bikin versi gratis pula. Ini duitnya juga buat support team yg bikin enginenya astagaaarrggghhh\"",
+    "source": "",
+    "retweetCount": 217,
+    "replyCount": 30,
+    "likeCount": 2138,
+    "quoteCount": 9,
+    "viewCount": 139661,
+    "createdAt": "Sat Oct 24 04:27:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 412,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ezash",
+     "url": "https://x.com/ezash",
+     "twitterUrl": "https://twitter.com/ezash",
+     "id": "105080250",
+     "name": "Eza Hazami - ハザミ。エザ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2114762353875263489/VQI9bUmq_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/105080250/1739521829",
+     "description": "🎮 Game Storyteller & Streamer\n👾 Monster Hunter, Persona, Marvel Rivals, etc\n🕹️ In collab with @sega.seasia & @playstationasia\n📩 ezahazami@gmail.com",
+     "location": "Indonesia 🇮🇩/🇯🇵",
+     "followers": 293212,
+     "following": 787,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Jan 15 08:53:08 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "linktr.ee/ezash",
+         "expanded_url": "http://linktr.ee/ezash",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Kz5nh8rfyR"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 76498,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 14164,
+     "statusesCount": 234142,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2062209447838249112"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113859129869807797",
+    "url": "https://x.com/turfaul/status/2113859129869807797",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113859129869807797",
+    "text": "Agak miss di bagian \"support yaa\"\n\nSi NotProton nekenin bukan minta support untuk NotProton, tapi support untuk Codeweavers dengan beli crossover (pembuat Crossover dan contributor besar Wine)\n\nI don't think there's a big ethical issue here. License yang dipakai NotProton pun ngebolehin. \n\n> Gak support development apa-apa di project NotProton\nGak akan bisa juga karena NotProton punya keyakinan berbeda dengan changes yang dibikin di Bridgeplay. \nJadi untuk bikin changes ini ya memang harus lewat cara fork dan rilis sendiri. \n\n> Gak support Codeweavers\nTrue. Tapi bisa baca respon CodeWeavers ketika sebuah project yang mirip (gratis tanpa crossover) disuntik mati developernya: https://t.co/TvUuJkF3na",
+    "source": "",
+    "retweetCount": 11,
+    "replyCount": 3,
+    "likeCount": 213,
+    "quoteCount": 3,
+    "viewCount": 34297,
+    "createdAt": "Sat Oct 24 05:04:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 40,
+    "isReply": true,
+    "inReplyToId": "2113849767998673110",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "105080250",
+    "inReplyToUsername": "ezash",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [
+      {
+       "display_url": "codeweavers.com/blog/jramey/20…",
+       "expanded_url": "https://www.codeweavers.com/blog/jramey/2025/04/18/whisky-s-legacy-and-the-spirit-it-leaves-behind",
+       "indices": [
+        684,
+        707
+       ],
+       "url": "https://t.co/TvUuJkF3na"
+      }
+     ],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113950090750767474",
+    "url": "https://x.com/ftl_ftl/status/2113950090750767474",
+    "twitterUrl": "https://twitter.com/ftl_ftl/status/2113950090750767474",
+    "text": "@turfaul @ezash Nah ini komen yang bener. Banyak banget yang fomo ga ngerti esensinya.\n\nRaymond did nothing wrong.\n\nDan lucu juga banyak yang kaget kalo dunia software engineering itu isinya banyak 'copas' kerjaan orang (legally)😅",
+    "source": "Twitter for Android",
+    "retweetCount": 1,
+    "replyCount": 2,
+    "likeCount": 25,
+    "quoteCount": 0,
+    "viewCount": 1898,
+    "createdAt": "Sat Oct 24 11:05:51 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 4,
+    "isReply": true,
+    "inReplyToId": "2113859129869807797",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ftl_ftl",
+     "url": "https://x.com/ftl_ftl",
+     "twitterUrl": "https://twitter.com/ftl_ftl",
+     "id": "942307770",
+     "name": "call me vin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1159347940923588610/Kdjk_vpx_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 154,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 11 21:56:29 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 844,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 828,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1563860866633592832"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "105080250",
+       "indices": [
+        9,
+        15
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114233160297017361",
+    "url": "https://x.com/iffanmajid/status/2114233160297017361",
+    "twitterUrl": "https://twitter.com/iffanmajid/status/2114233160297017361",
+    "text": "@ftl_ftl @turfaul @ezash kaget juga bisa serame ini. Padahal drama begini udah sering di berbagai project OSS🙂‍↔️",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 73,
+    "createdAt": "Sun Oct 25 05:50:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113950090750767474",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "942307770",
+    "inReplyToUsername": "ftl_ftl",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "iffanmajid",
+     "url": "https://x.com/iffanmajid",
+     "twitterUrl": "https://twitter.com/iffanmajid",
+     "id": "59607694",
+     "name": "Aa' Gemes",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1522487597511061504/16JOr0rQ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/59607694/1651824304",
+     "description": "Don’t mind me, I’m a NPC",
+     "location": "Ungaran, Indonesia",
+     "followers": 331,
+     "following": 705,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Jul 23 22:23:14 +0000 2009",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3754,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 326,
+     "statusesCount": 10009,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "942307770",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "call me vin",
+       "screen_name": "ftl_ftl"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        9,
+        17
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "105080250",
+       "indices": [
+        18,
+        24
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113973024831713362",
+    "url": "https://x.com/frmsrgr/status/2113973024831713362",
+    "twitterUrl": "https://twitter.com/frmsrgr/status/2113973024831713362",
+    "text": "@ftl_ftl @turfaul @ezash Hahaha",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 362,
+    "createdAt": "Sat Oct 24 12:36:59 +0000 2026",
+    "lang": "tl",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113950090750767474",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "942307770",
+    "inReplyToUsername": "ftl_ftl",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "frmsrgr",
+     "url": "https://x.com/frmsrgr",
+     "twitterUrl": "https://twitter.com/frmsrgr",
+     "id": "1638681500",
+     "name": "Efrem 🐨🌸",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2109812217776627712/i5qYl-vq_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1638681500/1520021706",
+     "description": "SEO Specialist | Allez Paris!",
+     "location": "Tangerang, Indonesia",
+     "followers": 910,
+     "following": 1602,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 01 19:27:13 +0000 2013",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1981,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 778,
+     "statusesCount": 12277,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1427685887156973570"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "942307770",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "call me vin",
+       "screen_name": "ftl_ftl"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        9,
+        17
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "105080250",
+       "indices": [
+        18,
+        24
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-y6s-__9ULAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFYwUGJpOXJ3RVIxV1FtaElHckZ5SFZaWFJBbmFNRklkVmVjcUVocFExaDFWNzYzTkd6QzEIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

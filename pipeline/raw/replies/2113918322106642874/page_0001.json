@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113918322106642874",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113918322106642874",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:36:54Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113918322106642874",
+    "url": "https://x.com/turfaul/status/2113918322106642874",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113918322106642874",
+    "text": "@global__south AFAIK attribution kayak \"product ini berbasis NotProton\" gak wajib deh di GPL 🤔\n\nCopyright notice wajib intact. Gue gak liat ini dihapus?\n\nBtw ini file NOTICE pertama ketika masukin BridgePlay. Dia ada attribution ke NotProton dan gak ngehapus yang ada\nhttps://t.co/trdlzBU17F",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 192,
+    "createdAt": "Sat Oct 24 08:59:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113914960963113377",
+    "conversationId": "2113914960963113377",
+    "inReplyToUserId": "1849060320293355521",
+    "inReplyToUsername": "global__south",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "github.com/Raystorms/Brid…",
+       "expanded_url": "https://github.com/Raystorms/Bridgeplay/blob/847ee06f860eb81f24cda623640bcc4284e956d1/NOTICE",
+       "indices": [
+        268,
+        291
+       ],
+       "url": "https://t.co/trdlzBU17F"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1849060320293355521",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "🔨 gpp klo lu woke dan proletar dan engineer",
+       "screen_name": "global__south"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAJUDu___MLAAIAAAAwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFJZFZpV0RrVnN4dWgxV0luVDlseEdoCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114003400199373121",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114003400199373121",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:24:02Z",
+  "n_items": 2
+ },
+ "response": {
+  "users": [
+   {
+    "id": "416729085",
+    "name": "Geko ⭐⭐",
+    "userName": "GreyGrunts",
+    "location": "",
+    "url": "",
+    "description": "Cats are crazy and I'm crazy about Cats |\nFORZA INTER",
+    "protected": false,
+    "verified": false,
+    "followers": 301,
+    "following": 236,
+    "favouritesCount": 14313,
+    "statusesCount": 218446,
+    "mediaCount": 1501,
+    "createdAt": "2011-11-20T02:24:11.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/416729085/1778001077",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2096590031435837440/-NIYEz-V_normal.jpg",
+    "canDm": false
+   },
+   {
+    "id": "1164570518",
+    "name": "Schneider",
+    "userName": "dvdschn",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 348,
+    "following": 3373,
+    "favouritesCount": 3830,
+    "statusesCount": 4409,
+    "mediaCount": 28,
+    "createdAt": "2013-02-10T01:16:55.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1164570518/1455205186",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1850417708904718336/kH1p3UHk_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhdTllRFZ5YnFQbHpRQUFBPT0="
+ }
+}

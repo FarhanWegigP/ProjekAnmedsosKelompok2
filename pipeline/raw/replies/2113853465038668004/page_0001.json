@@ -1,0 +1,469 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113853465038668004",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113853465038668004",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:32:26Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113853465038668004",
+    "url": "https://x.com/algonacci/status/2113853465038668004",
+    "twitterUrl": "https://twitter.com/algonacci/status/2113853465038668004",
+    "text": "\"kerjaan orang lain yang disabet terus diklaim\"\n\nterus dibawa ke tech talk/conference, dia yg jadi speaker nya\n\nMPSHHH",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 54,
+    "quoteCount": 1,
+    "viewCount": 4759,
+    "createdAt": "Sat Oct 24 04:41:54 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 5,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113853465038668004",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "algonacci",
+     "url": "https://x.com/algonacci",
+     "twitterUrl": "https://twitter.com/algonacci",
+     "id": "105854145",
+     "name": "Awesome kid",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2000754140994265094/-GLnok53_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/105854145/1730112831",
+     "description": "",
+     "location": "",
+     "followers": 10618,
+     "following": 2548,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Jan 17 18:27:00 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 16816,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4934,
+     "statusesCount": 34078,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig"
+       },
+       "description": "Automated",
+       "longDescription": {
+        "entities": [
+         {
+          "fromIndex": 13,
+          "ref": {
+           "mention_results": {
+            "result": {
+             "__typename": "User",
+             "legacy": {
+              "screen_name": "braincore_id"
+             },
+             "rest_id": "560581387"
+            }
+           },
+           "screen_name": "braincore_id",
+           "type": "TimelineRichTextMention"
+          },
+          "toIndex": 26
+         }
+        ],
+        "text": "Automated by @braincore_id"
+       },
+       "userLabelType": "AutomatedLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2040434237946683793"
+     ],
+     "profile_bio": {},
+     "isAutomated": true,
+     "automatedBy": "braincore_id"
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113680717729403368",
+     "url": "https://x.com/lynxluna/status/2113680717729403368",
+     "twitterUrl": "https://twitter.com/lynxluna/status/2113680717729403368",
+     "text": "Kenapa heran? Kita kan emang ga pernah upstreaming apapun. Maunya ambil terus pasang nama dan credit sendiri.\n\nDari dulu udah kaya gitu.\n\nGue udah menyaksikan apa-apa yang diklaim \"engine\" sendiri rata-rata adalah kerjaan orang lain yang disabet terus diklaim.",
+     "source": "",
+     "retweetCount": 63,
+     "replyCount": 17,
+     "likeCount": 464,
+     "quoteCount": 3,
+     "viewCount": 32980,
+     "createdAt": "Fri Oct 23 17:15:28 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 76,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113680717729403368",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "lynxluna",
+      "url": "https://x.com/lynxluna",
+      "twitterUrl": "https://twitter.com/lynxluna",
+      "id": "69194832",
+      "name": "Clair 光",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1918207936607993858/qqnyKM9z_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/69194832/1745469783",
+      "description": "Old 20+ YoE Coder @suariseID @clair_labs . Pemecut Clanker & Old Console Gamer. ClairEmu & BSW Author. Antek Aseng. Tweet ga bole di Screenshot. 印尼萬歲！🫵🏼",
+      "location": "Secang",
+      "followers": 19721,
+      "following": 2235,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Thu Aug 27 03:59:35 +0000 2009",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "emu.kadcom.dev",
+          "expanded_url": "https://emu.kadcom.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/UfHrpElKWp"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 54159,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 7640,
+      "statusesCount": 81856,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2120053762387853742"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {},
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113924446046265785",
+    "url": "https://x.com/siapa_hayosiapa/status/2113924446046265785",
+    "twitterUrl": "https://twitter.com/siapa_hayosiapa/status/2113924446046265785",
+    "text": "@algonacci Udah bang, sudah cukup rame wkwkwk",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 458,
+    "createdAt": "Sat Oct 24 09:23:57 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113853465038668004",
+    "conversationId": "2113853465038668004",
+    "inReplyToUserId": "105854145",
+    "inReplyToUsername": "algonacci",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "siapa_hayosiapa",
+     "url": "https://x.com/siapa_hayosiapa",
+     "twitterUrl": "https://twitter.com/siapa_hayosiapa",
+     "id": "1188155610635718657",
+     "name": "ꦲꦱ꧀ꦩꦤꦶꦥꦸꦤ꧀",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2089669211547385856/ErHJvDmM_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1188155610635718657/1618910986",
+     "description": "be smart or be dead",
+     "location": "Indonesia",
+     "followers": 1349,
+     "following": 1044,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Oct 26 18:09:16 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "glassgallery.my.id",
+         "expanded_url": "https://glassgallery.my.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Lbpeu7ZtSD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9229,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2117,
+     "statusesCount": 22647,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "105854145",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Awesome kid",
+       "screen_name": "algonacci"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113872809269297407",
+    "url": "https://x.com/thieerrr/status/2113872809269297407",
+    "twitterUrl": "https://twitter.com/thieerrr/status/2113872809269297407",
+    "text": "@algonacci prittt",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 567,
+    "createdAt": "Sat Oct 24 05:58:46 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113853465038668004",
+    "conversationId": "2113853465038668004",
+    "inReplyToUserId": "105854145",
+    "inReplyToUsername": "algonacci",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "thieerrr",
+     "url": "https://x.com/thieerrr",
+     "twitterUrl": "https://twitter.com/thieerrr",
+     "id": "1803099962529787904",
+     "name": "Fathir",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2097826174252802048/Sd-AUayC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1803099962529787904/1764347489",
+     "description": "21 yo | I share my thought ,Productive Stuffs, & documented my life here | I design with coffe to earn more caffeine",
+     "location": "",
+     "followers": 2791,
+     "following": 1515,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Jun 18 16:18:32 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3650,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 511,
+     "statusesCount": 8257,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "105854145",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Awesome kid",
+       "screen_name": "algonacci"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113855891560899047",
+    "url": "https://x.com/rwp1byte/status/2113855891560899047",
+    "twitterUrl": "https://twitter.com/rwp1byte/status/2113855891560899047",
+    "text": "@algonacci “Situasi yang mungkin anda kenal”",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 826,
+    "createdAt": "Sat Oct 24 04:51:32 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113853465038668004",
+    "conversationId": "2113853465038668004",
+    "inReplyToUserId": "105854145",
+    "inReplyToUsername": "algonacci",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rwp1byte",
+     "url": "https://x.com/rwp1byte",
+     "twitterUrl": "https://twitter.com/rwp1byte",
+     "id": "1288055849668104194",
+     "name": "Raymond WP 黄",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1570848506382004224/BP-hqNzw_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1288055849668104194/1708482257",
+     "description": "UAJY'18, NCKU'23 | 📍Taiwan | one day i will become to AI engineer of the world",
+     "location": "Hsinchu, Taiwan",
+     "followers": 955,
+     "following": 739,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Jul 28 10:17:11 +0000 2020",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/RayWP",
+         "expanded_url": "http://github.com/RayWP",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/v9n5KA1uVp"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6024,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 710,
+     "statusesCount": 5791,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1995897953220002018"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "105854145",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Awesome kid",
+       "screen_name": "algonacci"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_DoGg__98LAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZmd2V5TnFBL3gxVjZvYmEyOERrSFZYc3U5TGFvZWNkVmlzVmFKb2h1UT09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

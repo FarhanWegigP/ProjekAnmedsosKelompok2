@@ -1,0 +1,1023 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2115279768476340494",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2115279768476340494",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:33:44Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2115279768476340494",
+    "url": "https://x.com/naufaldi/status/2115279768476340494",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2115279768476340494",
+    "text": "Ini stars reached ambil dari data mana? https://t.co/WcOe1KpAcF",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 2,
+    "likeCount": 19,
+    "quoteCount": 1,
+    "viewCount": 3655,
+    "createdAt": "Wed Oct 28 03:09:31 +0000 2026",
+    "lang": "it",
+    "bookmarkCount": 8,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2115279768476340494",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19414,
+     "following": 3987,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113107,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6530,
+     "statusesCount": 91804,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/WcOe1KpAcF",
+       "expanded_url": "https://x.com/naufaldi/status/2115279768476340494/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2115279659176964096",
+       "indices": [
+        40,
+        63
+       ],
+       "media_key": "3_2115279659176964096",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115279659176964096"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVr7pI3aMAAg6b4.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 630,
+          "w": 1125,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 630,
+          "w": 630,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 630,
+          "w": 553,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 630,
+          "w": 315,
+          "x": 53,
+          "y": 0
+         },
+         {
+          "h": 630,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 630,
+        "width": 1200
+       },
+       "sizes": {
+        "large": {
+         "h": 630,
+         "resize": "fit",
+         "w": 1200
+        },
+        "medium": {
+         "h": 630,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 357,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/WcOe1KpAcF"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/WcOe1KpAcF",
+       "expanded_url": "https://x.com/naufaldi/status/2115279768476340494/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2115279659176964096",
+       "indices": [
+        40,
+        63
+       ],
+       "media_key": "3_2115279659176964096",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115279659176964096"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVr7pI3aMAAg6b4.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 630,
+          "w": 1125,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 630,
+          "w": 630,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 630,
+          "w": 553,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 630,
+          "w": 315,
+          "x": 53,
+          "y": 0
+         },
+         {
+          "h": 630,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 630,
+        "width": 1200
+       },
+       "sizes": {
+        "large": {
+         "h": 630,
+         "resize": "fit",
+         "w": 1200
+        },
+        "medium": {
+         "h": 630,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 357,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/WcOe1KpAcF"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2115064119133077678",
+     "url": "https://x.com/depapp/status/2115064119133077678",
+     "twitterUrl": "https://twitter.com/depapp/status/2115064119133077678",
+     "text": "yang kmren ribut-ribut soal open-source, coba pamerin se-\"open-source\" apa akun github kalian di https://t.co/Erfx5OYX32 🔥\n\nhttps://t.co/KOLUNcDPkF\n\n#PamerAjaDulu",
+     "source": "",
+     "retweetCount": 1,
+     "replyCount": 14,
+     "likeCount": 24,
+     "quoteCount": 9,
+     "viewCount": 8433,
+     "createdAt": "Tue Oct 27 12:52:36 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 8,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2115064119133077678",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "depapp",
+      "url": "https://x.com/depapp",
+      "twitterUrl": "https://twitter.com/depapp",
+      "id": "82809974",
+      "name": "depa |-/",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1583839848653156352/qXXxOn80_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/82809974/1786801317",
+      "description": "Up the Boro",
+      "location": "Cianjur, Indonesia",
+      "followers": 2550,
+      "following": 1310,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Fri Oct 16 05:47:47 +0000 2009",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "pamerin.id",
+          "expanded_url": "https://pamerin.id",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/QUgU4kfJvD"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 1291,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 615,
+      "statusesCount": 8708,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2091693510886072735"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [
+       {
+        "indices": [
+         149,
+         162
+        ],
+        "text": "PamerAjaDulu"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "gitbrag.tech",
+        "expanded_url": "https://gitbrag.tech/",
+        "indices": [
+         97,
+         120
+        ],
+        "url": "https://t.co/Erfx5OYX32"
+       },
+       {
+        "display_url": "github.com/depapp/GitBrag",
+        "expanded_url": "https://github.com/depapp/GitBrag",
+        "indices": [
+         124,
+         147
+        ],
+        "url": "https://t.co/KOLUNcDPkF"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115281945185894403",
+    "url": "https://x.com/depapp/status/2115281945185894403",
+    "twitterUrl": "https://twitter.com/depapp/status/2115281945185894403",
+    "text": "@naufaldi total stars dari project nya mas",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 353,
+    "createdAt": "Wed Oct 28 03:18:10 +0000 2026",
+    "lang": "tl",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115279768476340494",
+    "conversationId": "2115279768476340494",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "depapp",
+     "url": "https://x.com/depapp",
+     "twitterUrl": "https://twitter.com/depapp",
+     "id": "82809974",
+     "name": "depa |-/",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1583839848653156352/qXXxOn80_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/82809974/1786801317",
+     "description": "Up the Boro",
+     "location": "Cianjur, Indonesia",
+     "followers": 2550,
+     "following": 1310,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Oct 16 05:47:47 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamerin.id",
+         "expanded_url": "https://pamerin.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/QUgU4kfJvD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1291,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 615,
+     "statusesCount": 8708,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2091693510886072735"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115286958465532083",
+    "url": "https://x.com/naufaldi/status/2115286958465532083",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2115286958465532083",
+    "text": "@depapp Owwh, stars projectku smua digithub ya?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 336,
+    "createdAt": "Wed Oct 28 03:38:05 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115281945185894403",
+    "conversationId": "2115279768476340494",
+    "inReplyToUserId": "82809974",
+    "inReplyToUsername": "depapp",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19414,
+     "following": 3987,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113107,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6530,
+     "statusesCount": 91804,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "82809974",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "depa |-/",
+       "screen_name": "depapp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115289982235746374",
+    "url": "https://x.com/depapp/status/2115289982235746374",
+    "twitterUrl": "https://twitter.com/depapp/status/2115289982235746374",
+    "text": "@naufaldi bkn mas, project yg dimaksud disini adalah project open-source orang lain yang kita contribute\n\nhttps://t.co/4knrnyCBdh",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 208,
+    "createdAt": "Wed Oct 28 03:50:06 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115286958465532083",
+    "conversationId": "2115279768476340494",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "depapp",
+     "url": "https://x.com/depapp",
+     "twitterUrl": "https://twitter.com/depapp",
+     "id": "82809974",
+     "name": "depa |-/",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1583839848653156352/qXXxOn80_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/82809974/1786801317",
+     "description": "Up the Boro",
+     "location": "Cianjur, Indonesia",
+     "followers": 2550,
+     "following": 1310,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Oct 16 05:47:47 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamerin.id",
+         "expanded_url": "https://pamerin.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/QUgU4kfJvD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1291,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 615,
+     "statusesCount": 8708,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2091693510886072735"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "github.com/depapp/gitbrag…",
+       "expanded_url": "https://github.com/depapp/gitbrag#how-contributions-are-counted",
+       "indices": [
+        106,
+        129
+       ],
+       "url": "https://t.co/4knrnyCBdh"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115290182799049081",
+    "url": "https://x.com/depapp/status/2115290182799049081",
+    "twitterUrl": "https://twitter.com/depapp/status/2115290182799049081",
+    "text": "@naufaldi https://t.co/Y17VKi8C8Y",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 196,
+    "createdAt": "Wed Oct 28 03:50:54 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115289982235746374",
+    "conversationId": "2115279768476340494",
+    "inReplyToUserId": "82809974",
+    "inReplyToUsername": "depapp",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "depapp",
+     "url": "https://x.com/depapp",
+     "twitterUrl": "https://twitter.com/depapp",
+     "id": "82809974",
+     "name": "depa |-/",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1583839848653156352/qXXxOn80_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/82809974/1786801317",
+     "description": "Up the Boro",
+     "location": "Cianjur, Indonesia",
+     "followers": 2550,
+     "following": 1310,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Oct 16 05:47:47 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamerin.id",
+         "expanded_url": "https://pamerin.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/QUgU4kfJvD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1291,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 615,
+     "statusesCount": 8708,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2091693510886072735"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/Y17VKi8C8Y",
+       "expanded_url": "https://x.com/depapp/status/2115290182799049081/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2115290175681318912",
+       "indices": [
+        10,
+        33
+       ],
+       "media_key": "3_2115290175681318912",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115290175681318912"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVsFNR5b0AATMrs.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 530,
+          "w": 947,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 665,
+          "w": 665,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 665,
+          "w": 583,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 665,
+          "w": 333,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 665,
+          "w": 947,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 665,
+        "width": 947
+       },
+       "sizes": {
+        "large": {
+         "h": 665,
+         "resize": "fit",
+         "w": 947
+        },
+        "medium": {
+         "h": 665,
+         "resize": "fit",
+         "w": 947
+        },
+        "small": {
+         "h": 478,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/Y17VKi8C8Y"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/Y17VKi8C8Y",
+       "expanded_url": "https://x.com/depapp/status/2115290182799049081/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2115290175681318912",
+       "indices": [
+        10,
+        33
+       ],
+       "media_key": "3_2115290175681318912",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115290175681318912"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVsFNR5b0AATMrs.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 530,
+          "w": 947,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 665,
+          "w": 665,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 665,
+          "w": 583,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 665,
+          "w": 333,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 665,
+          "w": 947,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 665,
+        "width": 947
+       },
+       "sizes": {
+        "large": {
+         "h": 665,
+         "resize": "fit",
+         "w": 947
+        },
+        "medium": {
+         "h": 665,
+         "resize": "fit",
+         "w": 947
+        },
+        "small": {
+         "h": 478,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/Y17VKi8C8Y"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_D7Ac___MLAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFd3VUlGQnFnUmgxYkFrZ05Xc0N6SFZyN3ZnQ2FVUTRkV3dVMnhwdkJlUjFhL2JqT21rQUQIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

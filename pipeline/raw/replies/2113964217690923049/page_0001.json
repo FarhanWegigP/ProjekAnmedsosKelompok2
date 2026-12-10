@@ -1,0 +1,1132 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113964217690923049",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113964217690923049",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:26:32Z",
+  "n_items": 12
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113897454211039405",
+    "url": "https://x.com/gibranfahrel/status/2113897454211039405",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113897454211039405",
+    "text": "Pertanyaan gue darj case ini, kalo emg gamau ada project yg on top of it kenapa mereka open source in the first place tuh yg bikin gue bingung. Terlepas masalah etis atau enggak, tp brrti NotProton ini pengennya org contribute tapi nggak ngefork atau gimana sih?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 44,
+    "likeCount": 75,
+    "quoteCount": 6,
+    "viewCount": 22007,
+    "createdAt": "Sat Oct 24 07:36:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 31,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113853435615551894",
+     "url": "https://x.com/turfaul/status/2113853435615551894",
+     "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+     "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+     "source": "",
+     "retweetCount": 33,
+     "replyCount": 34,
+     "likeCount": 289,
+     "quoteCount": 19,
+     "viewCount": 92477,
+     "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 97,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113853435615551894",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "turfaul",
+      "url": "https://x.com/turfaul",
+      "twitterUrl": "https://twitter.com/turfaul",
+      "id": "298805140",
+      "name": "dokter turfa",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+      "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+      "location": "Sumedang, Jawa Barat",
+      "followers": 1044,
+      "following": 648,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Sat May 14 23:57:44 +0000 2011",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "turfa.id",
+          "expanded_url": "https://turfa.id/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/wPsM7iC5aX"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 505,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1261,
+      "statusesCount": 23010,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1812448132707270893"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": []
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113961945137369555",
+    "url": "https://x.com/wewegomb/status/2113961945137369555",
+    "twitterUrl": "https://twitter.com/wewegomb/status/2113961945137369555",
+    "text": "@gibranfahrel yup buat yang masih terlalu muda emang agak susah dicerna masalah ini. tapi ga semudah itu lu nge-fork project open source jadi project independen apalagi yang populer.\n\nemang ga ada pakem tertulis tapi ada culture dan etika.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 1353,
+    "createdAt": "Sat Oct 24 11:52:57 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113897454211039405",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wewegomb",
+     "url": "https://x.com/wewegomb",
+     "twitterUrl": "https://twitter.com/wewegomb",
+     "id": "1247107238373642241",
+     "name": "Now_or_never",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1638777574196416514/jiX-xjTg_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Mexico",
+     "followers": 339,
+     "following": 217,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Apr 06 10:21:59 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 40864,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 61,
+     "statusesCount": 23387,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1370348971885928449"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113963523172950395",
+    "url": "https://x.com/gibranfahrel/status/2113963523172950395",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113963523172950395",
+    "text": "@wewegomb nah makanya gue open discussion ini bang, supaya clear nih, sebenernya culture dan etika ini apa aja?\n\n\"ga semudah itu ngefork project open source dari project independen\" nih, maksudnya gimana? kenapa seolah-olah ada aturan gak tertulis?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 1224,
+    "createdAt": "Sat Oct 24 11:59:14 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113961945137369555",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1247107238373642241",
+    "inReplyToUsername": "wewegomb",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1247107238373642241",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Now_or_never",
+       "screen_name": "wewegomb"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113964217690923049",
+    "url": "https://x.com/wewegomb/status/2113964217690923049",
+    "twitterUrl": "https://twitter.com/wewegomb/status/2113964217690923049",
+    "text": "@gibranfahrel ya emang, kan free as freedom not as free beer, dan dia pilih GPL 3 yg copyleft itu justru bikin ini jadi ga etis, kalau dia pake lisensi open source yg lebih permissive justru Raymond bisa punya posisi yang benar.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 466,
+    "createdAt": "Sat Oct 24 12:01:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113963523172950395",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wewegomb",
+     "url": "https://x.com/wewegomb",
+     "twitterUrl": "https://twitter.com/wewegomb",
+     "id": "1247107238373642241",
+     "name": "Now_or_never",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1638777574196416514/jiX-xjTg_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Mexico",
+     "followers": 339,
+     "following": 217,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Apr 06 10:21:59 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 40864,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 61,
+     "statusesCount": 23387,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1370348971885928449"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113990721804124558",
+    "url": "https://x.com/therupiahlobby/status/2113990721804124558",
+    "twitterUrl": "https://twitter.com/therupiahlobby/status/2113990721804124558",
+    "text": "@wewegomb @gibranfahrel tapi cmiiw\nfree as in free speech not as free beer kan JUSTRU biar siapapun yang pake codenya mau difork atau ngga, bisa ngemonetisasi itu kode ?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 21,
+    "createdAt": "Sat Oct 24 13:47:18 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113964217690923049",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1247107238373642241",
+    "inReplyToUsername": "wewegomb",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "therupiahlobby",
+     "url": "https://x.com/therupiahlobby",
+     "twitterUrl": "https://twitter.com/therupiahlobby",
+     "id": "1870314830328213504",
+     "name": "The Rupiah Lobby",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1963182174724861952/QJVRG5Wj_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1870314830328213504/1742401298",
+     "description": "Giving a Voice to Indonesian Retail Investors.",
+     "location": "IDX",
+     "followers": 47,
+     "following": 118,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Dec 21 03:46:46 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 21528,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 101,
+     "statusesCount": 4534,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1247107238373642241",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Now_or_never",
+       "screen_name": "wewegomb"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        10,
+        23
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113964428714729543",
+    "url": "https://x.com/wewegomb/status/2113964428714729543",
+    "twitterUrl": "https://twitter.com/wewegomb/status/2113964428714729543",
+    "text": "@gibranfahrel tapi lu mending riset dulu deh.. ntar juga paham kok dari posisi hukum pun sebenarnya raymond salah.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 448,
+    "createdAt": "Sat Oct 24 12:02:50 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113964217690923049",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1247107238373642241",
+    "inReplyToUsername": "wewegomb",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wewegomb",
+     "url": "https://x.com/wewegomb",
+     "twitterUrl": "https://twitter.com/wewegomb",
+     "id": "1247107238373642241",
+     "name": "Now_or_never",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1638777574196416514/jiX-xjTg_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Mexico",
+     "followers": 339,
+     "following": 217,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Apr 06 10:21:59 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 40864,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 61,
+     "statusesCount": 23387,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1370348971885928449"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113965119948587398",
+    "url": "https://x.com/gibranfahrel/status/2113965119948587398",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113965119948587398",
+    "text": "@wewegomb kalo gue riset sendiri apa gunanya gue open discussion bang, justru buat riset pun gue gada ilmunya karena gue bukan orang hukum, bang. ini salah satu cara riset gue, bang. gue pengen tau perspektif orang yang emang lebih ahli dari gue.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 466,
+    "createdAt": "Sat Oct 24 12:05:34 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113964428714729543",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1247107238373642241",
+    "inReplyToUsername": "wewegomb",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1247107238373642241",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Now_or_never",
+       "screen_name": "wewegomb"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113968347150958737",
+    "url": "https://x.com/wewegomb/status/2113968347150958737",
+    "twitterUrl": "https://twitter.com/wewegomb/status/2113968347150958737",
+    "text": "@gibranfahrel ya gunanya supaya lu punya opini sendiri berbasis referensi tertulis daripada cuma dengar2 orang yang katanya katanya",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 399,
+    "createdAt": "Sat Oct 24 12:18:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113965119948587398",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wewegomb",
+     "url": "https://x.com/wewegomb",
+     "twitterUrl": "https://twitter.com/wewegomb",
+     "id": "1247107238373642241",
+     "name": "Now_or_never",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1638777574196416514/jiX-xjTg_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Mexico",
+     "followers": 339,
+     "following": 217,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Apr 06 10:21:59 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 40864,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 61,
+     "statusesCount": 23387,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1370348971885928449"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113969097751118247",
+    "url": "https://x.com/gibranfahrel/status/2113969097751118247",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113969097751118247",
+    "text": "@wewegomb so far opini gue kaya di atas tadi bang, dari baca-baca pun masih sama, bang.\n\nreferensi tertulis definisinya apa nih bang? gue jg pengen tau opinilu dan dasarnya bang makanya ini diskusi bangg.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 458,
+    "createdAt": "Sat Oct 24 12:21:23 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113968347150958737",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1247107238373642241",
+    "inReplyToUsername": "wewegomb",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1247107238373642241",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Now_or_never",
+       "screen_name": "wewegomb"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113971488470794639",
+    "url": "https://x.com/wewegomb/status/2113971488470794639",
+    "twitterUrl": "https://twitter.com/wewegomb/status/2113971488470794639",
+    "text": "@gibranfahrel wajar, ya lu baca aja tu lisensi GPL.\n\ngue ga punya kewajiban ngajarin, intinya lisensi itu diturutin aja.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 442,
+    "createdAt": "Sat Oct 24 12:30:53 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113969097751118247",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wewegomb",
+     "url": "https://x.com/wewegomb",
+     "twitterUrl": "https://twitter.com/wewegomb",
+     "id": "1247107238373642241",
+     "name": "Now_or_never",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1638777574196416514/jiX-xjTg_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Mexico",
+     "followers": 339,
+     "following": 217,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Apr 06 10:21:59 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 40864,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 61,
+     "statusesCount": 23387,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1370348971885928449"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113972204279140627",
+    "url": "https://x.com/gibranfahrel/status/2113972204279140627",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113972204279140627",
+    "text": "@wewegomb 😭😭😭 ya apa yang diturutin bangg, tinggal di point out beres loh bang ini daripada muter-muter jual mahal gini bangg 😭😭😭",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 147,
+    "createdAt": "Sat Oct 24 12:33:43 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113971488470794639",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1247107238373642241",
+    "inReplyToUsername": "wewegomb",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1247107238373642241",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Now_or_never",
+       "screen_name": "wewegomb"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113972904799158730",
+    "url": "https://x.com/wewegomb/status/2113972904799158730",
+    "twitterUrl": "https://twitter.com/wewegomb/status/2113972904799158730",
+    "text": "@gibranfahrel ga bisa kalau lu ga baca, lu kira gue paham dan bisa beropini itu cuma sekelebat baca, gue baca berkali2 dan ngikutin kasus hukum di luar negeri loh.\n\nbukannya jual mahal, tapi kalau lu ga ada dasarnya nanti cuma debat kusir aja.\n\nso far opini lu oke lah buat awam.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 133,
+    "createdAt": "Sat Oct 24 12:36:30 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113972204279140627",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wewegomb",
+     "url": "https://x.com/wewegomb",
+     "twitterUrl": "https://twitter.com/wewegomb",
+     "id": "1247107238373642241",
+     "name": "Now_or_never",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1638777574196416514/jiX-xjTg_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Mexico",
+     "followers": 339,
+     "following": 217,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Apr 06 10:21:59 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 40864,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 61,
+     "statusesCount": 23387,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1370348971885928449"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-0ifB__8sLAAIAAACcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUF3ZFZsY29GMXJCeWgxV1U3R3htOEduSFZaT244TGJZWHNkVmxhRS9SdVJFeDFXVDNLWldtQkhIVlpWM2xPYkFZOGRWaEtJNGRvQXJSMVdUVEJZbTFIVEhWWlBRWGRhb0NrZFZsTUM3bHBBa1IxV1VCT0tHZ0dHSFZablhHK2JRWTQ9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

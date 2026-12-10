@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114954892825841841",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114954892825841841",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:26:49Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1306458761008017410",
+    "name": "doddy⏸️",
+    "userName": "DoddyIl",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 1239,
+    "following": 260,
+    "favouritesCount": 249058,
+    "statusesCount": 89359,
+    "mediaCount": 4,
+    "createdAt": "2020-09-17T05:04:02.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1306458761008017410/1789306983",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2063085081552719872/ZQU4VpAv_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhTzRkQ0V2S0xobHpRQUFBPT0="
+ }
+}

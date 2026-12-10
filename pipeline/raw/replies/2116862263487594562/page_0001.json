@@ -1,0 +1,405 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2116862263487594562",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2116862263487594562",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:33:47Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2116862263487594562",
+    "url": "https://x.com/ryanaidilp_/status/2116862263487594562",
+    "twitterUrl": "https://twitter.com/ryanaidilp_/status/2116862263487594562",
+    "text": "Datang DevFest lagi setelah terakhir kali 7 tahun lalu. Seru sih hari ini, ada sesi saling timpa Pak Eko  & Ko Raymond. \n\nSalam 3 jarinya Pak Ibun dgn topik talk yg gak kalah menarik. Keren bgt abang satu ini sumpah, bertahun-tahun ikutin skena tech talk di event-event kayak DevFest gapernah kehabisan topik menarik ditambah cara mengemas talknya jga sangat menghibur.\n\nGak kalah keren juga dosen kita bersama Pak Sandhika Galih & Mas Ghifary yg ternyata salah satu orang dibalik animasi motion capture Avatar, Deadpool & beberapa project Hollywood lainnya.\n\nPadahal kita punya banyak orang hebat ya, kok bisa yg mengelola negara ini isinya seancur itu.",
+    "source": "",
+    "retweetCount": 2,
+    "replyCount": 1,
+    "likeCount": 20,
+    "quoteCount": 0,
+    "viewCount": 1225,
+    "createdAt": "Sun Nov 01 11:57:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 4,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2116862263487594562",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ryanaidilp_",
+     "url": "https://x.com/ryanaidilp_",
+     "twitterUrl": "https://twitter.com/ryanaidilp_",
+     "id": "2170264314",
+     "name": "Ryan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1997054566786125826/s9AWLXYM_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2170264314/1752728133",
+     "description": "Techbro Kabupaten | Everything is Paw-sible with a cat by your side | Sharing About Programming | Need Apps? https://t.co/wX1RBa6XCc",
+     "location": "Donggala, Indonesia",
+     "followers": 1733,
+     "following": 245,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 02 13:31:27 +0000 2013",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "banuacoder.com",
+         "expanded_url": "https://banuacoder.com",
+         "indices": [
+          109,
+          132
+         ],
+         "url": "https://t.co/wX1RBa6XCc"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@banuacoder",
+         "expanded_url": "https://youtube.com/@banuacoder",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/52hqw2bgoE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 17652,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 555,
+     "statusesCount": 5152,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2030235625677635809"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/3j0wgRaqAz",
+       "expanded_url": "https://x.com/ryanaidilp_/status/2116862263487594562/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2116862059220705281",
+       "indices": [
+        280,
+        303
+       ],
+       "media_key": "13_2116862059220705281",
+       "media_results": {
+        "result": {
+         "media_key": "13_2116862059220705281"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2116862059220705281/img/iNokZ3ts3970HmtI.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1920,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1920,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/3j0wgRaqAz",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 92930,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2116862059220705281/pl/_RX_G5Rf2VEr02WL.m3u8?tag=29&v=f58"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116862059220705281/vid/avc1/320x568/h6L8vL_oCu5wdVx1.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116862059220705281/vid/avc1/480x852/45_GHSx3j72R44i5.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116862059220705281/vid/avc1/720x1280/LlRuYEG7PJXvfr1s.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116862059220705281/vid/avc1/1080x1920/gnsajh6H9SPuON12.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "timestamps": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2117461244403941814",
+    "url": "https://x.com/danjuf/status/2117461244403941814",
+    "twitterUrl": "https://twitter.com/danjuf/status/2117461244403941814",
+    "text": "@ryanaidilp_ Terima kasih sudah menyempatkan hadir!",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 15,
+    "createdAt": "Tue Nov 03 03:37:55 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116862263487594562",
+    "conversationId": "2116862263487594562",
+    "inReplyToUserId": "2170264314",
+    "inReplyToUsername": "ryanaidilp_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "danjuf",
+     "url": "https://x.com/danjuf",
+     "twitterUrl": "https://twitter.com/danjuf",
+     "id": "44656742",
+     "name": "Danang Juffry",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1638526729571680256/Ms3R3_n6_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/44656742/1641828886",
+     "description": "Connecting the dots at @GoogleDevsID\n👉\nLove tech & startup,\n👉\nOpinions are my own,\n👉\n🎙🗣 StartupBandung, MIKTI, ngadu!de, Kreasi Jabar",
+     "location": "in front of monitor",
+     "followers": 686,
+     "following": 447,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Thu Jun 04 16:40:15 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "danjuf.com",
+         "expanded_url": "http://danjuf.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/WKbfIJ0Y0K"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 459,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 215,
+     "statusesCount": 19386,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2170264314",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Ryan",
+       "screen_name": "ryanaidilp_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2117556950615625944",
+    "url": "https://x.com/ryanaidilp_/status/2117556950615625944",
+    "twitterUrl": "https://twitter.com/ryanaidilp_/status/2117556950615625944",
+    "text": "Wahh Pak Danang, siap pak. Thank you jga pak udah memfasilitasi para builders buat bisa catch up sama teknologi terkini dari Google lewat event-event keren kayak gini. Semoga teman-teman volunteer GDG gak kapok ya meski dapat banyak kritik dan masukkan dari event kemarin. \n\nSelalu ikut DevFest sejak 2017, 4 kali dtg langsung di venue, sisanya online & selalu merasa DevFest menawarkan banyak insight baru dari topik yg dibawakan lineup pembicaranya. Hopefully bakal terus sustain event kayak gini.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 26,
+    "createdAt": "Tue Nov 03 09:58:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2117461244403941814",
+    "conversationId": "2116862263487594562",
+    "inReplyToUserId": "44656742",
+    "inReplyToUsername": "danjuf",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ryanaidilp_",
+     "url": "https://x.com/ryanaidilp_",
+     "twitterUrl": "https://twitter.com/ryanaidilp_",
+     "id": "2170264314",
+     "name": "Ryan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1997054566786125826/s9AWLXYM_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2170264314/1752728133",
+     "description": "Techbro Kabupaten | Everything is Paw-sible with a cat by your side | Sharing About Programming | Need Apps? https://t.co/wX1RBa6XCc",
+     "location": "Donggala, Indonesia",
+     "followers": 1733,
+     "following": 245,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 02 13:31:27 +0000 2013",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "banuacoder.com",
+         "expanded_url": "https://banuacoder.com",
+         "indices": [
+          109,
+          132
+         ],
+         "url": "https://t.co/wX1RBa6XCc"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@banuacoder",
+         "expanded_url": "https://youtube.com/@banuacoder",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/52hqw2bgoE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 17652,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 555,
+     "statusesCount": 5152,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2030235625677635809"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAImS3___MLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFl4TFR5UnFRMkIxaXU4aHlXb0cySFdDYkExV2JnRUk9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

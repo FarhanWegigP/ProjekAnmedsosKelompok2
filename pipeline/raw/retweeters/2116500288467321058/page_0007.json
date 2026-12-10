@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2116500288467321058",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2116500288467321058",
+   "cursor": "SEJibThjKzFoZVNPbVRRQUFBPT0="
+  },
+  "page": 7,
+  "fetched_at_utc": "2026-11-13T11:38:58Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "3246349496",
+    "name": "argo",
+    "userName": "_argows",
+    "location": "",
+    "url": "https://t.co/xFZ8R8HKVB",
+    "description": "「no system is safe.」|「#1312Forever」|「#WotaMelawan」|「#FufuritsuOUT」",
+    "protected": false,
+    "verified": false,
+    "followers": 49,
+    "following": 165,
+    "favouritesCount": 94619,
+    "statusesCount": 22055,
+    "mediaCount": 550,
+    "createdAt": "2015-06-15T21:37:42.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/3246349496/1746005250",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2075726417745309696/BWtK1zoj_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiRTllRzF5TkdPbVRRQUFBPT0="
+ }
+}

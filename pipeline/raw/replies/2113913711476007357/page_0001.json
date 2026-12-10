@@ -1,0 +1,572 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113913711476007357",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113913711476007357",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:36:44Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113849767998673110",
+    "url": "https://x.com/ezash/status/2113849767998673110",
+    "twitterUrl": "https://twitter.com/ezash/status/2113849767998673110",
+    "text": "Yg bingung sama case Raymond Chins, kurang lebih analoginya ini biar gampang dimengerti:\n\nNotProton: “Bro, gue bikin ini app buat main game di Mac. Bebas dipake, tapi support ya biar gue tetep bisa ngasih support tim yang bikin enginenya 😊\"\n\nRC: “Sip, etapi gue abis bikin versi modifnya pake AI, terus gue gratisin ke semua orang woohoo! 🗣️\"\n\nNP: “Sianj...... Udah ga ngasih kredit, terus pake AI bikin versi gratis pula. Ini duitnya juga buat support team yg bikin enginenya astagaaarrggghhh\"",
+    "source": "",
+    "retweetCount": 217,
+    "replyCount": 30,
+    "likeCount": 2138,
+    "quoteCount": 9,
+    "viewCount": 139664,
+    "createdAt": "Sat Oct 24 04:27:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 412,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ezash",
+     "url": "https://x.com/ezash",
+     "twitterUrl": "https://twitter.com/ezash",
+     "id": "105080250",
+     "name": "Eza Hazami - ハザミ。エザ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2121133825745174528/dCCnmdS__normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/105080250/1794557418",
+     "description": "🎮 Game Storyteller & Streamer\n👾 Monster Hunter, Persona, Marvel Rivals, etc\n🕹️ In collab with @sega.seasia & @playstationasia\n📩 ezahazami@gmail.com",
+     "location": "Indonesia 🇮🇩/🇯🇵",
+     "followers": 293198,
+     "following": 787,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Jan 15 08:53:08 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "linktr.ee/ezash",
+         "expanded_url": "http://linktr.ee/ezash",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Kz5nh8rfyR"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 76574,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 14167,
+     "statusesCount": 234161,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2062209447838249112"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113859129869807797",
+    "url": "https://x.com/turfaul/status/2113859129869807797",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113859129869807797",
+    "text": "Agak miss di bagian \"support yaa\"\n\nSi NotProton nekenin bukan minta support untuk NotProton, tapi support untuk Codeweavers dengan beli crossover (pembuat Crossover dan contributor besar Wine)\n\nI don't think there's a big ethical issue here. License yang dipakai NotProton pun ngebolehin. \n\n> Gak support development apa-apa di project NotProton\nGak akan bisa juga karena NotProton punya keyakinan berbeda dengan changes yang dibikin di Bridgeplay. \nJadi untuk bikin changes ini ya memang harus lewat cara fork dan rilis sendiri. \n\n> Gak support Codeweavers\nTrue. Tapi bisa baca respon CodeWeavers ketika sebuah project yang mirip (gratis tanpa crossover) disuntik mati developernya: https://t.co/TvUuJkF3na",
+    "source": "",
+    "retweetCount": 11,
+    "replyCount": 3,
+    "likeCount": 213,
+    "quoteCount": 3,
+    "viewCount": 34297,
+    "createdAt": "Sat Oct 24 05:04:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 40,
+    "isReply": true,
+    "inReplyToId": "2113849767998673110",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "105080250",
+    "inReplyToUsername": "ezash",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [
+      {
+       "display_url": "codeweavers.com/blog/jramey/20…",
+       "expanded_url": "https://www.codeweavers.com/blog/jramey/2025/04/18/whisky-s-legacy-and-the-spirit-it-leaves-behind",
+       "indices": [
+        684,
+        707
+       ],
+       "url": "https://t.co/TvUuJkF3na"
+      }
+     ],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113862342572474556",
+    "url": "https://x.com/ezash/status/2113862342572474556",
+    "twitterUrl": "https://twitter.com/ezash/status/2113862342572474556",
+    "text": "@turfaul Ah gotcha, gue pin ini buat additional info",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 17,
+    "quoteCount": 0,
+    "viewCount": 15333,
+    "createdAt": "Sat Oct 24 05:17:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113859129869807797",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ezash",
+     "url": "https://x.com/ezash",
+     "twitterUrl": "https://twitter.com/ezash",
+     "id": "105080250",
+     "name": "Eza Hazami - ハザミ。エザ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2121133825745174528/dCCnmdS__normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/105080250/1794557418",
+     "description": "🎮 Game Storyteller & Streamer\n👾 Monster Hunter, Persona, Marvel Rivals, etc\n🕹️ In collab with @sega.seasia & @playstationasia\n📩 ezahazami@gmail.com",
+     "location": "Indonesia 🇮🇩/🇯🇵",
+     "followers": 293198,
+     "following": 787,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Jan 15 08:53:08 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "linktr.ee/ezash",
+         "expanded_url": "http://linktr.ee/ezash",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Kz5nh8rfyR"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 76574,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 14167,
+     "statusesCount": 234161,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2062209447838249112"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113913365219405882",
+    "url": "https://x.com/riziry/status/2113913365219405882",
+    "twitterUrl": "https://twitter.com/riziry/status/2113913365219405882",
+    "text": "@ezash @turfaul Yes more like drama open source kek dari dulu yg sudah terjadi, bahkan dari jaman awal linux license drama nya selalu seperti ini, bedanya ini pake ai full aja jadi slop repo, dan orang nya argue pake full ai bales nya, makanya pada sebel",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 1,
+    "viewCount": 810,
+    "createdAt": "Sat Oct 24 08:39:55 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2113862342572474556",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "105080250",
+    "inReplyToUsername": "ezash",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "riziry",
+     "url": "https://x.com/riziry",
+     "twitterUrl": "https://twitter.com/riziry",
+     "id": "855516650",
+     "name": "Khoir Rizqi",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1643791877345533953/CkyZvwhc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/855516650/1763820113",
+     "description": "sleep.",
+     "location": "Indonesia",
+     "followers": 150,
+     "following": 696,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 30 23:36:23 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2713,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 632,
+     "statusesCount": 4462,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2041555394733203672"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "105080250",
+       "indices": [
+        0,
+        6
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        7,
+        15
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113913711476007357",
+    "url": "https://x.com/riziry/status/2113913711476007357",
+    "twitterUrl": "https://twitter.com/riziry/status/2113913711476007357",
+    "text": "@ezash @turfaul Soal license pro cons sih, tpi lebih ke apa yg dikerjain Raymond itu legal sebenernya cuma not proton gasuka karna dia idealis nya pengen nge support codeweaver yg bikin semua ini possible",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 167,
+    "createdAt": "Sat Oct 24 08:41:18 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113913365219405882",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "855516650",
+    "inReplyToUsername": "riziry",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "riziry",
+     "url": "https://x.com/riziry",
+     "twitterUrl": "https://twitter.com/riziry",
+     "id": "855516650",
+     "name": "Khoir Rizqi",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1643791877345533953/CkyZvwhc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/855516650/1763820113",
+     "description": "sleep.",
+     "location": "Indonesia",
+     "followers": 150,
+     "following": 696,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 30 23:36:23 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2713,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 632,
+     "statusesCount": 4462,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2041555394733203672"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "105080250",
+       "indices": [
+        0,
+        6
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        7,
+        15
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113913999696044382",
+    "url": "https://x.com/riziry/status/2113913999696044382",
+    "twitterUrl": "https://twitter.com/riziry/status/2113913999696044382",
+    "text": "@ezash @turfaul Pun kalo ditarik jalur ke wine sebenernya wine open source dan gratis so 🤷",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 166,
+    "createdAt": "Sat Oct 24 08:42:26 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113913711476007357",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "855516650",
+    "inReplyToUsername": "riziry",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "riziry",
+     "url": "https://x.com/riziry",
+     "twitterUrl": "https://twitter.com/riziry",
+     "id": "855516650",
+     "name": "Khoir Rizqi",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1643791877345533953/CkyZvwhc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/855516650/1763820113",
+     "description": "sleep.",
+     "location": "Indonesia",
+     "followers": 150,
+     "following": 696,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 30 23:36:23 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2713,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 632,
+     "statusesCount": 4462,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2041555394733203672"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "105080250",
+       "indices": [
+        0,
+        6
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        7,
+        15
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAJRjX__8sLAAIAAABcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFZZFZpRlNFbHJodlIxVjhwblJHNEM4SFZZaEFYUGFjRG9kVmVjcUVocFExaDFWNzYzTkd6QzFIVllobFMyYm9WND0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

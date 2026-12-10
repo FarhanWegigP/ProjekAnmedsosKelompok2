@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114178796391899338",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114178796391899338",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:33:44Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "4508606368",
+    "name": "Arli AP",
+    "userName": "arli_ap",
+    "location": "Depok, Jawa Barat",
+    "url": "https://t.co/2i8AZDxaQH",
+    "description": "#vibecoding in life sciences. Biochemist & Computer Scientist by training. Faculty member at @i3L_Official & #bioinformatician. Posting in 🇬🇧🇲🇨. He/His.",
+    "protected": false,
+    "verified": true,
+    "followers": 1922,
+    "following": 1763,
+    "favouritesCount": 8178,
+    "statusesCount": 23882,
+    "mediaCount": 1714,
+    "createdAt": "2015-12-17T01:01:10.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/4508606368/1669897719",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2069949883130478592/Mnr_s6XV_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiUXBMVGh3cVdIbHpRQUFBPT0="
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114185275295600846",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114185275295600846",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:37:12Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": null,
+    "name": null,
+    "userName": null,
+    "location": null,
+    "url": null,
+    "description": null,
+    "protected": false,
+    "verified": false,
+    "followers": 0,
+    "following": 0,
+    "favouritesCount": 0,
+    "statusesCount": 0,
+    "mediaCount": 0,
+    "createdAt": null,
+    "coverPicture": null,
+    "profilePicture": null,
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhRTYrMmJwUFdIbHpRQUFBPT0="
+ }
+}

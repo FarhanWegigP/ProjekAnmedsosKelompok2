@@ -1,0 +1,355 @@
+{
+ "meta": {
+  "kind": "search",
+  "job_id": "utama_20261027T1800",
+  "label": "utama",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(bridgeplay OR notproton OR \"raymond chin\" OR raymondchins) since_time:1793098800 until_time:1793120400",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T01:51:27Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2115073766762184929",
+    "url": "https://x.com/telurisme/status/2115073766762184929",
+    "twitterUrl": "https://twitter.com/telurisme/status/2115073766762184929",
+    "text": "ada drama apa lagi ini \"Rujak Raymond Chin\", tiba2 banget muncul di beranda youtube https://t.co/gV7TVaj14w",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 270,
+    "createdAt": "Tue Oct 27 13:30:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2115073766762184929",
+    "displayTextRange": [
+     0,
+     83
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "telurisme",
+     "url": "https://x.com/telurisme",
+     "twitterUrl": "https://twitter.com/telurisme",
+     "id": "2058146363482030080",
+     "name": "telur",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2117590824951427072/3beff-Kw_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2058146363482030080/1780063405",
+     "description": "",
+     "location": "",
+     "followers": 2524,
+     "following": 2028,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat May 23 11:23:05 +0000 2026",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9856,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 243,
+     "statusesCount": 9298,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2063062329768726790"
+     ],
+     "profile_bio": {
+      "description": "cuma sebutir telur🥚 jangan didebat, nanti pecah.",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/gV7TVaj14w",
+       "expanded_url": "https://x.com/telurisme/status/2115073766762184929/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 93,
+           "w": 93,
+           "x": 1030,
+           "y": 265
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 89,
+           "w": 89,
+           "x": 991,
+           "y": 255
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 93,
+           "w": 93,
+           "x": 1030,
+           "y": 265
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 50,
+           "w": 50,
+           "x": 561,
+           "y": 144
+          }
+         ]
+        }
+       },
+       "id_str": "2115073756435763201",
+       "indices": [
+        84,
+        107
+       ],
+       "media_key": "3_2115073756435763201",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115073756435763201"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVpAYBYa0AEQgLV.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 698,
+          "w": 1247,
+          "x": 0,
+          "y": 28
+         },
+         {
+          "h": 726,
+          "w": 726,
+          "x": 42,
+          "y": 0
+         },
+         {
+          "h": 726,
+          "w": 637,
+          "x": 87,
+          "y": 0
+         },
+         {
+          "h": 726,
+          "w": 363,
+          "x": 224,
+          "y": 0
+         },
+         {
+          "h": 726,
+          "w": 1247,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 726,
+        "width": 1247
+       },
+       "sizes": {
+        "large": {
+         "h": 726,
+         "resize": "fit",
+         "w": 1247
+        },
+        "medium": {
+         "h": 699,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 396,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/gV7TVaj14w"
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/gV7TVaj14w",
+       "expanded_url": "https://x.com/telurisme/status/2115073766762184929/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 93,
+           "w": 93,
+           "x": 1030,
+           "y": 265
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 89,
+           "w": 89,
+           "x": 991,
+           "y": 255
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 93,
+           "w": 93,
+           "x": 1030,
+           "y": 265
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 50,
+           "w": 50,
+           "x": 561,
+           "y": 144
+          }
+         ]
+        }
+       },
+       "id_str": "2115073756435763201",
+       "indices": [
+        84,
+        107
+       ],
+       "media_key": "3_2115073756435763201",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115073756435763201"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVpAYBYa0AEQgLV.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 698,
+          "w": 1247,
+          "x": 0,
+          "y": 28
+         },
+         {
+          "h": 726,
+          "w": 726,
+          "x": 42,
+          "y": 0
+         },
+         {
+          "h": 726,
+          "w": 637,
+          "x": 87,
+          "y": 0
+         },
+         {
+          "h": 726,
+          "w": 363,
+          "x": 224,
+          "y": 0
+         },
+         {
+          "h": 726,
+          "w": 1247,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 726,
+        "width": 1247
+       },
+       "sizes": {
+        "large": {
+         "h": 726,
+         "resize": "fit",
+         "w": 1247
+        },
+        "medium": {
+         "h": 699,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 396,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/gV7TVaj14w"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVpAYn2bgOEKAAIdWkBifZuA4QAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb4NQTwAnEAoABh1vg1BO_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRXa0JpZlp1QTRRPT0AAA"
+ }
+}

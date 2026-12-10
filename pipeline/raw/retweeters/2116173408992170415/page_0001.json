@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2116173408992170415",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2116173408992170415",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T13:59:31Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "64058631",
+    "name": "NIKI 🇮🇩",
+    "userName": "nkskrdwyn",
+    "location": "Web3",
+    "url": "https://t.co/qC60aW0PO6",
+    "description": "Community & Advocacy @CoinfestAsia | Web3 Practitioner | 6+ Years Building Communities, Ecosystems & Driving Web3 Adoption",
+    "protected": false,
+    "verified": true,
+    "followers": 8952,
+    "following": 2047,
+    "favouritesCount": 12594,
+    "statusesCount": 11649,
+    "mediaCount": 1172,
+    "createdAt": "2009-08-08T22:48:13.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/64058631/1770813851",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1974910008463908864/5JTmkrio_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhK3Q1VHQ3K2Y1bURRQUFBPT0="
+ }
+}

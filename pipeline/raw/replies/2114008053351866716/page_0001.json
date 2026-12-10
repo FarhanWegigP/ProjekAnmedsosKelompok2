@@ -1,0 +1,431 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114008053351866716",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114008053351866716",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:38:38Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114007239086514262",
+    "url": "https://x.com/jerensl22/status/2114007239086514262",
+    "twitterUrl": "https://twitter.com/jerensl22/status/2114007239086514262",
+    "text": "Ya karna ini ngaruh ke ecosystem dan keberlangsungan hidup project\" di dalamnya, kontribusi yang dimaksud ini gak harus dalam bentuk coding, dengan membeli product ke company yang dimana support secara finansial atau waktu itu secara gak langsung melakukan kontribusi",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 79,
+    "createdAt": "Sat Oct 24 14:52:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114007239086514262",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "jerensl22",
+     "url": "https://x.com/jerensl22",
+     "twitterUrl": "https://twitter.com/jerensl22",
+     "id": "1284678713854967808",
+     "name": "Jerens Lensun",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090280189196656640/5B1h2A9V_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1284678713854967808/1787196607",
+     "description": "Open Source Contributor | Outreachy '25 Servo(Web Render Engine) | LFX mentee '24 @mesheryio",
+     "location": "",
+     "followers": 31,
+     "following": 143,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jul 19 02:37:36 +0000 2020",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "jerensl.dev",
+         "expanded_url": "https://www.jerensl.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fSJJg4JtCd"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 978,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 59,
+     "statusesCount": 831,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2025164606650597391"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113897454211039405",
+     "url": "https://x.com/gibranfahrel/status/2113897454211039405",
+     "twitterUrl": "https://twitter.com/gibranfahrel/status/2113897454211039405",
+     "text": "Pertanyaan gue darj case ini, kalo emg gamau ada project yg on top of it kenapa mereka open source in the first place tuh yg bikin gue bingung. Terlepas masalah etis atau enggak, tp brrti NotProton ini pengennya org contribute tapi nggak ngefork atau gimana sih?",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 44,
+     "likeCount": 75,
+     "quoteCount": 6,
+     "viewCount": 22007,
+     "createdAt": "Sat Oct 24 07:36:42 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 31,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113897454211039405",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "gibranfahrel",
+      "url": "https://x.com/gibranfahrel",
+      "twitterUrl": "https://twitter.com/gibranfahrel",
+      "id": "1083647508604022784",
+      "name": "Fahrel Gibran",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+      "description": "A builder on a journey to make history.",
+      "location": "",
+      "followers": 661,
+      "following": 1106,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "fahrelgibran.com",
+          "expanded_url": "https://fahrelgibran.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/zEYPSecYrE"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 19197,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1139,
+      "statusesCount": 7346,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {},
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114008053351866716",
+    "url": "https://x.com/jerensl22/status/2114008053351866716",
+    "twitterUrl": "https://twitter.com/jerensl22/status/2114008053351866716",
+    "text": "Kebanyakan project open source itu di bergantung pada funding corporate\" gede, tapi gak semua project punya luxury kayak gitu, ada yang juga gabung organisasi seperti CNCF untuk dapat support untuk keperluan infrastruktur atau operasional",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 43,
+    "createdAt": "Sat Oct 24 14:56:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114007239086514262",
+    "conversationId": "2114007239086514262",
+    "inReplyToUserId": "1284678713854967808",
+    "inReplyToUsername": "jerensl22",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "jerensl22",
+     "url": "https://x.com/jerensl22",
+     "twitterUrl": "https://twitter.com/jerensl22",
+     "id": "1284678713854967808",
+     "name": "Jerens Lensun",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090280189196656640/5B1h2A9V_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1284678713854967808/1787196607",
+     "description": "Open Source Contributor | Outreachy '25 Servo(Web Render Engine) | LFX mentee '24 @mesheryio",
+     "location": "",
+     "followers": 31,
+     "following": 143,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jul 19 02:37:36 +0000 2020",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "jerensl.dev",
+         "expanded_url": "https://www.jerensl.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fSJJg4JtCd"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 978,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 59,
+     "statusesCount": 831,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2025164606650597391"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114008390678741366",
+    "url": "https://x.com/jerensl22/status/2114008390678741366",
+    "twitterUrl": "https://twitter.com/jerensl22/status/2114008390678741366",
+    "text": "Tapi untuk waktu yang dihabiskan oleh mantainer atau core contributor buat ngerjain fitur penting itu bergantung dari self funding project tersebut",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 25,
+    "createdAt": "Sat Oct 24 14:57:31 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114008053351866716",
+    "conversationId": "2114007239086514262",
+    "inReplyToUserId": "1284678713854967808",
+    "inReplyToUsername": "jerensl22",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "jerensl22",
+     "url": "https://x.com/jerensl22",
+     "twitterUrl": "https://twitter.com/jerensl22",
+     "id": "1284678713854967808",
+     "name": "Jerens Lensun",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090280189196656640/5B1h2A9V_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1284678713854967808/1787196607",
+     "description": "Open Source Contributor | Outreachy '25 Servo(Web Render Engine) | LFX mentee '24 @mesheryio",
+     "location": "",
+     "followers": 31,
+     "following": 143,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jul 19 02:37:36 +0000 2020",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "jerensl.dev",
+         "expanded_url": "https://www.jerensl.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fSJJg4JtCd"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 978,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 59,
+     "statusesCount": 831,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2025164606650597391"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114010335246205237",
+    "url": "https://x.com/jerensl22/status/2114010335246205237",
+    "twitterUrl": "https://twitter.com/jerensl22/status/2114010335246205237",
+    "text": "Ada juga yang karna project mereka gede, funding tersebut di sharing ke project lain yang menurut mereka penting untuk keberlangsungan project tersebut",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 15,
+    "createdAt": "Sat Oct 24 15:05:14 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114008390678741366",
+    "conversationId": "2114007239086514262",
+    "inReplyToUserId": "1284678713854967808",
+    "inReplyToUsername": "jerensl22",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "jerensl22",
+     "url": "https://x.com/jerensl22",
+     "twitterUrl": "https://twitter.com/jerensl22",
+     "id": "1284678713854967808",
+     "name": "Jerens Lensun",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090280189196656640/5B1h2A9V_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1284678713854967808/1787196607",
+     "description": "Open Source Contributor | Outreachy '25 Servo(Web Render Engine) | LFX mentee '24 @mesheryio",
+     "location": "",
+     "followers": 31,
+     "following": 143,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jul 19 02:37:36 +0000 2020",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "jerensl.dev",
+         "expanded_url": "https://www.jerensl.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fSJJg4JtCd"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 978,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 59,
+     "statusesCount": 831,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2025164606650597391"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAJtb6__-kLAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZuY2Z3RnBoWEIxV2VUTUwyc0UxSFZaMllpcGJJRllkVm5kdVNwb0JkZz09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

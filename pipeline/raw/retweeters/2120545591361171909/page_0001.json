@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2120545591361171909",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2120545591361171909",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:33:51Z",
+  "n_items": 3
+ },
+ "response": {
+  "users": [
+   {
+    "id": "174482924",
+    "name": "venom",
+    "userName": "venomlionz",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 138,
+    "following": 1171,
+    "favouritesCount": 34782,
+    "statusesCount": 64098,
+    "mediaCount": 1071,
+    "createdAt": "2010-08-04T01:24:21.000000Z",
+    "coverPicture": "",
+    "profilePicture": "https://pbs.twimg.com/profile_images/378800000021392631/3fd71758b6e6f14787260412e74f25f9_normal.jpeg",
+    "canDm": false
+   },
+   {
+    "id": "333469447",
+    "name": "IPSW",
+    "userName": "InsanPSW",
+    "location": "",
+    "url": "",
+    "description": "🎯 (used to be a network engineer)\n🎯 trail runner wannabe\n🎯 cheer support system https://t.co/Zio7QNWC8D",
+    "protected": false,
+    "verified": false,
+    "followers": 97,
+    "following": 618,
+    "favouritesCount": 13120,
+    "statusesCount": 28815,
+    "mediaCount": 43,
+    "createdAt": "2011-07-11T15:53:30.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/333469447/1362476688",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1618386682663030790/ITGbMZqr_normal.jpg",
+    "canDm": true
+   },
+   {
+    "id": "247557219",
+    "name": "danis",
+    "userName": "abiyudnswr",
+    "location": "",
+    "url": "",
+    "description": "Pria basic.",
+    "protected": false,
+    "verified": false,
+    "followers": 279,
+    "following": 518,
+    "favouritesCount": 4209,
+    "statusesCount": 132727,
+    "mediaCount": 204,
+    "createdAt": "2011-02-05T01:53:46.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/247557219/1567094337",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2089710283153653760/gDuKcimN_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiQ3hLK21xZGZibkRRQUFBPT0="
+ }
+}

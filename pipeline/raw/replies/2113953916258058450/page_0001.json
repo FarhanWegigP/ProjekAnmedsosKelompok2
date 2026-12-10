@@ -1,0 +1,884 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113953916258058450",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113953916258058450",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:06:24Z",
+  "n_items": 9
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113897454211039405",
+    "url": "https://x.com/gibranfahrel/status/2113897454211039405",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113897454211039405",
+    "text": "Pertanyaan gue darj case ini, kalo emg gamau ada project yg on top of it kenapa mereka open source in the first place tuh yg bikin gue bingung. Terlepas masalah etis atau enggak, tp brrti NotProton ini pengennya org contribute tapi nggak ngefork atau gimana sih?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 44,
+    "likeCount": 75,
+    "quoteCount": 6,
+    "viewCount": 22007,
+    "createdAt": "Sat Oct 24 07:36:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 31,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113853435615551894",
+     "url": "https://x.com/turfaul/status/2113853435615551894",
+     "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+     "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+     "source": "",
+     "retweetCount": 33,
+     "replyCount": 34,
+     "likeCount": 289,
+     "quoteCount": 19,
+     "viewCount": 92477,
+     "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 97,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113853435615551894",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "turfaul",
+      "url": "https://x.com/turfaul",
+      "twitterUrl": "https://twitter.com/turfaul",
+      "id": "298805140",
+      "name": "dokter turfa",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+      "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+      "location": "Sumedang, Jawa Barat",
+      "followers": 1044,
+      "following": 648,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Sat May 14 23:57:44 +0000 2011",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "turfa.id",
+          "expanded_url": "https://turfa.id/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/wPsM7iC5aX"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 505,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1261,
+      "statusesCount": 23010,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1812448132707270893"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": []
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113953916258058450",
+    "url": "https://x.com/orcaphoe/status/2113953916258058450",
+    "twitterUrl": "https://twitter.com/orcaphoe/status/2113953916258058450",
+    "text": "@gibranfahrel coba lu fork blender tapi cuman rebrand doang lalu buat postingan di x saya opensourcekan alat 3d namanya bridge3d. pasti mereka juga ngamuk",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 15,
+    "quoteCount": 0,
+    "viewCount": 2751,
+    "createdAt": "Sat Oct 24 11:21:03 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113897454211039405",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orcaphoe",
+     "url": "https://x.com/orcaphoe",
+     "twitterUrl": "https://twitter.com/orcaphoe",
+     "id": "2104479739033579520",
+     "name": "Orcaphoe",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2104480013257195520/bIqJNXl8_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 0,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Sep 28 07:54:38 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 46,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114175751713108311",
+    "url": "https://x.com/asep_sonjaya_/status/2114175751713108311",
+    "twitterUrl": "https://twitter.com/asep_sonjaya_/status/2114175751713108311",
+    "text": "@orcaphoe @gibranfahrel kalau Blender justru kalau fork terus kalau mau di komersilkan harus ganti brand. harus pahami dulu license yang diberikan. GNU GPL itu bebas dimodifikasi, didistribusikan, bahkan komersial tapi harus tetap open source.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 22,
+    "createdAt": "Sun Oct 25 02:02:33 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113953916258058450",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "2104479739033579520",
+    "inReplyToUsername": "orcaphoe",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "asep_sonjaya_",
+     "url": "https://x.com/asep_sonjaya_",
+     "twitterUrl": "https://twitter.com/asep_sonjaya_",
+     "id": "1782225355497246720",
+     "name": "Asep Sonjaya",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1949047562285277184/G4ukOXvL_normal.jpg",
+     "coverPicture": "",
+     "description": "Internet & technology enthusiast",
+     "location": "",
+     "followers": 8,
+     "following": 72,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Apr 22 01:50:25 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5540,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 21,
+     "statusesCount": 6457,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2104479739033579520",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Orcaphoe",
+       "screen_name": "orcaphoe"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        10,
+        23
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114011064904085797",
+    "url": "https://x.com/ardfard101/status/2114011064904085797",
+    "twitterUrl": "https://twitter.com/ardfard101/status/2114011064904085797",
+    "text": "@orcaphoe @gibranfahrel Ga akan sih karena blender udah free dan  udah punya Blender Foundation yg ngambil donasi buat pendanaan.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 66,
+    "createdAt": "Sat Oct 24 15:08:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113953916258058450",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "2104479739033579520",
+    "inReplyToUsername": "orcaphoe",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ardfard101",
+     "url": "https://x.com/ardfard101",
+     "twitterUrl": "https://twitter.com/ardfard101",
+     "id": "154023272",
+     "name": "Ardin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1974262211913920512/sH7tiPgU_normal.jpg",
+     "coverPicture": "",
+     "description": "Here to challenge my own views. Interested in technology and functional programming.",
+     "location": "Indonesia",
+     "followers": 167,
+     "following": 452,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Jun 10 04:50:08 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8005,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 357,
+     "statusesCount": 6102,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116169070815174939"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2104479739033579520",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Orcaphoe",
+       "screen_name": "orcaphoe"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        10,
+        23
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114545912416756012",
+    "url": "https://x.com/orcaphoe/status/2114545912416756012",
+    "twitterUrl": "https://twitter.com/orcaphoe/status/2114545912416756012",
+    "text": "@ardfard101 @gibranfahrel Coba lu lakuin hal yang sama persis dilakukan raymon, kamu ngak paham akar permasalahannya",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 33,
+    "createdAt": "Mon Oct 26 02:33:26 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114011064904085797",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "154023272",
+    "inReplyToUsername": "ardfard101",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orcaphoe",
+     "url": "https://x.com/orcaphoe",
+     "twitterUrl": "https://twitter.com/orcaphoe",
+     "id": "2104479739033579520",
+     "name": "Orcaphoe",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2104480013257195520/bIqJNXl8_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 0,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Sep 28 07:54:38 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 46,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "154023272",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Ardin",
+       "screen_name": "ardfard101"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        12,
+        25
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114597569255153961",
+    "url": "https://x.com/ardfard101/status/2114597569255153961",
+    "twitterUrl": "https://twitter.com/ardfard101/status/2114597569255153961",
+    "text": "@orcaphoe @gibranfahrel Pertama ngapain? Blender udah gratis, open source dan gampang diakses. Kedua, Blender ngga nyari duit dengan jadi komponen di software berbayar. Udah punya pendanaan. Jadi analogi dengan Crossover ga masuk.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 16,
+    "createdAt": "Mon Oct 26 05:58:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114545912416756012",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "2104479739033579520",
+    "inReplyToUsername": "orcaphoe",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ardfard101",
+     "url": "https://x.com/ardfard101",
+     "twitterUrl": "https://twitter.com/ardfard101",
+     "id": "154023272",
+     "name": "Ardin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1974262211913920512/sH7tiPgU_normal.jpg",
+     "coverPicture": "",
+     "description": "Here to challenge my own views. Interested in technology and functional programming.",
+     "location": "Indonesia",
+     "followers": 167,
+     "following": 452,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Jun 10 04:50:08 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8005,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 357,
+     "statusesCount": 6102,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116169070815174939"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2104479739033579520",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Orcaphoe",
+       "screen_name": "orcaphoe"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        10,
+        23
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114654940195082393",
+    "url": "https://x.com/orcaphoe/status/2114654940195082393",
+    "twitterUrl": "https://twitter.com/orcaphoe/status/2114654940195082393",
+    "text": "@ardfard101 @gibranfahrel pahami dulu saya bilang apa.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 14,
+    "createdAt": "Mon Oct 26 09:46:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114597569255153961",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "154023272",
+    "inReplyToUsername": "ardfard101",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orcaphoe",
+     "url": "https://x.com/orcaphoe",
+     "twitterUrl": "https://twitter.com/orcaphoe",
+     "id": "2104479739033579520",
+     "name": "Orcaphoe",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2104480013257195520/bIqJNXl8_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 0,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Sep 28 07:54:38 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 46,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "154023272",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Ardin",
+       "screen_name": "ardfard101"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        12,
+        25
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113956217974624537",
+    "url": "https://x.com/gibranfahrel/status/2113956217974624537",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113956217974624537",
+    "text": "@orcaphoe Bukan karena ini bang problemnya",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 6,
+    "quoteCount": 0,
+    "viewCount": 2683,
+    "createdAt": "Sat Oct 24 11:30:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113953916258058450",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "2104479739033579520",
+    "inReplyToUsername": "orcaphoe",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2104479739033579520",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Orcaphoe",
+       "screen_name": "orcaphoe"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114545761971277878",
+    "url": "https://x.com/orcaphoe/status/2114545761971277878",
+    "twitterUrl": "https://twitter.com/orcaphoe/status/2114545761971277878",
+    "text": "@gibranfahrel Coba lu lakuin hal yang sama ke blender dengan cara yang persis dilakukan si raymon",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 6,
+    "createdAt": "Mon Oct 26 02:32:50 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113956217974624537",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orcaphoe",
+     "url": "https://x.com/orcaphoe",
+     "twitterUrl": "https://twitter.com/orcaphoe",
+     "id": "2104479739033579520",
+     "name": "Orcaphoe",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2104480013257195520/bIqJNXl8_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 0,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Sep 28 07:54:38 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 46,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-v7mL__9ULAAIAAAB8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFrZFZrWGkraHVBMGgxV2VkenUybkVsSFZZU2lPSGFBSzBkVmtmNjR4c1JHUjFZajBrZVc2RXBIVmhnVGRMYTRTd2RWdytsRVpxeFZ4MVlZQ3JMbXhBMkhWakRkdFRhVUprPQgAAwAAAAILAAQAAAAGQm90dG9tAAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

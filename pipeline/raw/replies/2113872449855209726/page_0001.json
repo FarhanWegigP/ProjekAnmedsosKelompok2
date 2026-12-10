@@ -1,0 +1,863 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113872449855209726",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113872449855209726",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:02:08Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113769218017792106",
+    "url": "https://x.com/junwatu/status/2113769218017792106",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113769218017792106",
+    "text": "Ini pada aware gak sih kenapa NotProton jd angry?\n\nMasalahnya gak seremeh nyantumin tribute to atau sejenisnya ketika forking tapi ini lebih ke terancamnya fondasional ekosistem perkembangan Wine itu sendiri.\n\n\"Without CodeWeavers, we would not have Wine on macOS, it's as simple as that.\"\n\nBagi yg belum tahu:\n\nKontributor korporat terbesar Wine adalah CodeWeavers. Sehingga pengembangan Wine guaranteed akan selalu berjalan karena ada support finansial yg besar.\n\nYang selama ini dilakukan oleh NotProton:\n\nSteam → NotProton → CrossOver (paid) → Wine\n\nNah, project porkingan baru itu memotong komponen paid CrossOver di flow:\n\nSteam → Bridgeplay (fork of NotProton) → Free Wine-based engine\n\nApa efek kedepannya?\n\nKeberadaan bridgeplay itu sangat berpotensi untuk mematikan finansial support dari Wine development, karena ya pake akal sehat aja ya, common people pasti mikir:\n\n\"kalau ada yg free ngapain harus bayar CrossOver di Mac?\"\n\nJaman AI itu memang mudah untuk melakukan hal baru tapi tolonglah dilihat juga kenapa projek tersebut ada, apa dampaknya kalau begini begitu, jangan terlalu ignorance.",
+    "source": "",
+    "retweetCount": 131,
+    "replyCount": 52,
+    "likeCount": 1066,
+    "quoteCount": 8,
+    "viewCount": 47301,
+    "createdAt": "Fri Oct 23 23:07:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 237,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5141,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38136,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21931,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121037388562801133"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113653327330410954",
+     "url": "https://x.com/overclocked_cat/status/2113653327330410954",
+     "twitterUrl": "https://twitter.com/overclocked_cat/status/2113653327330410954",
+     "text": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+     "source": "",
+     "retweetCount": 142,
+     "replyCount": 76,
+     "likeCount": 1346,
+     "quoteCount": 69,
+     "viewCount": 209504,
+     "createdAt": "Fri Oct 23 15:26:37 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 361,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113653327330410954",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "overclocked_cat",
+      "url": "https://x.com/overclocked_cat",
+      "twitterUrl": "https://twitter.com/overclocked_cat",
+      "id": "1677339551491297285",
+      "name": "zay",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+      "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+      "location": "",
+      "followers": 474,
+      "following": 375,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "youtu.be/HPOcLm0fMws",
+          "expanded_url": "https://youtu.be/HPOcLm0fMws",
+          "indices": [
+           25,
+           48
+          ],
+          "url": "https://t.co/5KxN4pLLMi"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "sunflair.dev",
+          "expanded_url": "https://sunflair.dev/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/bgsY3Y6t2V"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 5540,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 740,
+      "statusesCount": 6320,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1985737673873768807"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "github.com/raymondchins/B…",
+        "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+        "indices": [
+         25,
+         48
+        ],
+        "url": "https://t.co/2BZIgAGYao"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113872449855209726",
+    "url": "https://x.com/MRKsav3r/status/2113872449855209726",
+    "twitterUrl": "https://twitter.com/MRKsav3r/status/2113872449855209726",
+    "text": "@junwatu Jaman modding AOSP sebelum covid ini orang pasti udah dirujak habis-habisan, dampak nya ya balik ke satu negara sama dia di cap jelek sebagai contributor ... Wallahi kelar dah kayak oknum kasus custom Rom android wkwk",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 492,
+    "createdAt": "Sat Oct 24 05:57:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MRKsav3r",
+     "url": "https://x.com/MRKsav3r",
+     "twitterUrl": "https://twitter.com/MRKsav3r",
+     "id": "1160811049613848577",
+     "name": "SJW Monarki Kegelapan☪️",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1906100460748214272/la6qEHAE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1160811049613848577/1747270434",
+     "description": "Serving BSD Underground Culture.",
+     "location": "",
+     "followers": 330,
+     "following": 750,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 12 07:11:35 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54447,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2755,
+     "statusesCount": 43169,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2070089667933077912"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113919193393623069",
+    "url": "https://x.com/Axelionaxell69/status/2113919193393623069",
+    "twitterUrl": "https://twitter.com/Axelionaxell69/status/2113919193393623069",
+    "text": "@MRKsav3r @junwatu Build Bot momment wkwkwkkw",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 38,
+    "createdAt": "Sat Oct 24 09:03:05 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113872449855209726",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1160811049613848577",
+    "inReplyToUsername": "MRKsav3r",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Axelionaxell69",
+     "url": "https://x.com/Axelionaxell69",
+     "twitterUrl": "https://twitter.com/Axelionaxell69",
+     "id": "1246289512369537026",
+     "name": "who's axell?",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2016587598186369025/Efh5O6sY_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1246289512369537026/1764095104",
+     "description": "404",
+     "location": "",
+     "followers": 84,
+     "following": 32,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Apr 04 04:12:46 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 206,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1,
+     "statusesCount": 114,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1160811049613848577",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "SJW Monarki Kegelapan☪️",
+       "screen_name": "MRKsav3r"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113980159414218837",
+    "url": "https://x.com/MRKsav3r/status/2113980159414218837",
+    "twitterUrl": "https://twitter.com/MRKsav3r/status/2113980159414218837",
+    "text": "@Axelionaxell69 @junwatu Berburu akun gcp https://t.co/Hvwg3naQn9",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 39,
+    "createdAt": "Sat Oct 24 13:05:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113919193393623069",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1246289512369537026",
+    "inReplyToUsername": "Axelionaxell69",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MRKsav3r",
+     "url": "https://x.com/MRKsav3r",
+     "twitterUrl": "https://twitter.com/MRKsav3r",
+     "id": "1160811049613848577",
+     "name": "SJW Monarki Kegelapan☪️",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1906100460748214272/la6qEHAE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1160811049613848577/1747270434",
+     "description": "Serving BSD Underground Culture.",
+     "location": "",
+     "followers": 330,
+     "following": 750,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 12 07:11:35 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54447,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2755,
+     "statusesCount": 43169,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2070089667933077912"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/Hvwg3naQn9",
+       "expanded_url": "https://x.com/MRKsav3r/status/2113980159414218837/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113979993349095425",
+       "indices": [
+        42,
+        65
+       ],
+       "media_key": "3_2113979993349095425",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113979993349095425"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZdmoXbAAEhvWM.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 403,
+          "w": 720,
+          "x": 0,
+          "y": 288
+         },
+         {
+          "h": 691,
+          "w": 691,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 691,
+          "w": 606,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 691,
+          "w": 346,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 691,
+          "w": 720,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 691,
+        "width": 720
+       },
+       "sizes": {
+        "large": {
+         "h": 691,
+         "resize": "fit",
+         "w": 720
+        },
+        "medium": {
+         "h": 691,
+         "resize": "fit",
+         "w": 720
+        },
+        "small": {
+         "h": 653,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/Hvwg3naQn9"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/Hvwg3naQn9",
+       "expanded_url": "https://x.com/MRKsav3r/status/2113980159414218837/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113979993349095425",
+       "indices": [
+        42,
+        65
+       ],
+       "media_key": "3_2113979993349095425",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113979993349095425"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZdmoXbAAEhvWM.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 403,
+          "w": 720,
+          "x": 0,
+          "y": 288
+         },
+         {
+          "h": 691,
+          "w": 691,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 691,
+          "w": 606,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 691,
+          "w": 346,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 691,
+          "w": 720,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 691,
+        "width": 720
+       },
+       "sizes": {
+        "large": {
+         "h": 691,
+         "resize": "fit",
+         "w": 720
+        },
+        "medium": {
+         "h": 691,
+         "resize": "fit",
+         "w": 720
+        },
+        "small": {
+         "h": 653,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/Hvwg3naQn9"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1246289512369537026",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "who's axell?",
+       "screen_name": "Axelionaxell69"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        16,
+        24
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-u9K1__-kLAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZmdkxHaHJBL2gxV1hjRXdHN0JWSFZXZDU1RWJFR29kVmlaT2JodHdIUT09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

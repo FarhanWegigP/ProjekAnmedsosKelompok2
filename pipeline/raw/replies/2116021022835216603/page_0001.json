@@ -1,0 +1,384 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2116021022835216603",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2116021022835216603",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T02:09:35Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2116021022835216603",
+    "url": "https://x.com/RoundtableSpace/status/2116021022835216603",
+    "twitterUrl": "https://twitter.com/RoundtableSpace/status/2116021022835216603",
+    "text": "Your Mac can now play Windows-only Steam games, right inside the Steam you already use. Same library, same Play button, free.\n\nBridgeplay runs them on Wine and Apple's Game Porting Toolkit:\n→ DirectX 11 and 12 run on your Mac's GPU\n→ games see DLSS, and Apple's MetalFX handles it\n→ experimental frame generation, up to 3x the frames\n→ any controller works: DualSense, Xbox and more\n→ a guided setup, no bottles, no second launcher\n\nNeeds an Apple Silicon Mac.\nhttps://t.co/Mvp3NqFGSo",
+    "source": "",
+    "retweetCount": 3,
+    "replyCount": 5,
+    "likeCount": 72,
+    "quoteCount": 0,
+    "viewCount": 49889,
+    "createdAt": "Fri Oct 30 04:15:00 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 38,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2116021022835216603",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "RoundtableSpace",
+     "url": "https://x.com/RoundtableSpace",
+     "twitterUrl": "https://twitter.com/RoundtableSpace",
+     "id": "1536693901230321666",
+     "name": "0xMarioNawfal",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2012162102283407360/U-fPj6wg_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1536693901230321666/1706150593",
+     "description": "The Roundtable Show’s Official Account",
+     "location": "",
+     "followers": 274538,
+     "following": 6267,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Jun 14 12:56:16 +0000 2022",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "roundtable.live",
+         "expanded_url": "http://roundtable.live",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/AdJg0sXD0n"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 227416,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 35185,
+     "statusesCount": 46239,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "http://github.com/raymondchins/Bridgeplay",
+       "indices": [
+        461,
+        484
+       ],
+       "url": "https://t.co/Mvp3NqFGSo"
+      }
+     ],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116034114583490816",
+    "url": "https://x.com/perperp_er/status/2116034114583490816",
+    "twitterUrl": "https://twitter.com/perperp_er/status/2116034114583490816",
+    "text": "@RoundtableSpace wine plus apples porting toolkit finally getting a front door normal people can use",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 60,
+    "createdAt": "Fri Oct 30 05:07:01 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116021022835216603",
+    "conversationId": "2116021022835216603",
+    "inReplyToUserId": "1536693901230321666",
+    "inReplyToUsername": "RoundtableSpace",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "perperp_er",
+     "url": "https://x.com/perperp_er",
+     "twitterUrl": "https://twitter.com/perperp_er",
+     "id": "1639838142",
+     "name": "perper",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2103156241434570752/i75Dsx49_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1639838142/1790012748",
+     "description": "AI. EV. Robot. Fin | Writing what's next | Ex-Founder (multi-8-figure ARR)",
+     "location": "",
+     "followers": 35544,
+     "following": 3066,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Aug 02 07:39:42 +0000 2013",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2369,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 0,
+     "statusesCount": 3967,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1536693901230321666",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "0xMarioNawfal",
+       "screen_name": "RoundtableSpace"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116025357627527271",
+    "url": "https://x.com/polarpanda/status/2116025357627527271",
+    "twitterUrl": "https://twitter.com/polarpanda/status/2116025357627527271",
+    "text": "@RoundtableSpace macbook fans about to experience cardio for the first time",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 72,
+    "createdAt": "Fri Oct 30 04:32:13 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116021022835216603",
+    "conversationId": "2116021022835216603",
+    "inReplyToUserId": "1536693901230321666",
+    "inReplyToUsername": "RoundtableSpace",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "polarpanda",
+     "url": "https://x.com/polarpanda",
+     "twitterUrl": "https://twitter.com/polarpanda",
+     "id": "1474446704606789634",
+     "name": "polar panda 🐼",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2103393750504628224/wucni9RJ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1474446704606789634/1793197970",
+     "description": "marketer for @surgence_io. likes to strategize and learn new things.",
+     "location": "UTC+7",
+     "followers": 1596,
+     "following": 3733,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Dec 24 18:32:25 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 12973,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 442,
+     "statusesCount": 6414,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/1901796482354999296/PqZCotRQ_bigger.jpg"
+       },
+       "description": "Surgence Labs",
+       "url": {
+        "url": "https://twitter.com/surgence_io",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1978227850185691357"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1536693901230321666",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "0xMarioNawfal",
+       "screen_name": "RoundtableSpace"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116023408542843328",
+    "url": "https://x.com/mojunel/status/2116023408542843328",
+    "twitterUrl": "https://twitter.com/mojunel/status/2116023408542843328",
+    "text": "@RoundtableSpace Frame generation up to 3x sounds good, but Wine on Apple Silicon still trips over anti-cheat and some launchers.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 73,
+    "createdAt": "Fri Oct 30 04:24:29 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116021022835216603",
+    "conversationId": "2116021022835216603",
+    "inReplyToUserId": "1536693901230321666",
+    "inReplyToUsername": "RoundtableSpace",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "mojunel",
+     "url": "https://x.com/mojunel",
+     "twitterUrl": "https://twitter.com/mojunel",
+     "id": "127421801",
+     "name": "Mojunel.eth",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101104367445401600/YqIoOt7o_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/127421801/1789777151",
+     "description": "34 | research AI since 2021 | ex Binance",
+     "location": "telegram: @MrMojunel",
+     "followers": 22953,
+     "following": 548,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 29 04:22:08 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/MojunelEth",
+         "expanded_url": "https://github.com/MojunelEth",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/XJUdXVM1b3"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3437,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 164,
+     "statusesCount": 8334,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1536693901230321666",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "0xMarioNawfal",
+       "screen_name": "RoundtableSpace"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-Hdeb__9ULAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFhhQVVNcHVCd0IxZHFkRGtXM0VBSFYyZDZMdGFFTnNkWGFIYUFSdVFadz09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

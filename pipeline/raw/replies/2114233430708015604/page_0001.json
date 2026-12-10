@@ -1,0 +1,2107 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114233430708015604",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114233430708015604",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:29:03Z",
+  "n_items": 11
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114023517805330606",
+    "url": "https://x.com/gading_coder/status/2114023517805330606",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114023517805330606",
+    "text": "dia bukan ngefork btw. melainkan clone -&gt; bikin repo baru, tapi commit dari upstreamnya kebawa ke repo baru dia.\n\nkalo fork itu beda, dari tombol resminya lgsg dan forkan lu bakal keliatan dari upstream reponya.\n\ndan gw ga yakin kalo dia explicitly bilang \"fork repo ini\"...",
+    "source": "",
+    "retweetCount": 7,
+    "replyCount": 15,
+    "likeCount": 151,
+    "quoteCount": 2,
+    "viewCount": 10121,
+    "createdAt": "Sat Oct 24 15:57:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 26,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8508,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23156,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1609,
+     "statusesCount": 17556,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113840831010595088",
+     "url": "https://x.com/aptabeenhere/status/2113840831010595088",
+     "twitterUrl": "https://twitter.com/aptabeenhere/status/2113840831010595088",
+     "text": "@raymondchins pasti prompt AI nya kurang lebih kek gini:\n\n\"tolong fork repository ini lalu ganti dengan nama Bridge play, make no mistake\" https://t.co/AkGBKgLQre",
+     "source": "",
+     "retweetCount": 1,
+     "replyCount": 3,
+     "likeCount": 60,
+     "quoteCount": 1,
+     "viewCount": 16633,
+     "createdAt": "Sat Oct 24 03:51:42 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 4,
+     "isReply": true,
+     "inReplyToId": "2113840486138188004",
+     "conversationId": "2113840486138188004",
+     "inReplyToUserId": "1290115182287441920",
+     "inReplyToUsername": "aptabeenhere",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "aptabeenhere",
+      "url": "https://x.com/aptabeenhere",
+      "twitterUrl": "https://twitter.com/aptabeenhere",
+      "id": "1290115182287441920",
+      "name": "Magistra Apta",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1777021875962691584/WJnAC1aT_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1290115182287441920/1775275116",
+      "description": "Pemerhati Software",
+      "location": "",
+      "followers": 2007,
+      "following": 866,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Mon Aug 03 02:40:15 +0000 2020",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 11732,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 997,
+      "statusesCount": 10173,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2030245502227517553"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/AkGBKgLQre",
+        "expanded_url": "https://x.com/aptabeenhere/status/2113840831010595088/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 72,
+            "w": 72,
+            "x": 669,
+            "y": 284
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 72,
+            "w": 72,
+            "x": 669,
+            "y": 284
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 72,
+            "w": 72,
+            "x": 669,
+            "y": 284
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 58,
+            "w": 58,
+            "x": 539,
+            "y": 229
+           }
+          ]
+         }
+        },
+        "id_str": "2113840821028245504",
+        "indices": [
+         139,
+         162
+        ],
+        "media_key": "3_2113840821028245504",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113840821028245504"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXfBvEb0AAutL_.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 456,
+           "w": 814,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 814,
+           "w": 814,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 843,
+           "w": 739,
+           "x": 75,
+           "y": 0
+          },
+          {
+           "h": 843,
+           "w": 422,
+           "x": 273,
+           "y": 0
+          },
+          {
+           "h": 843,
+           "w": 814,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 843,
+         "width": 814
+        },
+        "sizes": {
+         "large": {
+          "h": 843,
+          "resize": "fit",
+          "w": 814
+         },
+         "medium": {
+          "h": 843,
+          "resize": "fit",
+          "w": 814
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 657
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/AkGBKgLQre"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/AkGBKgLQre",
+        "expanded_url": "https://x.com/aptabeenhere/status/2113840831010595088/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 72,
+            "w": 72,
+            "x": 669,
+            "y": 284
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 72,
+            "w": 72,
+            "x": 669,
+            "y": 284
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 72,
+            "w": 72,
+            "x": 669,
+            "y": 284
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 58,
+            "w": 58,
+            "x": 539,
+            "y": 229
+           }
+          ]
+         }
+        },
+        "id_str": "2113840821028245504",
+        "indices": [
+         139,
+         162
+        ],
+        "media_key": "3_2113840821028245504",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113840821028245504"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXfBvEb0AAutL_.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 456,
+           "w": 814,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 814,
+           "w": 814,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 843,
+           "w": 739,
+           "x": 75,
+           "y": 0
+          },
+          {
+           "h": 843,
+           "w": 422,
+           "x": 273,
+           "y": 0
+          },
+          {
+           "h": 843,
+           "w": 814,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 843,
+         "width": 814
+        },
+        "sizes": {
+         "large": {
+          "h": 843,
+          "resize": "fit",
+          "w": 814
+         },
+         "medium": {
+          "h": 843,
+          "resize": "fit",
+          "w": 814
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 657
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/AkGBKgLQre"
+       }
+      ],
+      "user_mentions": [
+       {
+        "id_str": "3021558506",
+        "indices": [
+         0,
+         13
+        ],
+        "name": "Raymond Chin",
+        "screen_name": "raymondchins"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114233430708015604",
+    "url": "https://x.com/levifikri/status/2114233430708015604",
+    "twitterUrl": "https://twitter.com/levifikri/status/2114233430708015604",
+    "text": "@gading_coder Sama aja gak sih?\n\nFork == abstraksi Clone dari Github. \nDan - being Distributed VCS - kalau git clone memang commit upstreamnya kebawa https://t.co/jnf0G2xuaQ",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 617,
+    "createdAt": "Sun Oct 25 05:51:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114023517805330606",
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "levifikri",
+     "url": "https://x.com/levifikri",
+     "twitterUrl": "https://twitter.com/levifikri",
+     "id": "79874857",
+     "name": "Levi | still learning",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2104101715603869696/cDa9zImD_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/79874857/1353163398",
+     "description": "VP of Engineering, a learner\nIngin bermanfaat di Twitter tanpa (ikut) bikin keributan",
+     "location": "Indonesia",
+     "followers": 6351,
+     "following": 3630,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Oct 05 00:49:15 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "levifikri.com",
+         "expanded_url": "http://levifikri.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/23rgLtFogb"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9771,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1547,
+     "statusesCount": 9992,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/jnf0G2xuaQ",
+       "expanded_url": "https://x.com/levifikri/status/2114233430708015604/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114233425704230912",
+       "indices": [
+        150,
+        173
+       ],
+       "media_key": "3_2114233425704230912",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114233425704230912"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVdEGVdboAA6_AZ.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 659,
+          "w": 1177,
+          "x": 43,
+          "y": 0
+         },
+         {
+          "h": 659,
+          "w": 659,
+          "x": 561,
+          "y": 0
+         },
+         {
+          "h": 659,
+          "w": 578,
+          "x": 642,
+          "y": 0
+         },
+         {
+          "h": 659,
+          "w": 330,
+          "x": 779,
+          "y": 0
+         },
+         {
+          "h": 659,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 659,
+        "width": 1220
+       },
+       "sizes": {
+        "large": {
+         "h": 659,
+         "resize": "fit",
+         "w": 1220
+        },
+        "medium": {
+         "h": 648,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 367,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/jnf0G2xuaQ"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/jnf0G2xuaQ",
+       "expanded_url": "https://x.com/levifikri/status/2114233430708015604/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114233425704230912",
+       "indices": [
+        150,
+        173
+       ],
+       "media_key": "3_2114233425704230912",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114233425704230912"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVdEGVdboAA6_AZ.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 659,
+          "w": 1177,
+          "x": 43,
+          "y": 0
+         },
+         {
+          "h": 659,
+          "w": 659,
+          "x": 561,
+          "y": 0
+         },
+         {
+          "h": 659,
+          "w": 578,
+          "x": 642,
+          "y": 0
+         },
+         {
+          "h": 659,
+          "w": 330,
+          "x": 779,
+          "y": 0
+         },
+         {
+          "h": 659,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 659,
+        "width": 1220
+       },
+       "sizes": {
+        "large": {
+         "h": 659,
+         "resize": "fit",
+         "w": 1220
+        },
+        "medium": {
+         "h": 648,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 367,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/jnf0G2xuaQ"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114370278495277103",
+    "url": "https://x.com/herpiko/status/2114370278495277103",
+    "twitterUrl": "https://twitter.com/herpiko/status/2114370278495277103",
+    "text": "Berbeda mas, baik secara etik maupun teknis.\n\nDi konteks kolaborasi open source, history dari version control itu penting untuk dijaga supaya tetap bisa ditelusuri credit dari setiap kontributor dari upstreamnya. Saat dicopy begitu saja, jejak itu menjadi tersembunyi atau bahkan hilang.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 47,
+    "createdAt": "Sun Oct 25 14:55:32 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114233430708015604",
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "79874857",
+    "inReplyToUsername": "levifikri",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "herpiko",
+     "url": "https://x.com/herpiko",
+     "twitterUrl": "https://twitter.com/herpiko",
+     "id": "1034397289656119296",
+     "name": "Herpiko Dwi Aguno",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2089600450521907200/LeHYSy0G_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1034397289656119296/1764324333",
+     "description": "https://t.co/Ts7lSnL4ZD | https://t.co/Qpp6Qx3mjU\n\nMerawat https://t.co/sNyefwfDi7 dan https://t.co/KrmsJg5w23.\n\nOpinions are my own.",
+     "location": "Jakarta Greater Area",
+     "followers": 505,
+     "following": 257,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Aug 28 11:08:27 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "aguno.xyz",
+         "expanded_url": "http://aguno.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Ts7lSnL4ZD"
+        },
+        {
+         "display_url": "linktr.ee/pikobaca",
+         "expanded_url": "https://linktr.ee/pikobaca",
+         "indices": [
+          26,
+          49
+         ],
+         "url": "https://t.co/Qpp6Qx3mjU"
+        },
+        {
+         "display_url": "blankon.id",
+         "expanded_url": "https://blankon.id",
+         "indices": [
+          59,
+          82
+         ],
+         "url": "https://t.co/sNyefwfDi7"
+        },
+        {
+         "display_url": "lombokdev.github.io",
+         "expanded_url": "https://lombokdev.github.io",
+         "indices": [
+          87,
+          110
+         ],
+         "url": "https://t.co/KrmsJg5w23"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "aguno.xyz",
+         "expanded_url": "https://aguno.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/KF4RcxBhTL"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 428,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 262,
+     "statusesCount": 909,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1199539653499506690"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114371720400544192",
+    "url": "https://x.com/levifikri/status/2114371720400544192",
+    "twitterUrl": "https://twitter.com/levifikri/status/2114371720400544192",
+    "text": "@herpiko @gading_coder Bukannya masih ada di git history ya? (Ini mengerucutkan diskusi di segi teknis dan bukan etis) \n\nKalau kayak di Blankon dan Linux secara general gimana mas? Upstream tree gitu2 kelihatan dari mana kah? \n\n*bertanya 😁",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 56,
+    "createdAt": "Sun Oct 25 15:01:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114370278495277103",
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "1034397289656119296",
+    "inReplyToUsername": "herpiko",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "levifikri",
+     "url": "https://x.com/levifikri",
+     "twitterUrl": "https://twitter.com/levifikri",
+     "id": "79874857",
+     "name": "Levi | still learning",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2104101715603869696/cDa9zImD_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/79874857/1353163398",
+     "description": "VP of Engineering, a learner\nIngin bermanfaat di Twitter tanpa (ikut) bikin keributan",
+     "location": "Indonesia",
+     "followers": 6351,
+     "following": 3630,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Oct 05 00:49:15 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "levifikri.com",
+         "expanded_url": "http://levifikri.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/23rgLtFogb"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9771,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1547,
+     "statusesCount": 9992,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1034397289656119296",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Herpiko Dwi Aguno",
+       "screen_name": "herpiko"
+      },
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        9,
+        22
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114378286495367387",
+    "url": "https://x.com/herpiko/status/2114378286495367387",
+    "twitterUrl": "https://twitter.com/herpiko/status/2114378286495367387",
+    "text": "Yang sisi teknis, ini tetap putus mas, orang ga bisa trace ini upstreamnya dari mana, harus masuk ke dalam dulu. Case di mana fork-nya ini putus, maintainernya perlu mention (minimal di README), untuk nunjukin upstreamnya ini dari mana. Ini yang miss dari RC.\n\nSeteknis apa pun barang-barang ini, ada sisi non-teknis yang tidak bisa ditanggalkan. Dalam kasus ini, sisi etis membantu menambal benang merah yang putus itu. Mengkotak-kotakkan teknis dan non-teknis di kasusnya RC ini tidak membuat pemahaman / sudut pandang orang terhadap kasus ini menjadi lebih baik. They will miss the point. Open source world was build around this.\n\nKalau untuk di BlankOn itu posisinya sebagai distributor (distro), bukan sebagai tempat di mana kontribusi kode itu terjadi. Kewajiban kita (lagi-lagi dari sisi etis), cukup membawa source tarball dari upstream. Contoh source tarball-nya ada di salah satu paket ini, di file yang berakhiran orig.tar.xz\n\nhttps://t.co/nvdM5DO96p\n\nSejujurnya stance saya di sini secara pribadi (saya tidak mewakili BlankOn) masih abu-abu. Saya masih kaget bagaimana AI mendobrak banyak sekali pakem di dunia open source. Arah ke depannya bagaimana, saya juga masih meraba-raba.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 44,
+    "createdAt": "Sun Oct 25 15:27:21 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114371720400544192",
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "79874857",
+    "inReplyToUsername": "levifikri",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "herpiko",
+     "url": "https://x.com/herpiko",
+     "twitterUrl": "https://twitter.com/herpiko",
+     "id": "1034397289656119296",
+     "name": "Herpiko Dwi Aguno",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2089600450521907200/LeHYSy0G_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1034397289656119296/1764324333",
+     "description": "https://t.co/Ts7lSnL4ZD | https://t.co/Qpp6Qx3mjU\n\nMerawat https://t.co/sNyefwfDi7 dan https://t.co/KrmsJg5w23.\n\nOpinions are my own.",
+     "location": "Jakarta Greater Area",
+     "followers": 505,
+     "following": 257,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Aug 28 11:08:27 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "aguno.xyz",
+         "expanded_url": "http://aguno.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Ts7lSnL4ZD"
+        },
+        {
+         "display_url": "linktr.ee/pikobaca",
+         "expanded_url": "https://linktr.ee/pikobaca",
+         "indices": [
+          26,
+          49
+         ],
+         "url": "https://t.co/Qpp6Qx3mjU"
+        },
+        {
+         "display_url": "blankon.id",
+         "expanded_url": "https://blankon.id",
+         "indices": [
+          59,
+          82
+         ],
+         "url": "https://t.co/sNyefwfDi7"
+        },
+        {
+         "display_url": "lombokdev.github.io",
+         "expanded_url": "https://lombokdev.github.io",
+         "indices": [
+          87,
+          110
+         ],
+         "url": "https://t.co/KrmsJg5w23"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "aguno.xyz",
+         "expanded_url": "https://aguno.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/KF4RcxBhTL"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 428,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 262,
+     "statusesCount": 909,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1199539653499506690"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [
+      {
+       "display_url": "arsip.blankonlinux.id/sinambung/pool…",
+       "expanded_url": "https://arsip.blankonlinux.id/sinambung/pool/main/c/calamares-settings-debian/",
+       "indices": [
+        938,
+        961
+       ],
+       "url": "https://t.co/nvdM5DO96p"
+      }
+     ],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114245590104355218",
+    "url": "https://x.com/Angrha/status/2114245590104355218",
+    "twitterUrl": "https://twitter.com/Angrha/status/2114245590104355218",
+    "text": "@levifikri @gading_coder sama tapi beda, fork itu keliatan dan tercatat project upstream nya bercabang kemana.\nkalo clone trus taro repo sendiri hilang itu alurnya, jadi bisa selfclaim.\n\ndari situ aja dari awalnya uda ada niat kurang baik",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 63,
+    "createdAt": "Sun Oct 25 06:40:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114233430708015604",
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "79874857",
+    "inReplyToUsername": "levifikri",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Angrha",
+     "url": "https://x.com/Angrha",
+     "twitterUrl": "https://twitter.com/Angrha",
+     "id": "174268793",
+     "name": "avatar",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2039324215883771905/-gQ1sHzo_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/174268793/1588922749",
+     "description": "",
+     "location": "biolab",
+     "followers": 1518,
+     "following": 2265,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Aug 03 14:32:33 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2209,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 314,
+     "statusesCount": 30706,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2026280046466576798"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "79874857",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Levi | still learning",
+       "screen_name": "levifikri"
+      },
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        11,
+        24
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114251071124328757",
+    "url": "https://x.com/levifikri/status/2114251071124328757",
+    "twitterUrl": "https://twitter.com/levifikri/status/2114251071124328757",
+    "text": "@Angrha @gading_coder Well, terlalu berlebihan kalau sampai menyimpulkan niat karena beda metode itu aja 😅 \n\nWajar juga flow yang git clone repo sesuatu then improve di situ then git push ke repo lain. Apalagi kalau the whole process dilakukan AI model, tergantung AI nya mau fork atau clone",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 80,
+    "createdAt": "Sun Oct 25 07:01:50 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114245590104355218",
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "174268793",
+    "inReplyToUsername": "Angrha",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "levifikri",
+     "url": "https://x.com/levifikri",
+     "twitterUrl": "https://twitter.com/levifikri",
+     "id": "79874857",
+     "name": "Levi | still learning",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2104101715603869696/cDa9zImD_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/79874857/1353163398",
+     "description": "VP of Engineering, a learner\nIngin bermanfaat di Twitter tanpa (ikut) bikin keributan",
+     "location": "Indonesia",
+     "followers": 6351,
+     "following": 3630,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Oct 05 00:49:15 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "levifikri.com",
+         "expanded_url": "http://levifikri.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/23rgLtFogb"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9771,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1547,
+     "statusesCount": 9992,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "174268793",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "avatar",
+       "screen_name": "Angrha"
+      },
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        8,
+        21
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114258263156081034",
+    "url": "https://x.com/Angrha/status/2114258263156081034",
+    "twitterUrl": "https://twitter.com/Angrha/status/2114258263156081034",
+    "text": "@levifikri @gading_coder tetep ga etis, bahkan di cv ku sekarang pernah build custom ini itu gue kasih tau based on apa source nya.\npadahal opensource dan udah lama banget tapi tetep gue bawa sampe gue mokad nanti.\n\nlagian dia juga clone sendiri bukan install via npm, abis itu rebrand sendiri. https://t.co/65t8v3Idyp",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 59,
+    "createdAt": "Sun Oct 25 07:30:25 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114251071124328757",
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "79874857",
+    "inReplyToUsername": "levifikri",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Angrha",
+     "url": "https://x.com/Angrha",
+     "twitterUrl": "https://twitter.com/Angrha",
+     "id": "174268793",
+     "name": "avatar",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2039324215883771905/-gQ1sHzo_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/174268793/1588922749",
+     "description": "",
+     "location": "biolab",
+     "followers": 1518,
+     "following": 2265,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Aug 03 14:32:33 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2209,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 314,
+     "statusesCount": 30706,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2026280046466576798"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/65t8v3Idyp",
+       "expanded_url": "https://x.com/Angrha/status/2114258263156081034/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114257155624943617",
+       "indices": [
+        295,
+        318
+       ],
+       "media_key": "3_2114257155624943617",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114257155624943617"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVdZrmTaQAE5Tfg.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 322,
+          "w": 575,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 322,
+          "w": 322,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 322,
+          "w": 282,
+          "x": 8,
+          "y": 0
+         },
+         {
+          "h": 322,
+          "w": 161,
+          "x": 69,
+          "y": 0
+         },
+         {
+          "h": 322,
+          "w": 1197,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 322,
+        "width": 1197
+       },
+       "sizes": {
+        "large": {
+         "h": 322,
+         "resize": "fit",
+         "w": 1197
+        },
+        "medium": {
+         "h": 322,
+         "resize": "fit",
+         "w": 1197
+        },
+        "small": {
+         "h": 183,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/65t8v3Idyp"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/65t8v3Idyp",
+       "expanded_url": "https://x.com/Angrha/status/2114258263156081034/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114257440741199872",
+       "indices": [
+        295,
+        318
+       ],
+       "media_key": "3_2114257440741199872",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114257440741199872"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVdZ8McbEAAHOO6.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 170,
+          "w": 304,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 170,
+          "w": 170,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 170,
+          "w": 149,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 170,
+          "w": 85,
+          "x": 29,
+          "y": 0
+         },
+         {
+          "h": 170,
+          "w": 575,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 170,
+        "width": 575
+       },
+       "sizes": {
+        "large": {
+         "h": 170,
+         "resize": "fit",
+         "w": 575
+        },
+        "medium": {
+         "h": 170,
+         "resize": "fit",
+         "w": 575
+        },
+        "small": {
+         "h": 170,
+         "resize": "fit",
+         "w": 575
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/65t8v3Idyp"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/65t8v3Idyp",
+       "expanded_url": "https://x.com/Angrha/status/2114258263156081034/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114257155624943617",
+       "indices": [
+        295,
+        318
+       ],
+       "media_key": "3_2114257155624943617",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114257155624943617"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVdZrmTaQAE5Tfg.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 322,
+          "w": 575,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 322,
+          "w": 322,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 322,
+          "w": 282,
+          "x": 8,
+          "y": 0
+         },
+         {
+          "h": 322,
+          "w": 161,
+          "x": 69,
+          "y": 0
+         },
+         {
+          "h": 322,
+          "w": 1197,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 322,
+        "width": 1197
+       },
+       "sizes": {
+        "large": {
+         "h": 322,
+         "resize": "fit",
+         "w": 1197
+        },
+        "medium": {
+         "h": 322,
+         "resize": "fit",
+         "w": 1197
+        },
+        "small": {
+         "h": 183,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/65t8v3Idyp"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/65t8v3Idyp",
+       "expanded_url": "https://x.com/Angrha/status/2114258263156081034/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114257440741199872",
+       "indices": [
+        295,
+        318
+       ],
+       "media_key": "3_2114257440741199872",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114257440741199872"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVdZ8McbEAAHOO6.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 170,
+          "w": 304,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 170,
+          "w": 170,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 170,
+          "w": 149,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 170,
+          "w": 85,
+          "x": 29,
+          "y": 0
+         },
+         {
+          "h": 170,
+          "w": 575,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 170,
+        "width": 575
+       },
+       "sizes": {
+        "large": {
+         "h": 170,
+         "resize": "fit",
+         "w": 575
+        },
+        "medium": {
+         "h": 170,
+         "resize": "fit",
+         "w": 575
+        },
+        "small": {
+         "h": 170,
+         "resize": "fit",
+         "w": 575
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/65t8v3Idyp"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "79874857",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Levi | still learning",
+       "screen_name": "levifikri"
+      },
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        11,
+        24
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114275836853715426",
+    "url": "https://x.com/levifikri/status/2114275836853715426",
+    "twitterUrl": "https://twitter.com/levifikri/status/2114275836853715426",
+    "text": "@Angrha @gading_coder oh, saya gak belain case yang ini. Lebih general aja",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 48,
+    "createdAt": "Sun Oct 25 08:40:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114258263156081034",
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "174268793",
+    "inReplyToUsername": "Angrha",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "levifikri",
+     "url": "https://x.com/levifikri",
+     "twitterUrl": "https://twitter.com/levifikri",
+     "id": "79874857",
+     "name": "Levi | still learning",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2104101715603869696/cDa9zImD_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/79874857/1353163398",
+     "description": "VP of Engineering, a learner\nIngin bermanfaat di Twitter tanpa (ikut) bikin keributan",
+     "location": "Indonesia",
+     "followers": 6351,
+     "following": 3630,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Oct 05 00:49:15 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "levifikri.com",
+         "expanded_url": "http://levifikri.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/23rgLtFogb"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9771,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1547,
+     "statusesCount": 9992,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "174268793",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "avatar",
+       "screen_name": "Angrha"
+      },
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        8,
+        21
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114238692844044292",
+    "url": "https://x.com/gading_coder/status/2114238692844044292",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114238692844044292",
+    "text": "@levifikri iya as a technical sama aja. maksudnya as a ethical.\n\nkalo fork -&gt; secara ga langsung otomatis mengakui saya modifikasi source X loh, ini versi saya, ini versi upstreamnya.\n\nkalo clone -&gt; lebih ke diam2 modifikasi terus mengakui ke publik: \"ini buatan saya\".",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 5,
+    "quoteCount": 0,
+    "viewCount": 331,
+    "createdAt": "Sun Oct 25 06:12:39 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114233430708015604",
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "79874857",
+    "inReplyToUsername": "levifikri",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8508,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23156,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1609,
+     "statusesCount": 17556,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "79874857",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Levi | still learning",
+       "screen_name": "levifikri"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114238743490289694",
+    "url": "https://x.com/gading_coder/status/2114238743490289694",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114238743490289694",
+    "text": "@levifikri sbnrnya kalo dibahas as a technical license juga Raymond sama sekali ga bersalah, tp kan orang marahnya karena as a ethical.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 166,
+    "createdAt": "Sun Oct 25 06:12:51 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114238692844044292",
+    "conversationId": "2114023517805330606",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8508,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23156,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1609,
+     "statusesCount": 17556,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "79874857",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Levi | still learning",
+       "screen_name": "levifikri"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_C2UA__9ULAAIAAACQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFzZFYxcXdRdHBCaWgxWFNPT3hXd0FFSFZkSTczd2JZQjRkVm9Vd1dadkFyaDFYd0pEZFd0QXZIVmRQS1pZYk1aSWRWMnFyOU51QjRoMVhSQnFCbTFIMEhWZkgyVjliQU5zZFY4SGdsWnNod0IxWFZDVzhXdEUxCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

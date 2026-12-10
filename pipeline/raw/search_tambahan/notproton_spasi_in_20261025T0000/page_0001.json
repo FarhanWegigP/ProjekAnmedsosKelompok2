@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "notproton_spasi_in_20261025T0000",
+  "label": "notproton_spasi_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((\"not proton\" OR \"bridge play\" OR notprotonnot) lang:in) since_time:1792861200 until_time:1792947600",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T09:41:45Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114126480464851091",
+    "url": "https://x.com/9_12_25_1_19/status/2114126480464851091",
+    "twitterUrl": "https://twitter.com/9_12_25_1_19/status/2114126480464851091",
+    "text": "@MorphoMenelausX not proton tetap mewajinkan orang buat beli crossover biar bisa pake software nya, tapi Raymond fork coding not proton dan di ganti ke Wine.\n\nKaya orang rewrite Minecraft ke rust biar kenceng, tapi tetep perlu beli original minecraft buat run\nTrus di fork &amp; upload versi gratisnya",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 836,
+    "createdAt": "Sat Oct 24 22:46:46 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113958199229575204",
+    "conversationId": "2113958199229575204",
+    "displayTextRange": [
+     17,
+     301
+    ],
+    "inReplyToUserId": "1397729807564111873",
+    "inReplyToUsername": "MorphoMenelausX",
+    "author": {
+     "type": "user",
+     "userName": "9_12_25_1_19",
+     "url": "https://x.com/9_12_25_1_19",
+     "twitterUrl": "https://twitter.com/9_12_25_1_19",
+     "id": "1246913295358935040",
+     "name": "Ilyas",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2030868546562179072/kjgFjheS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1246913295358935040/1628498786",
+     "description": "",
+     "location": "127.0.0.1",
+     "followers": 22,
+     "following": 351,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 05 21:31:21 +0000 2020",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8663,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 523,
+     "statusesCount": 3124,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "name is ilyas,\na Dev and also an Artist @IlyaSuperGlue",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "ilyasuperglue.github.io",
+          "expanded_url": "https://ilyasuperglue.github.io/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/AcEM4qB4HN"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1397729807564111873",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Yuki Anastasya 🦋",
+       "screen_name": "MorphoMenelausX"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVbi1TZasJMKAAIdVuLVNlqwkwAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb-70xAAnEAoABh1v7vTD_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRWdUxWTmxxd2t3PT0AAA"
+ }
+}

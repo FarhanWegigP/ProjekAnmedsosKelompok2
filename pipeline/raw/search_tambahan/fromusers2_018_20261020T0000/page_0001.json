@@ -1,0 +1,133 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "fromusers2_018_20261020T0000",
+  "label": "fromusers2_018",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((from:ahmadnurfais_ OR from:airy_clairie14 OR from:akiwtasubay OR from:albinandeo OR from:aldirizld OR from:ale_rm56 OR from:alif_musni OR from:allanb8i OR from:already_ded OR from:amaurenzi OR from:ananrafs OR from:andikajayaw OR from:andreasokkyp OR from:angga__46 OR from:anggriawan) (raymond OR rc OR timpa OR nimpa OR penimpa OR overclaim OR crossover OR codeweavers OR gpl OR lisensi OR rujak OR ngefork OR clone OR \"open source\")) since_time:1792429200 until_time:1793725200",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:52:24Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114188367588159740",
+    "url": "https://x.com/ahmadnurfais_/status/2114188367588159740",
+    "twitterUrl": "https://twitter.com/ahmadnurfais_/status/2114188367588159740",
+    "text": "@turfaul @Smolbea16749371 Kalau tahu harusnya gak pakai itu sebagai contoh. Barangkali lupa, coba cari tahu lagi, deh. Tanya LLM. Terus bandingkan dengan kasus RC.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 108,
+    "createdAt": "Sun Oct 25 02:52:41 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114054460150567170",
+    "conversationId": "2113853435615551894",
+    "displayTextRange": [
+     26,
+     163
+    ],
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "author": {
+     "type": "user",
+     "userName": "ahmadnurfais_",
+     "url": "https://x.com/ahmadnurfais_",
+     "twitterUrl": "https://twitter.com/ahmadnurfais_",
+     "id": "1130140972606607361",
+     "name": "Ahmad Nur Fais",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1805722101535719426/-zpajpRE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1130140972606607361/1598535577",
+     "description": "",
+     "location": "Kolaka, Sulawesi Tenggara",
+     "followers": 1,
+     "following": 44,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun May 19 15:59:39 +0000 2019",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 666,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 31,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Even if I see you again, I will never see you again.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "ahmadnurfais.my.id",
+          "expanded_url": "https://ahmadnurfais.my.id",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/Ek5SPQxN8v"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "1572115774432772096",
+       "indices": [
+        9,
+        25
+       ],
+       "name": "Smolbeans",
+       "screen_name": "Smolbea16749371"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVcbHm5a8PwKAAIdVxseblrw_AAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcAzcc0AnEAoABh1wDNxzP9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRWeHNlYmxydy9BPT0AAA"
+ }
+}

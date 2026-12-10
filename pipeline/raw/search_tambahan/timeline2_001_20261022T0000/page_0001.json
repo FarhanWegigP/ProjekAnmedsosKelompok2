@@ -1,0 +1,5676 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "timeline2_001_20261022T0000",
+  "label": "timeline2_001",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((from:Christyandi_K OR from:capede177822 OR from:arieagung OR from:unhappypoultry OR from:naufaldi OR from:rwp1byte OR from:junwatu OR from:4tahunlulusamin OR from:bukanpamanmu OR from:Silberschatzz OR from:iamerickdamon OR from:lynxluna OR from:ezash OR from:hanipcode OR from:RedStone576 OR from:waruboy OR from:overclocked_cat OR from:fadalaudza_ OR from:lemon_skegg OR from:MysterXd39656 OR from:txtdrdigital) -filter:replies) since_time:1792602000 until_time:1792688400",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T14:40:06Z",
+  "n_items": 20
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113307140530016570",
+    "url": "https://x.com/bukanpamanmu/status/2113307140530016570",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2113307140530016570",
+    "text": "My AI liquidity vault on BNB Chain beat just holding BNB this week. Here's what that actually means, because APR alone won't tell you.\n\nThe vault: +3.86% in 7 days.\nJust holding BNB: +2.21%.\nAhead by 1.65 points.\n\nWhy compare to holding? The vault is measured against BNB, because that's what I'd hold otherwise. If BNB goes up 2% and the vault goes up 1%, the fees didn't save me. Doing nothing would have been better.\n\nSo the real daily question is: did fees plus active range management beat the price move?\n\nThis week it did:\n$25.96 in fees over 7 days on a ~$351 vault\na new BNCB/WBNB position already up $4.14\nan out-of-range position re-centered instead of left idle\nfees compounded back in\n\nNot everything was clean. The agent re-entered a token 4 hours after exiting it, while its own rule says wait 48 hours. Small position, but I'm fixing the config.\n\nMy Robinhood Chain vault went the other way: +0.42% vs ETH +2.79%. In a strong up move, an LP position sells some of the rising coin as price climbs, and the fees didn't cover it this time.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 6,
+    "quoteCount": 0,
+    "viewCount": 1119,
+    "createdAt": "Thu Oct 22 16:31:00 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113307140530016570",
+    "displayTextRange": [
+     0,
+     280
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "",
+     "location": "Desolate #328",
+     "followers": 17865,
+     "following": 3283,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6448,
+     "statusesCount": 42225,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {
+      "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "pamanberuang.com",
+          "expanded_url": "https://pamanberuang.com/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/MVEyrgepGN"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/dPxNoXqkYv",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2113307140530016570/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113072275528544258",
+       "indices": [
+        281,
+        304
+       ],
+       "media_key": "3_2113072275528544258",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113072275528544258"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVMkCf-a8AI9H55.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 896,
+          "w": 1600,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 900,
+          "w": 900,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 900,
+          "w": 789,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 900,
+          "w": 450,
+          "x": 55,
+          "y": 0
+         },
+         {
+          "h": 900,
+          "w": 1600,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 900,
+        "width": 1600
+       },
+       "sizes": {
+        "large": {
+         "h": 900,
+         "resize": "fit",
+         "w": 1600
+        },
+        "medium": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/dPxNoXqkYv"
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113303200594006427",
+    "url": "https://x.com/hanipcode/status/2113303200594006427",
+    "twitterUrl": "https://twitter.com/hanipcode/status/2113303200594006427",
+    "text": "Pake supernala, minta buat check flight istri landing jam berapa, dia buka browser dan check flight radar dan kasih info terbaru. Mantap memang hehe https://t.co/dy1LPcIvHI",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 1,
+    "viewCount": 475,
+    "createdAt": "Thu Oct 22 16:15:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113303200594006427",
+    "displayTextRange": [
+     0,
+     148
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "hanipcode",
+     "url": "https://x.com/hanipcode",
+     "twitterUrl": "https://twitter.com/hanipcode",
+     "id": "1667895663336767488",
+     "name": "hanip",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090956977065332736/yhnlqGfz_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Indonesia",
+     "followers": 87,
+     "following": 138,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 11 14:05:05 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 208,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 193,
+     "statusesCount": 864,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2112565999736410364"
+     ],
+     "profile_bio": {
+      "description": "Lead Frontend Engineer | Building Supernala https://t.co/Gs9gguxEfz\n\nOpinions are my own",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "supernala.com",
+          "expanded_url": "https://supernala.com",
+          "indices": [
+           44,
+           67
+          ],
+          "url": "https://t.co/Gs9gguxEfz"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "hanip.dev",
+          "expanded_url": "https://hanip.dev/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/ryp8PoB2BD"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/dy1LPcIvHI",
+       "expanded_url": "https://x.com/hanipcode/status/2113303200594006427/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113302913061994496",
+       "indices": [
+        149,
+        172
+       ],
+       "media_key": "3_2113302913061994496",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113302913061994496"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVP1zXvbwAAl5Mf.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 683,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1220,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1391,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2440,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2712,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2712,
+        "width": 1220
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 921
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 540
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 306
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/dy1LPcIvHI"
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/dy1LPcIvHI",
+       "expanded_url": "https://x.com/hanipcode/status/2113303200594006427/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113302913061994496",
+       "indices": [
+        149,
+        172
+       ],
+       "media_key": "3_2113302913061994496",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113302913061994496"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVP1zXvbwAAl5Mf.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 683,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1220,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1391,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2440,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2712,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2712,
+        "width": 1220
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 921
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 540
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 306
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/dy1LPcIvHI"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113301618280325587",
+    "url": "https://x.com/lynxluna/status/2113301618280325587",
+    "twitterUrl": "https://twitter.com/lynxluna/status/2113301618280325587",
+    "text": "Webdev ga perlu matematika 🙏\n\nWait salah quote\n\n“Webdev cuma perlu matematika esde”",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 10,
+    "quoteCount": 0,
+    "viewCount": 750,
+    "createdAt": "Thu Oct 22 16:09:03 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113301618280325587",
+    "displayTextRange": [
+     0,
+     83
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "lynxluna",
+     "url": "https://x.com/lynxluna",
+     "twitterUrl": "https://twitter.com/lynxluna",
+     "id": "69194832",
+     "name": "Clair 光",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1918207936607993858/qqnyKM9z_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/69194832/1745469783",
+     "description": "",
+     "location": "Secang",
+     "followers": 19723,
+     "following": 2235,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 27 03:59:35 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54167,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 7644,
+     "statusesCount": 81894,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121133257572171917"
+     ],
+     "profile_bio": {
+      "description": "Old 20+ YoE Coder @suariseID @clair_labs . Pemecut Clanker & Old Console Gamer. ClairEmu & BSW Author. Antek Aseng. Tweet ga bole di Screenshot. 印尼萬歲！🫵🏼",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "emu.kadcom.dev",
+          "expanded_url": "https://emu.kadcom.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/UfHrpElKWp"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113300931395932494",
+     "url": "https://x.com/amriihakim/status/2113300931395932494",
+     "twitterUrl": "https://twitter.com/amriihakim/status/2113300931395932494",
+     "text": "@lynxluna memulai dari \"Matematika untuk Programmer\" dulu Pak☝🏻😬",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 1,
+     "likeCount": 0,
+     "quoteCount": 1,
+     "viewCount": 708,
+     "createdAt": "Thu Oct 22 16:06:19 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 0,
+     "isReply": true,
+     "inReplyToId": "2113296750383632737",
+     "conversationId": "2113296750383632737",
+     "displayTextRange": [
+      10,
+      64
+     ],
+     "inReplyToUserId": "69194832",
+     "inReplyToUsername": "lynxluna",
+     "author": {
+      "type": "user",
+      "userName": "amriihakim",
+      "url": "https://x.com/amriihakim",
+      "twitterUrl": "https://twitter.com/amriihakim",
+      "id": "1146443213256814592",
+      "name": "amri",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1601751930937933825/tUCkcV8X_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1146443213256814592/1759633079",
+      "description": "",
+      "location": "",
+      "followers": 143,
+      "following": 311,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Wed Jul 03 15:38:56 +0000 2019",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 10671,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 79,
+      "statusesCount": 2117,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1908751266806738967"
+      ],
+      "profile_bio": {
+       "description": "",
+       "entities": {
+        "description": {}
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {
+      "user_mentions": [
+       {
+        "id_str": "69194832",
+        "indices": [
+         0,
+         9
+        ],
+        "name": "Clair 光",
+        "screen_name": "lynxluna"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113296750383632737",
+    "url": "https://x.com/lynxluna/status/2113296750383632737",
+    "twitterUrl": "https://twitter.com/lynxluna/status/2113296750383632737",
+    "text": "https://t.co/Qj7GXJbBUd",
+    "source": "",
+    "retweetCount": 2,
+    "replyCount": 4,
+    "likeCount": 24,
+    "quoteCount": 0,
+    "viewCount": 1369,
+    "createdAt": "Thu Oct 22 15:49:43 +0000 2026",
+    "lang": "zxx",
+    "bookmarkCount": 4,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113296750383632737",
+    "displayTextRange": [
+     0,
+     0
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "lynxluna",
+     "url": "https://x.com/lynxluna",
+     "twitterUrl": "https://twitter.com/lynxluna",
+     "id": "69194832",
+     "name": "Clair 光",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1918207936607993858/qqnyKM9z_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/69194832/1745469783",
+     "description": "",
+     "location": "Secang",
+     "followers": 19723,
+     "following": 2235,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 27 03:59:35 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54167,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 7644,
+     "statusesCount": 81894,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121133257572171917"
+     ],
+     "profile_bio": {
+      "description": "Old 20+ YoE Coder @suariseID @clair_labs . Pemecut Clanker & Old Console Gamer. ClairEmu & BSW Author. Antek Aseng. Tweet ga bole di Screenshot. 印尼萬歲！🫵🏼",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "emu.kadcom.dev",
+          "expanded_url": "https://emu.kadcom.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/UfHrpElKWp"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "description": "",
+        "embeddable": true,
+        "monetizable": false,
+        "title": ""
+       },
+       "allow_download_status": {
+        "allow_download": false
+       },
+       "display_url": "pic.x.com/Qj7GXJbBUd",
+       "expanded_url": "https://x.com/lynxluna/status/2113296750383632737/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113296302104821760",
+       "indices": [
+        0,
+        23
+       ],
+       "media_key": "13_2113296302104821760",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113296302104821760"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVPwKEObkAAi1c9.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1080,
+        "width": 1920
+       },
+       "sizes": {
+        "large": {
+         "h": 1080,
+         "resize": "fit",
+         "w": 1920
+        },
+        "medium": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/Qj7GXJbBUd",
+       "video_info": {
+        "aspect_ratio": [
+         16,
+         9
+        ],
+        "duration_millis": 126966,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/pl/mOWZAdKu2topGiOf.m3u8?tag=29"
+         },
+         {
+          "bitrate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/480x270/coeWJYcmAwaGISRW.mp4?tag=29"
+         },
+         {
+          "bitrate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/640x360/5nJ26yIP6XwU1zLR.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/1280x720/qYxYvgv-0wbFKBpu.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/1920x1080/KeTogzdpLi5IJg_m.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "description": "",
+        "embeddable": true,
+        "monetizable": false,
+        "title": ""
+       },
+       "allow_download_status": {
+        "allow_download": false
+       },
+       "display_url": "pic.x.com/Qj7GXJbBUd",
+       "expanded_url": "https://x.com/lynxluna/status/2113296750383632737/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113296302104821760",
+       "indices": [
+        0,
+        23
+       ],
+       "media_key": "13_2113296302104821760",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113296302104821760"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVPwKEObkAAi1c9.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1080,
+        "width": 1920
+       },
+       "sizes": {
+        "large": {
+         "h": 1080,
+         "resize": "fit",
+         "w": 1920
+        },
+        "medium": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/Qj7GXJbBUd",
+       "video_info": {
+        "aspect_ratio": [
+         16,
+         9
+        ],
+        "duration_millis": 126966,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/pl/mOWZAdKu2topGiOf.m3u8?tag=29"
+         },
+         {
+          "bitrate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/480x270/coeWJYcmAwaGISRW.mp4?tag=29"
+         },
+         {
+          "bitrate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/640x360/5nJ26yIP6XwU1zLR.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/1280x720/qYxYvgv-0wbFKBpu.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/1920x1080/KeTogzdpLi5IJg_m.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113296484238229721",
+    "url": "https://x.com/lynxluna/status/2113296484238229721",
+    "twitterUrl": "https://twitter.com/lynxluna/status/2113296484238229721",
+    "text": "Yamasak sih React DOM, React DOM Terus :) https://t.co/WROOAksi1R",
+    "source": "",
+    "retweetCount": 7,
+    "replyCount": 1,
+    "likeCount": 44,
+    "quoteCount": 0,
+    "viewCount": 2094,
+    "createdAt": "Thu Oct 22 15:48:39 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 11,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113296484238229721",
+    "displayTextRange": [
+     0,
+     41
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "lynxluna",
+     "url": "https://x.com/lynxluna",
+     "twitterUrl": "https://twitter.com/lynxluna",
+     "id": "69194832",
+     "name": "Clair 光",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1918207936607993858/qqnyKM9z_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/69194832/1745469783",
+     "description": "",
+     "location": "Secang",
+     "followers": 19723,
+     "following": 2235,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 27 03:59:35 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54167,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 7644,
+     "statusesCount": 81894,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121133257572171917"
+     ],
+     "profile_bio": {
+      "description": "Old 20+ YoE Coder @suariseID @clair_labs . Pemecut Clanker & Old Console Gamer. ClairEmu & BSW Author. Antek Aseng. Tweet ga bole di Screenshot. 印尼萬歲！🫵🏼",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "emu.kadcom.dev",
+          "expanded_url": "https://emu.kadcom.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/UfHrpElKWp"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": false
+       },
+       "display_url": "pic.x.com/WROOAksi1R",
+       "expanded_url": "https://x.com/lynxluna/status/2113296484238229721/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113296302104821760",
+       "indices": [
+        42,
+        65
+       ],
+       "media_key": "13_2113296302104821760",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113296302104821760"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVPwKEObkAAi1c9.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1080,
+        "width": 1920
+       },
+       "sizes": {
+        "large": {
+         "h": 1080,
+         "resize": "fit",
+         "w": 1920
+        },
+        "medium": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/WROOAksi1R",
+       "video_info": {
+        "aspect_ratio": [
+         16,
+         9
+        ],
+        "duration_millis": 126966,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/pl/mOWZAdKu2topGiOf.m3u8?tag=29"
+         },
+         {
+          "bitrate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/480x270/coeWJYcmAwaGISRW.mp4?tag=29"
+         },
+         {
+          "bitrate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/640x360/5nJ26yIP6XwU1zLR.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/1280x720/qYxYvgv-0wbFKBpu.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/1920x1080/KeTogzdpLi5IJg_m.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": false
+       },
+       "display_url": "pic.x.com/WROOAksi1R",
+       "expanded_url": "https://x.com/lynxluna/status/2113296484238229721/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113296302104821760",
+       "indices": [
+        42,
+        65
+       ],
+       "media_key": "13_2113296302104821760",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113296302104821760"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVPwKEObkAAi1c9.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1080,
+        "width": 1920
+       },
+       "sizes": {
+        "large": {
+         "h": 1080,
+         "resize": "fit",
+         "w": 1920
+        },
+        "medium": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/WROOAksi1R",
+       "video_info": {
+        "aspect_ratio": [
+         16,
+         9
+        ],
+        "duration_millis": 126966,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/pl/mOWZAdKu2topGiOf.m3u8?tag=29"
+         },
+         {
+          "bitrate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/480x270/coeWJYcmAwaGISRW.mp4?tag=29"
+         },
+         {
+          "bitrate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/640x360/5nJ26yIP6XwU1zLR.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/1280x720/qYxYvgv-0wbFKBpu.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113296302104821760/vid/avc1/1920x1080/KeTogzdpLi5IJg_m.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2111433152334111168",
+     "url": "https://x.com/lynxluna/status/2111433152334111168",
+     "twitterUrl": "https://twitter.com/lynxluna/status/2111433152334111168",
+     "text": "Hi Webdev 🙋🏽‍♂️\n\nBosen ngulik web cuma DOM &amp; framework?\n\nAku ada materi2 webdev non framework, non DOM. ADHD friendly yang kukumpulkan dari isi otak aku dan tentu saja gratis karena saya ga pinter jualan kaya @lwastuargo \n\nKrn gratis jadi kalo bahasanya slop, maklumin aja. ⬇️",
+     "source": "",
+     "retweetCount": 76,
+     "replyCount": 16,
+     "likeCount": 451,
+     "quoteCount": 4,
+     "viewCount": 14630,
+     "createdAt": "Sat Oct 17 12:24:26 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 330,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2111433152334111168",
+     "displayTextRange": [
+      0,
+      280
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "lynxluna",
+      "url": "https://x.com/lynxluna",
+      "twitterUrl": "https://twitter.com/lynxluna",
+      "id": "69194832",
+      "name": "Clair 光",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1918207936607993858/qqnyKM9z_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/69194832/1745469783",
+      "description": "",
+      "location": "Secang",
+      "followers": 19723,
+      "following": 2235,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Thu Aug 27 03:59:35 +0000 2009",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 54167,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 7644,
+      "statusesCount": 81894,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2121133257572171917"
+      ],
+      "profile_bio": {
+       "description": "Old 20+ YoE Coder @suariseID @clair_labs . Pemecut Clanker & Old Console Gamer. ClairEmu & BSW Author. Antek Aseng. Tweet ga bole di Screenshot. 印尼萬歲！🫵🏼",
+       "entities": {
+        "description": {},
+        "url": {
+         "urls": [
+          {
+           "display_url": "emu.kadcom.dev",
+           "expanded_url": "https://emu.kadcom.dev",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/UfHrpElKWp"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {
+      "user_mentions": [
+       {
+        "id_str": "272963359",
+        "indices": [
+         213,
+         224
+        ],
+        "name": "Gogo | Dota for Toxicity",
+        "screen_name": "lwastuargo"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113290282175508971",
+    "url": "https://x.com/lynxluna/status/2113290282175508971",
+    "twitterUrl": "https://twitter.com/lynxluna/status/2113290282175508971",
+    "text": "Sama satu lagi yg ky gt: tekbro si paling empowerment,  ngefitnah trus kabur.\n\nDM ngatur2 cara gue ngetuit. Ga gue ikutin lalu bikin cerita bohong online&amp;IRL, terus ikut2an ngemob. \n\nIni diborong:\n✅ Megalomania\n✅ Haus kuasa\n✅ Tukang bungkam &amp; Nindas\n\nPlus satu lg\n🤮 Pengecut",
+    "source": "",
+    "retweetCount": 17,
+    "replyCount": 9,
+    "likeCount": 143,
+    "quoteCount": 0,
+    "viewCount": 13563,
+    "createdAt": "Thu Oct 22 15:24:00 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 39,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113290282175508971",
+    "displayTextRange": [
+     0,
+     282
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "lynxluna",
+     "url": "https://x.com/lynxluna",
+     "twitterUrl": "https://twitter.com/lynxluna",
+     "id": "69194832",
+     "name": "Clair 光",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1918207936607993858/qqnyKM9z_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/69194832/1745469783",
+     "description": "",
+     "location": "Secang",
+     "followers": 19723,
+     "following": 2235,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 27 03:59:35 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54167,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 7644,
+     "statusesCount": 81894,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121133257572171917"
+     ],
+     "profile_bio": {
+      "description": "Old 20+ YoE Coder @suariseID @clair_labs . Pemecut Clanker & Old Console Gamer. ClairEmu & BSW Author. Antek Aseng. Tweet ga bole di Screenshot. 印尼萬歲！🫵🏼",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "emu.kadcom.dev",
+          "expanded_url": "https://emu.kadcom.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/UfHrpElKWp"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113233357916229934",
+     "url": "https://x.com/Ichavarma_/status/2113233357916229934",
+     "twitterUrl": "https://twitter.com/Ichavarma_/status/2113233357916229934",
+     "text": "Dari Eza, Itsquaileggs, sampai band sister apalah itu: hobi kerahin followers buat nge-raid akun orang, terbukti Megalomania, haus kuasa, doyan nindas sampai terbukti sebaliknya.\n\n“jadi Shido2”. anjing. lo punya kuasa follower aja deh kek shido ke gw. gmn dikasih yg lain.",
+     "source": "",
+     "retweetCount": 19,
+     "replyCount": 2,
+     "likeCount": 116,
+     "quoteCount": 4,
+     "viewCount": 18287,
+     "createdAt": "Thu Oct 22 11:37:49 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 15,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113233357916229934",
+     "displayTextRange": [
+      0,
+      272
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "Ichavarma_",
+      "url": "https://x.com/Ichavarma_",
+      "twitterUrl": "https://twitter.com/Ichavarma_",
+      "id": "1545271727521169411",
+      "name": "Icha | Tebet Adil & Federal 🎮",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1916530477500092416/HoGQXYA1_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1545271727521169411/1717492922",
+      "description": "",
+      "location": "",
+      "followers": 4396,
+      "following": 629,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Fri Jul 08 05:01:11 +0000 2022",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 51019,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 4113,
+      "statusesCount": 44587,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1859256884139876527"
+      ],
+      "profile_bio": {
+       "description": "Extraordinary FragranceGuesser. sometimes talk about banking and pinjol. tdk berkenan tweet saya dipakai org lain tanpa consent. akun ini tdk ramah u/ incel.",
+       "entities": {
+        "description": {},
+        "url": {
+         "urls": [
+          {
+           "display_url": "letterboxd.com/Icha1993/",
+           "expanded_url": "https://letterboxd.com/Icha1993/",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/TYSdbuIVGN"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {},
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113287485581300108",
+    "url": "https://x.com/iamerickdamon/status/2113287485581300108",
+    "twitterUrl": "https://twitter.com/iamerickdamon/status/2113287485581300108",
+    "text": "absolute cinema",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 112,
+    "createdAt": "Thu Oct 22 15:12:54 +0000 2026",
+    "lang": "de",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113287485581300108",
+    "displayTextRange": [
+     0,
+     15
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "iamerickdamon",
+     "url": "https://x.com/iamerickdamon",
+     "twitterUrl": "https://twitter.com/iamerickdamon",
+     "id": "1690641880260943872",
+     "name": "Eric Damon",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2085723220758687744/h9dpplDF_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1690641880260943872/1750308598",
+     "description": "",
+     "location": "",
+     "followers": 192,
+     "following": 228,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Aug 13 08:30:21 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18054,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 229,
+     "statusesCount": 4341,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "follow for teas & truth.",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113231881668051053",
+     "url": "https://x.com/CtrlAltDwayne/status/2113231881668051053",
+     "twitterUrl": "https://twitter.com/CtrlAltDwayne/status/2113231881668051053",
+     "text": "Lex Fridman interviews a PHP security researcher\n\nLex: My guest today discovered a critical vulnerability in PHP. What is a vulnerability.\n\nResearcher: A weakness that allows an attacker to compromise a system.\n\nLex: But aren't we all vulnerable.\n\nResearcher: Yes, but\n\nLex: Is love a vulnerability.\n\nResearcher: We're talking about remote code execution.\n\nLex: Could an attacker remotely execute love.\n\nResearcher: No.\n\nLex: Stalin executed millions.\n\nResearcher: What does that have to do with\n\nLex: Do you think Stalin was happy.\n\nResearcher: I have absolutely no idea.\n\nLex: Fascinating. We're 3 hours in. Let's talk about consciousness.",
+     "source": "",
+     "retweetCount": 428,
+     "replyCount": 226,
+     "likeCount": 8898,
+     "quoteCount": 68,
+     "viewCount": 301934,
+     "createdAt": "Thu Oct 22 11:31:57 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 774,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113231881668051053",
+     "displayTextRange": [
+      0,
+      277
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "CtrlAltDwayne",
+      "url": "https://x.com/CtrlAltDwayne",
+      "twitterUrl": "https://twitter.com/CtrlAltDwayne",
+      "id": "1656279377213263873",
+      "name": "Dwayne",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1997973379287298050/nk0mLS46_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1656279377213263873/1731995323",
+      "description": "",
+      "location": "",
+      "followers": 7501,
+      "following": 3333,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Wed May 10 12:46:08 +0000 2023",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 55402,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 3707,
+      "statusesCount": 38565,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2119291917792129386"
+      ],
+      "profile_bio": {
+       "description": "dev // math // bugs // shitpoasts // https://t.co/57X5RjIPjW | https://t.co/D7KBOoWXns\nhttps://t.co/jJu2JuF3TA | https://t.co/XGJRJxNupF | https://t.co/Ajwl1TJu0o",
+       "entities": {
+        "description": {
+         "urls": [
+          {
+           "display_url": "koalarecord.com",
+           "expanded_url": "http://koalarecord.com",
+           "indices": [
+            37,
+            60
+           ],
+           "url": "https://t.co/57X5RjIPjW"
+          },
+          {
+           "display_url": "postshelf.app",
+           "expanded_url": "http://postshelf.app",
+           "indices": [
+            63,
+            86
+           ],
+           "url": "https://t.co/D7KBOoWXns"
+          },
+          {
+           "display_url": "rawoffset.com",
+           "expanded_url": "https://rawoffset.com",
+           "indices": [
+            87,
+            110
+           ],
+           "url": "https://t.co/jJu2JuF3TA"
+          },
+          {
+           "display_url": "queryanvil.com",
+           "expanded_url": "https://queryanvil.com",
+           "indices": [
+            113,
+            136
+           ],
+           "url": "https://t.co/XGJRJxNupF"
+          },
+          {
+           "display_url": "betterrichtext.com",
+           "expanded_url": "https://betterrichtext.com",
+           "indices": [
+            139,
+            162
+           ],
+           "url": "https://t.co/Ajwl1TJu0o"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/6UGmMGsugE",
+        "expanded_url": "https://x.com/CtrlAltDwayne/status/2113231881668051053/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 92,
+            "w": 92,
+            "x": 152,
+            "y": 31
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 92,
+            "w": 92,
+            "x": 152,
+            "y": 31
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 92,
+            "w": 92,
+            "x": 152,
+            "y": 31
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 92,
+            "w": 92,
+            "x": 152,
+            "y": 31
+           }
+          ]
+         }
+        },
+        "id_str": "2113231766005985280",
+        "indices": [
+         278,
+         301
+        ],
+        "media_key": "3_2113231766005985280",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113231766005985280"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVO1GETbsAAZ4Kb.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 224,
+           "w": 400,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 225,
+           "w": 225,
+           "x": 78,
+           "y": 0
+          },
+          {
+           "h": 225,
+           "w": 197,
+           "x": 92,
+           "y": 0
+          },
+          {
+           "h": 225,
+           "w": 113,
+           "x": 134,
+           "y": 0
+          },
+          {
+           "h": 225,
+           "w": 400,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 225,
+         "width": 400
+        },
+        "sizes": {
+         "large": {
+          "h": 225,
+          "resize": "fit",
+          "w": 400
+         },
+         "medium": {
+          "h": 225,
+          "resize": "fit",
+          "w": 400
+         },
+         "small": {
+          "h": 225,
+          "resize": "fit",
+          "w": 400
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/6UGmMGsugE"
+       }
+      ]
+     },
+     "card": null,
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "smarttags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": []
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113285303867973758",
+    "url": "https://x.com/naufaldi/status/2113285303867973758",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2113285303867973758",
+    "text": "coba munculin\n@grok\n\n1. Twit pertamaku  \n2. Twit paling banyak viewersnya  \n3. Twit paling banyak komentarnya  \n4. Twit paling banyak likenya  \n5. Twit yang paling banyak hujatan \n6. Twit paling rame tapi cuma yapping\n\nSent ke @bot juga",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 6,
+    "viewCount": 9183,
+    "createdAt": "Thu Oct 22 15:04:14 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113285303867973758",
+    "displayTextRange": [
+     0,
+     236
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19418,
+     "following": 3989,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113190,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6530,
+     "statusesCount": 91814,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {
+      "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "rakit-labs.com",
+          "expanded_url": "http://rakit-labs.com",
+          "indices": [
+           133,
+           156
+          ],
+          "url": "https://t.co/J62lghozl7"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "naufaldi.com",
+          "expanded_url": "https://naufaldi.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/cyAqKKQxID"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {
+     "bounding_box": {
+      "coordinates": [
+       [
+        [
+         106.972522,
+         -6.364897
+        ],
+        [
+         106.972522,
+         -6.267545
+        ],
+        [
+         107.048786,
+         -6.267545
+        ],
+        [
+         107.048786,
+         -6.364897
+        ],
+        [
+         106.972522,
+         -6.364897
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "country": "Indonesia",
+     "country_code": "ID",
+     "full_name": "Bantargebang, Indonesia",
+     "id": "c6a607c04dc57c9f",
+     "name": "Bantargebang",
+     "place_type": "city",
+     "url": "https://api.twitter.com/1.1/geo/id/c6a607c04dc57c9f.json"
+    },
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        14,
+        19
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      },
+      {
+       "id_str": "2085838061347217408",
+       "indices": [
+        227,
+        231
+       ],
+       "name": "Grok Bot",
+       "screen_name": "bot"
+      }
+     ]
+    },
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113259377323073673",
+     "url": "https://x.com/praditautama/status/2113259377323073673",
+     "twitterUrl": "https://twitter.com/praditautama/status/2113259377323073673",
+     "text": "coba munculin\n@grok\n\n1. Twit pertamaku  \n2. Twit paling banyak viewersnya  \n3. Twit paling banyak komentarnya  \n4. Twit paling banyak likenya  \n5. Twit yang paling banyak hujatan \n6. Twit paling rame tapi cuma yapping",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 1,
+     "likeCount": 1,
+     "quoteCount": 4,
+     "viewCount": 3526,
+     "createdAt": "Thu Oct 22 13:21:12 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 1,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113259377323073673",
+     "displayTextRange": [
+      0,
+      217
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "praditautama",
+      "url": "https://x.com/praditautama",
+      "twitterUrl": "https://twitter.com/praditautama",
+      "id": "16903076",
+      "name": "Pradita Utama",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1974667988130537473/2QgnKNnq_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/16903076/1758273093",
+      "description": "",
+      "location": "Kuala Lumpur",
+      "followers": 2415,
+      "following": 567,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Wed Oct 22 09:54:15 +0000 2008",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 37124,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 4832,
+      "statusesCount": 38886,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2101912278803296554"
+      ],
+      "profile_bio": {
+       "description": "Pernah bikin SMS Rp 1/char di Esia. Sering dikira fotografer di Detik. Kadang shitposting dan serius. Suka balapan, coding dan masak. Opinions are mine.",
+       "entities": {
+        "description": {},
+        "url": {
+         "urls": [
+          {
+           "display_url": "flatout.id",
+           "expanded_url": "https://www.flatout.id",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/33mLIAYHYt"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {
+      "user_mentions": [
+       {
+        "id_str": "1720665183188922368",
+        "indices": [
+         14,
+         19
+        ],
+        "name": "Grok",
+        "screen_name": "grok"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113284111729406102",
+    "url": "https://x.com/iamerickdamon/status/2113284111729406102",
+    "twitterUrl": "https://twitter.com/iamerickdamon/status/2113284111729406102",
+    "text": "ai frontier labs now realize that they're actually not in the ai business, but they're in hacking/cybersecurity business.\n\nsimilar vibe with how ray kroc realized mcdonalds is actually not a restaurant business, but a property business.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 71,
+    "createdAt": "Thu Oct 22 14:59:29 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113284111729406102",
+    "displayTextRange": [
+     0,
+     236
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "iamerickdamon",
+     "url": "https://x.com/iamerickdamon",
+     "twitterUrl": "https://twitter.com/iamerickdamon",
+     "id": "1690641880260943872",
+     "name": "Eric Damon",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2085723220758687744/h9dpplDF_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1690641880260943872/1750308598",
+     "description": "",
+     "location": "",
+     "followers": 192,
+     "following": 228,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Aug 13 08:30:21 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18054,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 229,
+     "statusesCount": 4341,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "follow for teas & truth.",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113282279044993091",
+    "url": "https://x.com/iamerickdamon/status/2113282279044993091",
+    "twitterUrl": "https://twitter.com/iamerickdamon/status/2113282279044993091",
+    "text": "propaganda negara api be like",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 62,
+    "createdAt": "Thu Oct 22 14:52:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113282279044993091",
+    "displayTextRange": [
+     0,
+     29
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "iamerickdamon",
+     "url": "https://x.com/iamerickdamon",
+     "twitterUrl": "https://twitter.com/iamerickdamon",
+     "id": "1690641880260943872",
+     "name": "Eric Damon",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2085723220758687744/h9dpplDF_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1690641880260943872/1750308598",
+     "description": "",
+     "location": "",
+     "followers": 192,
+     "following": 228,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Aug 13 08:30:21 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18054,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 229,
+     "statusesCount": 4341,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "follow for teas & truth.",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113198574804832342",
+     "url": "https://x.com/RajaApiOzaiReal/status/2113198574804832342",
+     "twitterUrl": "https://twitter.com/RajaApiOzaiReal/status/2113198574804832342",
+     "text": "SEBENGIS KERAJAAN API PUN, KAMI TIDAK PERNAH MEMBAKAR HUTAN.\n\nBANGSAT KAU.",
+     "source": "",
+     "retweetCount": 9451,
+     "replyCount": 523,
+     "likeCount": 36822,
+     "quoteCount": 819,
+     "viewCount": 990425,
+     "createdAt": "Thu Oct 22 09:19:36 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 673,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113198574804832342",
+     "displayTextRange": [
+      0,
+      74
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "RajaApiOzaiReal",
+      "url": "https://x.com/RajaApiOzaiReal",
+      "twitterUrl": "https://twitter.com/RajaApiOzaiReal",
+      "id": "1277233726196379649",
+      "name": "Raja Api Ozai Official",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1277233949262020609/PvDqJdEZ_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1277233726196379649/1593360043",
+      "description": "",
+      "location": "",
+      "followers": 12187,
+      "following": 0,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Sun Jun 28 13:33:55 +0000 2020",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 20,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 77,
+      "statusesCount": 158,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1277239069836107776"
+      ],
+      "profile_bio": {
+       "description": "Akun Twitter resmi Raja Kerajaan Api, Raja Api Ozai, Lc., M.A., DPMSS",
+       "entities": {
+        "description": {}
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {},
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113277603457142964",
+    "url": "https://x.com/lynxluna/status/2113277603457142964",
+    "twitterUrl": "https://twitter.com/lynxluna/status/2113277603457142964",
+    "text": "Lah nyalahin sosmed. Padahal mereka sendiri yang goblok.",
+    "source": "Twitter Web App",
+    "retweetCount": 1,
+    "replyCount": 3,
+    "likeCount": 44,
+    "quoteCount": 1,
+    "viewCount": 2546,
+    "createdAt": "Thu Oct 22 14:33:38 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 5,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113277603457142964",
+    "displayTextRange": [
+     0,
+     56
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "lynxluna",
+     "url": "https://x.com/lynxluna",
+     "twitterUrl": "https://twitter.com/lynxluna",
+     "id": "69194832",
+     "name": "Clair 光",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1918207936607993858/qqnyKM9z_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/69194832/1745469783",
+     "description": "",
+     "location": "Secang",
+     "followers": 19723,
+     "following": 2235,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 27 03:59:35 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54167,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 7644,
+     "statusesCount": 81894,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121133257572171917"
+     ],
+     "profile_bio": {
+      "description": "Old 20+ YoE Coder @suariseID @clair_labs . Pemecut Clanker & Old Console Gamer. ClairEmu & BSW Author. Antek Aseng. Tweet ga bole di Screenshot. 印尼萬歲！🫵🏼",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "emu.kadcom.dev",
+          "expanded_url": "https://emu.kadcom.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/UfHrpElKWp"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113234183254372378",
+     "url": "https://x.com/EggMasonValue/status/2113234183254372378",
+     "twitterUrl": "https://twitter.com/EggMasonValue/status/2113234183254372378",
+     "text": "BREAKING: eMudhra exits SSL/TLS certificate business, blames social media instead of incompetence for the same https://t.co/8paFUFuzs7",
+     "source": "",
+     "retweetCount": 2419,
+     "replyCount": 611,
+     "likeCount": 24774,
+     "quoteCount": 598,
+     "viewCount": 1230361,
+     "createdAt": "Thu Oct 22 11:41:05 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 3058,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113234183254372378",
+     "displayTextRange": [
+      0,
+      110
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "EggMasonValue",
+      "url": "https://x.com/EggMasonValue",
+      "twitterUrl": "https://twitter.com/EggMasonValue",
+      "id": "978816364549890053",
+      "name": "Young child/golden retriever",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2115356097896931328/LeGIs5NH_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/978816364549890053/1787943935",
+      "description": "",
+      "location": "Human Intelligence Data Center",
+      "followers": 1024,
+      "following": 3418,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Wed Mar 28 02:09:41 +0000 2018",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 46583,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 2059,
+      "statusesCount": 17277,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1954584613827047770"
+      ],
+      "profile_bio": {
+       "description": "AI(Another Indian) loser. A specialist in explosive downside. Away from this app making hay",
+       "entities": {
+        "description": {}
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/8paFUFuzs7",
+        "expanded_url": "https://x.com/EggMasonValue/status/2113234183254372378/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113234168171880448",
+        "indices": [
+         111,
+         134
+        ],
+        "media_key": "3_2113234168171880448",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113234168171880448"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVO3R5EaYAAoct4.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 605,
+           "w": 1080,
+           "x": 0,
+           "y": 1812
+          },
+          {
+           "h": 1080,
+           "w": 1080,
+           "x": 0,
+           "y": 1344
+          },
+          {
+           "h": 1231,
+           "w": 1080,
+           "x": 0,
+           "y": 1193
+          },
+          {
+           "h": 2160,
+           "w": 1080,
+           "x": 0,
+           "y": 264
+          },
+          {
+           "h": 2424,
+           "w": 1080,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 2424,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 2048,
+          "resize": "fit",
+          "w": 912
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 535
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 303
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/8paFUFuzs7"
+       }
+      ]
+     },
+     "card": null,
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/8paFUFuzs7",
+        "expanded_url": "https://x.com/EggMasonValue/status/2113234183254372378/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113234168171880448",
+        "indices": [
+         111,
+         134
+        ],
+        "media_key": "3_2113234168171880448",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113234168171880448"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVO3R5EaYAAoct4.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 605,
+           "w": 1080,
+           "x": 0,
+           "y": 1812
+          },
+          {
+           "h": 1080,
+           "w": 1080,
+           "x": 0,
+           "y": 1344
+          },
+          {
+           "h": 1231,
+           "w": 1080,
+           "x": 0,
+           "y": 1193
+          },
+          {
+           "h": 2160,
+           "w": 1080,
+           "x": 0,
+           "y": 264
+          },
+          {
+           "h": 2424,
+           "w": 1080,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 2424,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 2048,
+          "resize": "fit",
+          "w": 912
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 535
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 303
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/8paFUFuzs7"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113268502912286979",
+    "url": "https://x.com/hanipcode/status/2113268502912286979",
+    "twitterUrl": "https://twitter.com/hanipcode/status/2113268502912286979",
+    "text": "dengan releasenya fitur browser use, pelan pelan supernala mulai feature parity sama Bot dari frontier lab kaya Grok Bot ataupun Dots.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 38,
+    "createdAt": "Thu Oct 22 13:57:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113268502912286979",
+    "displayTextRange": [
+     0,
+     134
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "hanipcode",
+     "url": "https://x.com/hanipcode",
+     "twitterUrl": "https://twitter.com/hanipcode",
+     "id": "1667895663336767488",
+     "name": "hanip",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090956977065332736/yhnlqGfz_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Indonesia",
+     "followers": 87,
+     "following": 138,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 11 14:05:05 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 208,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 193,
+     "statusesCount": 864,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2112565999736410364"
+     ],
+     "profile_bio": {
+      "description": "Lead Frontend Engineer | Building Supernala https://t.co/Gs9gguxEfz\n\nOpinions are my own",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "supernala.com",
+          "expanded_url": "https://supernala.com",
+          "indices": [
+           44,
+           67
+          ],
+          "url": "https://t.co/Gs9gguxEfz"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "hanip.dev",
+          "expanded_url": "https://hanip.dev/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/ryp8PoB2BD"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113260552940327306",
+    "url": "https://x.com/hanipcode/status/2113260552940327306",
+    "twitterUrl": "https://twitter.com/hanipcode/status/2113260552940327306",
+    "text": "Ini full dibikin pake feature carousel dan browser use nya supernala.\n\nyap. Supernala sekarang udah launching nih fitur browser use!!",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 20,
+    "createdAt": "Thu Oct 22 13:25:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113260552940327306",
+    "displayTextRange": [
+     0,
+     133
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "hanipcode",
+     "url": "https://x.com/hanipcode",
+     "twitterUrl": "https://twitter.com/hanipcode",
+     "id": "1667895663336767488",
+     "name": "hanip",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090956977065332736/yhnlqGfz_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Indonesia",
+     "followers": 87,
+     "following": 138,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 11 14:05:05 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 208,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 193,
+     "statusesCount": 864,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2112565999736410364"
+     ],
+     "profile_bio": {
+      "description": "Lead Frontend Engineer | Building Supernala https://t.co/Gs9gguxEfz\n\nOpinions are my own",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "supernala.com",
+          "expanded_url": "https://supernala.com",
+          "indices": [
+           44,
+           67
+          ],
+          "url": "https://t.co/Gs9gguxEfz"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "hanip.dev",
+          "expanded_url": "https://hanip.dev/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/ryp8PoB2BD"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113245464711876809",
+     "url": "https://x.com/supernalacom/status/2113245464711876809",
+     "twitterUrl": "https://twitter.com/supernalacom/status/2113245464711876809",
+     "text": "Yang nulis carousel ini bukan copywriter.\n\nAgent Supernala yang nyusun empat slide ini, lalu browser use yang buka browser dan mengekspornya.\n\nDua fitur, satu postingan.\n\nGak cuma chat, kerjaan browser pun disikat → https://t.co/pvyqHtATJW https://t.co/SpHIimuhDK",
+     "source": "Twitter Web App",
+     "retweetCount": 0,
+     "replyCount": 0,
+     "likeCount": 0,
+     "quoteCount": 2,
+     "viewCount": 437,
+     "createdAt": "Thu Oct 22 12:25:55 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 0,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113245464711876809",
+     "displayTextRange": [
+      0,
+      239
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "supernalacom",
+      "url": "https://x.com/supernalacom",
+      "twitterUrl": "https://twitter.com/supernalacom",
+      "id": "2112152817062510592",
+      "name": "supernala",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2112155993807409152/SPLtEuoK_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/2112152817062510592/1792412290",
+      "description": "",
+      "location": "Jakarta",
+      "followers": 18,
+      "following": 3,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Mon Oct 19 12:12:29 +0000 2026",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 0,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 40,
+      "statusesCount": 72,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {
+       "description": "Supernala Official Account",
+       "entities": {
+        "description": {}
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/SpHIimuhDK",
+        "expanded_url": "https://x.com/supernalacom/status/2113245464711876809/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113245259907932160",
+        "indices": [
+         240,
+         263
+        ],
+        "media_key": "3_2113245259907932160",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113245259907932160"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVPBXhAXIAAEJRl.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 605,
+           "w": 1080,
+           "x": 0,
+           "y": 474
+          },
+          {
+           "h": 1080,
+           "w": 1080,
+           "x": 0,
+           "y": 236
+          },
+          {
+           "h": 1231,
+           "w": 1080,
+           "x": 0,
+           "y": 119
+          },
+          {
+           "h": 1350,
+           "w": 675,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1350,
+           "w": 1080,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1350,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 1350,
+          "resize": "fit",
+          "w": 1080
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 960
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 544
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/SpHIimuhDK"
+       },
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/SpHIimuhDK",
+        "expanded_url": "https://x.com/supernalacom/status/2113245464711876809/photo/2",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 71,
+            "w": 71,
+            "x": 424,
+            "y": 768
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 63,
+            "w": 63,
+            "x": 376,
+            "y": 682
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 71,
+            "w": 71,
+            "x": 424,
+            "y": 768
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 35,
+            "w": 35,
+            "x": 213,
+            "y": 386
+           }
+          ]
+         }
+        },
+        "id_str": "2113245259903733760",
+        "indices": [
+         240,
+         263
+        ],
+        "media_key": "3_2113245259903733760",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113245259903733760"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVPBXg_XEAAfdl6.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 605,
+           "w": 1080,
+           "x": 0,
+           "y": 474
+          },
+          {
+           "h": 1080,
+           "w": 1080,
+           "x": 0,
+           "y": 236
+          },
+          {
+           "h": 1231,
+           "w": 1080,
+           "x": 0,
+           "y": 119
+          },
+          {
+           "h": 1350,
+           "w": 675,
+           "x": 101,
+           "y": 0
+          },
+          {
+           "h": 1350,
+           "w": 1080,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1350,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 1350,
+          "resize": "fit",
+          "w": 1080
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 960
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 544
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/SpHIimuhDK"
+       },
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/SpHIimuhDK",
+        "expanded_url": "https://x.com/supernalacom/status/2113245464711876809/photo/3",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 250,
+            "w": 250,
+            "x": 27,
+            "y": 400
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 222,
+            "w": 222,
+            "x": 24,
+            "y": 355
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 250,
+            "w": 250,
+            "x": 27,
+            "y": 400
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 125,
+            "w": 125,
+            "x": 13,
+            "y": 201
+           }
+          ]
+         }
+        },
+        "id_str": "2113245259866009600",
+        "indices": [
+         240,
+         263
+        ],
+        "media_key": "3_2113245259866009600",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113245259866009600"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVPBXg2XcAA5Kpo.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 605,
+           "w": 1080,
+           "x": 0,
+           "y": 474
+          },
+          {
+           "h": 1080,
+           "w": 1080,
+           "x": 0,
+           "y": 236
+          },
+          {
+           "h": 1231,
+           "w": 1080,
+           "x": 0,
+           "y": 119
+          },
+          {
+           "h": 1350,
+           "w": 675,
+           "x": 203,
+           "y": 0
+          },
+          {
+           "h": 1350,
+           "w": 1080,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1350,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 1350,
+          "resize": "fit",
+          "w": 1080
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 960
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 544
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/SpHIimuhDK"
+       },
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/SpHIimuhDK",
+        "expanded_url": "https://x.com/supernalacom/status/2113245464711876809/photo/4",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 119,
+            "w": 119,
+            "x": 673,
+            "y": 510
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 105,
+            "w": 105,
+            "x": 598,
+            "y": 453
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 119,
+            "w": 119,
+            "x": 673,
+            "y": 510
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 59,
+            "w": 59,
+            "x": 338,
+            "y": 256
+           }
+          ]
+         }
+        },
+        "id_str": "2113245259920478210",
+        "indices": [
+         240,
+         263
+        ],
+        "media_key": "3_2113245259920478210",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113245259920478210"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVPBXhDWkAILF-h.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 605,
+           "w": 1080,
+           "x": 0,
+           "y": 406
+          },
+          {
+           "h": 1080,
+           "w": 1080,
+           "x": 0,
+           "y": 168
+          },
+          {
+           "h": 1231,
+           "w": 1080,
+           "x": 0,
+           "y": 93
+          },
+          {
+           "h": 1350,
+           "w": 675,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1350,
+           "w": 1080,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1350,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 1350,
+          "resize": "fit",
+          "w": 1080
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 960
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 544
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/SpHIimuhDK"
+       }
+      ]
+     },
+     "card": null,
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/SpHIimuhDK",
+        "expanded_url": "https://x.com/supernalacom/status/2113245464711876809/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113245259907932160",
+        "indices": [
+         240,
+         263
+        ],
+        "media_key": "3_2113245259907932160",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113245259907932160"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVPBXhAXIAAEJRl.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 605,
+           "w": 1080,
+           "x": 0,
+           "y": 474
+          },
+          {
+           "h": 1080,
+           "w": 1080,
+           "x": 0,
+           "y": 236
+          },
+          {
+           "h": 1231,
+           "w": 1080,
+           "x": 0,
+           "y": 119
+          },
+          {
+           "h": 1350,
+           "w": 675,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1350,
+           "w": 1080,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1350,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 1350,
+          "resize": "fit",
+          "w": 1080
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 960
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 544
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/SpHIimuhDK"
+       },
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/SpHIimuhDK",
+        "expanded_url": "https://x.com/supernalacom/status/2113245464711876809/photo/2",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 71,
+            "w": 71,
+            "x": 424,
+            "y": 768
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 63,
+            "w": 63,
+            "x": 376,
+            "y": 682
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 71,
+            "w": 71,
+            "x": 424,
+            "y": 768
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 35,
+            "w": 35,
+            "x": 213,
+            "y": 386
+           }
+          ]
+         }
+        },
+        "id_str": "2113245259903733760",
+        "indices": [
+         240,
+         263
+        ],
+        "media_key": "3_2113245259903733760",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113245259903733760"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVPBXg_XEAAfdl6.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 605,
+           "w": 1080,
+           "x": 0,
+           "y": 474
+          },
+          {
+           "h": 1080,
+           "w": 1080,
+           "x": 0,
+           "y": 236
+          },
+          {
+           "h": 1231,
+           "w": 1080,
+           "x": 0,
+           "y": 119
+          },
+          {
+           "h": 1350,
+           "w": 675,
+           "x": 101,
+           "y": 0
+          },
+          {
+           "h": 1350,
+           "w": 1080,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1350,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 1350,
+          "resize": "fit",
+          "w": 1080
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 960
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 544
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/SpHIimuhDK"
+       },
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/SpHIimuhDK",
+        "expanded_url": "https://x.com/supernalacom/status/2113245464711876809/photo/3",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 250,
+            "w": 250,
+            "x": 27,
+            "y": 400
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 222,
+            "w": 222,
+            "x": 24,
+            "y": 355
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 250,
+            "w": 250,
+            "x": 27,
+            "y": 400
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 125,
+            "w": 125,
+            "x": 13,
+            "y": 201
+           }
+          ]
+         }
+        },
+        "id_str": "2113245259866009600",
+        "indices": [
+         240,
+         263
+        ],
+        "media_key": "3_2113245259866009600",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113245259866009600"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVPBXg2XcAA5Kpo.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 605,
+           "w": 1080,
+           "x": 0,
+           "y": 474
+          },
+          {
+           "h": 1080,
+           "w": 1080,
+           "x": 0,
+           "y": 236
+          },
+          {
+           "h": 1231,
+           "w": 1080,
+           "x": 0,
+           "y": 119
+          },
+          {
+           "h": 1350,
+           "w": 675,
+           "x": 203,
+           "y": 0
+          },
+          {
+           "h": 1350,
+           "w": 1080,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1350,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 1350,
+          "resize": "fit",
+          "w": 1080
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 960
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 544
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/SpHIimuhDK"
+       },
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/SpHIimuhDK",
+        "expanded_url": "https://x.com/supernalacom/status/2113245464711876809/photo/4",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 119,
+            "w": 119,
+            "x": 673,
+            "y": 510
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 105,
+            "w": 105,
+            "x": 598,
+            "y": 453
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 119,
+            "w": 119,
+            "x": 673,
+            "y": 510
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 59,
+            "w": 59,
+            "x": 338,
+            "y": 256
+           }
+          ]
+         }
+        },
+        "id_str": "2113245259920478210",
+        "indices": [
+         240,
+         263
+        ],
+        "media_key": "3_2113245259920478210",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113245259920478210"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVPBXhDWkAILF-h.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 605,
+           "w": 1080,
+           "x": 0,
+           "y": 406
+          },
+          {
+           "h": 1080,
+           "w": 1080,
+           "x": 0,
+           "y": 168
+          },
+          {
+           "h": 1231,
+           "w": 1080,
+           "x": 0,
+           "y": 93
+          },
+          {
+           "h": 1350,
+           "w": 675,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1350,
+           "w": 1080,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1350,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 1350,
+          "resize": "fit",
+          "w": 1080
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 960
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 544
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/SpHIimuhDK"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "supernala.com",
+        "expanded_url": "https://supernala.com",
+        "indices": [
+         216,
+         239
+        ],
+        "url": "https://t.co/pvyqHtATJW"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113254043258884233",
+    "url": "https://x.com/bukanpamanmu/status/2113254043258884233",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2113254043258884233",
+    "text": "minggu ini akhirnya vault bsc paman menang lawan hold bnb 🤩\n\ndata sampe jam 7 pagi tadi:\n\nbsc (v1.7.4)\n24 jam: +1,92% vs hold bnb +0,62%. menang 1,3 poin\n7 hari: +3,86% vs bnb +2,21%. menang 1,65 poin\n\nrobinhood (v1.7.3)\n24 jam: +0,87% vs hold eth +1,14%\n7 hari: +0,42% vs eth +2,79%\n\nfee masuk 7 hari: bsc $25,96, robinhood $36,82. total $62,78 😌\n\nnah sini paman cerita kenapa bsc bisa nyalip.\n\nposisi baru BNCB/WBNB yg dibuka kemarin pagi uda +$4,14. agent juga geser ulang range WBNB/BREW yg lagi out of range, terus compound fee $2,36 balik ke posisi. sekarang 7 dari 8 posisi in range.\n\nrobinhood beda cerita. 24 jam ga ada trade. fee-nya paling gede, tapi pas eth naik kenceng, LP emang ketinggalan. waktu harga naik, posisi LP otomatis jual sebagian koin yg lagi naik. fee yg nutupin, tapi belum cukup buat ngejar.\n\nyg harus paman akuin juga:\njam 10:08 kemarin agent bsc buka lagi BTW/USDT di pool yg sama, cuma 4 jam setelah keluar. padahal aturannya tunggu 48 jam. posisinya kecil ($25,98, -$2,81), tapi aturan tetep aturan. paman benerin di config.\n\nvault sol (onlyfarm) angkanya paman tahan dulu. data onlyfarm lagi telat dan ada 1 exit yg kebaca aneh. paman bahas terpisah kalo uda jelas.\n\npelajaran hari ini: agent AI cuma sebaik aturan yg kamu tulis, dan kamu tetep harus ngecek dia ngikutin apa ngga.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 14,
+    "quoteCount": 0,
+    "viewCount": 1663,
+    "createdAt": "Thu Oct 22 13:00:00 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113254043258884233",
+    "displayTextRange": [
+     0,
+     276
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "",
+     "location": "Desolate #328",
+     "followers": 17865,
+     "following": 3283,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6448,
+     "statusesCount": 42225,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {
+      "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "pamanberuang.com",
+          "expanded_url": "https://pamanberuang.com/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/MVEyrgepGN"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/wGZ0nEJP5e",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2113254043258884233/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 139,
+           "w": 139,
+           "x": 28,
+           "y": 217
+          },
+          {
+           "h": 150,
+           "w": 150,
+           "x": 590,
+           "y": 215
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 139,
+           "w": 139,
+           "x": 28,
+           "y": 217
+          },
+          {
+           "h": 150,
+           "w": 150,
+           "x": 590,
+           "y": 215
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 139,
+           "w": 139,
+           "x": 28,
+           "y": 217
+          },
+          {
+           "h": 150,
+           "w": 150,
+           "x": 590,
+           "y": 215
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 78,
+           "w": 78,
+           "x": 15,
+           "y": 122
+          },
+          {
+           "h": 85,
+           "w": 85,
+           "x": 334,
+           "y": 121
+          }
+         ]
+        }
+       },
+       "id_str": "2113072535726358528",
+       "indices": [
+        277,
+        300
+       ],
+       "media_key": "3_2113072535726358528",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113072535726358528"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVMkRpSagAAgmRy.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 672,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 675,
+          "w": 675,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 675,
+          "w": 592,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 675,
+          "w": 338,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 675,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 675,
+        "width": 1200
+       },
+       "sizes": {
+        "large": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "medium": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/wGZ0nEJP5e"
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113252500384231911",
+    "url": "https://x.com/Christyandi_K/status/2113252500384231911",
+    "twitterUrl": "https://twitter.com/Christyandi_K/status/2113252500384231911",
+    "text": "https://t.co/9QfcKLR6qG",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 114,
+    "createdAt": "Thu Oct 22 12:53:53 +0000 2026",
+    "lang": "zxx",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113252500384231911",
+    "displayTextRange": [
+     0,
+     0
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "Christyandi_K",
+     "url": "https://x.com/Christyandi_K",
+     "twitterUrl": "https://twitter.com/Christyandi_K",
+     "id": "1224722012871876608",
+     "name": "Erji K.",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1392389171990319105/qGu6ZscC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1224722012871876608/1616112293",
+     "description": "",
+     "location": "",
+     "followers": 62,
+     "following": 88,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Feb 04 15:51:06 +0000 2020",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18590,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 561,
+     "statusesCount": 5421,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1913754636802199939"
+     ],
+     "profile_bio": {
+      "description": "Harbinger of Virtue, too resilient to have Trauma",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/9QfcKLR6qG",
+       "expanded_url": "https://x.com/Christyandi_K/status/2113252500384231911/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113252493279084545",
+       "indices": [
+        0,
+        23
+       ],
+       "media_key": "3_2113252493279084545",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113252493279084545"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVPH8jabwAECBfT.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 784,
+          "w": 1400,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1043,
+          "w": 1043,
+          "x": 179,
+          "y": 0
+         },
+         {
+          "h": 1043,
+          "w": 915,
+          "x": 243,
+          "y": 0
+         },
+         {
+          "h": 1043,
+          "w": 522,
+          "x": 439,
+          "y": 0
+         },
+         {
+          "h": 1043,
+          "w": 1400,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1043,
+        "width": 1400
+       },
+       "sizes": {
+        "large": {
+         "h": 1043,
+         "resize": "fit",
+         "w": 1400
+        },
+        "medium": {
+         "h": 894,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 507,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/9QfcKLR6qG"
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/9QfcKLR6qG",
+       "expanded_url": "https://x.com/Christyandi_K/status/2113252500384231911/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113252493279084545",
+       "indices": [
+        0,
+        23
+       ],
+       "media_key": "3_2113252493279084545",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113252493279084545"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVPH8jabwAECBfT.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 784,
+          "w": 1400,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1043,
+          "w": 1043,
+          "x": 179,
+          "y": 0
+         },
+         {
+          "h": 1043,
+          "w": 915,
+          "x": 243,
+          "y": 0
+         },
+         {
+          "h": 1043,
+          "w": 522,
+          "x": 439,
+          "y": 0
+         },
+         {
+          "h": 1043,
+          "w": 1400,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1043,
+        "width": 1400
+       },
+       "sizes": {
+        "large": {
+         "h": 1043,
+         "resize": "fit",
+         "w": 1400
+        },
+        "medium": {
+         "h": 894,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 507,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/9QfcKLR6qG"
+      }
+     ]
+    },
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113206072572006883",
+     "url": "https://x.com/Rifkyprass/status/2113206072572006883",
+     "twitterUrl": "https://twitter.com/Rifkyprass/status/2113206072572006883",
+     "text": "Alhamdulillah, kalo saya ikutin logika. \nSaya gak nikah nikah, karena sebelum nikah penghasilan saya gak nyampe sejuta perbulan.\n😂😂\n\nUntung aja saya gak ikutin logika tapi ikutin ajaran agama saya, bahwa setiap rezeki individu sudah ditetapkan, tinggal, ikhtiar aja.",
+     "source": "",
+     "retweetCount": 21,
+     "replyCount": 7,
+     "likeCount": 111,
+     "quoteCount": 4,
+     "viewCount": 8641,
+     "createdAt": "Thu Oct 22 09:49:23 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 14,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113206072572006883",
+     "displayTextRange": [
+      0,
+      266
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "Rifkyprass",
+      "url": "https://x.com/Rifkyprass",
+      "twitterUrl": "https://twitter.com/Rifkyprass",
+      "id": "1841435673171308544",
+      "name": "Rifky Prasetya",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2032667564837580800/essS8SuP_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1841435673171308544/1728473507",
+      "description": "",
+      "location": "Bekasi, Jawa Barat",
+      "followers": 5221,
+      "following": 5437,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Wed Oct 02 11:11:07 +0000 2024",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 95541,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1400,
+      "statusesCount": 27041,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2087139353453809986"
+      ],
+      "profile_bio": {
+       "description": "Kontraktor Rumah- Ahlinya Renovasi 👷‍♂️ |\nTennis Coach|\nBapak-bapak yang harinya diisi kulineran |\nSesekali maen game dan ngulik video AI |",
+       "entities": {
+        "description": {}
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {},
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113251190549147892",
+    "url": "https://x.com/lemon_skegg/status/2113251190549147892",
+    "twitterUrl": "https://twitter.com/lemon_skegg/status/2113251190549147892",
+    "text": "Just got a patched PHP to run in an Ubuntu 16.04 server.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 141,
+    "createdAt": "Thu Oct 22 12:48:40 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113251190549147892",
+    "displayTextRange": [
+     0,
+     56
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "lemon_skegg",
+     "url": "https://x.com/lemon_skegg",
+     "twitterUrl": "https://twitter.com/lemon_skegg",
+     "id": "1888635024280637440",
+     "name": "超絶最かわてんしちゃん 推し 🎀🧬",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2008437521370529792/ycydWw9Q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1888635024280637440/1739121144",
+     "description": "",
+     "location": "",
+     "followers": 24,
+     "following": 80,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Feb 09 17:04:28 +0000 2025",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2137,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 35,
+     "statusesCount": 1528,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2008477860710019158"
+     ],
+     "profile_bio": {
+      "description": "I hate nerds",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113244301803376739",
+    "url": "https://x.com/ezash/status/2113244301803376739",
+    "twitterUrl": "https://twitter.com/ezash/status/2113244301803376739",
+    "text": "Legendary quest in Monster Hunter World 😹\n.\nWho still remember Mosswinin and Dinin? https://t.co/Zia99mWU7P",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 1,
+    "likeCount": 8,
+    "quoteCount": 0,
+    "viewCount": 1618,
+    "createdAt": "Thu Oct 22 12:21:18 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113244301803376739",
+    "displayTextRange": [
+     0,
+     83
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "ezash",
+     "url": "https://x.com/ezash",
+     "twitterUrl": "https://twitter.com/ezash",
+     "id": "105080250",
+     "name": "Eza Hazami - ハザミ。エザ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2121133825745174528/dCCnmdS__normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/105080250/1794557418",
+     "description": "",
+     "location": "Indonesia 🇮🇩/🇯🇵",
+     "followers": 293197,
+     "following": 787,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Jan 15 08:53:08 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 76586,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 14169,
+     "statusesCount": 234169,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2062209447838249112"
+     ],
+     "profile_bio": {
+      "description": "🎮 Game Storyteller & Streamer\n👾 Monster Hunter, Persona, Marvel Rivals, etc\n🕹️ In collab with @sega.seasia & @playstationasia\n📩 ezahazami@gmail.com",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "linktr.ee/ezash",
+          "expanded_url": "http://linktr.ee/ezash",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/Kz5nh8rfyR"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/Zia99mWU7P",
+       "expanded_url": "https://x.com/ezash/status/2113244301803376739/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113244186577453056",
+       "indices": [
+        84,
+        107
+       ],
+       "media_key": "13_2113244186577453056",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113244186577453056"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2113244186577453056/img/nTTdPsBMS8LjY5gz.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 2688,
+        "width": 1512
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 382
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/Zia99mWU7P",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 13900,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/pl/sQKLwY7qBbcocnIe.m3u8?tag=29"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/vid/avc1/320x568/vdrreiWIfDTTOF25.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/vid/avc1/480x852/DDeOUTEzuyZs3RjO.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/vid/avc1/720x1280/hdlwQbyuBKmznD05.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/vid/avc1/1080x1920/uBuSP7GlwQPDtr-R.mp4?tag=29"
+         },
+         {
+          "bitrate": 25128000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/vid/avc1/1512x2688/_0Xjn6Ss0IwcQWIu.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/Zia99mWU7P",
+       "expanded_url": "https://x.com/ezash/status/2113244301803376739/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113244186577453056",
+       "indices": [
+        84,
+        107
+       ],
+       "media_key": "13_2113244186577453056",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113244186577453056"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2113244186577453056/img/nTTdPsBMS8LjY5gz.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 2688,
+        "width": 1512
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 382
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/Zia99mWU7P",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 13900,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/pl/sQKLwY7qBbcocnIe.m3u8?tag=29"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/vid/avc1/320x568/vdrreiWIfDTTOF25.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/vid/avc1/480x852/DDeOUTEzuyZs3RjO.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/vid/avc1/720x1280/hdlwQbyuBKmznD05.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/vid/avc1/1080x1920/uBuSP7GlwQPDtr-R.mp4?tag=29"
+         },
+         {
+          "bitrate": 25128000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113244186577453056/vid/avc1/1512x2688/_0Xjn6Ss0IwcQWIu.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113237115073135097",
+    "url": "https://x.com/junwatu/status/2113237115073135097",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113237115073135097",
+    "text": "Kurang dari seminggu jalanin tim kecil pake Grok Bot dan merka uda bisa ngurangi banyak buanget kerjaan manual, jadi beneran membantu irl.\n\nSekarang Claude ngeluarin Duet. Tak pikir-pikir ini adalah future \"user interface\".\n\nKalau kalian gimana, pake Grok Bot, Muse, Dots apa VPN?",
+    "source": "",
+    "retweetCount": 2,
+    "replyCount": 1,
+    "likeCount": 12,
+    "quoteCount": 0,
+    "viewCount": 666,
+    "createdAt": "Thu Oct 22 11:52:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113237115073135097",
+    "displayTextRange": [
+     0,
+     280
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "",
+     "location": "Remote",
+     "followers": 5153,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38166,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21936,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121037388562801133"
+     ],
+     "profile_bio": {
+      "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "junwatu.com",
+          "expanded_url": "https://junwatu.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/CtjzN6nBLa"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112984664256241837",
+     "url": "https://x.com/claudeai/status/2112984664256241837",
+     "twitterUrl": "https://twitter.com/claudeai/status/2112984664256241837",
+     "text": "We’re opening a research preview of Claude Duet, a new app where Claude works as a proactive agent.\n\nIt comes to you with what needs your attention, completes tasks you ask of it, keeps working when you step away, and checks with you before it acts on your behalf. https://t.co/kt8gAbWuX8",
+     "source": "",
+     "retweetCount": 4261,
+     "replyCount": 2433,
+     "likeCount": 55616,
+     "quoteCount": 4784,
+     "viewCount": 11779165,
+     "createdAt": "Wed Oct 21 19:09:35 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 17008,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112984664256241837",
+     "displayTextRange": [
+      0,
+      264
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "claudeai",
+      "url": "https://x.com/claudeai",
+      "twitterUrl": "https://twitter.com/claudeai",
+      "id": "1943306828697550848",
+      "name": "Claude",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1943306828697550848/1791401760",
+      "description": "",
+      "location": "",
+      "followers": 2075698,
+      "following": 2,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Thu Jul 10 13:50:48 +0000 2025",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 406,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 385,
+      "statusesCount": 818,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {
+       "label": {
+        "badge": {
+         "url": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_bigger.jpg"
+        },
+        "description": "Anthropic",
+        "url": {
+         "url": "https://twitter.com/AnthropicAI",
+         "urlType": "DeepLink"
+        },
+        "userLabelDisplayType": "Badge",
+        "userLabelType": "BusinessLabel"
+       }
+      },
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {
+       "description": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
+       "entities": {
+        "description": {
+         "urls": [
+          {
+           "display_url": "claude.ai",
+           "expanded_url": "http://claude.ai",
+           "indices": [
+            100,
+            123
+           ],
+           "url": "https://t.co/ZhTwG8d1e5"
+          }
+         ]
+        },
+        "url": {
+         "urls": [
+          {
+           "display_url": "claude.ai",
+           "expanded_url": "http://claude.ai",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/ZhTwG8d1e5"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "additional_media_info": {
+         "monetizable": false
+        },
+        "allow_download_status": {},
+        "display_url": "pic.x.com/kt8gAbWuX8",
+        "expanded_url": "https://x.com/claudeai/status/2112984664256241837/video/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "id_str": "2112982862186106880",
+        "indices": [
+         265,
+         288
+        ],
+        "media_key": "13_2112982862186106880",
+        "media_results": {
+         "result": {
+          "media_key": "13_2112982862186106880"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVLUnMDWsAAn7Pw.png",
+        "original_info": {
+         "focus_rects": [],
+         "height": 1080,
+         "width": 1920
+        },
+        "sizes": {
+         "large": {
+          "h": 1080,
+          "resize": "fit",
+          "w": 1920
+         },
+         "medium": {
+          "h": 675,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 383,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "video",
+        "url": "https://t.co/kt8gAbWuX8",
+        "video_info": {
+         "aspect_ratio": [
+          16,
+          9
+         ],
+         "duration_millis": 100010,
+         "variants": [
+          {
+           "content_type": "application/x-mpegURL",
+           "url": "https://video.twimg.com/amplify_video/2112982862186106880/pl/C5dh4wfgUulgaZuf.m3u8?tag=29&v=5d2"
+          },
+          {
+           "bitrate": 256000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112982862186106880/vid/avc1/480x270/q4MUGpX7xywKEWQA.mp4?tag=29"
+          },
+          {
+           "bitrate": 832000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112982862186106880/vid/avc1/640x360/L7zosiEUW76tqYr-.mp4?tag=29"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "card": null,
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "additional_media_info": {
+         "monetizable": false
+        },
+        "allow_download_status": {},
+        "display_url": "pic.x.com/kt8gAbWuX8",
+        "expanded_url": "https://x.com/claudeai/status/2112984664256241837/video/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "id_str": "2112982862186106880",
+        "indices": [
+         265,
+         288
+        ],
+        "media_key": "13_2112982862186106880",
+        "media_results": {
+         "result": {
+          "media_key": "13_2112982862186106880"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVLUnMDWsAAn7Pw.png",
+        "original_info": {
+         "focus_rects": [],
+         "height": 1080,
+         "width": 1920
+        },
+        "sizes": {
+         "large": {
+          "h": 1080,
+          "resize": "fit",
+          "w": 1920
+         },
+         "medium": {
+          "h": 675,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 383,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "video",
+        "url": "https://t.co/kt8gAbWuX8",
+        "video_info": {
+         "aspect_ratio": [
+          16,
+          9
+         ],
+         "duration_millis": 100010,
+         "variants": [
+          {
+           "content_type": "application/x-mpegURL",
+           "url": "https://video.twimg.com/amplify_video/2112982862186106880/pl/C5dh4wfgUulgaZuf.m3u8?tag=29&v=5d2"
+          },
+          {
+           "bitrate": 256000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112982862186106880/vid/avc1/480x270/q4MUGpX7xywKEWQA.mp4?tag=29"
+          },
+          {
+           "bitrate": 832000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112982862186106880/vid/avc1/640x360/L7zosiEUW76tqYr-.mp4?tag=29"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113230636144312401",
+    "url": "https://x.com/bukanpamanmu/status/2113230636144312401",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2113230636144312401",
+    "text": "tiba2 pada bahas cyber security dan bahas php \n\nbaru tau paman banyak yang dev php juga yaaa, gw kira pada pakai node utk aplikasi web3 nyaaa\n\nklo paman sih emg dari dulu pakai php utk ERP kantor yg pakai framework laravel, beberapa kali coba mampir ke express js tapi rasanya byk yg kureng di banding laravel yg bener2 sangat di manjakan kita sebagai dev\n\nanyway php versi paman uda 8.2.35 yang uda ada patch  untuk PHP2Shell: CVE-2026-109618 dan CVE-2026-109619\n\nkarena pakai ploi utk manage server jadi mudah aja tinggal klik patch, btw disini yg pakai php itu php ala carte install atau pakai cpanel atau pakai panel lainnya?",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 5,
+    "likeCount": 53,
+    "quoteCount": 0,
+    "viewCount": 4703,
+    "createdAt": "Thu Oct 22 11:27:00 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 15,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113230636144312401",
+    "displayTextRange": [
+     0,
+     280
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "",
+     "location": "Desolate #328",
+     "followers": 17865,
+     "following": 3283,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6448,
+     "statusesCount": 42225,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {
+      "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "pamanberuang.com",
+          "expanded_url": "https://pamanberuang.com/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/MVEyrgepGN"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/Eqtax5ILmG",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2113230636144312401/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113187759494144000",
+       "indices": [
+        281,
+        304
+       ],
+       "media_key": "3_2113187759494144000",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113187759494144000"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVONEjRaIAA-8w7.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 448,
+          "w": 800,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 448,
+          "w": 448,
+          "x": 379,
+          "y": 0
+         },
+         {
+          "h": 448,
+          "w": 393,
+          "x": 434,
+          "y": 0
+         },
+         {
+          "h": 448,
+          "w": 224,
+          "x": 603,
+          "y": 0
+         },
+         {
+          "h": 448,
+          "w": 827,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 448,
+        "width": 827
+       },
+       "sizes": {
+        "large": {
+         "h": 448,
+         "resize": "fit",
+         "w": 827
+        },
+        "medium": {
+         "h": 448,
+         "resize": "fit",
+         "w": 827
+        },
+        "small": {
+         "h": 368,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/Eqtax5ILmG"
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113216514220499258",
+    "url": "https://x.com/junwatu/status/2113216514220499258",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113216514220499258",
+    "text": "I recently wiped my MacBook and started fresh with a clean macOS installation.\n\nAnd as always, the same question came up:\n\nWhat should I install first?\n\nSo I made this video to keep track of my must-have apps, mostly so my future self doesn't have to remember them all next time. 😅\n\nCreated with HyperFrames Studio.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 15,
+    "likeCount": 33,
+    "quoteCount": 0,
+    "viewCount": 864,
+    "createdAt": "Thu Oct 22 10:30:53 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 7,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113216514220499258",
+    "displayTextRange": [
+     0,
+     279
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "",
+     "location": "Remote",
+     "followers": 5153,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38166,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21936,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121037388562801133"
+     ],
+     "profile_bio": {
+      "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "junwatu.com",
+          "expanded_url": "https://junwatu.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/CtjzN6nBLa"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": false
+       },
+       "display_url": "pic.x.com/DJ9xaDgOAX",
+       "expanded_url": "https://x.com/junwatu/status/2113216514220499258/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113216040658477056",
+       "indices": [
+        280,
+        303
+       ],
+       "media_key": "13_2113216040658477056",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113216040658477056"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2113216040658477056/img/eEe49bbgKf4f5tzo.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1080,
+        "width": 1920
+       },
+       "sizes": {
+        "large": {
+         "h": 1080,
+         "resize": "fit",
+         "w": 1920
+        },
+        "medium": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/DJ9xaDgOAX",
+       "video_info": {
+        "aspect_ratio": [
+         16,
+         9
+        ],
+        "duration_millis": 95000,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113216040658477056/pl/7m9KUWkUXKnv98NU.m3u8?tag=29"
+         },
+         {
+          "bitrate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113216040658477056/vid/avc1/480x270/f20xmAKuYDEvSqAM.mp4?tag=29"
+         },
+         {
+          "bitrate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113216040658477056/vid/avc1/640x360/mj3qDgqhSuKO9AIx.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113216040658477056/vid/avc1/1280x720/SL87BUdCsdEgfuGX.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113216040658477056/vid/avc1/1920x1080/1H8ybvX_y_hLjqI6.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "timestamps": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVP5pcSWkToKAAIdU6c5L5ohOgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcDM-CoAnEAoABh1wMz4Kf9jwCwAHAAAA8EVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFCUWRVOWFCdnh2QkF4MVQ3L1NvR2dEWkhWUDJFRzRhRVpzZFU5N0lvZG9RdEIxVHhzTGwybkQwSFZQbHlZWWFvSDRkVStmRmZsb1JqQjFUd0g3OG05QmpIVlBxVUtCYk1lc2RVL21seEphUk9oMVR5VnNZbXBDSkhWUDBvQVRiWWRNZFUrTUpRSnJRUXgxVHgvUGVHN0huSFZPNTliSWJBZmtkVTZjNUw1b2hPaDFUNUxQMUc3Q1dIVk8wRVRQYXdGRWRVODlHdjlxUmloMVQ4REtmbXBGaAAA"
+ }
+}

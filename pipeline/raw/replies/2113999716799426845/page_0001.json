@@ -1,0 +1,523 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113999716799426845",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113999716799426845",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T15:17:10Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113999716799426845",
+    "url": "https://x.com/misaalanshori03/status/2113999716799426845",
+    "twitterUrl": "https://twitter.com/misaalanshori03/status/2113999716799426845",
+    "text": "$2000 worth of Github Actions CI, all for this slop of a repository lol\nLike 70% of it is from macOS Actions lmaoo\n\nhttps://t.co/2THJ5sNQZA https://t.co/WJKVXWF8Zw",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 37,
+    "createdAt": "Sat Oct 24 14:23:03 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113999716799426845",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "misaalanshori03",
+     "url": "https://x.com/misaalanshori03",
+     "twitterUrl": "https://twitter.com/misaalanshori03",
+     "id": "432486005",
+     "name": "M Isa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1032876908654944256/HjUtrKGm_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/432486005/1727359523",
+     "description": "person",
+     "location": "updated our privacy policy",
+     "followers": 52,
+     "following": 127,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Dec 09 13:05:39 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "misa.pw",
+         "expanded_url": "https://misa.pw",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Aw7xWenkH6"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 52979,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 687,
+     "statusesCount": 4364,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/WJKVXWF8Zw",
+       "expanded_url": "https://x.com/misaalanshori03/status/2113999716799426845/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113999360644329472",
+       "indices": [
+        140,
+        163
+       ],
+       "media_key": "3_2113999360644329472",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113999360644329472"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZvN9KbsAAc-sb.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 395,
+          "w": 705,
+          "x": 20,
+          "y": 0
+         },
+         {
+          "h": 395,
+          "w": 395,
+          "x": 175,
+          "y": 0
+         },
+         {
+          "h": 395,
+          "w": 346,
+          "x": 199,
+          "y": 0
+         },
+         {
+          "h": 395,
+          "w": 198,
+          "x": 273,
+          "y": 0
+         },
+         {
+          "h": 395,
+          "w": 784,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 395,
+        "width": 784
+       },
+       "sizes": {
+        "large": {
+         "h": 395,
+         "resize": "fit",
+         "w": 784
+        },
+        "medium": {
+         "h": 395,
+         "resize": "fit",
+         "w": 784
+        },
+        "small": {
+         "h": 343,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/WJKVXWF8Zw"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/WJKVXWF8Zw",
+       "expanded_url": "https://x.com/misaalanshori03/status/2113999716799426845/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113999360644329472",
+       "indices": [
+        140,
+        163
+       ],
+       "media_key": "3_2113999360644329472",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113999360644329472"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZvN9KbsAAc-sb.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 395,
+          "w": 705,
+          "x": 20,
+          "y": 0
+         },
+         {
+          "h": 395,
+          "w": 395,
+          "x": 175,
+          "y": 0
+         },
+         {
+          "h": 395,
+          "w": 346,
+          "x": 199,
+          "y": 0
+         },
+         {
+          "h": 395,
+          "w": 198,
+          "x": 273,
+          "y": 0
+         },
+         {
+          "h": 395,
+          "w": 784,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 395,
+        "width": 784
+       },
+       "sizes": {
+        "large": {
+         "h": 395,
+         "resize": "fit",
+         "w": 784
+        },
+        "medium": {
+         "h": 395,
+         "resize": "fit",
+         "w": 784
+        },
+        "small": {
+         "h": 343,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/WJKVXWF8Zw"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "github.com/misaalanshori/…",
+       "expanded_url": "https://github.com/misaalanshori/lca",
+       "indices": [
+        116,
+        139
+       ],
+       "url": "https://t.co/2THJ5sNQZA"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115099425538187576",
+    "url": "https://x.com/guzmanpintos/status/2115099425538187576",
+    "twitterUrl": "https://twitter.com/guzmanpintos/status/2115099425538187576",
+    "text": "@misaalanshori03 migrate to https://t.co/wnLq4kOdXg and you’ll cut your bill by at least half while running CI 2-3x faster",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 17,
+    "createdAt": "Tue Oct 27 15:12:54 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113999716799426845",
+    "conversationId": "2113999716799426845",
+    "inReplyToUserId": "432486005",
+    "inReplyToUsername": "misaalanshori03",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "guzmanpintos",
+     "url": "https://x.com/guzmanpintos",
+     "twitterUrl": "https://twitter.com/guzmanpintos",
+     "id": "313023675",
+     "name": "Guzman Pintos",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1772419160393330688/3w4mbUiO_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/313023675/1713238057",
+     "description": "co-founder & product at @luxor, @tenki & @hashrateindex: hashrate & agents",
+     "location": "UY / US",
+     "followers": 2866,
+     "following": 712,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Jun 08 01:33:48 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "guzmanpintos.com",
+         "expanded_url": "https://www.guzmanpintos.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/1enEl2Vcfy"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6940,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 432,
+     "statusesCount": 3317,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2062209384025853952/OQAN3gsf_bigger.png"
+       },
+       "description": "Tenki Cloud by Luxor",
+       "url": {
+        "url": "https://twitter.com/tenki",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2110085546965921901"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "tenki.cloud",
+       "expanded_url": "https://tenki.cloud",
+       "indices": [
+        28,
+        51
+       ],
+       "url": "https://t.co/wnLq4kOdXg"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "432486005",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "M Isa",
+       "screen_name": "misaalanshori03"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115218999994896472",
+    "url": "https://x.com/misaalanshori03/status/2115218999994896472",
+    "twitterUrl": "https://twitter.com/misaalanshori03/status/2115218999994896472",
+    "text": "@guzmanpintos do you guys also do free ci for open source projects?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 19,
+    "createdAt": "Tue Oct 27 23:08:03 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115099425538187576",
+    "conversationId": "2113999716799426845",
+    "inReplyToUserId": "313023675",
+    "inReplyToUsername": "guzmanpintos",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "misaalanshori03",
+     "url": "https://x.com/misaalanshori03",
+     "twitterUrl": "https://twitter.com/misaalanshori03",
+     "id": "432486005",
+     "name": "M Isa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1032876908654944256/HjUtrKGm_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/432486005/1727359523",
+     "description": "person",
+     "location": "updated our privacy policy",
+     "followers": 52,
+     "following": 127,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Dec 09 13:05:39 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "misa.pw",
+         "expanded_url": "https://misa.pw",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Aw7xWenkH6"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 52979,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 687,
+     "statusesCount": 4364,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "313023675",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Guzman Pintos",
+       "screen_name": "guzmanpintos"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXA7uyF___MLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFdzUjVQTnBRV0IxYVY3aWoxaUU0SFZadmlyOGJNUjA9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

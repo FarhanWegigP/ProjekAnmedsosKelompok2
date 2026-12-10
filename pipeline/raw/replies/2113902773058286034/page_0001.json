@@ -1,0 +1,976 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113902773058286034",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113902773058286034",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:12:07Z",
+  "n_items": 8
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113853435615551894",
+    "url": "https://x.com/turfaul/status/2113853435615551894",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+    "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+    "source": "",
+    "retweetCount": 33,
+    "replyCount": 34,
+    "likeCount": 289,
+    "quoteCount": 19,
+    "viewCount": 92477,
+    "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 97,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322221,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+      "location": "",
+      "followers": 75020,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "genesis.ceo",
+          "expanded_url": "http://genesis.ceo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/WodhkSPBdY"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113893022148780144",
+    "url": "https://x.com/SifNoiraeth/status/2113893022148780144",
+    "twitterUrl": "https://twitter.com/SifNoiraeth/status/2113893022148780144",
+    "text": "@turfaul Yang bikin orang marah karena dia ngakunya native padahal ngga. Barusan di ganti di readmenya. Lalu kedua, timpa copyright didalam code. rebranding kasar sih. Dan ketiga saat dia dirujak NotProton, dia ngeladenin NotProton pakai AI. Kek ngga ada respectnya gitu jadinya https://t.co/WW9uBcGWQV",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 33,
+    "quoteCount": 0,
+    "viewCount": 2454,
+    "createdAt": "Sat Oct 24 07:19:05 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113853435615551894",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "SifNoiraeth",
+     "url": "https://x.com/SifNoiraeth",
+     "twitterUrl": "https://twitter.com/SifNoiraeth",
+     "id": "2101518134603894784",
+     "name": "Sif Noiraeth",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101518319421648896/R7l5c_W4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2101518134603894784/1789876530",
+     "description": "sleeb",
+     "location": "beep boop",
+     "followers": 6,
+     "following": 40,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 20 03:46:15 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 174,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 138,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/WW9uBcGWQV",
+       "expanded_url": "https://x.com/SifNoiraeth/status/2113893022148780144/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113893015354015745",
+       "indices": [
+        279,
+        302
+       ],
+       "media_key": "3_2113893015354015745",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113893015354015745"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVYOf2FbAAEXOP0.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 683,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1220,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1391,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2440,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2712,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2712,
+        "width": 1220
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 921
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 540
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 306
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/WW9uBcGWQV"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/WW9uBcGWQV",
+       "expanded_url": "https://x.com/SifNoiraeth/status/2113893022148780144/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113893015354015745",
+       "indices": [
+        279,
+        302
+       ],
+       "media_key": "3_2113893015354015745",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113893015354015745"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVYOf2FbAAEXOP0.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 683,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1220,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1391,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2440,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2712,
+          "w": 1220,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2712,
+        "width": 1220
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 921
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 540
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 306
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/WW9uBcGWQV"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113901536984134115",
+    "url": "https://x.com/SifNoiraeth/status/2113901536984134115",
+    "twitterUrl": "https://twitter.com/SifNoiraeth/status/2113901536984134115",
+    "text": "@turfaul Tambahan, dia detached fork",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 419,
+    "createdAt": "Sat Oct 24 07:52:55 +0000 2026",
+    "lang": "da",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113893022148780144",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "2101518134603894784",
+    "inReplyToUsername": "SifNoiraeth",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "SifNoiraeth",
+     "url": "https://x.com/SifNoiraeth",
+     "twitterUrl": "https://twitter.com/SifNoiraeth",
+     "id": "2101518134603894784",
+     "name": "Sif Noiraeth",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101518319421648896/R7l5c_W4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2101518134603894784/1789876530",
+     "description": "sleeb",
+     "location": "beep boop",
+     "followers": 6,
+     "following": 40,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 20 03:46:15 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 174,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 138,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113902773058286034",
+    "url": "https://x.com/turfaul/status/2113902773058286034",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113902773058286034",
+    "text": "@SifNoiraeth I don't think detached fork is a problem. Valkey pun detached.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 399,
+    "createdAt": "Sat Oct 24 07:57:50 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113901536984134115",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "2101518134603894784",
+    "inReplyToUsername": "SifNoiraeth",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2101518134603894784",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Sif Noiraeth",
+       "screen_name": "SifNoiraeth"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113904298551885895",
+    "url": "https://x.com/SifNoiraeth/status/2113904298551885895",
+    "twitterUrl": "https://twitter.com/SifNoiraeth/status/2113904298551885895",
+    "text": "@turfaul Yg dibahas yg tambahan saja nih?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 259,
+    "createdAt": "Sat Oct 24 08:03:53 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113902773058286034",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "SifNoiraeth",
+     "url": "https://x.com/SifNoiraeth",
+     "twitterUrl": "https://twitter.com/SifNoiraeth",
+     "id": "2101518134603894784",
+     "name": "Sif Noiraeth",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101518319421648896/R7l5c_W4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2101518134603894784/1789876530",
+     "description": "sleeb",
+     "location": "beep boop",
+     "followers": 6,
+     "following": 40,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 20 03:46:15 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 174,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 138,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113912634374488335",
+    "url": "https://x.com/turfaul/status/2113912634374488335",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113912634374488335",
+    "text": "@SifNoiraeth Poin satu: dikit orang yang bahas claim \"native\"\nPoin dua: rebranding no problem\nPoin tiga: memang ngeselin karena terlihat gak respect, but again, kebanyakan hujatan bukan bahas tentang ini",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 199,
+    "createdAt": "Sat Oct 24 08:37:01 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904298551885895",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "2101518134603894784",
+    "inReplyToUsername": "SifNoiraeth",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2101518134603894784",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Sif Noiraeth",
+       "screen_name": "SifNoiraeth"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113913953155719284",
+    "url": "https://x.com/SifNoiraeth/status/2113913953155719284",
+    "twitterUrl": "https://twitter.com/SifNoiraeth/status/2113913953155719284",
+    "text": "@turfaul Kalo ane sesuai di poin itu saja rebranding tadi ane baca juga GPL memang memperbolehkan rebranding Tapi yang agak disyngkn memang detached fork + credits di readme ngga ada yg menjadikan kesannya maling.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 182,
+    "createdAt": "Sat Oct 24 08:42:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113912634374488335",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "SifNoiraeth",
+     "url": "https://x.com/SifNoiraeth",
+     "twitterUrl": "https://twitter.com/SifNoiraeth",
+     "id": "2101518134603894784",
+     "name": "Sif Noiraeth",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101518319421648896/R7l5c_W4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2101518134603894784/1789876530",
+     "description": "sleeb",
+     "location": "beep boop",
+     "followers": 6,
+     "following": 40,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 20 03:46:15 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 174,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 138,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113913991907192924",
+    "url": "https://x.com/SifNoiraeth/status/2113913991907192924",
+    "twitterUrl": "https://twitter.com/SifNoiraeth/status/2113913991907192924",
+    "text": "@turfaul Credits sekarang sudah ditambahkan Tapi ngga tau ini bakal kek gimana nnti\nSecara hukum legal Tapi secara etika memang minus",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 174,
+    "createdAt": "Sat Oct 24 08:42:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113913953155719284",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "2101518134603894784",
+    "inReplyToUsername": "SifNoiraeth",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "SifNoiraeth",
+     "url": "https://x.com/SifNoiraeth",
+     "twitterUrl": "https://twitter.com/SifNoiraeth",
+     "id": "2101518134603894784",
+     "name": "Sif Noiraeth",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101518319421648896/R7l5c_W4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2101518134603894784/1789876530",
+     "description": "sleeb",
+     "location": "beep boop",
+     "followers": 6,
+     "following": 40,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 20 03:46:15 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 174,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 138,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-xPZT__9ULAAIAAABwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFnZFZpR0tWNWFnZEIxV0YxOUYyakhTSFZZaGsxMWJNRndkVmlCWFNob0JEeDFXRmo5NkYzSGpIVlhxZ0FFYW9aWWRWZzZBOWxyZ2NCMVdHTUowVzBCSAgAAwAAAAILAAQAAAAGQm90dG9tAAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

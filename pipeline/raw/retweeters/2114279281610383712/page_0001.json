@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114279281610383712",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114279281610383712",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:42:50Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1200617444793913344",
+    "name": "Vejm R",
+    "userName": "VejmRVR",
+    "location": "planet bekasi",
+    "url": "",
+    "description": "Chemical Engineer(ing) switching to AI Engineering.\n|\nRuby(xAqua) and Bocchi FTW",
+    "protected": false,
+    "verified": false,
+    "followers": 92,
+    "following": 258,
+    "favouritesCount": 46395,
+    "statusesCount": 17359,
+    "mediaCount": 557,
+    "createdAt": "2019-11-30T03:28:08.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1200617444793913344/1614622426",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1855624360171610112/yb8PpmU5_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiK29yQ2EycnlZbHpRQUFBPT0="
+ }
+}

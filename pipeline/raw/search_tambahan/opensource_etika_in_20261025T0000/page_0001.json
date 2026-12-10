@@ -1,0 +1,1763 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "opensource_etika_in_20261025T0000",
+  "label": "opensource_etika_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(\"open source\" (fork OR lisensi OR etika OR etis OR timpa OR nimpa) lang:in) since_time:1792861200 until_time:1792947600",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:03:31Z",
+  "n_items": 9
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114378286495367387",
+    "url": "https://x.com/herpiko/status/2114378286495367387",
+    "twitterUrl": "https://twitter.com/herpiko/status/2114378286495367387",
+    "text": "@levifikri @gading_coder Yang sisi teknis, ini tetap putus mas, orang ga bisa trace ini upstreamnya dari mana, harus masuk ke dalam dulu. Case di mana fork-nya ini putus, maintainernya perlu mention (minimal di README), untuk nunjukin upstreamnya ini dari mana. Ini yang miss dari RC.\n\nSeteknis apa pun barang-barang ini, ada sisi non-teknis yang tidak bisa ditanggalkan. Dalam kasus ini, sisi etis membantu menambal benang merah yang putus itu. Mengkotak-kotakkan teknis dan non-teknis di kasusnya RC ini tidak membuat pemahaman / sudut pandang orang terhadap kasus ini menjadi lebih baik. They will miss the point. Open source world was build around this.\n\nKalau untuk di BlankOn itu posisinya sebagai distributor (distro), bukan sebagai tempat di mana kontribusi kode itu terjadi. Kewajiban kita (lagi-lagi dari sisi etis), cukup membawa source tarball dari upstream. Contoh source tarball-nya ada di salah satu paket ini, di file yang berakhiran orig.tar.xz\n\nhttps://t.co/nvdM5DO96p\n\nSejujurnya stance saya di sini secara pribadi (saya tidak mewakili BlankOn) masih abu-abu. Saya masih kaget bagaimana AI mendobrak banyak sekali pakem di dunia open source. Arah ke depannya bagaimana, saya juga masih meraba-raba.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 44,
+    "createdAt": "Sun Oct 25 15:27:21 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114371720400544192",
+    "conversationId": "2114023517805330606",
+    "displayTextRange": [
+     25,
+     302
+    ],
+    "inReplyToUserId": "79874857",
+    "inReplyToUsername": "levifikri",
+    "author": {
+     "type": "user",
+     "userName": "herpiko",
+     "url": "https://x.com/herpiko",
+     "twitterUrl": "https://twitter.com/herpiko",
+     "id": "1034397289656119296",
+     "name": "Herpiko Dwi Aguno",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2089600450521907200/LeHYSy0G_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1034397289656119296/1764324333",
+     "description": "",
+     "location": "Jakarta Greater Area",
+     "followers": 505,
+     "following": 257,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Aug 28 11:08:27 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 428,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 262,
+     "statusesCount": 909,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1199539653499506690"
+     ],
+     "profile_bio": {
+      "description": "https://t.co/Ts7lSnL4ZD | https://t.co/Qpp6Qx3mjU\n\nMerawat https://t.co/sNyefwfDi7 dan https://t.co/KrmsJg5w23.\n\nOpinions are my own.",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "aguno.xyz",
+          "expanded_url": "http://aguno.xyz",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/Ts7lSnL4ZD"
+         },
+         {
+          "display_url": "linktr.ee/pikobaca",
+          "expanded_url": "https://linktr.ee/pikobaca",
+          "indices": [
+           26,
+           49
+          ],
+          "url": "https://t.co/Qpp6Qx3mjU"
+         },
+         {
+          "display_url": "blankon.id",
+          "expanded_url": "https://blankon.id",
+          "indices": [
+           59,
+           82
+          ],
+          "url": "https://t.co/sNyefwfDi7"
+         },
+         {
+          "display_url": "lombokdev.github.io",
+          "expanded_url": "https://lombokdev.github.io",
+          "indices": [
+           87,
+           110
+          ],
+          "url": "https://t.co/KrmsJg5w23"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "aguno.xyz",
+          "expanded_url": "https://aguno.xyz",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/KF4RcxBhTL"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "urls": [
+      {
+       "display_url": "arsip.blankonlinux.id/sinambung/pool…",
+       "expanded_url": "https://arsip.blankonlinux.id/sinambung/pool/main/c/calamares-settings-debian/",
+       "indices": [
+        938,
+        961
+       ],
+       "url": "https://t.co/nvdM5DO96p"
+      }
+     ],
+     "user_mentions": []
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114247033456574894",
+    "url": "https://x.com/gading_coder/status/2114247033456574894",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114247033456574894",
+    "text": "proprietary (mostly) dimiliki oleh korporat-kapitalis.\nopen-source (mostly) dimiliki oleh community/dev-indie.\n\nkalo ditarik scr ethical sih, sebenernya keduanya sama2 ga etis. cuma ya namanya manusia, pastinya kontekstual melihat dari sisi kemampuan finansialnya yg jelas berbeda",
+    "source": "Twitter Web App",
+    "retweetCount": 1,
+    "replyCount": 0,
+    "likeCount": 6,
+    "quoteCount": 0,
+    "viewCount": 1191,
+    "createdAt": "Sun Oct 25 06:45:48 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114242624504856717",
+    "conversationId": "2114226764344156466",
+    "displayTextRange": [
+     0,
+     280
+    ],
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "",
+     "location": "Blockchain Universe",
+     "followers": 8510,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23163,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1609,
+     "statusesCount": 17556,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {
+      "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "nouride.com",
+          "expanded_url": "http://nouride.com",
+          "indices": [
+           44,
+           67
+          ],
+          "url": "https://t.co/5gzSx01QJg"
+         },
+         {
+          "display_url": "pod.nouverse.tech",
+          "expanded_url": "http://pod.nouverse.tech",
+          "indices": [
+           68,
+           91
+          ],
+          "url": "https://t.co/JS1BJS2qOY"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "gading.dev",
+          "expanded_url": "https://gading.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/OVUqpLnrGZ"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114226764344156466",
+    "url": "https://x.com/gading_coder/status/2114226764344156466",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114226764344156466",
+    "text": "udahlah gausah dilanjutin berhari2.\n\nbbrp hari lalu kemarin masih pd dukung orang yg ngereverse aplikasi proprietary berbayar (malah lebih parah ketimbang nimpa text GPL).\n\ntrs dibikin jadi open source dgn narasi \"gw open source-in aplikasi X\" dan lu pada bringas \"Adobe cooked\"",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 2,
+    "likeCount": 55,
+    "quoteCount": 1,
+    "viewCount": 8692,
+    "createdAt": "Sun Oct 25 05:25:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 6,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114226764344156466",
+    "displayTextRange": [
+     0,
+     278
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "",
+     "location": "Blockchain Universe",
+     "followers": 8510,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23163,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1609,
+     "statusesCount": 17556,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {
+      "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "nouride.com",
+          "expanded_url": "http://nouride.com",
+          "indices": [
+           44,
+           67
+          ],
+          "url": "https://t.co/5gzSx01QJg"
+         },
+         {
+          "display_url": "pod.nouverse.tech",
+          "expanded_url": "http://pod.nouverse.tech",
+          "indices": [
+           68,
+           91
+          ],
+          "url": "https://t.co/JS1BJS2qOY"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "gading.dev",
+          "expanded_url": "https://gading.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/OVUqpLnrGZ"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114203324602040566",
+    "url": "https://x.com/arieagung/status/2114203324602040566",
+    "twitterUrl": "https://twitter.com/arieagung/status/2114203324602040566",
+    "text": "waktu dl generative AI naik, para visual artist terusik krn orang awam pakai AI ngerasa bisa, lalu \"mengacak-ngacak\" etika dunia seni visual. saat itu tech bros adem ayem.\n\nskr giliran tech bros yg kebakaran jenggot ketika RC (anggap aja awam) \"ngacak-ngacak\" etika open source",
+    "source": "",
+    "retweetCount": 33,
+    "replyCount": 10,
+    "likeCount": 261,
+    "quoteCount": 5,
+    "viewCount": 13283,
+    "createdAt": "Sun Oct 25 03:52:07 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 40,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114203324602040566",
+    "displayTextRange": [
+     0,
+     277
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "arieagung",
+     "url": "https://x.com/arieagung",
+     "twitterUrl": "https://twitter.com/arieagung",
+     "id": "1069029215155048448",
+     "name": "Arie Agung",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1842093295465615360/ETTk1xdz_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1069029215155048448/1725754588",
+     "description": "",
+     "location": "Bandung",
+     "followers": 3367,
+     "following": 4755,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Dec 02 00:43:21 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2072,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 500,
+     "statusesCount": 8161,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Old-school dev, now enjoying vibe coding | Data miner & Digital Hoarder.\n\nhttps://t.co/PQ9wjMKAjt",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "shop.kreasi.biz.id",
+          "expanded_url": "https://shop.kreasi.biz.id",
+          "indices": [
+           74,
+           97
+          ],
+          "url": "https://t.co/PQ9wjMKAjt"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "marketoptix.com",
+          "expanded_url": "https://marketoptix.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/OXXz5cI4zK"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114178375329915094",
+    "url": "https://x.com/kuroneko_laper/status/2114178375329915094",
+    "twitterUrl": "https://twitter.com/kuroneko_laper/status/2114178375329915094",
+    "text": "@lortlimbah Yes betul, ini replyku ke banyak post yg lg viral. Krn spiritnya open source emang gtu. G bela raymond, tp lebih g ingin open source jd terbelenggu yg bikin g 'free' lg untuk d ubah, fork dll. Dan ini bahaya buat opensource",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 59,
+    "createdAt": "Sun Oct 25 02:12:58 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113938312297869769",
+    "conversationId": "2113938312297869769",
+    "displayTextRange": [
+     12,
+     235
+    ],
+    "inReplyToUserId": "1704773600937644032",
+    "inReplyToUsername": "lortlimbah",
+    "author": {
+     "type": "user",
+     "userName": "kuroneko_laper",
+     "url": "https://x.com/kuroneko_laper",
+     "twitterUrl": "https://twitter.com/kuroneko_laper",
+     "id": "78196667",
+     "name": "kuroneko",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1375805984233287686/GyQSoxQ-_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 85,
+     "following": 551,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Sep 29 02:48:15 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 34414,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 26800,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1704773600937644032",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "muhammad cikadap",
+       "screen_name": "lortlimbah"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114154079366881342",
+    "url": "https://x.com/MorphoMenelausX/status/2114154079366881342",
+    "twitterUrl": "https://twitter.com/MorphoMenelausX/status/2114154079366881342",
+    "text": "ngakak gw,\n\n\"Posisi dia kuat karena copy left, pengadilan bla bla bla\"\n\nitu karena ada perusahaan yang pake software GPL 3 dan turunannya dan dijadikan proprietary software dan di lock. \n\nmakanya pengadilan menangin, \n\nRC ga ubah open source, dan dia masih lisensi GPL 3.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 8,
+    "quoteCount": 0,
+    "viewCount": 1210,
+    "createdAt": "Sun Oct 25 00:36:26 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114154079366881342",
+    "displayTextRange": [
+     0,
+     271
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "MorphoMenelausX",
+     "url": "https://x.com/MorphoMenelausX",
+     "twitterUrl": "https://twitter.com/MorphoMenelausX",
+     "id": "1397729807564111873",
+     "name": "Yuki Anastasya 🦋",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101979904300703744/e9-5Yqf9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1397729807564111873/1789822366",
+     "description": "",
+     "location": "Capital of Internet City",
+     "followers": 9304,
+     "following": 1649,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu May 27 01:45:23 +0000 2021",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 15968,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2754,
+     "statusesCount": 48193,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1986825422454300991"
+     ],
+     "profile_bio": {
+      "description": "✨ Always Learning | ✍️ Writing smut stories on https://t.co/GVpIobOHgM | 🎨 Locally Generated Art with Stable Diffusion",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "JanitorAI.com",
+          "expanded_url": "http://JanitorAI.com",
+          "indices": [
+           47,
+           70
+          ],
+          "url": "https://t.co/GVpIobOHgM"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "discord.gg/eRhtXCfnY9",
+          "expanded_url": "https://discord.gg/eRhtXCfnY9",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/rlp5UTj2oh"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2114153371280318661",
+     "url": "https://x.com/wewegomb/status/2114153371280318661",
+     "twitterUrl": "https://twitter.com/wewegomb/status/2114153371280318661",
+     "text": "@ikiruhan @ftl_ftl @MorphoMenelausX Ga banyak yang paham soal lisensi itu, namanya software engineer tinggal pakai aja, kalau dia mau permasalahin ke pengadilan posisi dia kuat karena copyleft.\n\nudah banyak kasus yg menangin pemegang copyleft.",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 0,
+     "likeCount": 0,
+     "quoteCount": 1,
+     "viewCount": 1206,
+     "createdAt": "Sun Oct 25 00:33:37 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 0,
+     "isReply": true,
+     "inReplyToId": "2114152516292427851",
+     "conversationId": "2113958199229575204",
+     "displayTextRange": [
+      36,
+      243
+     ],
+     "inReplyToUserId": "219260351",
+     "inReplyToUsername": "ikiruhan",
+     "author": {
+      "type": "user",
+      "userName": "wewegomb",
+      "url": "https://x.com/wewegomb",
+      "twitterUrl": "https://twitter.com/wewegomb",
+      "id": "1247107238373642241",
+      "name": "Now_or_never",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1638777574196416514/jiX-xjTg_normal.jpg",
+      "coverPicture": "",
+      "description": "",
+      "location": "Mexico",
+      "followers": 339,
+      "following": 217,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Mon Apr 06 10:21:59 +0000 2020",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 40864,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 61,
+      "statusesCount": 23387,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1370348971885928449"
+      ],
+      "profile_bio": {
+       "description": "",
+       "entities": {
+        "description": {}
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {
+      "user_mentions": [
+       {
+        "id_str": "219260351",
+        "indices": [
+         0,
+         9
+        ],
+        "name": "ₕₐₙ",
+        "screen_name": "ikiruhan"
+       },
+       {
+        "id_str": "942307770",
+        "indices": [
+         10,
+         18
+        ],
+        "name": "call me vin",
+        "screen_name": "ftl_ftl"
+       },
+       {
+        "id_str": "1397729807564111873",
+        "indices": [
+         19,
+         35
+        ],
+        "name": "Yuki Anastasya 🦋",
+        "screen_name": "MorphoMenelausX"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114128536823030178",
+    "url": "https://x.com/abduns/status/2114128536823030178",
+    "twitterUrl": "https://twitter.com/abduns/status/2114128536823030178",
+    "text": "@gading_coder Nggak ada bedanya bang, GPL-3.0 itu ngebolehin dua duanya. Tanya apa aja tentang lisensi open source, biar tak bantu jawab.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 772,
+    "createdAt": "Sat Oct 24 22:54:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114023517805330606",
+    "conversationId": "2114023517805330606",
+    "displayTextRange": [
+     14,
+     137
+    ],
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "author": {
+     "type": "user",
+     "userName": "abduns",
+     "url": "https://x.com/abduns",
+     "twitterUrl": "https://twitter.com/abduns",
+     "id": "1956735603737022464",
+     "name": "Dunn",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2059692119837827072/-JuHkX12_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1956735603737022464/1789540056",
+     "description": "",
+     "location": "",
+     "followers": 35,
+     "following": 60,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Aug 16 15:12:04 +0000 2025",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 50,
+     "statusesCount": 220,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Building → https://t.co/aQWm2XAI3v in public 🚀 Open-source email marketing & transactional email for teams.",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "maildun.com",
+          "expanded_url": "http://maildun.com",
+          "indices": [
+           11,
+           34
+          ],
+          "url": "https://t.co/aQWm2XAI3v"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "maildun.com",
+          "expanded_url": "http://maildun.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/aQWm2XAI3v"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114120310966616498",
+    "url": "https://x.com/arli_ap/status/2114120310966616498",
+    "twitterUrl": "https://twitter.com/arli_ap/status/2114120310966616498",
+    "text": "Linux Foundation bukan polisi kernel dan hanya fasilitator ya? Tapi ngapain mereka bikin acara ini? Pasti pengacara top se Amerika hadir 🤭🤔\nIni legal summit adalah event hukum, bukan ilmu komputer dan AI engineering🤭\n\nhttps://t.co/Zh7dO57GWY\n\nMereka juga kasih pelatihan legal ke PM open source: \n\nhttps://t.co/IchJhjYiXS\n\nJangan lupa @linuxfoundation dibuat untuk lindungi interest Linus 😆\nLisensi GPL2, 3, atau MIT sekalipun disini baru bukti awal kalau ada sengketa hukum. Legal forensic mereka akan gali alat bukti lagi, lebih dalam. Begitulah hukum ⚖️⚖️\nDalam hukum, kebebasan mutlak tidak ada. Bahkan @linuxfoundation mendorong supaya open source tidak melanggar UU terkait monopoli 🙂\nMake it make sense! 😁",
+    "source": "Twitter for Android",
+    "retweetCount": 3,
+    "replyCount": 0,
+    "likeCount": 8,
+    "quoteCount": 0,
+    "viewCount": 458,
+    "createdAt": "Sat Oct 24 22:22:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114120310966616498",
+    "displayTextRange": [
+     0,
+     276
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "arli_ap",
+     "url": "https://x.com/arli_ap",
+     "twitterUrl": "https://twitter.com/arli_ap",
+     "id": "4508606368",
+     "name": "Arli AP",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2069949883130478592/Mnr_s6XV_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/4508606368/1669897719",
+     "description": "",
+     "location": "Depok, Jawa Barat",
+     "followers": 1923,
+     "following": 1758,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu Dec 17 01:01:10 +0000 2015",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8192,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1714,
+     "statusesCount": 23886,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120682998890697188"
+     ],
+     "profile_bio": {
+      "description": "#vibecoding in life sciences. Biochemist & Computer Scientist by training. Faculty member at @i3L_Official & #bioinformatician. Posting in 🇬🇧🇲🇨. He/His.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "github.com/Johnkecops",
+          "expanded_url": "https://github.com/Johnkecops",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/2i8AZDxaQH"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {
+     "binding_values": [
+      {
+       "key": "photo_image_full_size_large",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 419,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=800x419",
+         "width": 800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 147,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=280x150",
+         "width": 280
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "description",
+       "value": {
+        "string_value": "A neutral legal forum where leading attorneys from companies leveraging open source solutions work together to discuss issues of common interest and concern.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "domain",
+       "value": {
+        "string_value": "events.linuxfoundation.org",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_large",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 315,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=600x600",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_small",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 202,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=386x202",
+         "width": 386
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_original",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 630,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "site",
+       "value": {
+        "scribe_key": "publisher_id",
+        "type": "USER",
+        "user_value": {
+         "id_str": "14706299",
+         "path": []
+        }
+       }
+      },
+      {
+       "key": "photo_image_full_size_small",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 202,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=386x202",
+         "width": 386
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_large",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 419,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=800x419",
+         "width": 800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_small",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 76,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=144x144",
+         "width": 144
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_x_large",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 630,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_original",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 630,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_alt_text",
+       "value": {
+        "string_value": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "vanity_url",
+       "value": {
+        "scribe_key": "vanity_url",
+        "string_value": "events.linuxfoundation.org",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "photo_image_full_size",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 314,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=600x314",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_alt_text",
+       "value": {
+        "string_value": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 58.82,
+           "rgb": {
+            "blue": 41,
+            "green": 13,
+            "red": 1
+           }
+          },
+          {
+           "percentage": 21.65,
+           "rgb": {
+            "blue": 110,
+            "green": 51,
+            "red": 4
+           }
+          },
+          {
+           "percentage": 11.86,
+           "rgb": {
+            "blue": 21,
+            "green": 4,
+            "red": 0
+           }
+          },
+          {
+           "percentage": 3.93,
+           "rgb": {
+            "blue": 140,
+            "green": 110,
+            "red": 97
+           }
+          },
+          {
+           "percentage": 2.03,
+           "rgb": {
+            "blue": 213,
+            "green": 210,
+            "red": 209
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "title",
+       "value": {
+        "string_value": "The Linux Foundation Legal Summit",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "summary_photo_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 58.82,
+           "rgb": {
+            "blue": 41,
+            "green": 13,
+            "red": 1
+           }
+          },
+          {
+           "percentage": 21.65,
+           "rgb": {
+            "blue": 110,
+            "green": 51,
+            "red": 4
+           }
+          },
+          {
+           "percentage": 11.86,
+           "rgb": {
+            "blue": 21,
+            "green": 4,
+            "red": 0
+           }
+          },
+          {
+           "percentage": 3.93,
+           "rgb": {
+            "blue": 140,
+            "green": 110,
+            "red": 97
+           }
+          },
+          {
+           "percentage": 2.03,
+           "rgb": {
+            "blue": 213,
+            "green": 210,
+            "red": 209
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "summary_photo_image_x_large",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 630,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 314,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=600x314",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 58.82,
+           "rgb": {
+            "blue": 41,
+            "green": 13,
+            "red": 1
+           }
+          },
+          {
+           "percentage": 21.65,
+           "rgb": {
+            "blue": 110,
+            "green": 51,
+            "red": 4
+           }
+          },
+          {
+           "percentage": 11.86,
+           "rgb": {
+            "blue": 21,
+            "green": 4,
+            "red": 0
+           }
+          },
+          {
+           "percentage": 3.93,
+           "rgb": {
+            "blue": 140,
+            "green": 110,
+            "red": 97
+           }
+          },
+          {
+           "percentage": 2.03,
+           "rgb": {
+            "blue": 213,
+            "green": 210,
+            "red": 209
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "photo_image_full_size_x_large",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 630,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "card_url",
+       "value": {
+        "scribe_key": "card_url",
+        "string_value": "https://t.co/0Dkqrts5YE",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "summary_photo_image_original",
+       "value": {
+        "image_value": {
+         "alt": "The Linux Foundation Legal Summit. San Jose, CA. October 20-21, 2026.",
+         "height": 630,
+         "url": "https://pbs.twimg.com/card_img/2119220679711318016/tnqMTsyI?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      }
+     ],
+     "card_platform": {
+      "platform": {
+       "audience": {
+        "name": "production"
+       },
+       "device": {
+        "name": "Swift",
+        "version": "12"
+       }
+      }
+     },
+     "name": "summary_large_image",
+     "url": "https://t.co/0Dkqrts5YE",
+     "user_refs_results": [
+      {
+       "result": {
+        "__typename": "User",
+        "action_counts": {
+         "favorites_count": 8456
+        },
+        "affiliates_highlighted_label": {},
+        "avatar": {
+         "image_url": "https://pbs.twimg.com/profile_images/1546569468473745411/e-ZDBesX_normal.jpg"
+        },
+        "banner": {
+         "image_url": "https://pbs.twimg.com/profile_banners/14706299/1644592357"
+        },
+        "core": {
+         "created_at": "Thu May 08 21:46:41 +0000 2008",
+         "name": "The Linux Foundation",
+         "screen_name": "linuxfoundation"
+        },
+        "dm_permissions": {
+         "can_dm": false
+        },
+        "follow_request_sent": false,
+        "grok_translated_bio_with_availability": {
+         "is_available": false
+        },
+        "has_graduated_access": true,
+        "id": "VXNlcjoxNDcwNjI5OQ==",
+        "is_blue_verified": true,
+        "location": {
+         "location": "San Francisco, CA"
+        },
+        "media_permissions": {
+         "can_media_tag": true
+        },
+        "notifications_settings": {
+         "notifications_enabled": false
+        },
+        "parody_commentary_fan_label": "None",
+        "pinned_items": {},
+        "possibly_sensitive": false,
+        "privacy": {
+         "protected": false
+        },
+        "professional": {
+         "category": [
+          {
+           "icon_name": "IconBriefcaseStroke",
+           "id": 713,
+           "name": "Science & Technology"
+          }
+         ],
+         "professional_type": "Business",
+         "rest_id": "1489234059184250883"
+        },
+        "profile_bio": {
+         "description": "A nonprofit organization enabling mass innovation through open source. #linux #kubernetes #riscv #hyperledger #anuket #openssf #openjs #o3de and more!",
+         "entities": {
+          "description": {},
+          "url": {
+           "urls": [
+            {
+             "display_url": "linuxfoundation.org",
+             "expanded_url": "http://www.linuxfoundation.org/",
+             "indices": [
+              0,
+              23
+             ],
+             "url": "https://t.co/29EVXK62Zm"
+            }
+           ]
+          }
+         }
+        },
+        "profile_description_language": "en",
+        "profile_image_shape": "Circle",
+        "profile_metadata": {
+         "profile_interstitial_type": ""
+        },
+        "profile_translation": {
+         "translator_type": "none"
+        },
+        "relationship_counts": {
+         "followers": 595319,
+         "following": 9022
+        },
+        "relationship_perspectives": {
+         "blocked_by": false,
+         "blocking": false,
+         "followed_by": false,
+         "following": false,
+         "live_following": false,
+         "muting": false
+        },
+        "rest_id": "14706299",
+        "super_follow_eligible": false,
+        "super_followed_by": false,
+        "super_following": false,
+        "tweet_counts": {
+         "media_tweets": 17198,
+         "tweets": 44642
+        },
+        "verification": {
+         "verified": false
+        },
+        "website": {
+         "url": "https://t.co/29EVXK62Zm"
+        }
+       }
+      }
+     ]
+    },
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "urls": [
+      {
+       "display_url": "events.linuxfoundation.org/lf-legal-summi…",
+       "expanded_url": "https://events.linuxfoundation.org/lf-legal-summit/",
+       "indices": [
+        218,
+        241
+       ],
+       "url": "https://t.co/Zh7dO57GWY"
+      },
+      {
+       "display_url": "training.linuxfoundation.org/blog/new-linux…",
+       "expanded_url": "https://training.linuxfoundation.org/blog/new-linux-foundation-course-provides-basic-legal-awareness-on-antitrust-concerns-for-open-source-project-communities/",
+       "indices": [
+        298,
+        321
+       ],
+       "url": "https://t.co/IchJhjYiXS"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "14706299",
+       "indices": [
+        335,
+        351
+       ],
+       "name": "The Linux Foundation",
+       "screen_name": "linuxfoundation"
+      },
+      {
+       "id_str": "14706299",
+       "indices": [
+        607,
+        623
+       ],
+       "name": "The Linux Foundation",
+       "screen_name": "linuxfoundation"
+      }
+     ]
+    },
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113977744925302857",
+     "url": "https://x.com/arli_ap/status/2113977744925302857",
+     "twitterUrl": "https://twitter.com/arli_ap/status/2113977744925302857",
+     "text": "Analogi lain:\nSistem operasi Linux memang open source menurut developernya, yaitu Linus Torvalds. Jadi bisa dibuat banyak distro. Tapi ada busisness process yg tidak etis kalau di intervensi.\nMisal: Ada company lain yang meremix kernel Linux dengan extension proprietarynya, lalu diklaim miliknya, pasti Linus akan complain. Apalagi dia ada foundation yg oversee, yaitu @linuxfoundation 🫡\nMengapa Redhat, Ubuntu, Fedora, bahkan Microsoft (Azure Linux) bisa bikin distro sendiri, karena \"core\" busisness processnya gak diganggu gugat. Jadi dibiarkan sama Linus 🙂\nAndroid melakukannya, tapi lebih banyak di level shell/user interface, bukan terutama \"core\"nya di kernel. Android juga tetap kasih attribution ke Linus dan yayasannya, jadi aman 🙂",
+     "source": "",
+     "retweetCount": 33,
+     "replyCount": 3,
+     "likeCount": 250,
+     "quoteCount": 2,
+     "viewCount": 14680,
+     "createdAt": "Sat Oct 24 12:55:44 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 40,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113977744925302857",
+     "displayTextRange": [
+      0,
+      279
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "arli_ap",
+      "url": "https://x.com/arli_ap",
+      "twitterUrl": "https://twitter.com/arli_ap",
+      "id": "4508606368",
+      "name": "Arli AP",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2069949883130478592/Mnr_s6XV_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/4508606368/1669897719",
+      "description": "",
+      "location": "Depok, Jawa Barat",
+      "followers": 1923,
+      "following": 1758,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Thu Dec 17 01:01:10 +0000 2015",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 8192,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1714,
+      "statusesCount": 23886,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2120682998890697188"
+      ],
+      "profile_bio": {
+       "description": "#vibecoding in life sciences. Biochemist & Computer Scientist by training. Faculty member at @i3L_Official & #bioinformatician. Posting in 🇬🇧🇲🇨. He/His.",
+       "entities": {
+        "description": {},
+        "url": {
+         "urls": [
+          {
+           "display_url": "github.com/Johnkecops",
+           "expanded_url": "https://github.com/Johnkecops",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/2i8AZDxaQH"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "smarttags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": [
+       {
+        "id_str": "14706299",
+        "indices": [
+         370,
+         386
+        ],
+        "name": "The Linux Foundation",
+        "screen_name": "linuxfoundation"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114060673684750668",
+    "url": "https://x.com/nagatomatoes/status/2114060673684750668",
+    "twitterUrl": "https://twitter.com/nagatomatoes/status/2114060673684750668",
+    "text": "@txtpersahaman masalahnya bukan itu yg namanya lisensi open source ya dah lumrah main timpa2an karna emg itu salah satu fungsinya, meski banyak orang tengil asal timpa atm dan klaim tapi kalo masih menuruti rulesnya masih boleh. coba pelajari dulu masalah sebenernya.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 2209,
+    "createdAt": "Sat Oct 24 18:25:16 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113946530847535549",
+    "conversationId": "2113946530847535549",
+    "displayTextRange": [
+     15,
+     267
+    ],
+    "inReplyToUserId": "1132503272072212480",
+    "inReplyToUsername": "txtpersahaman",
+    "author": {
+     "type": "user",
+     "userName": "nagatomatoes",
+     "url": "https://x.com/nagatomatoes",
+     "twitterUrl": "https://twitter.com/nagatomatoes",
+     "id": "1653005506804592645",
+     "name": "yo",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1696062263437004800/S54u_eVU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1653005506804592645/1751187040",
+     "description": "",
+     "location": "where the truth lies",
+     "followers": 51,
+     "following": 141,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon May 01 11:56:48 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 57261,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 201,
+     "statusesCount": 5679,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "dig into the core to see the light",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1132503272072212480",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Txt dari Saham",
+       "screen_name": "txtpersahaman"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVfH2V9bANsKAAIdVqb7YJpBTAAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_PwsUAnEAoABh1v8_CxP9jwCwAHAAAAfEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBa2RWdVN6L3RwaG9oMVhFZ2Z0V2lEV0hWYW0rMkNhUVV3ZFZ0MDR3NXFCc2gxWFBncGZXMkV5SFZjb3VPSGF3UFlkVjFCNXBKcEJyaDFYeDlsZld3RGJIVmI3N3hVYklEND0AAA"
+ }
+}

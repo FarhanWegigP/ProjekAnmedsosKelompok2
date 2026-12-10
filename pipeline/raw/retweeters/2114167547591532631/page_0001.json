@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114167547591532631",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114167547591532631",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:24:54Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1355754835992326146",
+    "name": "No way",
+    "userName": "Thegood_fa",
+    "location": "Somewhere in your dream",
+    "url": "",
+    "description": "Few things better left unsaid.\nNo spam, bots/buzzers, illegal content.",
+    "protected": false,
+    "verified": false,
+    "followers": 131,
+    "following": 278,
+    "favouritesCount": 92163,
+    "statusesCount": 82736,
+    "mediaCount": 427,
+    "createdAt": "2021-01-31T05:49:08.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1355754835992326146/1784921001",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2003525703468482562/CgkXD6a9_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiUTIrUytxWk9HbHpRQUFBPT0="
+ }
+}

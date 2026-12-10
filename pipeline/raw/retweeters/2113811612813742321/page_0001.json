@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2113811612813742321",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2113811612813742321",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:42:29Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1628694728626810880",
+    "name": "Ajisaii 🍵",
+    "userName": "sybyuuu",
+    "location": "",
+    "url": "",
+    "description": "Yappppp + readddding list 🪽",
+    "protected": false,
+    "verified": false,
+    "followers": 14,
+    "following": 244,
+    "favouritesCount": 494,
+    "statusesCount": 9315,
+    "mediaCount": 57,
+    "createdAt": "2023-02-23T09:54:53.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1628694728626810880/1748971885",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1929954085991788544/dSlmVDqY_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJid3BLR2RvOXZlbGpRQUFBPT0="
+ }
+}

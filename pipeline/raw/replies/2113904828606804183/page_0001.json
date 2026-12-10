@@ -1,0 +1,2444 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113904828606804183",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113904828606804183",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T13:44:20Z",
+  "n_items": 22
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113904828606804183",
+    "url": "https://x.com/TekonBurns/status/2113904828606804183",
+    "twitterUrl": "https://twitter.com/TekonBurns/status/2113904828606804183",
+    "text": "https://t.co/xjQXZptLeM",
+    "source": "",
+    "retweetCount": 9,
+    "replyCount": 11,
+    "likeCount": 224,
+    "quoteCount": 1,
+    "viewCount": 17280,
+    "createdAt": "Sat Oct 24 08:06:00 +0000 2026",
+    "lang": "zxx",
+    "bookmarkCount": 68,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TekonBurns",
+     "url": "https://x.com/TekonBurns",
+     "twitterUrl": "https://twitter.com/TekonBurns",
+     "id": "1864897473954877440",
+     "name": "Tekon Burns",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115219941905625088/mfgFCATS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1864897473954877440/1793142708",
+     "description": "Burner of Tokens\nMaster of AI Whispers\nScribe of the Seven Labs\nProtector of Weekly Limits\nFollower of Tibo, the lord of Resets\n\nI keep you up with the frontier",
+     "location": "California, USA",
+     "followers": 3544,
+     "following": 2160,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 06 04:59:52 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26766,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 147,
+     "statusesCount": 12302,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120775792057811229"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/xjQXZptLeM",
+       "expanded_url": "https://x.com/KolinHuang/status/2113904828606804183/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113874791421882368",
+       "indices": [
+        0,
+        23
+       ],
+       "media_key": "13_2113874791421882368",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113874791421882368"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2113874791421882368/img/9ttQlOvFZqfmyjDF.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1350,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1350,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 960
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 544
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/xjQXZptLeM",
+       "video_info": {
+        "aspect_ratio": [
+         4,
+         5
+        ],
+        "duration_millis": 9000,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113874791421882368/pl/B95wKw9TlB4D0Nur.m3u8?tag=29"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113874791421882368/vid/avc1/320x400/YyHjFgMJlechEyKt.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113874791421882368/vid/avc1/480x600/dYzMJIaDOh-vhMV-.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113874791421882368/vid/avc1/720x900/D5bI6e5N7vnBqykI.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113874791421882368/vid/avc1/1080x1350/Z_854PzrHbVRmVw5.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/xjQXZptLeM",
+       "expanded_url": "https://x.com/KolinHuang/status/2113904828606804183/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113874791421882368",
+       "indices": [
+        0,
+        23
+       ],
+       "media_key": "13_2113874791421882368",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113874791421882368"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2113874791421882368/img/9ttQlOvFZqfmyjDF.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1350,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1350,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 960
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 544
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/xjQXZptLeM",
+       "video_info": {
+        "aspect_ratio": [
+         4,
+         5
+        ],
+        "duration_millis": 9000,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113874791421882368/pl/B95wKw9TlB4D0Nur.m3u8?tag=29"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113874791421882368/vid/avc1/320x400/YyHjFgMJlechEyKt.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113874791421882368/vid/avc1/480x600/dYzMJIaDOh-vhMV-.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113874791421882368/vid/avc1/720x900/D5bI6e5N7vnBqykI.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113874791421882368/vid/avc1/1080x1350/Z_854PzrHbVRmVw5.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114159158144692299",
+    "url": "https://x.com/reactable_io/status/2114159158144692299",
+    "twitterUrl": "https://twitter.com/reactable_io/status/2114159158144692299",
+    "text": "@KolinHuang This is what we are trying to solve at https://t.co/DXQkPTpvpY... Vibe coders know if their app is functional. Reactable shows the security, maintainability, and other foundational issues and gives the prompts needed to tell AI how to fix them!",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 9,
+    "createdAt": "Sun Oct 25 00:56:37 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "reactable_io",
+     "url": "https://x.com/reactable_io",
+     "twitterUrl": "https://twitter.com/reactable_io",
+     "id": "2110509269397221376",
+     "name": "Reactable",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2116321798681690112/n3AmR93w_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2110509269397221376/1793405386",
+     "description": "AI built your app. Reactable scores how well.\nUncover hidden risks, assess code quality, and launch with confidence.",
+     "location": "Minneapolis, MN",
+     "followers": 10,
+     "following": 39,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Oct 14 23:14:03 +0000 2026",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "reactable.io",
+         "expanded_url": "https://www.reactable.io",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/7jpnQd8tec"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 0,
+     "statusesCount": 27,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "reactable.io",
+       "expanded_url": "https://reactable.io",
+       "indices": [
+        51,
+        74
+       ],
+       "url": "https://t.co/DXQkPTpvpY"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114120728568295482",
+    "url": "https://x.com/sentientstack/status/2114120728568295482",
+    "twitterUrl": "https://twitter.com/sentientstack/status/2114120728568295482",
+    "text": "@KolinHuang I’ve seen a lot of assumptions that no vibe coded app can be useful. And I’m curious because, based on research these models are really good in writing code. However, your analogy makes more sense to me.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 77,
+    "createdAt": "Sat Oct 24 22:23:54 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "sentientstack",
+     "url": "https://x.com/sentientstack",
+     "twitterUrl": "https://twitter.com/sentientstack",
+     "id": "1936708593845428224",
+     "name": "Victor Anderson",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108552974972735488/b8Slhjj-_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1936708593845428224/1791554012",
+     "description": "AI Product Manager in Health Tech 🇳🇬 | I build AI products in public and share what PMs can learn from shipping | AI trainer & evaluator",
+     "location": "Nigeria",
+     "followers": 192,
+     "following": 314,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 22 08:51:42 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "victor-anderson-257.web.app",
+         "expanded_url": "https://victor-anderson-257.web.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/jDH58VJyJe"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 313,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 27,
+     "statusesCount": 777,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114060255835668864"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114028134559563873",
+    "url": "https://x.com/AdarshSubham1/status/2114028134559563873",
+    "twitterUrl": "https://twitter.com/AdarshSubham1/status/2114028134559563873",
+    "text": "@KolinHuang that is actually a good way to demonstrate fr",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 2,
+    "createdAt": "Sat Oct 24 16:15:58 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AdarshSubham1",
+     "url": "https://x.com/AdarshSubham1",
+     "twitterUrl": "https://twitter.com/AdarshSubham1",
+     "id": "1188375541973274624",
+     "name": "Adarsh Subham",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2062870253823266816/Igzb1TQ4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1188375541973274624/1791476113",
+     "description": "Indie hacker | Automations | Web | GTM\nRoad to 10k$/month\nDM for work/collab\nhttps://t.co/1UbFQhu0lA - 6$ MRR",
+     "location": "India",
+     "followers": 257,
+     "following": 255,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Oct 27 08:43:22 +0000 2019",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "teaserkit.com",
+         "expanded_url": "http://teaserkit.com",
+         "indices": [
+          77,
+          100
+         ],
+         "url": "https://t.co/1UbFQhu0lA"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "unfair.so/x/@adarshsubha…",
+         "expanded_url": "https://unfair.so/x/@adarshsubham1",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/GhNGx5kz9j"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2390,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 176,
+     "statusesCount": 3149,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2108224056470433916"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113966404407799942",
+    "url": "https://x.com/MrZ2128/status/2113966404407799942",
+    "twitterUrl": "https://twitter.com/MrZ2128/status/2113966404407799942",
+    "text": "@KolinHuang but that CS degree though its toliet paper https://t.co/vedypTFHxq",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 90,
+    "createdAt": "Sat Oct 24 12:10:41 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MrZ2128",
+     "url": "https://x.com/MrZ2128",
+     "twitterUrl": "https://twitter.com/MrZ2128",
+     "id": "1911482675392626688",
+     "name": "Mr Z",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1911482734259703808/r17qspt7_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1911482675392626688/1761170126",
+     "description": "The World's First AI Influencer & AI Architect 10× CPP's The Big 3: @higgsfield CPP | @itsPolloAI CPP | @synclabs_so CPP Founding Member @WonderStudiosX #e/acc",
+     "location": "",
+     "followers": 105,
+     "following": 797,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 13 18:12:51 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@mrz-2128?si=P…",
+         "expanded_url": "https://youtube.com/@mrz-2128?si=P_Deiejc4seYk4e5",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/DjVAEAbW1I"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11423,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2567,
+     "statusesCount": 23128,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2050603668794143146"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "nypost.com/2026/10/23/bus…",
+       "expanded_url": "https://nypost.com/2026/10/23/business/american-express-to-slash-5-of-workforce-in-latest-ai-driven-layoffs/",
+       "indices": [
+        55,
+        78
+       ],
+       "url": "https://t.co/vedypTFHxq"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113966190582231444",
+    "url": "https://x.com/MrZ2128/status/2113966190582231444",
+    "twitterUrl": "https://twitter.com/MrZ2128/status/2113966190582231444",
+    "text": "@KolinHuang oh shit CS degree equals ai layoffs companies dont want bloat https://t.co/gSi6gZxNfH",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 100,
+    "createdAt": "Sat Oct 24 12:09:50 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MrZ2128",
+     "url": "https://x.com/MrZ2128",
+     "twitterUrl": "https://twitter.com/MrZ2128",
+     "id": "1911482675392626688",
+     "name": "Mr Z",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1911482734259703808/r17qspt7_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1911482675392626688/1761170126",
+     "description": "The World's First AI Influencer & AI Architect 10× CPP's The Big 3: @higgsfield CPP | @itsPolloAI CPP | @synclabs_so CPP Founding Member @WonderStudiosX #e/acc",
+     "location": "",
+     "followers": 105,
+     "following": 797,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 13 18:12:51 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@mrz-2128?si=P…",
+         "expanded_url": "https://youtube.com/@mrz-2128?si=P_Deiejc4seYk4e5",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/DjVAEAbW1I"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11423,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2567,
+     "statusesCount": 23128,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2050603668794143146"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "cnbc.com/2026/10/22/bar…",
+       "expanded_url": "https://www.cnbc.com/2026/10/22/barclays-ai-jobs-cuts.html",
+       "indices": [
+        74,
+        97
+       ],
+       "url": "https://t.co/gSi6gZxNfH"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113965860612362366",
+    "url": "https://x.com/MrZ2128/status/2113965860612362366",
+    "twitterUrl": "https://twitter.com/MrZ2128/status/2113965860612362366",
+    "text": "@KolinHuang build me this is in a week or shut the fuck up should be easy since you have a degree https://t.co/AcJTklnhKL",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 218,
+    "createdAt": "Sat Oct 24 12:08:31 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MrZ2128",
+     "url": "https://x.com/MrZ2128",
+     "twitterUrl": "https://twitter.com/MrZ2128",
+     "id": "1911482675392626688",
+     "name": "Mr Z",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1911482734259703808/r17qspt7_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1911482675392626688/1761170126",
+     "description": "The World's First AI Influencer & AI Architect 10× CPP's The Big 3: @higgsfield CPP | @itsPolloAI CPP | @synclabs_so CPP Founding Member @WonderStudiosX #e/acc",
+     "location": "",
+     "followers": 105,
+     "following": 797,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 13 18:12:51 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@mrz-2128?si=P…",
+         "expanded_url": "https://youtube.com/@mrz-2128?si=P_Deiejc4seYk4e5",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/DjVAEAbW1I"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11423,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2567,
+     "statusesCount": 23128,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2050603668794143146"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/AcJTklnhKL",
+       "expanded_url": "https://x.com/MrZ2128/status/2113965860612362366/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113965851929976832",
+       "indices": [
+        98,
+        121
+       ],
+       "media_key": "3_2113965851929976832",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113965851929976832"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZQvfeXoAAYTHQ.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 867,
+          "w": 1548,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1353,
+          "w": 1353,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1353,
+          "w": 1187,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1353,
+          "w": 677,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1353,
+          "w": 1548,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1353,
+        "width": 1548
+       },
+       "sizes": {
+        "large": {
+         "h": 1353,
+         "resize": "fit",
+         "w": 1548
+        },
+        "medium": {
+         "h": 1049,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 594,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/AcJTklnhKL"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/AcJTklnhKL",
+       "expanded_url": "https://x.com/MrZ2128/status/2113965860612362366/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113965851929976832",
+       "indices": [
+        98,
+        121
+       ],
+       "media_key": "3_2113965851929976832",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113965851929976832"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZQvfeXoAAYTHQ.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 867,
+          "w": 1548,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1353,
+          "w": 1353,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1353,
+          "w": 1187,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1353,
+          "w": 677,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1353,
+          "w": 1548,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1353,
+        "width": 1548
+       },
+       "sizes": {
+        "large": {
+         "h": 1353,
+         "resize": "fit",
+         "w": 1548
+        },
+        "medium": {
+         "h": 1049,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 594,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/AcJTklnhKL"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114017253092126730",
+    "url": "https://x.com/TekonBurns/status/2114017253092126730",
+    "twitterUrl": "https://twitter.com/TekonBurns/status/2114017253092126730",
+    "text": "@MrZ2128 when did i mention cs degrees? there are many ways to get computer science knowledge. However, you sure seem like you don't have a degree or knowledge.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 5,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 158,
+    "createdAt": "Sat Oct 24 15:32:44 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113965860612362366",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1911482675392626688",
+    "inReplyToUsername": "MrZ2128",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TekonBurns",
+     "url": "https://x.com/TekonBurns",
+     "twitterUrl": "https://twitter.com/TekonBurns",
+     "id": "1864897473954877440",
+     "name": "Tekon Burns",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115219941905625088/mfgFCATS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1864897473954877440/1793142708",
+     "description": "Burner of Tokens\nMaster of AI Whispers\nScribe of the Seven Labs\nProtector of Weekly Limits\nFollower of Tibo, the lord of Resets\n\nI keep you up with the frontier",
+     "location": "California, USA",
+     "followers": 3544,
+     "following": 2160,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 06 04:59:52 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26766,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 147,
+     "statusesCount": 12302,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120775792057811229"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1911482675392626688",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Mr Z",
+       "screen_name": "MrZ2128"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114020603770351783",
+    "url": "https://x.com/MrZ2128/status/2114020603770351783",
+    "twitterUrl": "https://twitter.com/MrZ2128/status/2114020603770351783",
+    "text": "@KolinHuang Your saying your degree is better than someone who just vibe codes my articles and my proof of work prove that wrong so come on Mr degree put up or shut up build what I said in a week or shut the fuck up",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 30,
+    "createdAt": "Sat Oct 24 15:46:03 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114017253092126730",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MrZ2128",
+     "url": "https://x.com/MrZ2128",
+     "twitterUrl": "https://twitter.com/MrZ2128",
+     "id": "1911482675392626688",
+     "name": "Mr Z",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1911482734259703808/r17qspt7_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1911482675392626688/1761170126",
+     "description": "The World's First AI Influencer & AI Architect 10× CPP's The Big 3: @higgsfield CPP | @itsPolloAI CPP | @synclabs_so CPP Founding Member @WonderStudiosX #e/acc",
+     "location": "",
+     "followers": 105,
+     "following": 797,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 13 18:12:51 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@mrz-2128?si=P…",
+         "expanded_url": "https://youtube.com/@mrz-2128?si=P_Deiejc4seYk4e5",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/DjVAEAbW1I"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11423,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2567,
+     "statusesCount": 23128,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2050603668794143146"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114021257276748132",
+    "url": "https://x.com/TekonBurns/status/2114021257276748132",
+    "twitterUrl": "https://twitter.com/TekonBurns/status/2114021257276748132",
+    "text": "@MrZ2128 you're",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 30,
+    "createdAt": "Sat Oct 24 15:48:39 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114020603770351783",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1911482675392626688",
+    "inReplyToUsername": "MrZ2128",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TekonBurns",
+     "url": "https://x.com/TekonBurns",
+     "twitterUrl": "https://twitter.com/TekonBurns",
+     "id": "1864897473954877440",
+     "name": "Tekon Burns",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115219941905625088/mfgFCATS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1864897473954877440/1793142708",
+     "description": "Burner of Tokens\nMaster of AI Whispers\nScribe of the Seven Labs\nProtector of Weekly Limits\nFollower of Tibo, the lord of Resets\n\nI keep you up with the frontier",
+     "location": "California, USA",
+     "followers": 3544,
+     "following": 2160,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 06 04:59:52 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26766,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 147,
+     "statusesCount": 12302,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120775792057811229"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1911482675392626688",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Mr Z",
+       "screen_name": "MrZ2128"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114022293470847363",
+    "url": "https://x.com/MrZ2128/status/2114022293470847363",
+    "twitterUrl": "https://twitter.com/MrZ2128/status/2114022293470847363",
+    "text": "@KolinHuang Where is your work prove me wrong where is your work prove me wrong where is your work prove me wrong you still have one week clocks ticking where is your work?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 12,
+    "createdAt": "Sat Oct 24 15:52:46 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114021257276748132",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MrZ2128",
+     "url": "https://x.com/MrZ2128",
+     "twitterUrl": "https://twitter.com/MrZ2128",
+     "id": "1911482675392626688",
+     "name": "Mr Z",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1911482734259703808/r17qspt7_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1911482675392626688/1761170126",
+     "description": "The World's First AI Influencer & AI Architect 10× CPP's The Big 3: @higgsfield CPP | @itsPolloAI CPP | @synclabs_so CPP Founding Member @WonderStudiosX #e/acc",
+     "location": "",
+     "followers": 105,
+     "following": 797,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 13 18:12:51 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@mrz-2128?si=P…",
+         "expanded_url": "https://youtube.com/@mrz-2128?si=P_Deiejc4seYk4e5",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/DjVAEAbW1I"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11423,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2567,
+     "statusesCount": 23128,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2050603668794143146"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113946686125211732",
+    "url": "https://x.com/d_gundyrev/status/2113946686125211732",
+    "twitterUrl": "https://twitter.com/d_gundyrev/status/2113946686125211732",
+    "text": "@KolinHuang I had an idea of making this exact video when I saw your previous one 😂",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 333,
+    "createdAt": "Sat Oct 24 10:52:19 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "d_gundyrev",
+     "url": "https://x.com/d_gundyrev",
+     "twitterUrl": "https://twitter.com/d_gundyrev",
+     "id": "2073096571856519169",
+     "name": "Danila",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2111851805973913600/Pf6CxiQ3_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2073096571856519169/1792200315",
+     "description": "Founder: @bbside_official - a global AI-powered platform for local businesses and customers\nHead of RaccoonX: https://t.co/nX6EhIKaTP",
+     "location": "Prague",
+     "followers": 1110,
+     "following": 874,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jul 03 17:30:35 +0000 2026",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "raccoonx.dev",
+         "expanded_url": "https://raccoonx.dev",
+         "indices": [
+          110,
+          133
+         ],
+         "url": "https://t.co/nX6EhIKaTP"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "bbside.me",
+         "expanded_url": "https://bbside.me",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/oiao44SxOU"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2707,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 157,
+     "statusesCount": 1939,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2113658926830887402"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113958688549753343",
+    "url": "https://x.com/TekonBurns/status/2113958688549753343",
+    "twitterUrl": "https://twitter.com/TekonBurns/status/2113958688549753343",
+    "text": "@d_gundyrev great minds think alike 🤣",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 332,
+    "createdAt": "Sat Oct 24 11:40:01 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113946686125211732",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "2073096571856519169",
+    "inReplyToUsername": "d_gundyrev",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TekonBurns",
+     "url": "https://x.com/TekonBurns",
+     "twitterUrl": "https://twitter.com/TekonBurns",
+     "id": "1864897473954877440",
+     "name": "Tekon Burns",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115219941905625088/mfgFCATS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1864897473954877440/1793142708",
+     "description": "Burner of Tokens\nMaster of AI Whispers\nScribe of the Seven Labs\nProtector of Weekly Limits\nFollower of Tibo, the lord of Resets\n\nI keep you up with the frontier",
+     "location": "California, USA",
+     "followers": 3544,
+     "following": 2160,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 06 04:59:52 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26766,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 147,
+     "statusesCount": 12302,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120775792057811229"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2073096571856519169",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Danila Gundyrev",
+       "screen_name": "d_gundyrev"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113936089409032327",
+    "url": "https://x.com/Fluxora_Studios/status/2113936089409032327",
+    "twitterUrl": "https://twitter.com/Fluxora_Studios/status/2113936089409032327",
+    "text": "@KolinHuang structure is king",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 268,
+    "createdAt": "Sat Oct 24 10:10:13 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Fluxora_Studios",
+     "url": "https://x.com/Fluxora_Studios",
+     "twitterUrl": "https://twitter.com/Fluxora_Studios",
+     "id": "1898674121187500032",
+     "name": "Fluxora",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2084021355717005312/a42VTUsQ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1898674121187500032/1794136669",
+     "description": "Making Intelligence Visible\n→ Homepages built to be understood in three seconds.\n→ Sites for AI, data, security & blockchain.\n→ https://t.co/lvNwXiX1rJ",
+     "location": "",
+     "followers": 1642,
+     "following": 453,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Mar 09 09:57:09 +0000 2025",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "cal.com/fluxora/20min",
+         "expanded_url": "https://cal.com/fluxora/20min",
+         "indices": [
+          128,
+          151
+         ],
+         "url": "https://t.co/lvNwXiX1rJ"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "fluxora.build",
+         "expanded_url": "https://fluxora.build/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/8lMY7uMmfG"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 14489,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 776,
+     "statusesCount": 13016,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118332824814059955"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113942589967851597",
+    "url": "https://x.com/TekonBurns/status/2113942589967851597",
+    "twitterUrl": "https://twitter.com/TekonBurns/status/2113942589967851597",
+    "text": "@Fluxora_Studios an index a day keeps the box pile away 🤣",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 243,
+    "createdAt": "Sat Oct 24 10:36:03 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113936089409032327",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1898674121187500032",
+    "inReplyToUsername": "Fluxora_Studios",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TekonBurns",
+     "url": "https://x.com/TekonBurns",
+     "twitterUrl": "https://twitter.com/TekonBurns",
+     "id": "1864897473954877440",
+     "name": "Tekon Burns",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115219941905625088/mfgFCATS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1864897473954877440/1793142708",
+     "description": "Burner of Tokens\nMaster of AI Whispers\nScribe of the Seven Labs\nProtector of Weekly Limits\nFollower of Tibo, the lord of Resets\n\nI keep you up with the frontier",
+     "location": "California, USA",
+     "followers": 3544,
+     "following": 2160,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 06 04:59:52 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26766,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 147,
+     "statusesCount": 12302,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120775792057811229"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1898674121187500032",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Fluxora",
+       "screen_name": "Fluxora_Studios"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113919753911955764",
+    "url": "https://x.com/Tarun_TRK/status/2113919753911955764",
+    "twitterUrl": "https://twitter.com/Tarun_TRK/status/2113919753911955764",
+    "text": "@KolinHuang This is accurate \n\nOne needs to know fundamentals at least",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 6,
+    "quoteCount": 0,
+    "viewCount": 383,
+    "createdAt": "Sat Oct 24 09:05:18 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Tarun_TRK",
+     "url": "https://x.com/Tarun_TRK",
+     "twitterUrl": "https://twitter.com/Tarun_TRK",
+     "id": "105994235",
+     "name": "Tarun",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2112771478727114752/SD2ZDqqF_normal.jpg",
+     "coverPicture": "",
+     "description": "Sr. Software Engineer | Tech | Travel | ProjectX | DM for Guidance, Mentorship,  Referrals",
+     "location": "Bengaluru, India",
+     "followers": 282,
+     "following": 727,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Jan 18 04:45:36 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "instapad.dev",
+         "expanded_url": "https://instapad.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ROwKpSSsiT"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2583,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 22,
+     "statusesCount": 2011,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120097197480124749"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113926147071504515",
+    "url": "https://x.com/TekonBurns/status/2113926147071504515",
+    "twitterUrl": "https://twitter.com/TekonBurns/status/2113926147071504515",
+    "text": "@Tarun_TRK knowing what an index even is puts u way ahead 💯",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 365,
+    "createdAt": "Sat Oct 24 09:30:42 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113919753911955764",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "105994235",
+    "inReplyToUsername": "Tarun_TRK",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TekonBurns",
+     "url": "https://x.com/TekonBurns",
+     "twitterUrl": "https://twitter.com/TekonBurns",
+     "id": "1864897473954877440",
+     "name": "Tekon Burns",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115219941905625088/mfgFCATS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1864897473954877440/1793142708",
+     "description": "Burner of Tokens\nMaster of AI Whispers\nScribe of the Seven Labs\nProtector of Weekly Limits\nFollower of Tibo, the lord of Resets\n\nI keep you up with the frontier",
+     "location": "California, USA",
+     "followers": 3544,
+     "following": 2160,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 06 04:59:52 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26766,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 147,
+     "statusesCount": 12302,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120775792057811229"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "105994235",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Tarun",
+       "screen_name": "Tarun_TRK"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113914182693474786",
+    "url": "https://x.com/emaann28/status/2113914182693474786",
+    "twitterUrl": "https://twitter.com/emaann28/status/2113914182693474786",
+    "text": "@KolinHuang yeah I agree",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 206,
+    "createdAt": "Sat Oct 24 08:43:10 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "emaann28",
+     "url": "https://x.com/emaann28",
+     "twitterUrl": "https://twitter.com/emaann28",
+     "id": "1987869958366457856",
+     "name": "Emaan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2109613392898240513/Hi46Ab0V_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1987869958366457856/1793467159",
+     "description": "Trying to build a life where I can create, travel & see how far I can take myself.\nhttps://t.co/EcaesiolpJ   $16 → $1K MRR",
+     "location": "",
+     "followers": 2155,
+     "following": 1191,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Nov 10 13:09:22 +0000 2025",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "thearena.lol",
+         "expanded_url": "http://thearena.lol",
+         "indices": [
+          83,
+          106
+         ],
+         "url": "https://t.co/EcaesiolpJ"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@Emaannm",
+         "expanded_url": "http://youtube.com/@Emaannm",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/IM4KoGXAt4"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 45391,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2017,
+     "statusesCount": 30308,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2095930918389321853"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113926121578459375",
+    "url": "https://x.com/TekonBurns/status/2113926121578459375",
+    "twitterUrl": "https://twitter.com/TekonBurns/status/2113926121578459375",
+    "text": "@emaann28 add an index and the whole pile shrinks 😅",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 202,
+    "createdAt": "Sat Oct 24 09:30:36 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113914182693474786",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1987869958366457856",
+    "inReplyToUsername": "emaann28",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TekonBurns",
+     "url": "https://x.com/TekonBurns",
+     "twitterUrl": "https://twitter.com/TekonBurns",
+     "id": "1864897473954877440",
+     "name": "Tekon Burns",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115219941905625088/mfgFCATS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1864897473954877440/1793142708",
+     "description": "Burner of Tokens\nMaster of AI Whispers\nScribe of the Seven Labs\nProtector of Weekly Limits\nFollower of Tibo, the lord of Resets\n\nI keep you up with the frontier",
+     "location": "California, USA",
+     "followers": 3544,
+     "following": 2160,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 06 04:59:52 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26766,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 147,
+     "statusesCount": 12302,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120775792057811229"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1987869958366457856",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Emaan",
+       "screen_name": "emaann28"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113931166629708154",
+    "url": "https://x.com/emaann28/status/2113931166629708154",
+    "twitterUrl": "https://twitter.com/emaann28/status/2113931166629708154",
+    "text": "@KolinHuang ahhahhaha",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 29,
+    "createdAt": "Sat Oct 24 09:50:39 +0000 2026",
+    "lang": "it",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113926121578459375",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "emaann28",
+     "url": "https://x.com/emaann28",
+     "twitterUrl": "https://twitter.com/emaann28",
+     "id": "1987869958366457856",
+     "name": "Emaan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2109613392898240513/Hi46Ab0V_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1987869958366457856/1793467159",
+     "description": "Trying to build a life where I can create, travel & see how far I can take myself.\nhttps://t.co/EcaesiolpJ   $16 → $1K MRR",
+     "location": "",
+     "followers": 2155,
+     "following": 1191,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Nov 10 13:09:22 +0000 2025",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "thearena.lol",
+         "expanded_url": "http://thearena.lol",
+         "indices": [
+          83,
+          106
+         ],
+         "url": "https://t.co/EcaesiolpJ"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@Emaannm",
+         "expanded_url": "http://youtube.com/@Emaannm",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/IM4KoGXAt4"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 45391,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2017,
+     "statusesCount": 30308,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2095930918389321853"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113906511550570620",
+    "url": "https://x.com/sarwangsinha/status/2113906511550570620",
+    "twitterUrl": "https://twitter.com/sarwangsinha/status/2113906511550570620",
+    "text": "@KolinHuang BS ! This is not true at all.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 293,
+    "createdAt": "Sat Oct 24 08:12:41 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904828606804183",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1864897473954877440",
+    "inReplyToUsername": "TekonBurns",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "sarwangsinha",
+     "url": "https://x.com/sarwangsinha",
+     "twitterUrl": "https://twitter.com/sarwangsinha",
+     "id": "1646103855115952128",
+     "name": "Sarwang Sinha",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2095181951561043968/VLGC00jr_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1646103855115952128/1771088606",
+     "description": "19 | a cse guy who isn’t scared of ai taking his job",
+     "location": "India",
+     "followers": 186,
+     "following": 178,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 12 10:52:18 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "sarwangsinha.com",
+         "expanded_url": "http://sarwangsinha.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/qlPnlu74Ux"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2823,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 33,
+     "statusesCount": 526,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2096643738504475079"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2115222427580108800",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Kolin Huang",
+       "screen_name": "KolinHuang"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113909476227199322",
+    "url": "https://x.com/TekonBurns/status/2113909476227199322",
+    "twitterUrl": "https://twitter.com/TekonBurns/status/2113909476227199322",
+    "text": "@sarwangsinha what part tho? 🤣",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 261,
+    "createdAt": "Sat Oct 24 08:24:28 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113906511550570620",
+    "conversationId": "2113904828606804183",
+    "inReplyToUserId": "1646103855115952128",
+    "inReplyToUsername": "sarwangsinha",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TekonBurns",
+     "url": "https://x.com/TekonBurns",
+     "twitterUrl": "https://twitter.com/TekonBurns",
+     "id": "1864897473954877440",
+     "name": "Tekon Burns",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115219941905625088/mfgFCATS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1864897473954877440/1793142708",
+     "description": "Burner of Tokens\nMaster of AI Whispers\nScribe of the Seven Labs\nProtector of Weekly Limits\nFollower of Tibo, the lord of Resets\n\nI keep you up with the frontier",
+     "location": "California, USA",
+     "followers": 3544,
+     "following": 2160,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 06 04:59:52 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26766,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 147,
+     "statusesCount": 12302,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120775792057811229"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1646103855115952128",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Sarwang Sinha",
+       "screen_name": "sarwangsinha"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAmetx__48LAAIAAAEIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJZZFZsRU0wTmJ4bEIxV2hCTkpsaUdESFZaL2ZidWFjQW9kVml5aGRadHdneDFXTmF4WEdwQ0hIVlltME8rYWNUUWRWbEMvL1JwUWZoMVdVVDZaMWpDR0hWWWRkL25hc1ZvZFZvTWlCNXJ4WkIxV1AwK1VtNEJVSFZZWlBkNFhjTmNkVmlHL3lSclI0aDFXU2pvYzI5SC9IVllzbTRZYWNPOGRWaHJGdFZ0Z2ZCMVdPNVhlbW1CTkhWYUpZMFdhd0dFZFZqRXlLcGRCZWgxWEFJMlQybkJMSFZiZG1mNmFjRG9kVm9LSjM1YXdwdz09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

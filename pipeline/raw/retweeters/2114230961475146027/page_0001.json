@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114230961475146027",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114230961475146027",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:40:11Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "166945156",
+    "name": "A Anan Rafsanjani",
+    "userName": "ananrafs",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 440,
+    "following": 600,
+    "favouritesCount": 656,
+    "statusesCount": 10113,
+    "mediaCount": 55,
+    "createdAt": "2010-07-15T11:11:24.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/166945156/1610266524",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1612347048585728001/4-0Cl5qF_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhc3BhalE0L3VXbHpRQUFBPT0="
+ }
+}

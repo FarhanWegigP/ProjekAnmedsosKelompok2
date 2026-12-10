@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114207670164922378",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114207670164922378",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:41:43Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1241781582324592640",
+    "name": "couch potato",
+    "userName": "shldcx",
+    "location": "",
+    "url": "https://t.co/VBDxZL7tce",
+    "description": "personal acc: @aq_shl | Tech | Game | Meme | ID/EN \n| #ぼっち・ざ・ろっく | #ガルクラ | #けいおん\nheader: https://t.co/xB2W5GAupL",
+    "protected": false,
+    "verified": false,
+    "followers": 610,
+    "following": 1536,
+    "favouritesCount": 91367,
+    "statusesCount": 26009,
+    "mediaCount": 1088,
+    "createdAt": "2020-03-22T17:39:59.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1241781582324592640/1785742634",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1268193383199076359/U5CMbbfr_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiaS9abmoydTZjbHpRQUFBPT0="
+ }
+}

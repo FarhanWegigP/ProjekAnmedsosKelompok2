@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2118721930106908863",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2118721930106908863",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:36:48Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "29404603",
+    "name": "Irvan Putra",
+    "userName": "irvanipy",
+    "location": "Jakarta, Indonesia",
+    "url": "",
+    "description": "Semestanya",
+    "protected": false,
+    "verified": false,
+    "followers": 880,
+    "following": 1015,
+    "favouritesCount": 36984,
+    "statusesCount": 11257,
+    "mediaCount": 8,
+    "createdAt": "2009-04-07T07:19:56.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/29404603/1586234381",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1555095484531818496/Ksy3qEpt_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJicy9LbWg5Nm1jbXpRQUFBPT0="
+ }
+}

@@ -1,0 +1,433 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113961822990807144",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113961822990807144",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:21:20Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113897454211039405",
+    "url": "https://x.com/gibranfahrel/status/2113897454211039405",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113897454211039405",
+    "text": "Pertanyaan gue darj case ini, kalo emg gamau ada project yg on top of it kenapa mereka open source in the first place tuh yg bikin gue bingung. Terlepas masalah etis atau enggak, tp brrti NotProton ini pengennya org contribute tapi nggak ngefork atau gimana sih?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 44,
+    "likeCount": 75,
+    "quoteCount": 6,
+    "viewCount": 22007,
+    "createdAt": "Sat Oct 24 07:36:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 31,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113853435615551894",
+     "url": "https://x.com/turfaul/status/2113853435615551894",
+     "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+     "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+     "source": "",
+     "retweetCount": 33,
+     "replyCount": 34,
+     "likeCount": 289,
+     "quoteCount": 19,
+     "viewCount": 92477,
+     "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 97,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113853435615551894",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "turfaul",
+      "url": "https://x.com/turfaul",
+      "twitterUrl": "https://twitter.com/turfaul",
+      "id": "298805140",
+      "name": "dokter turfa",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+      "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+      "location": "Sumedang, Jawa Barat",
+      "followers": 1044,
+      "following": 648,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Sat May 14 23:57:44 +0000 2011",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "turfa.id",
+          "expanded_url": "https://turfa.id/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/wPsM7iC5aX"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 505,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1261,
+      "statusesCount": 23010,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1812448132707270893"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": []
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113961822990807144",
+    "url": "https://x.com/anjasnat/status/2113961822990807144",
+    "twitterUrl": "https://twitter.com/anjasnat/status/2113961822990807144",
+    "text": "@gibranfahrel ya fungsinya biar project begini tuh ada maintain berkelanjutan dan transparan, ya masa lu kerja romusha anjir, bikin ginian tuh butuh duit tenaga waktu banyak–biasanya ini tipikal korporat besar tp most of them gamau ambil project ginian karena dinilai terlalu kecil/ beresiko,",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 201,
+    "createdAt": "Sat Oct 24 11:52:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113897454211039405",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "anjasnat",
+     "url": "https://x.com/anjasnat",
+     "twitterUrl": "https://twitter.com/anjasnat",
+     "id": "1455308360287285253",
+     "name": "Anjas Natrium",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1493424466487300097/CQ4MV2DR_normal.jpg",
+     "coverPicture": "",
+     "description": "cek hp pacarmu pasti ada aku",
+     "location": "",
+     "followers": 5,
+     "following": 11,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Nov 01 22:59:07 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1782,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 87,
+     "statusesCount": 1893,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1715556755051258322"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113962381491703912",
+    "url": "https://x.com/anjasnat/status/2113962381491703912",
+    "twitterUrl": "https://twitter.com/anjasnat/status/2113962381491703912",
+    "text": "@gibranfahrel makanya dicari bisnis modelnya biar dapet income terus dan transparan disaat yang sama, karena tau sendiri kan masalah security buat produk ginian juga penting dan gak murah, jadi dengan bikin opensource semua ahlinya ahli bisa contribute tanpa harus minta fee korporat besar",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 30,
+    "createdAt": "Sat Oct 24 11:54:41 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113961822990807144",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1455308360287285253",
+    "inReplyToUsername": "anjasnat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "anjasnat",
+     "url": "https://x.com/anjasnat",
+     "twitterUrl": "https://twitter.com/anjasnat",
+     "id": "1455308360287285253",
+     "name": "Anjas Natrium",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1493424466487300097/CQ4MV2DR_normal.jpg",
+     "coverPicture": "",
+     "description": "cek hp pacarmu pasti ada aku",
+     "location": "",
+     "followers": 5,
+     "following": 11,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Nov 01 22:59:07 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1782,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 87,
+     "statusesCount": 1893,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1715556755051258322"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113963200299573434",
+    "url": "https://x.com/anjasnat/status/2113963200299573434",
+    "twitterUrl": "https://twitter.com/anjasnat/status/2113963200299573434",
+    "text": "@gibranfahrel lagian si kokoh2 itu jg ngide banget bikin gratis, matiin dapur orang, tar dibales sama/ sepadan nanges\n\npadahal sering podcast sm ust felix tp kyknya deket sm ustad masih tetep di kegelapan wkwkw",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 30,
+    "createdAt": "Sat Oct 24 11:57:57 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113962381491703912",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1455308360287285253",
+    "inReplyToUsername": "anjasnat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "anjasnat",
+     "url": "https://x.com/anjasnat",
+     "twitterUrl": "https://twitter.com/anjasnat",
+     "id": "1455308360287285253",
+     "name": "Anjas Natrium",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1493424466487300097/CQ4MV2DR_normal.jpg",
+     "coverPicture": "",
+     "description": "cek hp pacarmu pasti ada aku",
+     "location": "",
+     "followers": 5,
+     "following": 11,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Nov 01 22:59:07 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1782,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 87,
+     "statusesCount": 1893,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1715556755051258322"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-zWkh__-kLAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZrMFQ2QnF3YUIxV0VvamgyZ0N0SFZaT1ZKWWFvTG9kVmsyVjhWb1FhQT09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

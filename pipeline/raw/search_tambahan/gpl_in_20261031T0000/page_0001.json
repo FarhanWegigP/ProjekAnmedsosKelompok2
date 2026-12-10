@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "gpl_in_20261031T0000",
+  "label": "gpl_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((gpl OR gplv3 OR \"gpl-3\" OR \"gpl 3\") lang:in) since_time:1793379600 until_time:1793466000",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T09:59:59Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2116558145246118351",
+    "url": "https://x.com/ibamarief/status/2116558145246118351",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2116558145246118351",
+    "text": "@iamerickdamon @PerkaraAI AGPL 3.0 rencananya, lebih \"ramah\" dibanding GPL 3.0 yang heboh kemarin",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 875,
+    "createdAt": "Sat Oct 31 15:49:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 3,
+    "isReply": true,
+    "inReplyToId": "2116549743010779262",
+    "conversationId": "2116500288467321058",
+    "displayTextRange": [
+     26,
+     97
+    ],
+    "inReplyToUserId": "1690641880260943872",
+    "inReplyToUsername": "iamerickdamon",
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13289,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {
+      "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "kawalibam.org",
+          "expanded_url": "http://kawalibam.org",
+          "indices": [
+           98,
+           121
+          ],
+          "url": "https://t.co/G6KlP6Hk68"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "kawalibam.org",
+          "expanded_url": "http://kawalibam.org",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/G6KlP6Hk68"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1690641880260943872",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Eric Damon",
+       "screen_name": "iamerickdamon"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        15,
+        25
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHV-Ga0nawc8KAAIdX4ZrSdrBzwAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_Mh5sAnEAoABh1v8yHmv9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRYNFpyU2RyQnp3PT0AAA"
+ }
+}

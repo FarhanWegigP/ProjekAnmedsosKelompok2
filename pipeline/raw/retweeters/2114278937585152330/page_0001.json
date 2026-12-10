@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114278937585152330",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114278937585152330",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:40:32Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1316901689295663105",
+    "name": "Pejuang",
+    "userName": "seijisuzuki6",
+    "location": "",
+    "url": "",
+    "description": "Only Me For Jobs. Lawan Para Dinasti Kerajaan Mulyono.",
+    "protected": false,
+    "verified": false,
+    "followers": 126,
+    "following": 149,
+    "favouritesCount": 3150,
+    "statusesCount": 14939,
+    "mediaCount": 978,
+    "createdAt": "2020-10-16T00:40:28.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1316901689295663105/1794439645",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2053002390819979264/CDZ2gi6U_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJidzVaYTNodlR0bHpRQUFBPT0="
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114401881632247852",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114401881632247852",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:33:20Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1739575508923473920",
+    "name": "Wanderer",
+    "userName": "la_lunaestrella",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 10,
+    "following": 29,
+    "favouritesCount": 396,
+    "statusesCount": 1083,
+    "mediaCount": 8,
+    "createdAt": "2023-12-26T09:15:33.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1739575508923473920/1703695778",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1811361132566978560/QSUGruVx_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhOGw3Ym5yc0NnbHpRQUFBPT0="
+ }
+}

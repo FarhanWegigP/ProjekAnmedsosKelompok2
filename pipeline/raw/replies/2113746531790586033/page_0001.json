@@ -1,0 +1,569 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113746531790586033",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113746531790586033",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:17:42Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113746531790586033",
+    "url": "https://x.com/rhgps/status/2113746531790586033",
+    "twitterUrl": "https://twitter.com/rhgps/status/2113746531790586033",
+    "text": "youtuber gagap-AI kebelet jadi pengen kek pewdiepie",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 37,
+    "quoteCount": 0,
+    "viewCount": 1432,
+    "createdAt": "Fri Oct 23 21:36:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 3,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113746531790586033",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rhgps",
+     "url": "https://x.com/rhgps",
+     "twitterUrl": "https://twitter.com/rhgps",
+     "id": "1508865958395486208",
+     "name": "harapan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1637907782421688320/BDZuPlN0_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1508865958395486208/1653304534",
+     "description": "Investment and Stocks # ML Engineer. Hiking, Mountaineering and Photography. {Tweets are my own} 🇬🇧",
+     "location": "London, England",
+     "followers": 585,
+     "following": 526,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Mar 29 17:58:25 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23468,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 309,
+     "statusesCount": 6239,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113653327330410954",
+     "url": "https://x.com/overclocked_cat/status/2113653327330410954",
+     "twitterUrl": "https://twitter.com/overclocked_cat/status/2113653327330410954",
+     "text": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+     "source": "",
+     "retweetCount": 142,
+     "replyCount": 76,
+     "likeCount": 1345,
+     "quoteCount": 69,
+     "viewCount": 209505,
+     "createdAt": "Fri Oct 23 15:26:37 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 361,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113653327330410954",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "overclocked_cat",
+      "url": "https://x.com/overclocked_cat",
+      "twitterUrl": "https://twitter.com/overclocked_cat",
+      "id": "1677339551491297285",
+      "name": "zay",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+      "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+      "location": "",
+      "followers": 474,
+      "following": 375,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "youtu.be/HPOcLm0fMws",
+          "expanded_url": "https://youtu.be/HPOcLm0fMws",
+          "indices": [
+           25,
+           48
+          ],
+          "url": "https://t.co/5KxN4pLLMi"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "sunflair.dev",
+          "expanded_url": "https://sunflair.dev/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/bgsY3Y6t2V"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 5540,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 740,
+      "statusesCount": 6320,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1985737673873768807"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "github.com/raymondchins/B…",
+        "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+        "indices": [
+         25,
+         48
+        ],
+        "url": "https://t.co/2BZIgAGYao"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114003898755379589",
+    "url": "https://x.com/ifeigen_/status/2114003898755379589",
+    "twitterUrl": "https://twitter.com/ifeigen_/status/2114003898755379589",
+    "text": "@rhgps bro pake modus operandi yg sama di tech ky pas di finance. ya wassalam dikulitin",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 65,
+    "createdAt": "Sat Oct 24 14:39:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113746531790586033",
+    "conversationId": "2113746531790586033",
+    "inReplyToUserId": "1508865958395486208",
+    "inReplyToUsername": "rhgps",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ifeigen_",
+     "url": "https://x.com/ifeigen_",
+     "twitterUrl": "https://twitter.com/ifeigen_",
+     "id": "1960405868056637440",
+     "name": "ifeigen【YT】",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108889212087074816/rm4Lmo2H_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1960405868056637440/1793651567",
+     "description": "Orchestral media composer based in Jakarta. For work inquiries, please contact: music@ifeigen.com (◜ᴗ◝)",
+     "location": "",
+     "followers": 50,
+     "following": 69,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Aug 26 18:16:12 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ifeigen.com",
+         "expanded_url": "https://ifeigen.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/2Icl0EDimV"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9712,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 78,
+     "statusesCount": 1134,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2109336594629197827"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1508865958395486208",
+       "indices": [
+        0,
+        6
+       ],
+       "name": "harapan",
+       "screen_name": "rhgps"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113802907732861358",
+    "url": "https://x.com/iamerickdamon/status/2113802907732861358",
+    "twitterUrl": "https://twitter.com/iamerickdamon/status/2113802907732861358",
+    "text": "@rhgps dulu pas saham kebelet ternak uang muridnya\nterus pas bitcoin web3 juga\nsekarang AI 😂\n\ndulu mgkin mudah bego2in publik cari views &amp; duit krn sistem finance ga transparan \n\nbeda dgn di tech yg transparan &amp; ethics culture\n\ngak segampang ngebegoin audiens finance lu @raymondchins",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 0,
+    "likeCount": 6,
+    "quoteCount": 0,
+    "viewCount": 178,
+    "createdAt": "Sat Oct 24 01:21:00 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113746531790586033",
+    "conversationId": "2113746531790586033",
+    "inReplyToUserId": "1508865958395486208",
+    "inReplyToUsername": "rhgps",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "iamerickdamon",
+     "url": "https://x.com/iamerickdamon",
+     "twitterUrl": "https://twitter.com/iamerickdamon",
+     "id": "1690641880260943872",
+     "name": "Eric Damon",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2085723220758687744/h9dpplDF_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1690641880260943872/1750308598",
+     "description": "follow for teas & truth.",
+     "location": "",
+     "followers": 190,
+     "following": 228,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Aug 13 08:30:21 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18021,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 229,
+     "statusesCount": 4331,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1508865958395486208",
+       "indices": [
+        0,
+        6
+       ],
+       "name": "harapan",
+       "screen_name": "rhgps"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        279,
+        292
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-yhPp__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZuTllieHJ4aFIxVnZJdVFtdUd1SFZXSlJZU1hnTEU9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

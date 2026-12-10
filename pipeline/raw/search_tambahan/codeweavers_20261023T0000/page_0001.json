@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "codeweavers_20261023T0000",
+  "label": "codeweavers",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(codeweavers OR (crossover wine)) since_time:1792688400 until_time:1792774800",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:01:03Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113417625829019964",
+    "url": "https://x.com/ericosabino/status/2113417625829019964",
+    "twitterUrl": "https://twitter.com/ericosabino/status/2113417625829019964",
+    "text": "Has anyone here used CrossOver by @CodeWeavers regularly on Mac?\n\nI’m considering buying it since so many Steam games don’t have native macOS support.\n\nWould love to hear about your experience with it!\n\n#MacGaming #Steam",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 92,
+    "createdAt": "Thu Oct 22 23:50:02 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113417625829019964",
+    "displayTextRange": [
+     0,
+     220
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "ericosabino",
+     "url": "https://x.com/ericosabino",
+     "twitterUrl": "https://twitter.com/ericosabino",
+     "id": "753822896",
+     "name": "Érico Sabino",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2009479074654175232/VSFQi5Dd_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/753822896/1770664554",
+     "description": "",
+     "location": "Oakville, ON. Canada",
+     "followers": 116,
+     "following": 226,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Aug 12 21:32:12 +0000 2012",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 823,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 31,
+     "statusesCount": 436,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Follower of Christ, 2 x dad, husband, musician. Tech Manager by day, GameDev and Founder of Infinity Bound at night 🎮 Games are coming! Subscribe for news 👇",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "infinitybound.com",
+          "expanded_url": "http://www.infinitybound.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/mU0vEnUP1a"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [
+      {
+       "indices": [
+        203,
+        213
+       ],
+       "text": "MacGaming"
+      },
+      {
+       "indices": [
+        214,
+        220
+       ],
+       "text": "Steam"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "34625529",
+       "indices": [
+        34,
+        46
+       ],
+       "name": "CodeWeavers",
+       "screen_name": "CodeWeavers"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVReIiGWkTwKAAIdVF4iIZaRPAAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_Nf9sAnEAoABh1v81_2v9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRWRjRpSVphUlBBPT0AAA"
+ }
+}

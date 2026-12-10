@@ -1,0 +1,282 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114231063522464130",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114231063522464130",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:39:41Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114230961475146027",
+    "url": "https://x.com/Nandapagi/status/2114230961475146027",
+    "twitterUrl": "https://twitter.com/Nandapagi/status/2114230961475146027",
+    "text": "You know what, gw setuju sama Raymond\nFight me ✊",
+    "source": "Twitter Web App",
+    "retweetCount": 1,
+    "replyCount": 5,
+    "likeCount": 11,
+    "quoteCount": 1,
+    "viewCount": 5328,
+    "createdAt": "Sun Oct 25 05:41:56 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 2,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114230961475146027",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Nandapagi",
+     "url": "https://x.com/Nandapagi",
+     "twitterUrl": "https://twitter.com/Nandapagi",
+     "id": "313178249",
+     "name": "Nanda",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1848554988454481921/GX44YAyU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/313178249/1678796183",
+     "description": "+10Y software eng yapper, suka stress karena terlalu helpful dikantor, bikin silo yg ngga perlu, intinya saya skill issue",
+     "location": "Yogyakarta, Indonesia",
+     "followers": 2456,
+     "following": 384,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Jun 08 08:02:18 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "adplist.org/mentors/nanda-…",
+         "expanded_url": "https://adplist.org/mentors/nanda-nugraha",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fbgf3ej0Pu"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1052,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 889,
+     "statusesCount": 9417,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1034462052025155584"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114231063522464130",
+    "url": "https://x.com/Nandapagi/status/2114231063522464130",
+    "twitterUrl": "https://twitter.com/Nandapagi/status/2114231063522464130",
+    "text": "Raymond WordPress",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 13,
+    "quoteCount": 1,
+    "viewCount": 1442,
+    "createdAt": "Sun Oct 25 05:42:20 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114230961475146027",
+    "conversationId": "2114230961475146027",
+    "inReplyToUserId": "313178249",
+    "inReplyToUsername": "Nandapagi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Nandapagi",
+     "url": "https://x.com/Nandapagi",
+     "twitterUrl": "https://twitter.com/Nandapagi",
+     "id": "313178249",
+     "name": "Nanda",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1848554988454481921/GX44YAyU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/313178249/1678796183",
+     "description": "+10Y software eng yapper, suka stress karena terlalu helpful dikantor, bikin silo yg ngga perlu, intinya saya skill issue",
+     "location": "Yogyakarta, Indonesia",
+     "followers": 2456,
+     "following": 384,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Jun 08 08:02:18 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "adplist.org/mentors/nanda-…",
+         "expanded_url": "https://adplist.org/mentors/nanda-nugraha",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fbgf3ej0Pu"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1052,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 889,
+     "statusesCount": 9417,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1034462052025155584"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114260136919523462",
+    "url": "https://x.com/rwp1byte/status/2114260136919523462",
+    "twitterUrl": "https://twitter.com/rwp1byte/status/2114260136919523462",
+    "text": "@Nandapagi Gojekan setara messi",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 267,
+    "createdAt": "Sun Oct 25 07:37:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114231063522464130",
+    "conversationId": "2114230961475146027",
+    "inReplyToUserId": "313178249",
+    "inReplyToUsername": "Nandapagi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rwp1byte",
+     "url": "https://x.com/rwp1byte",
+     "twitterUrl": "https://twitter.com/rwp1byte",
+     "id": "1288055849668104194",
+     "name": "Raymond WP 黄",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1570848506382004224/BP-hqNzw_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1288055849668104194/1708482257",
+     "description": "UAJY'18, NCKU'23 | 📍Taiwan | one day i will become to AI engineer of the world",
+     "location": "Hsinchu, Taiwan",
+     "followers": 955,
+     "following": 740,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Jul 28 10:17:11 +0000 2020",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/RayWP",
+         "expanded_url": "http://github.com/RayWP",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/v9n5KA1uVp"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6026,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 711,
+     "statusesCount": 5794,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1995897953220002018"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "313178249",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Nanda",
+       "screen_name": "Nandapagi"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAJ8tx__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFYxeGtoOXRnaGgxWFFmTmFXbEdDSFZkQjI1ZmIwU3M9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

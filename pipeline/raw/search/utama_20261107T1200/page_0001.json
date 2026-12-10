@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "kind": "search",
+  "job_id": "utama_20261107T1200",
+  "label": "utama",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(bridgeplay OR notproton OR \"raymond chin\" OR raymondchins) since_time:1794027600 until_time:1794049200",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:15:02Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2118937799391068353",
+    "url": "https://x.com/dgn_2n/status/2118937799391068353",
+    "twitterUrl": "https://twitter.com/dgn_2n/status/2118937799391068353",
+    "text": "@99propaganda Raymond chin juga keknya",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 48,
+    "createdAt": "Sat Nov 07 05:25:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2118697270811983917",
+    "conversationId": "2118697270811983917",
+    "displayTextRange": [
+     14,
+     38
+    ],
+    "inReplyToUserId": "1427095335084515333",
+    "inReplyToUsername": "99propaganda",
+    "author": {
+     "type": "user",
+     "userName": "dgn_2n",
+     "url": "https://x.com/dgn_2n",
+     "twitterUrl": "https://twitter.com/dgn_2n",
+     "id": "2045524596367953920",
+     "name": "pangemanann",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2046449233348468736/ClC0Cyyg_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2045524596367953920/1776746547",
+     "description": "",
+     "location": "",
+     "followers": 1,
+     "following": 30,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Apr 18 15:27:53 +0000 2026",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 383,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4,
+     "statusesCount": 34,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "hilanglah",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1427095335084515333",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "key",
+       "screen_name": "99propaganda"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHWf6s7HaQMEKAAIdZ_qzsdpAwQAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb7-j9YAnEAoABh1vv6P1f9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRaL3F6c2RwQXdRPT0AAA"
+ }
+}

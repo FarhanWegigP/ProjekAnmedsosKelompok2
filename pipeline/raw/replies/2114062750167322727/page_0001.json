@@ -1,0 +1,1831 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114062750167322727",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114062750167322727",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:08:11Z",
+  "n_items": 7
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114062750167322727",
+    "url": "https://x.com/gading_coder/status/2114062750167322727",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114062750167322727",
+    "text": "\"open issuenya delivered semua\"\nmeanwhile cara gw kelarinnya:\n\n-&gt; agent: *report ke gw kalo ada new issue di github\n-&gt; gw suruh agent: \"yaudah spawn claude opus 5.5 effort xhigh di server, fix issuenya, test e2e\"\n-&gt; agent: \"siap\"\n\nfixed dlm 30menit, ga buka laptop sama sekali. https://t.co/fjvhBoB7CI",
+    "source": "",
+    "retweetCount": 3,
+    "replyCount": 3,
+    "likeCount": 45,
+    "quoteCount": 1,
+    "viewCount": 2220,
+    "createdAt": "Sat Oct 24 18:33:31 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 14,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114062750167322727",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8507,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23156,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1609,
+     "statusesCount": 17556,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/fjvhBoB7CI",
+       "expanded_url": "https://x.com/gading_coder/status/2114062750167322727/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114062741694758912",
+       "indices": [
+        287,
+        310
+       ],
+       "media_key": "3_2114062741694758912",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114062741694758912"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVao3N-awAAEoXi.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 529,
+          "w": 945,
+          "x": 0,
+          "y": 808
+         },
+         {
+          "h": 945,
+          "w": 945,
+          "x": 0,
+          "y": 600
+         },
+         {
+          "h": 1077,
+          "w": 945,
+          "x": 0,
+          "y": 534
+         },
+         {
+          "h": 1890,
+          "w": 945,
+          "x": 0,
+          "y": 127
+         },
+         {
+          "h": 2048,
+          "w": 945,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2048,
+        "width": 945
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 945
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 554
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 314
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/fjvhBoB7CI"
+      },
+      {
+       "display_url": "pic.x.com/fjvhBoB7CI",
+       "expanded_url": "https://x.com/gading_coder/status/2114062750167322727/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114062741694812161",
+       "indices": [
+        287,
+        310
+       ],
+       "media_key": "3_2114062741694812161",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114062741694812161"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVao3N-bkAEMHWd.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 529,
+          "w": 945,
+          "x": 0,
+          "y": 604
+         },
+         {
+          "h": 945,
+          "w": 945,
+          "x": 0,
+          "y": 396
+         },
+         {
+          "h": 1077,
+          "w": 945,
+          "x": 0,
+          "y": 330
+         },
+         {
+          "h": 1890,
+          "w": 945,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2048,
+          "w": 945,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2048,
+        "width": 945
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 945
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 554
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 314
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/fjvhBoB7CI"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/fjvhBoB7CI",
+       "expanded_url": "https://x.com/gading_coder/status/2114062750167322727/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114062741694758912",
+       "indices": [
+        287,
+        310
+       ],
+       "media_key": "3_2114062741694758912",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114062741694758912"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVao3N-awAAEoXi.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 529,
+          "w": 945,
+          "x": 0,
+          "y": 808
+         },
+         {
+          "h": 945,
+          "w": 945,
+          "x": 0,
+          "y": 600
+         },
+         {
+          "h": 1077,
+          "w": 945,
+          "x": 0,
+          "y": 534
+         },
+         {
+          "h": 1890,
+          "w": 945,
+          "x": 0,
+          "y": 127
+         },
+         {
+          "h": 2048,
+          "w": 945,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2048,
+        "width": 945
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 945
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 554
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 314
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/fjvhBoB7CI"
+      },
+      {
+       "display_url": "pic.x.com/fjvhBoB7CI",
+       "expanded_url": "https://x.com/gading_coder/status/2114062750167322727/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114062741694812161",
+       "indices": [
+        287,
+        310
+       ],
+       "media_key": "3_2114062741694812161",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114062741694812161"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVao3N-bkAEMHWd.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 529,
+          "w": 945,
+          "x": 0,
+          "y": 604
+         },
+         {
+          "h": 945,
+          "w": 945,
+          "x": 0,
+          "y": 396
+         },
+         {
+          "h": 1077,
+          "w": 945,
+          "x": 0,
+          "y": 330
+         },
+         {
+          "h": 1890,
+          "w": 945,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2048,
+          "w": 945,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2048,
+        "width": 945
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 945
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 554
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 314
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/fjvhBoB7CI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113904562432294921",
+     "url": "https://x.com/stupivoid/status/2113904562432294921",
+     "twitterUrl": "https://twitter.com/stupivoid/status/2113904562432294921",
+     "text": "@gading_coder dan mantepnya open issuenya delivered semua, nice bang https://t.co/IE4pKWBKZK",
+     "source": "",
+     "retweetCount": 1,
+     "replyCount": 1,
+     "likeCount": 1,
+     "quoteCount": 1,
+     "viewCount": 2520,
+     "createdAt": "Sat Oct 24 08:04:56 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 0,
+     "isReply": true,
+     "inReplyToId": "2113833086337331610",
+     "conversationId": "2113833086337331610",
+     "inReplyToUserId": "1058332716209340416",
+     "inReplyToUsername": "gading_coder",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "stupivoid",
+      "url": "https://x.com/stupivoid",
+      "twitterUrl": "https://twitter.com/stupivoid",
+      "id": "776708856965570560",
+      "name": "coup de grâce",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1785967203302735872/qfqOklBV_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/776708856965570560/1782128396",
+      "description": "",
+      "location": "Yogyakarta, Indonesia",
+      "followers": 82,
+      "following": 359,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Fri Sep 16 09:06:36 +0000 2016",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 733,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 51,
+      "statusesCount": 1152,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2097671425452810642"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/IE4pKWBKZK",
+        "expanded_url": "https://x.com/stupivoid/status/2113904562432294921/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113904555041910784",
+        "indices": [
+         69,
+         92
+        ],
+        "media_key": "3_2113904555041910784",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113904555041910784"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVYY_ixacAAn7-_.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 722,
+           "w": 1290,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1290,
+           "w": 1290,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1452,
+           "w": 1274,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1452,
+           "w": 726,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1452,
+           "w": 1290,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1452,
+         "width": 1290
+        },
+        "sizes": {
+         "large": {
+          "h": 1452,
+          "resize": "fit",
+          "w": 1290
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 1066
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 604
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/IE4pKWBKZK"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/IE4pKWBKZK",
+        "expanded_url": "https://x.com/stupivoid/status/2113904562432294921/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113904555041910784",
+        "indices": [
+         69,
+         92
+        ],
+        "media_key": "3_2113904555041910784",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113904555041910784"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVYY_ixacAAn7-_.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 722,
+           "w": 1290,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1290,
+           "w": 1290,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1452,
+           "w": 1274,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1452,
+           "w": 726,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1452,
+           "w": 1290,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1452,
+         "width": 1290
+        },
+        "sizes": {
+         "large": {
+          "h": 1452,
+          "resize": "fit",
+          "w": 1290
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 1066
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 604
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/IE4pKWBKZK"
+       }
+      ],
+      "user_mentions": [
+       {
+        "id_str": "1058332716209340416",
+        "indices": [
+         0,
+         13
+        ],
+        "name": "Gading ᵍⁿ | Indie Dev 👻",
+        "screen_name": "gading_coder"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114154253044650097",
+    "url": "https://x.com/chlovelyn/status/2114154253044650097",
+    "twitterUrl": "https://twitter.com/chlovelyn/status/2114154253044650097",
+    "text": "@gading_coder agent汇报新issue这个流程挺顺",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 47,
+    "createdAt": "Sun Oct 25 00:37:07 +0000 2026",
+    "lang": "zh",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114062750167322727",
+    "conversationId": "2114062750167322727",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "chlovelyn",
+     "url": "https://x.com/chlovelyn",
+     "twitterUrl": "https://twitter.com/chlovelyn",
+     "id": "2071148290301923329",
+     "name": "曹板神",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2109104129197121536/U7HGawDV_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2071148290301923329/1793007639",
+     "description": "AI工具实测员｜只说真话不吹牛\n每天拆一个AI省钱路子\n保持平常心\n板神带你看这世界的枝枝蔓蔓",
+     "location": "",
+     "followers": 5917,
+     "following": 6175,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 28 08:27:19 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19423,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 191,
+     "statusesCount": 18113,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114072757634015386",
+    "url": "https://x.com/ifeigen_/status/2114072757634015386",
+    "twitterUrl": "https://twitter.com/ifeigen_/status/2114072757634015386",
+    "text": "@gading_coder &gt;single binary jd ga bloat\n&gt;64mb ram only\n&gt;bisa dipanggil lewat tele, wa\n\nsok keren. (gua sebel) https://t.co/VbacvwNP37",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 1,
+    "viewCount": 495,
+    "createdAt": "Sat Oct 24 19:13:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114062750167322727",
+    "conversationId": "2114062750167322727",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ifeigen_",
+     "url": "https://x.com/ifeigen_",
+     "twitterUrl": "https://twitter.com/ifeigen_",
+     "id": "1960405868056637440",
+     "name": "ifeigen【YT】",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108889212087074816/rm4Lmo2H_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1960405868056637440/1793651567",
+     "description": "Orchestral media composer based in Jakarta. For work inquiries, please contact: music@ifeigen.com (◜ᴗ◝)",
+     "location": "",
+     "followers": 50,
+     "following": 69,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Aug 26 18:16:12 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ifeigen.com",
+         "expanded_url": "https://ifeigen.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/2Icl0EDimV"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9712,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 78,
+     "statusesCount": 1134,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2109336594629197827"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/VbacvwNP37",
+       "expanded_url": "https://x.com/ifeigen_/status/2114072757634015386/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114072736587014144",
+       "indices": [
+        120,
+        143
+       ],
+       "media_key": "16_2114072736587014144",
+       "media_results": {
+        "result": {
+         "media_key": "16_2114072736587014144"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HVax8_2bYAAyqmd.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 196,
+        "width": 480
+       },
+       "sizes": {
+        "large": {
+         "h": 196,
+         "resize": "fit",
+         "w": 480
+        },
+        "medium": {
+         "h": 196,
+         "resize": "fit",
+         "w": 480
+        },
+        "small": {
+         "h": 196,
+         "resize": "fit",
+         "w": 480
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/VbacvwNP37",
+       "video_info": {
+        "aspect_ratio": [
+         120,
+         49
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HVax8_2bYAAyqmd.mp4"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/VbacvwNP37",
+       "expanded_url": "https://x.com/ifeigen_/status/2114072757634015386/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114072736587014144",
+       "indices": [
+        120,
+        143
+       ],
+       "media_key": "16_2114072736587014144",
+       "media_results": {
+        "result": {
+         "media_key": "16_2114072736587014144"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HVax8_2bYAAyqmd.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 196,
+        "width": 480
+       },
+       "sizes": {
+        "large": {
+         "h": 196,
+         "resize": "fit",
+         "w": 480
+        },
+        "medium": {
+         "h": 196,
+         "resize": "fit",
+         "w": 480
+        },
+        "small": {
+         "h": 196,
+         "resize": "fit",
+         "w": 480
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/VbacvwNP37",
+       "video_info": {
+        "aspect_ratio": [
+         120,
+         49
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HVax8_2bYAAyqmd.mp4"
+         }
+        ]
+       }
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114066938565738735",
+    "url": "https://x.com/gading_coder/status/2114066938565738735",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114066938565738735",
+    "text": "kira2 kyk gini workflow gw.\n\ndan gw bahkan bisa fix issue ini ketika lagi lampu merah sambilan nyetir wkwk",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 388,
+    "createdAt": "Sat Oct 24 18:50:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2114062750167322727",
+    "conversationId": "2114062750167322727",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8507,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23156,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1609,
+     "statusesCount": 17556,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113852937357422913",
+     "url": "https://x.com/gading_coder/status/2113852937357422913",
+     "twitterUrl": "https://twitter.com/gading_coder/status/2113852937357422913",
+     "text": "@tibudiyanto always-on agent assistant and orchestrator: https://t.co/fmU0jlpsoo\ncoding assistant: https://t.co/SJY9u8kvG7\n\nnouride (control) multiple session claude code https://t.co/C91QNs1sCs",
+     "source": "",
+     "retweetCount": 1,
+     "replyCount": 2,
+     "likeCount": 3,
+     "quoteCount": 1,
+     "viewCount": 764,
+     "createdAt": "Sat Oct 24 04:39:48 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 0,
+     "isReply": true,
+     "inReplyToId": "2113815320796524790",
+     "conversationId": "2113815320796524790",
+     "inReplyToUserId": "866758911583338496",
+     "inReplyToUsername": "tibudiyanto",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "gading_coder",
+      "url": "https://x.com/gading_coder",
+      "twitterUrl": "https://twitter.com/gading_coder",
+      "id": "1058332716209340416",
+      "name": "Gading ᵍⁿ | Indie Dev 👻",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+      "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+      "location": "Blockchain Universe",
+      "followers": 8507,
+      "following": 881,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "nouride.com",
+          "expanded_url": "http://nouride.com",
+          "indices": [
+           44,
+           67
+          ],
+          "url": "https://t.co/5gzSx01QJg"
+         },
+         {
+          "display_url": "pod.nouverse.tech",
+          "expanded_url": "http://pod.nouverse.tech",
+          "indices": [
+           68,
+           91
+          ],
+          "url": "https://t.co/JS1BJS2qOY"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "gading.dev",
+          "expanded_url": "https://gading.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/OVUqpLnrGZ"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 23156,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1609,
+      "statusesCount": 17556,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2117629619159593281"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/C91QNs1sCs",
+        "expanded_url": "https://x.com/gading_coder/status/2113852937357422913/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113852930004799488",
+        "indices": [
+         171,
+         194
+        ],
+        "media_key": "3_2113852930004799488",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113852930004799488"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXqCkha0AARI0A.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 654,
+           "w": 1168,
+           "x": 522,
+           "y": 0
+          },
+          {
+           "h": 654,
+           "w": 654,
+           "x": 1036,
+           "y": 0
+          },
+          {
+           "h": 654,
+           "w": 574,
+           "x": 1116,
+           "y": 0
+          },
+          {
+           "h": 654,
+           "w": 327,
+           "x": 1313,
+           "y": 0
+          },
+          {
+           "h": 654,
+           "w": 1690,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 654,
+         "width": 1690
+        },
+        "sizes": {
+         "large": {
+          "h": 654,
+          "resize": "fit",
+          "w": 1690
+         },
+         "medium": {
+          "h": 464,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 263,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/C91QNs1sCs"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/C91QNs1sCs",
+        "expanded_url": "https://x.com/gading_coder/status/2113852937357422913/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113852930004799488",
+        "indices": [
+         171,
+         194
+        ],
+        "media_key": "3_2113852930004799488",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113852930004799488"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXqCkha0AARI0A.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 654,
+           "w": 1168,
+           "x": 522,
+           "y": 0
+          },
+          {
+           "h": 654,
+           "w": 654,
+           "x": 1036,
+           "y": 0
+          },
+          {
+           "h": 654,
+           "w": 574,
+           "x": 1116,
+           "y": 0
+          },
+          {
+           "h": 654,
+           "w": 327,
+           "x": 1313,
+           "y": 0
+          },
+          {
+           "h": 654,
+           "w": 1690,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 654,
+         "width": 1690
+        },
+        "sizes": {
+         "large": {
+          "h": 654,
+          "resize": "fit",
+          "w": 1690
+         },
+         "medium": {
+          "h": 464,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 263,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/C91QNs1sCs"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "nouride.com",
+        "expanded_url": "https://nouride.com",
+        "indices": [
+         57,
+         80
+        ],
+        "url": "https://t.co/fmU0jlpsoo"
+       },
+       {
+        "display_url": "claude.com/product/claude…",
+        "expanded_url": "https://claude.com/product/claude-code",
+        "indices": [
+         99,
+         122
+        ],
+        "url": "https://t.co/SJY9u8kvG7"
+       }
+      ],
+      "user_mentions": [
+       {
+        "id_str": "866758911583338496",
+        "indices": [
+         0,
+         12
+        ],
+        "name": "theo budiyanto",
+        "screen_name": "tibudiyanto"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114071654980784520",
+    "url": "https://x.com/gading_coder/status/2114071654980784520",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114071654980784520",
+    "text": "\"kenapa ga langsung suruh always on agentnya yg fix?\"\n\nalways-on harness itu ga lebih baik drpd coding harness. gw udah pengalaman dari openclaw hermes dan nouride ini...\n\nmereka punya design dan workflow yg berbeda, always-on harness biasanya bawa initial context lebih banyak.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 144,
+    "createdAt": "Sat Oct 24 19:08:54 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114066938565738735",
+    "conversationId": "2114062750167322727",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8507,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23156,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1609,
+     "statusesCount": 17556,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114071778654028003",
+    "url": "https://x.com/gading_coder/status/2114071778654028003",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114071778654028003",
+    "text": "coding harness itu dia harnessnya udh didesain fokus utk ngoding, udah pasti lebih optimize lah utk kerjaan ngoding, bahkan bisa lebih hemat konteks.\n\nya sesimple karena ga perlu bawa memory daily lu, dan tool2nya pun udah didesain fokus utk ngoding, pasti hasilnya lebih better.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 119,
+    "createdAt": "Sat Oct 24 19:09:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114071654980784520",
+    "conversationId": "2114062750167322727",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8507,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23156,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1609,
+     "statusesCount": 17556,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114072216744952222",
+    "url": "https://x.com/gading_coder/status/2114072216744952222",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114072216744952222",
+    "text": "dan yes, gw ga jadiin https://t.co/fmU0jlpsoo utk capable di segala hal.\n\nya sbnrnya coding bisa aja, tapi fokusnya bukan untuk itu. makanya gw design nouride bisa control coding harness by default. \n\ngw kasih built-in skillsnya, hehe",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 110,
+    "createdAt": "Sat Oct 24 19:11:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114071778654028003",
+    "conversationId": "2114062750167322727",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8507,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23156,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1609,
+     "statusesCount": 17556,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "nouride.com",
+       "expanded_url": "https://nouride.com",
+       "indices": [
+        22,
+        45
+       ],
+       "url": "https://t.co/fmU0jlpsoo"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_Lzud__98LAAIAAABoRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFjZFZyRDRLTm9SaUIxVy9CZUZHNUJ4SFZheCtPUWJJSm9kVnJGNjlKc0JuaDFXc1JUMFdnRGpIVmFzcmdpYndPOGRWcWplMkp2UVp3PT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113693559291539877",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113693559291539877",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:34:28Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113693559291539877",
+    "url": "https://x.com/pisangbiruku/status/2113693559291539877",
+    "twitterUrl": "https://twitter.com/pisangbiruku/status/2113693559291539877",
+    "text": "@masabersiapp ini mah ga perlu REA, emang ngefork aja cuma ga punya etika",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 334,
+    "createdAt": "Fri Oct 23 18:06:29 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113650898232803596",
+    "conversationId": "2113650898232803596",
+    "inReplyToUserId": "1188648460666322945",
+    "inReplyToUsername": "masabersiapp",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pisangbiruku",
+     "url": "https://x.com/pisangbiruku",
+     "twitterUrl": "https://twitter.com/pisangbiruku",
+     "id": "2008977352035061761",
+     "name": "Pisang Biru",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2027683516201472000/IGoIu9e8_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 5,
+     "following": 22,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Jan 07 19:01:49 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 408,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 6,
+     "statusesCount": 130,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1188648460666322945",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "f | 晨曦",
+       "screen_name": "masabersiapp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113778141055549576",
+    "url": "https://x.com/masabersiapp/status/2113778141055549576",
+    "twitterUrl": "https://twitter.com/masabersiapp/status/2113778141055549576",
+    "text": "@pisangbiruku \"emang ngefork aja cuma ga punya etika\" maaf bgt mas berhubung saya bukan background IT, ini maksudnya gimana ya? soalnya saya pas baca case-nya cuma bisa berkesimpulan \"ohh jiplak gapake atm ni orang\"",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 193,
+    "createdAt": "Fri Oct 23 23:42:35 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113693559291539877",
+    "conversationId": "2113650898232803596",
+    "inReplyToUserId": "2008977352035061761",
+    "inReplyToUsername": "pisangbiruku",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "masabersiapp",
+     "url": "https://x.com/masabersiapp",
+     "twitterUrl": "https://twitter.com/masabersiapp",
+     "id": "1188648460666322945",
+     "name": "f | 晨曦",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1774942772681981952/S3YbRYjZ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1188648460666322945/1786375353",
+     "description": "",
+     "location": "Indonesia",
+     "followers": 1185,
+     "following": 946,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Oct 28 02:47:44 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 16380,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 482,
+     "statusesCount": 12705,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118699712035574133"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2008977352035061761",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Pisang Biru",
+       "screen_name": "pisangbiruku"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAIwiG__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZWa1g1WnB4cFIxVnBnVWZtZ0NJSFZVeVN4aGFBUXc9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

@@ -1,0 +1,252 @@
+[
+ {
+  "id": "T1035",
+  "induk": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+  "teks": "@user Dia kagak forking itu bang, tapi beneran nge clone dari sumbernya. Awkwk ngakak betul"
+ },
+ {
+  "id": "T1700",
+  "induk": "@user @raymondchins anjir cape ya, selevel raymond mau ngefork release baru aja musti ada PR..",
+  "teks": "mungkin salah satu dari masalahnya juga adalah karena setelah era AI, project open source ini makin susah nyari cara buat monetisasinya, jadi maintainer nya jadi ikutan sensi juga 😅\n\nsebenernya kalau mau harusnya kayaknya raymond bisa dan punya budget juga kalau instead of ngefork notproton build langsung on top of wine. atau even nge slopfork wine nya juga."
+ },
+ {
+  "id": "T1244",
+  "induk": "@user Tapi ya bangga sih ... Dulu prindavan sering ngefork juga Rom orang sampe dihina, mungkin lupa izin dan taro original author",
+  "teks": "@user @user drama corvus itu bukan fork lol.\ntake over repo + pling(hosting dibayar) prindapan ngekick dev indo padahal aslinya hasil collab orang indo sama prindapan.\nbocil tau apa"
+ },
+ {
+  "id": "T1973",
+  "induk": "Debatnya menurutku tentang: \n\n1. Doing right things vs doing things right\n\n2. Dan bukan masalah itu di fork, tapi masalah forknya bypassing paid toolsnya code weavers.\n\nMental modelnya beda.",
+  "teks": "@user Jd apakah libreoffice hal yg buruk? \nhttps://t.co/5ioyNkthHE jg bikin xfree86 ilang, mariadb (fork yg bikin redhat, debian dll buang mysql),. Dan emang dr jaman masih pake svn (bukan git apalagi github) hal ini yg bikin open source itu kuat dan banyak alternative buat kita"
+ },
+ {
+  "id": "T1113",
+  "induk": "@user @user buset kalem bang, orang nanya di-savage-in gimana mau ngerti bang, justru gue nanya ini supaya bisa punya pemahaman yang lebih bener, pertanyaan gue selanjutnya, emang nggak ada license yang protect case kaya gini? bener-bener pilihannya cuma GPL-3?",
+  "teks": "@user @user open source buat contributed, sengaja gpl 3 biar kalau ada competitor implementasi lebih baik source codenya juga ikut open source. intinya kan karena raymond bikin whine sementara author baper mau nya tetap pakai crossover"
+ },
+ {
+  "id": "T0787",
+  "induk": "@user @user @raymondchins pasti marah dia",
+  "teks": "@user @user @raymondchins Bikin aja kali Yah “JembatanMainan” 🤣🤣🤣"
+ },
+ {
+  "id": "T2175",
+  "induk": "@user @user sama tapi beda, fork itu keliatan dan tercatat project upstream nya bercabang kemana.\nkalo clone trus taro repo sendiri hilang itu alurnya, jadi bisa selfclaim.\n\ndari situ aja dari awalnya uda ada niat kurang baik",
+  "teks": "@user @user Well, terlalu berlebihan kalau sampai menyimpulkan niat karena beda metode itu aja 😅 \n\nWajar juga flow yang git clone repo sesuatu then improve di situ then git push ke repo lain. Apalagi kalau the whole process dilakukan AI model, tergantung AI nya mau fork atau clone"
+ },
+ {
+  "id": "T1913",
+  "induk": "@user @user yang lo sebutin itu mah copyright bukan copyleft 🤣\n\nlucu banget juga orang2 yang nge like pada fomo",
+  "teks": "@user @user baca lagi yang bener.. lu kira copyleft itu ga ada proteksi apa.. justru itu sama kuat dengan copyright. \n\nbedain sama permissive license yang emang creator nya udah lepas tangan dan terserah mau diapain aja."
+ },
+ {
+  "id": "T0507",
+  "induk": "Jadi.. bedanya pake NotProton langsung apa?",
+  "teks": "@user Kalau pakai NotProton tidak ada watermark gueh"
+ },
+ {
+  "id": "T2491",
+  "induk": "",
+  "teks": "Open source sih bukan berarti lu bisa klaim sepihak lu yg develop. Apalagi cuma remove kredit origin creatornya."
+ },
+ {
+  "id": "T2057",
+  "induk": "@user Konteksnya apa kak",
+  "teks": "@user itu ka dirangkum sama tweet yg aku kutip"
+ },
+ {
+  "id": "T1030",
+  "induk": "@user ada yg bisa jelasin ke non tech",
+  "teks": "@user @user Misal A bikin motor yg cuma bisa jalan kalau pakai Shell. Isi lisensi desain motornya itu bilang orang lain bebas copy n modif.\n\nSi RC ambil desain motornya trus modif biar motornya bs jalan pk air.\n\nSi A gk terima, dia pengen motor yg dibikin pk desain dia itu tetep pake Shell."
+ },
+ {
+  "id": "T0310",
+  "induk": "oh jadi ini tekbro yang lagi rame-rame itu?\nhttps://t.co/MabugjNEJ6 https://t.co/lABIavDXeB",
+  "teks": "@user the drama!"
+ },
+ {
+  "id": "T0428",
+  "induk": "Ini pada aware gak sih kenapa NotProton jd angry?\n\nMasalahnya gak seremeh nyantumin tribute to atau sejenisnya ketika forking tapi ini lebih ke terancamnya fondasional ekosistem perkembangan Wine itu sendiri.\n\n\"Without CodeWeavers, we would not have Wine on macOS, it's as simple as that.\"\n\nBagi yg belum tahu:\n\nKontributor korporat terbesar Wine adalah CodeWeavers. Sehingga pengembangan Wine guaranteed akan selalu berjalan karena ada support finansial yg besar.\n\nYang selama ini dilakukan oleh NotProton:\n\nSteam â†’ NotProton â†’ CrossOver (paid) â†’ Wine\n\nNah, project porkingan baru itu memotong komponen paid CrossOver di flow:\n\nSteam â†’ Bridgeplay (fork of NotProton) â†’ Free Wine-based engine\n\nApa efek kedepannya?\n\nKeberadaan bridgeplay itu sangat berpotensi untuk mematikan finansial support dari Wine development, karena ya pake akal sehat aja ya, common people pasti mikir:\n\n\"kalau ada yg free ngapain harus bayar CrossOver di Mac?\"\n\nJaman AI itu memang mudah untuk melakukan hal baru tapi tolonglah dilihat juga kenapa projek tersebut ada, apa dampaknya kalau begini begitu, jangan terlalu ignorance.",
+  "teks": "@user Yang aneh, ada yang mainin kartu kemiskinan: orang Indonesia nggak semuanya bisa beli lisensi.\n\nLike, brooooo, lu bisa beli Mac 😠"
+ },
+ {
+  "id": "T1419",
+  "induk": "Bagaimana formatnya?\n\nRaymond akan berdiskusi dengan Tukang Rujak yang dipersilakan naik stage oleh moderator. Lu bisa gabung sebagai pendengar, voice stage khusus untuk para Tukang Rujak. \n\nKalau lu mau jadi Tukang Rujak silahkan dm gua.",
+  "teks": "Gabung server: https://t.co/fJ7aJNwvB0\n\nGua ga dapat kompensasi karena gua salah satu co-foundernya btw, hehe. Dan emang ga dapat kompensasi, karena komunitas ini gratis dan akan selalu gratis."
+ },
+ {
+  "id": "T0740",
+  "induk": "Yg bingung sama case Raymond Chins, kurang lebih analoginya ini biar gampang dimengerti:\n\nNotProton: “Bro, gue bikin ini app buat main game di Mac. Bebas dipake, tapi support ya biar gue tetep bisa ngasih support tim yang bikin enginenya 😊\"\n\nRC: “Sip, etapi gue abis bikin versi modifnya pake AI, terus gue gratisin ke semua orang woohoo! 🗣️\"\n\nNP: “Sianj...... Udah ga ngasih kredit, terus pake AI bikin versi gratis pula. Ini duitnya juga buat support team yg bikin enginenya astagaaarrggghhh\"",
+  "teks": "@user @user Mungkin lebih tepatnya spt ini:\n\nRC: “yo ndak tahu gw cuman balesin apapun plan AI dg: Just go with whatever you recommend, make no mistake”"
+ },
+ {
+  "id": "T1248",
+  "induk": "@user @user @user ada yg bilang gini di reddit, tapi gatau dah bener apa ngga https://t.co/OwCl7Ib593",
+  "teks": "@user @user @user wow"
+ },
+ {
+  "id": "T1358",
+  "induk": "Drama beginian ga sekali duakali dan ga di Indo doang. \n\nkalau raymond ngefork terus di jadiin closed source, itu baru masalah, lah di buka licensenya jg GPL ya no problem. \n\nsebutkan satu hal yang dilakukan raymond yang melanggar hukum?",
+  "teks": "@user karena copyleft maka kreator ini entitled terhadap kreasi nya dan hal ini merupakan pelanggaran lisensi karena diubah menjadi bentuk lain. jadi ya bisa kalau diaduin ke lembaga hukum soalnya ini delik aduan."
+ },
+ {
+  "id": "T0170",
+  "induk": "@user Pernah bersinggungan dengan dia beberapa kali.\n\nBukan hanya dia bahkan beberapa kali publik internet yang cukup besar.\n\nCeritanya menarik haha",
+  "teks": "@user @user spill dong bang wkwkw"
+ },
+ {
+  "id": "T2406",
+  "induk": "Raymond Chin lagi kena sorotan karena Bridgeplay 😅\n\nkarena gatel jadi paman coba ceritain pelan-pelan walaupun jadi OOT dari postingan crypto biasa ahhahaha, biar jelas dulu apa yg sebenernya terjadi.\n\njadi gini. di Mac, main game Windows lewat Steam itu ribet. ada project namanya NotProton. dia bikin pengalaman mirip Proton (teknologi Valve biar game Windows jalan di Linux/Steam Deck), tapi di Mac. biar jalan, NotProton sengaja butuh CrossOver (aplikasi berbayar buat jalanin software Windows di Mac). \n\nterus muncul Bridgeplay, bikinan Raymond Chin. dia fork NotProton (fork = copy project open source terus diubah jadi versi sendiri). lisensinya GPL-3.0 (aturan open source yg memang ngizinin orang copy, ubah, dan bagi gratis), jadi secara hukum fork itu boleh. \n\nbedanya: Bridgeplay diganti biar bisa pake WineCX gratis (versi Wine yg CodeWeavers publish gratis). jadi user ga wajib beli CrossOver. one-click, gratis.\n\nmaintainer NotProton (orang yg jaga dan update project aslinya) ga senang. dia buka issue di GitHub judulnya \"This should not exist\". intinya kurang lebih: kamu boleh fork, lisensi ku sendiri yg ngasih hak itu. \n\ntapi menurut dia ini ga pantas. takutnya orang pilih yg gratis, CrossOver sepi, CodeWeavers ikut kena, terus Wine di Mac yg rugi.\n\nRaymond bales di issue itu. dia bilang iya, beberapa bagian emang kurang rapi. belum kontribusi balik ke upstream (upstream = project asli yg di-fork). sempet ambil 2 pull request (usulan perbaikan kode) yg belom di-merge (belom resmi dimasukin ke project asli). \n\nsempet klaim ada fix 32-bit, tapi ternyata itu bug di Bridgeplay sendiri, udah ditarik. dia tambah kredit buat NotProton sama CodeWeavers, dan minta user yg mampu beli CrossOver. \n\nprojectnya tetap jalan, tetap gratis. soal AI dia juga jujur: Bridgeplay banyak dibantu AI, bahkan ada file AGENTS.md di repo (file yg nerangin aturan buat AI coding assistant).\n\njadi intinya: secara hukum Raymond ga salah. tapi orang ribut karena caranya. credit kurang keliatan, upstream kurang diajak bicara dulu, ada klaim yg belom diuji, sama belum sempet bantu balik.\n\nini juga jadi pelajaran buat yg vibecode AI bikin copy project orang jadi gampang. tapi gampang bukan berarti langsung enak di komunitas. minimal: bilang dari mana kodenya, cek beneran jalan, sama usahain bantu balik.\n\nkamu sendiri kalo vibecode terus fork project orang, menurut kamu cukup legal aja, atau harus credit + test + kontribusi juga?",
+  "teks": "@user Kalau baca beberapa curhatan orang di sosmed, bahkan yang pernah kerja under dan bareng dia, geleng-geleng kepala semua, karena dia gak menghargai SDM sama sekali, dan cenderung Narcissistic Personality Disorder aka NPD."
+ },
+ {
+  "id": "T0804",
+  "induk": "Bro forgot something.\n\nOSS is mainly 2 reasons: belief (e.g. Linux) or marketing (e.g. Supabase).\n\nClosed-source is default.\n\nMAINTAINING OSS IS HARDER THAN CLOSED-SOURCE. I ALSO DON'T HAVE TIME FOR THAT LOW QUALITY ISSUE/PR.",
+  "teks": "Remember bro, what matter is  \"How many users benefitted from our work?\"\n\nBoth Linux and Supabase are trashes if no one benefitted from it. No matter their License model.\n\nDon't invest your precious calories, into negative ROI activities."
+ },
+ {
+  "id": "T2660",
+  "induk": "",
+  "teks": "Datang DevFest lagi setelah terakhir kali 7 tahun lalu. Seru sih hari ini, ada sesi saling timpa Pak Eko  & Ko Raymond. \n\nSalam 3 jarinya Pak Ibun dgn topik talk yg gak kalah menarik. Keren bgt abang satu ini sumpah, bertahun-tahun ikutin skena tech talk di event-event kayak DevFest gapernah kehabisan topik menarik ditambah cara mengemas talknya jga sangat menghibur.\n\nGak kalah keren juga dosen kita bersama Pak Sandhika Galih & Mas Ghifary yg ternyata salah satu orang dibalik animasi motion capture Avatar, Deadpool & beberapa project Hollywood lainnya.\n\nPadahal kita punya banyak orang hebat ya, kok bisa yg mengelola negara ini isinya seancur itu."
+ },
+ {
+  "id": "T1173",
+  "induk": "@user @user Saya gk pernah bilang Raymond menghilangkan kredit kok mas (ada tapi kecil sekali ) dan bukan direct fork di githubnya.\n\nDan disini kan yang dibahas juga soal etika bukan msalah kodingannya slah apa engga slah. \n\nkayak contoh matiin pendanaan devnya.",
+  "teks": "@user @user ic..ic..btw saya hanya mengomentari screenshot diffnya aja, kirain saya itu yg dipermasalahkan..."
+ },
+ {
+  "id": "T1314",
+  "induk": "@user ya makanya kocak gw liatnya, kalau licensenya udah diperbolehkan dan dia udah ngomong sendiri ya jangan ngomong masalah etika, jangan ambil license gpl 3. \n\njangan di open source. itu lucu.",
+  "teks": "@user @user lu tau ga kenapa dia pilih GPL 3 dibandingkan lisensi open source lain yg lebih permissive? \n\njustru karena GPL 3 si creator bisa bersuara kaya gini, kalau ga, hal yg dilakuin raymond malah ga ada sangkut paut etis lagi.\n\njangan asbun"
+ },
+ {
+  "id": "T1226",
+  "induk": "Pertanyaan gue darj case ini, kalo emg gamau ada project yg on top of it kenapa mereka open source in the first place tuh yg bikin gue bingung. Terlepas masalah etis atau enggak, tp brrti NotProton ini pengennya org contribute tapi nggak ngefork atau gimana sih?",
+  "teks": "Debatnya menurutku tentang: \n\n1. Doing right things vs doing things right\n\n2. Dan bukan masalah itu di fork, tapi masalah forknya bypassing paid toolsnya code weavers.\n\nMental modelnya beda."
+ },
+ {
+  "id": "T1817",
+  "induk": "Drama beginian ga sekali duakali dan ga di Indo doang. \n\nkalau raymond ngefork terus di jadiin closed source, itu baru masalah, lah di buka licensenya jg GPL ya no problem. \n\nsebutkan satu hal yang dilakukan raymond yang melanggar hukum?",
+  "teks": "@user masalah etika, secara tidak langsung bikin seret development dan maintenance Wine krn penyepong apple (yg kaya raya itu) jd gaperlu beli crossover, pdhl duit jualan crossover mostly buat Wine, tanpa Wine takkan ada gaming di macos dan linux"
+ },
+ {
+  "id": "T0547",
+  "induk": "@raymondchins wow keren 🤩 ignore the trolls, keep on building",
+  "teks": "@user @raymondchins https://t.co/JqvQGiNUla\n\ntrolls?, what a piece of trash. ethics as a stupid human being"
+ },
+ {
+  "id": "T0798",
+  "induk": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+  "teks": "Settingan ga ya @user? Menurut ngana"
+ },
+ {
+  "id": "T0274",
+  "induk": "@user https://t.co/gNi0vT5r3w\nKena timpa loh ya",
+  "teks": "@user @user hebat juga lu 👻"
+ },
+ {
+  "id": "T2233",
+  "induk": "@user @raymondchins Fork juga g ad yang slah kok as long ad attributioion dan ngaku itu fork bukan overclaim",
+  "teks": "@user @raymondchins Kalo nggak overclaim gimana nanti engagementnya? Wkwkwk."
+ },
+ {
+  "id": "T0693",
+  "induk": "Ini pada aware gak sih kenapa NotProton jd angry?\n\nMasalahnya gak seremeh nyantumin tribute to atau sejenisnya ketika forking tapi ini lebih ke terancamnya fondasional ekosistem perkembangan Wine itu sendiri.\n\n\"Without CodeWeavers, we would not have Wine on macOS, it's as simple as that.\"\n\nBagi yg belum tahu:\n\nKontributor korporat terbesar Wine adalah CodeWeavers. Sehingga pengembangan Wine guaranteed akan selalu berjalan karena ada support finansial yg besar.\n\nYang selama ini dilakukan oleh NotProton:\n\nSteam â†’ NotProton â†’ CrossOver (paid) â†’ Wine\n\nNah, project porkingan baru itu memotong komponen paid CrossOver di flow:\n\nSteam â†’ Bridgeplay (fork of NotProton) â†’ Free Wine-based engine\n\nApa efek kedepannya?\n\nKeberadaan bridgeplay itu sangat berpotensi untuk mematikan finansial support dari Wine development, karena ya pake akal sehat aja ya, common people pasti mikir:\n\n\"kalau ada yg free ngapain harus bayar CrossOver di Mac?\"\n\nJaman AI itu memang mudah untuk melakukan hal baru tapi tolonglah dilihat juga kenapa projek tersebut ada, apa dampaknya kalau begini begitu, jangan terlalu ignorance.",
+  "teks": "@user Kaya bocah baru kenal github"
+ },
+ {
+  "id": "T2117",
+  "induk": "[Klarifikasi BridgePlay dan NotProton]\n\n1. I personally do not support this kind of \"Timpa\" behavior—taking someone else's hard work, building over it, and claiming it as your own without proper acknowledgment.\n\nThink of it like oxygen. It's freely available to everyone, but imagine someone bottling it and proudly declaring, \"I invented oxygen.\"\n\nBeyond licenses and legal obligations, there are ethics and social norms. Respect, honesty, attribution, and responsibility are fundamental to a healthy open-source community—and arguably to human collaboration itself.",
+  "teks": "@user Gw pikir 2nd account vjir"
+ },
+ {
+  "id": "T2173",
+  "induk": "yang mau lanjut hujat silakan mampir ke thread raymond. dia open https://t.co/qlKoTXkk6L",
+  "teks": "@user Kalian tau ga sih waktu kasus ternak ubi meleduk, member2 di telegram langsung dimute dan dituduh toxic sama si bajingan ini"
+ },
+ {
+  "id": "T0155",
+  "induk": "Penggunaan AI begini ini yang bener2 anjrit\n\nKerjaan orang disikat, diklaim, di-branding seakan2 buatan sendiri\n\nHabis itu di-milking brutal tanpa kasih kredit ke pembuat aslinya\n\nOrang2 yang pakai AI kayak begini, gw bingung value-nya apaan",
+  "teks": "@user Kapan gua kayanya kalau gitu wkwkwk"
+ },
+ {
+  "id": "T2182",
+  "induk": "@user @user Well, terlalu berlebihan kalau sampai menyimpulkan niat karena beda metode itu aja 😅 \n\nWajar juga flow yang git clone repo sesuatu then improve di situ then git push ke repo lain. Apalagi kalau the whole process dilakukan AI model, tergantung AI nya mau fork atau clone",
+  "teks": "@user @user tetep ga etis, bahkan di cv ku sekarang pernah build custom ini itu gue kasih tau based on apa source nya.\npadahal opensource dan udah lama banget tapi tetep gue bawa sampe gue mokad nanti.\n\nlagian dia juga clone sendiri bukan install via npm, abis itu rebrand sendiri. https://t.co/65t8v3Idyp"
+ },
+ {
+  "id": "T1291",
+  "induk": "ngomongin scalability dan sustainability direduksi jd marah karena raymond chin pun gw gatau dia siapa dari awal😭😭",
+  "teks": "@user oh! let me give you a proper introduction then (◜ᴗ◝) raymond chin is a moron and a grifter"
+ },
+ {
+  "id": "T1188",
+  "induk": "Agak miss di bagian \"support yaa\"\n\nSi NotProton nekenin bukan minta support untuk NotProton, tapi support untuk Codeweavers dengan beli crossover (pembuat Crossover dan contributor besar Wine)\n\nI don't think there's a big ethical issue here. License yang dipakai NotProton pun ngebolehin. \n\n> Gak support development apa-apa di project NotProton\nGak akan bisa juga karena NotProton punya keyakinan berbeda dengan changes yang dibikin di Bridgeplay. \nJadi untuk bikin changes ini ya memang harus lewat cara fork dan rilis sendiri. \n\n> Gak support Codeweavers\nTrue. Tapi bisa baca respon CodeWeavers ketika sebuah project yang mirip (gratis tanpa crossover) disuntik mati developernya: https://t.co/TvUuJkF3na",
+  "teks": "@user @user Nah ini komen yang bener. Banyak banget yang fomo ga ngerti esensinya.\n\nRaymond did nothing wrong.\n\nDan lucu juga banyak yang kaget kalo dunia software engineering itu isinya banyak 'copas' kerjaan orang (legally)😅"
+ },
+ {
+  "id": "T2483",
+  "induk": "Pengembang asli sudah dapat kredit, namanya sudah terccantum di repo-nya. Seharusnya sampai sini, case closed. 😌\n\nhttps://t.co/zItki4rpsq https://t.co/IbVAXJttHW",
+  "teks": "@user enggak juga, soalnya yg bener bener jadi masalah itu soal project dia yg harming penjualan lisensi crossover"
+ },
+ {
+  "id": "T0159",
+  "induk": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+  "teks": "@user Ibarat kata ngambil karya orang terus di bungkus make buatannya dia sendiri 🤣🤣"
+ },
+ {
+  "id": "T0450",
+  "induk": "Top rank tekbro indo so far\n1) @user \n2) @raymondchins",
+  "teks": "@user @user @raymondchins wkakakak nadiem sama ibam kagak masuk ? \ntop global bro"
+ },
+ {
+  "id": "T0204",
+  "induk": "Bahkan sekelas Raymon Chin overclaim😌 https://t.co/fRy97nFfht",
+  "teks": "@user jadi dia fork -&gt; rebranding -&gt; deploy\n\ngitu kah?"
+ },
+ {
+  "id": "T0573",
+  "induk": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+  "teks": "@raymondchins Minimal kalo vibe coding ga nyolong punya orang wok"
+ },
+ {
+  "id": "T2022",
+  "induk": "2. That guy isn't me, we just happend to have the same name",
+  "teks": "@user @user Memang2 ini raymond wordpress"
+ },
+ {
+  "id": "T0789",
+  "induk": "@raymondchins wadaw ini yg dicari2 user mac",
+  "teks": "@raymondchins waduww koh jadi rame ini"
+ },
+ {
+  "id": "T0085",
+  "induk": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+  "teks": "@raymondchins Di dalam kehidupan ini, tiap individu dikarunia kemampuan spesifik di bidang tertentu dan menjadi master disana. Akan tetapi jika anda seolah2 paham dan pura2 menjadi master di bidang yg bukan ranah anda, anda hanya jadi lelucon untuk mereka yg benar2 hidup di bidang tersebut."
+ },
+ {
+  "id": "T2530",
+  "induk": "@user trio yg tidak punya musuh",
+  "teks": "@user awkwkwkwkwk"
+ },
+ {
+  "id": "T2124",
+  "induk": "@user intinya:\nnotProton open-source -&gt; dipakai oleh CodeWeavers yang berbayar.\n\nnah si raymond ini fork notProton dan bikin produk sendiri dengan gratis.\n\nhal ini bisa mutus pendatapan si CodeWeavers yang merupakan contributor utama project Wine.",
+  "teks": "@user @user Sama kaya adobe ya bang brarti ?\n\nYg di clone, terus skrng orng2 pada pake yg versi gratisan..\n\nMematikan pendapatan orng2 di adobe, tapi kaga ad yg hujat kalo case ini.. soalnya yg clone bukan orng indo 🤣"
+ },
+ {
+  "id": "T2289",
+  "induk": "@user sehari gak dapet perhatian langsung sesak napas",
+  "teks": "@user they gotta touch some grass and get off the screen fr"
+ },
+ {
+  "id": "T1741",
+  "induk": "@user Superb explanation.\nThanks, Raymond WordPress",
+  "teks": "@user Thankyou nasi goreng\nI miss you in Taiwan"
+ },
+ {
+  "id": "T2356",
+  "induk": "Raymond chin berhasil panen engagement dengan baik\n\npromosi produknya sukses\n\ntapi tapi siapa yang beli mac buat ngegame? https://t.co/rXhS6BHxBs",
+  "teks": "kan elu setan yg malu maluin"
+ }
+]

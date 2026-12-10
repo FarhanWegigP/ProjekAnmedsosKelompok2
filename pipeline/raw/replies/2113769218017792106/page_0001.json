@@ -1,0 +1,5408 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113769218017792106",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113769218017792106",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T02:03:26Z",
+  "n_items": 48
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113769218017792106",
+    "url": "https://x.com/junwatu/status/2113769218017792106",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113769218017792106",
+    "text": "Ini pada aware gak sih kenapa NotProton jd angry?\n\nMasalahnya gak seremeh nyantumin tribute to atau sejenisnya ketika forking tapi ini lebih ke terancamnya fondasional ekosistem perkembangan Wine itu sendiri.\n\n\"Without CodeWeavers, we would not have Wine on macOS, it's as simple as that.\"\n\nBagi yg belum tahu:\n\nKontributor korporat terbesar Wine adalah CodeWeavers. Sehingga pengembangan Wine guaranteed akan selalu berjalan karena ada support finansial yg besar.\n\nYang selama ini dilakukan oleh NotProton:\n\nSteam → NotProton → CrossOver (paid) → Wine\n\nNah, project porkingan baru itu memotong komponen paid CrossOver di flow:\n\nSteam → Bridgeplay (fork of NotProton) → Free Wine-based engine\n\nApa efek kedepannya?\n\nKeberadaan bridgeplay itu sangat berpotensi untuk mematikan finansial support dari Wine development, karena ya pake akal sehat aja ya, common people pasti mikir:\n\n\"kalau ada yg free ngapain harus bayar CrossOver di Mac?\"\n\nJaman AI itu memang mudah untuk melakukan hal baru tapi tolonglah dilihat juga kenapa projek tersebut ada, apa dampaknya kalau begini begitu, jangan terlalu ignorance.",
+    "source": "",
+    "retweetCount": 131,
+    "replyCount": 52,
+    "likeCount": 1066,
+    "quoteCount": 8,
+    "viewCount": 47297,
+    "createdAt": "Fri Oct 23 23:07:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 237,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113653327330410954",
+     "url": "https://x.com/overclocked_cat/status/2113653327330410954",
+     "twitterUrl": "https://twitter.com/overclocked_cat/status/2113653327330410954",
+     "text": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+     "source": "",
+     "retweetCount": 142,
+     "replyCount": 76,
+     "likeCount": 1346,
+     "quoteCount": 69,
+     "viewCount": 209497,
+     "createdAt": "Fri Oct 23 15:26:37 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 361,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113653327330410954",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "overclocked_cat",
+      "url": "https://x.com/overclocked_cat",
+      "twitterUrl": "https://twitter.com/overclocked_cat",
+      "id": "1677339551491297285",
+      "name": "zay",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+      "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+      "location": "",
+      "followers": 474,
+      "following": 375,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "youtu.be/HPOcLm0fMws",
+          "expanded_url": "https://youtu.be/HPOcLm0fMws",
+          "indices": [
+           25,
+           48
+          ],
+          "url": "https://t.co/5KxN4pLLMi"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "sunflair.dev",
+          "expanded_url": "https://sunflair.dev/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/bgsY3Y6t2V"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 5539,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 739,
+      "statusesCount": 6317,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1985737673873768807"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "github.com/raymondchins/B…",
+        "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+        "indices": [
+         25,
+         48
+        ],
+        "url": "https://t.co/2BZIgAGYao"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114279276036136960",
+    "url": "https://x.com/KimuraHideyoshi/status/2114279276036136960",
+    "twitterUrl": "https://twitter.com/KimuraHideyoshi/status/2114279276036136960",
+    "text": "@junwatu Dan masih ada yg buta belain RC dgn dalih opensource",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 18,
+    "createdAt": "Sun Oct 25 08:53:55 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "KimuraHideyoshi",
+     "url": "https://x.com/KimuraHideyoshi",
+     "twitterUrl": "https://twitter.com/KimuraHideyoshi",
+     "id": "874298512925523968",
+     "name": "Rukawa Kaede",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1561224852455190528/X1H0jNrN_normal.jpg",
+     "coverPicture": "",
+     "description": "Lone Ranger",
+     "location": "",
+     "followers": 72,
+     "following": 358,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Jun 12 16:13:04 +0000 2017",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1488,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 200,
+     "statusesCount": 6826,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114234171694670116",
+    "url": "https://x.com/riyyanx/status/2114234171694670116",
+    "twitterUrl": "https://twitter.com/riyyanx/status/2114234171694670116",
+    "text": "@junwatu @grok mendinh si raymond take down project nya atau start from beginning?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 23,
+    "createdAt": "Sun Oct 25 05:54:41 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "riyyanx",
+     "url": "https://x.com/riyyanx",
+     "twitterUrl": "https://twitter.com/riyyanx",
+     "id": "961523752881156096",
+     "name": "ー",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/961525737999147008/QFQvsZZW_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 1,
+     "following": 72,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Feb 08 08:55:01 +0000 2018",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 10,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 69,
+     "statusesCount": 94,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        9,
+        14
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114102293352292444",
+    "url": "https://x.com/rigaz29/status/2114102293352292444",
+    "twitterUrl": "https://twitter.com/rigaz29/status/2114102293352292444",
+    "text": "@junwatu Sampai saat ini gak ada klarifikasi dari winehq kalo forking code mereka tanpa contribute gak dibolehin. Yg selama ini koar2 cuma codeweavers.\nTolong bilangin ke codeweavers kalo jualan minimal bikin code sendiri, msync aja ambil code dari komunitas 🤣",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 48,
+    "createdAt": "Sat Oct 24 21:10:39 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rigaz29",
+     "url": "https://x.com/rigaz29",
+     "twitterUrl": "https://twitter.com/rigaz29",
+     "id": "244418758",
+     "name": "Ryan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1988939883092770816/Sik_vwkX_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/244418758/1568829948",
+     "description": "",
+     "location": "Semarang, Jawa Tengah",
+     "followers": 299,
+     "following": 3645,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Jan 29 07:50:17 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "x.com",
+         "expanded_url": "https://x.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/xj35y7yZbh"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 138183,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 209,
+     "statusesCount": 6652,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1112984032269131776"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114053511000563814",
+    "url": "https://x.com/nixell/status/2114053511000563814",
+    "twitterUrl": "https://twitter.com/nixell/status/2114053511000563814",
+    "text": "@junwatu Siapun bisa buat, ini karena Raymond aja",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 138,
+    "createdAt": "Sat Oct 24 17:56:48 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "nixell",
+     "url": "https://x.com/nixell",
+     "twitterUrl": "https://twitter.com/nixell",
+     "id": "74685129",
+     "name": "Bitter Sweet",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1726517757779529728/FzOZ9Lk9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/74685129/1577721261",
+     "description": "show me what you got.",
+     "location": "",
+     "followers": 557,
+     "following": 620,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Sep 16 08:35:43 +0000 2009",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 429,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 365,
+     "statusesCount": 4360,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114130861696450655",
+    "url": "https://x.com/junwatu/status/2114130861696450655",
+    "twitterUrl": "https://twitter.com/junwatu/status/2114130861696450655",
+    "text": "@nixell sebelum AI pun semua SWE bisa tp memang gak mau publish apalagi utk publik krn ya itu tadi ada \"rules\" yg gk boleh dilanggar.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 128,
+    "createdAt": "Sat Oct 24 23:04:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114053511000563814",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "74685129",
+    "inReplyToUsername": "nixell",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "74685129",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "Bitter Sweet",
+       "screen_name": "nixell"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113922869399007505",
+    "url": "https://x.com/numenor08/status/2113922869399007505",
+    "twitterUrl": "https://twitter.com/numenor08/status/2113922869399007505",
+    "text": "@junwatu Eh baru nyadar dia kagak ngeforking btw, dia comot langsung itu source code kwkwk",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 227,
+    "createdAt": "Sat Oct 24 09:17:41 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "numenor08",
+     "url": "https://x.com/numenor08",
+     "twitterUrl": "https://twitter.com/numenor08",
+     "id": "1842915315996667905",
+     "name": "test",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1842916324458340352/2vkP0zxP_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 2,
+     "following": 23,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Oct 06 13:10:43 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5285,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 393,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113909367120736553",
+    "url": "https://x.com/capede177822/status/2113909367120736553",
+    "twitterUrl": "https://twitter.com/capede177822/status/2113909367120736553",
+    "text": "@junwatu buat yang masih bela RC, please kalian kagak tau ini impactnya jelek bgt buat kita terutama yang lagi kerja remote LN, stigma ke orang2 Indo itu ada loh, tapi untungnya kita masih punya kesempatan (krna murah), kurang2in lah case2 bgini tambah ancurrrrr anjirrrrrrrrr",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 7,
+    "quoteCount": 0,
+    "viewCount": 345,
+    "createdAt": "Sat Oct 24 08:24:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "capede177822",
+     "url": "https://x.com/capede177822",
+     "twitterUrl": "https://twitter.com/capede177822",
+     "id": "2050292425676185600",
+     "name": "capedeh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2050294650335092736/0-BHqDXY_normal.jpg",
+     "coverPicture": "",
+     "description": "udah cape bgt\nyour idiocy blown me away\npembela koruptor kagak usah kepo cek2 profil, malu atuh",
+     "location": "Bekasi",
+     "followers": 5,
+     "following": 9,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri May 01 19:15:49 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4377,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 40,
+     "statusesCount": 1090,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113885870378139961",
+    "url": "https://x.com/pebaryan/status/2113885870378139961",
+    "twitterUrl": "https://twitter.com/pebaryan/status/2113885870378139961",
+    "text": "@junwatu be na lu https://t.co/GfCGpWB4yU",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 618,
+    "createdAt": "Sat Oct 24 06:50:40 +0000 2026",
+    "lang": "et",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pebaryan",
+     "url": "https://x.com/pebaryan",
+     "twitterUrl": "https://twitter.com/pebaryan",
+     "id": "147141559",
+     "name": "Peb Ruswono Aryan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1104062229232652289/q9eISILh_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/147141559/1552063925",
+     "description": "wd:Q57167805",
+     "location": "Vienna, Austria",
+     "followers": 5430,
+     "following": 5580,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun May 23 09:25:31 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "about.me/peb",
+         "expanded_url": "http://about.me/peb",
+         "indices": [
+          0,
+          22
+         ],
+         "url": "http://t.co/tLE740pppq"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4227,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 957,
+     "statusesCount": 14370,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1030794238261374977"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/GfCGpWB4yU",
+       "expanded_url": "https://x.com/pebaryan/status/2113885870378139961/photo/1",
+       "ext_alt_text": "Rhoma Irama Investasi GIF by bibit.id",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113885860907073536",
+       "indices": [
+        18,
+        41
+       ],
+       "media_key": "16_2113885860907073536",
+       "media_results": {
+        "result": {
+         "media_key": "16_2113885860907073536"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HVYH_ZsWQAAp6Wh.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 370,
+        "width": 480
+       },
+       "sizes": {
+        "large": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "medium": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "small": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/GfCGpWB4yU",
+       "video_info": {
+        "aspect_ratio": [
+         48,
+         37
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HVYH_ZsWQAAp6Wh.mp4"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/GfCGpWB4yU",
+       "expanded_url": "https://x.com/pebaryan/status/2113885870378139961/photo/1",
+       "ext_alt_text": "Rhoma Irama Investasi GIF by bibit.id",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113885860907073536",
+       "indices": [
+        18,
+        41
+       ],
+       "media_key": "16_2113885860907073536",
+       "media_results": {
+        "result": {
+         "media_key": "16_2113885860907073536"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HVYH_ZsWQAAp6Wh.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 370,
+        "width": 480
+       },
+       "sizes": {
+        "large": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "medium": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "small": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/GfCGpWB4yU",
+       "video_info": {
+        "aspect_ratio": [
+         48,
+         37
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HVYH_ZsWQAAp6Wh.mp4"
+         }
+        ]
+       }
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113931346724954402",
+    "url": "https://x.com/junwatu/status/2113931346724954402",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113931346724954402",
+    "text": "@pebaryan positive thinking saya, blm aware aja itu. Kayak naruh .env di repo.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 497,
+    "createdAt": "Sat Oct 24 09:51:22 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113885870378139961",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "147141559",
+    "inReplyToUsername": "pebaryan",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "147141559",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Peb Ruswono Aryan",
+       "screen_name": "pebaryan"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113884242627473644",
+    "url": "https://x.com/snagkakala/status/2113884242627473644",
+    "twitterUrl": "https://twitter.com/snagkakala/status/2113884242627473644",
+    "text": "@junwatu 100% valid concern from development sustainability perspective, dan udah ada kasus serupa juga\n\nhttps://t.co/JcMSaJsDPx",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 319,
+    "createdAt": "Sat Oct 24 06:44:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "snagkakala",
+     "url": "https://x.com/snagkakala",
+     "twitterUrl": "https://twitter.com/snagkakala",
+     "id": "140368033",
+     "name": "👨‍🦯👨‍🦯",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1980582426410618880/DKgzbl1b_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/140368033/1581615834",
+     "description": "ni tiene salida, ni tiene mi perdón",
+     "location": "Bangkok, Thailand",
+     "followers": 1743,
+     "following": 462,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed May 05 09:31:15 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 17100,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1835,
+     "statusesCount": 36708,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "appleinsider.com/articles/25/04…",
+       "expanded_url": "https://appleinsider.com/articles/25/04/16/whisky-development-ends-on-macos-to-help-wine-flourish",
+       "indices": [
+        105,
+        128
+       ],
+       "url": "https://t.co/JcMSaJsDPx"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113883170244632690",
+    "url": "https://x.com/baratheon13a/status/2113883170244632690",
+    "twitterUrl": "https://twitter.com/baratheon13a/status/2113883170244632690",
+    "text": "@junwatu talent pool buat maintain wine on macs lumayan dikit",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 362,
+    "createdAt": "Sat Oct 24 06:39:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "baratheon13a",
+     "url": "https://x.com/baratheon13a",
+     "twitterUrl": "https://twitter.com/baratheon13a",
+     "id": "2056395668822937600",
+     "name": "Bara",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2092993057226731520/a_Z9N2J3_normal.jpg",
+     "coverPicture": "",
+     "description": "Ours is the furry",
+     "location": "",
+     "followers": 2,
+     "following": 70,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon May 18 15:25:18 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 90,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 174,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113878485634892181",
+    "url": "https://x.com/codetyper_id/status/2113878485634892181",
+    "twitterUrl": "https://twitter.com/codetyper_id/status/2113878485634892181",
+    "text": "@junwatu Itulah, kalo kata gw mending drop repository-nya, hanguskan aja.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 272,
+    "createdAt": "Sat Oct 24 06:21:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "codetyper_id",
+     "url": "https://x.com/codetyper_id",
+     "twitterUrl": "https://twitter.com/codetyper_id",
+     "id": "1241710964514283521",
+     "name": "CodeTyper",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120557481898463232/ov5_gFiu_normal.jpg",
+     "coverPicture": "",
+     "description": "What a life",
+     "location": "Majestic Chair",
+     "followers": 29,
+     "following": 191,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Mar 22 13:00:09 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4164,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 84,
+     "statusesCount": 5680,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113872449855209726",
+    "url": "https://x.com/MRKsav3r/status/2113872449855209726",
+    "twitterUrl": "https://twitter.com/MRKsav3r/status/2113872449855209726",
+    "text": "@junwatu Jaman modding AOSP sebelum covid ini orang pasti udah dirujak habis-habisan, dampak nya ya balik ke satu negara sama dia di cap jelek sebagai contributor ... Wallahi kelar dah kayak oknum kasus custom Rom android wkwk",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 492,
+    "createdAt": "Sat Oct 24 05:57:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MRKsav3r",
+     "url": "https://x.com/MRKsav3r",
+     "twitterUrl": "https://twitter.com/MRKsav3r",
+     "id": "1160811049613848577",
+     "name": "SJW Monarki Kegelapan☪️",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1906100460748214272/la6qEHAE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1160811049613848577/1747270434",
+     "description": "Serving BSD Underground Culture.",
+     "location": "",
+     "followers": 331,
+     "following": 750,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 12 07:11:35 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54428,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2753,
+     "statusesCount": 43157,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2070089667933077912"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113871050085904880",
+    "url": "https://x.com/tesarmada/status/2113871050085904880",
+    "twitterUrl": "https://twitter.com/tesarmada/status/2113871050085904880",
+    "text": "@junwatu walawe, drama timpa sekarang udah masuk ke ranah coding 😱",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 165,
+    "createdAt": "Sat Oct 24 05:51:46 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "tesarmada",
+     "url": "https://x.com/tesarmada",
+     "twitterUrl": "https://twitter.com/tesarmada",
+     "id": "1976967393911226369",
+     "name": "tesarmada",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094123343855468544/kEuOO1cz_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1976967393911226369/1769870059",
+     "description": "catatan si pemburu dollar",
+     "location": "",
+     "followers": 1494,
+     "following": 1530,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Oct 11 11:05:47 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 29267,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 856,
+     "statusesCount": 11331,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113867907344310624",
+    "url": "https://x.com/yornfifty/status/2113867907344310624",
+    "twitterUrl": "https://twitter.com/yornfifty/status/2113867907344310624",
+    "text": "@junwatu ngapa pada ribut, cepat atau lambat, software bakal jadi se-remeh itu\nsekarang memang udah remeh kok \n\nprogrammer\" tua pun kok pada sok banget ya, junior\" lu tuh noh, modal $20 udah bisa bikin code lebih bagus dari lu lu pada😆\n\nsoftware is dead🥀🥀",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 204,
+    "createdAt": "Sat Oct 24 05:39:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "yornfifty",
+     "url": "https://x.com/yornfifty",
+     "twitterUrl": "https://twitter.com/yornfifty",
+     "id": "1789232279442935808",
+     "name": "Yorn Fifty",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1983572006290575360/hKWJh9cK_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1789232279442935808/1761756686",
+     "description": "i hate everyone equally, including myself",
+     "location": "",
+     "followers": 44,
+     "following": 320,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat May 11 09:53:17 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 275,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 513,
+     "statusesCount": 1893,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1973454708674314326"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113864855056679382",
+    "url": "https://x.com/ZacharyIndy/status/2113864855056679382",
+    "twitterUrl": "https://twitter.com/ZacharyIndy/status/2113864855056679382",
+    "text": "@junwatu please everyone REPORT the repo \nhttps://t.co/Le2FaYFdrP https://t.co/tV6Ko86a73",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 5,
+    "likeCount": 20,
+    "quoteCount": 1,
+    "viewCount": 9104,
+    "createdAt": "Sat Oct 24 05:27:09 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 5,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ZacharyIndy",
+     "url": "https://x.com/ZacharyIndy",
+     "twitterUrl": "https://twitter.com/ZacharyIndy",
+     "id": "852928428",
+     "name": "Zachary Indy",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1302589681867997184/Gac6f0j1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/852928428/1599396536",
+     "description": "Pro Bono Publicieo",
+     "location": "",
+     "followers": 120,
+     "following": 144,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Sep 29 14:02:09 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13921,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 793,
+     "statusesCount": 11853,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/tV6Ko86a73",
+       "expanded_url": "https://x.com/ZacharyIndy/status/2113864855056679382/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113864846127063040",
+       "indices": [
+        66,
+        89
+       ],
+       "media_key": "3_2113864846127063040",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113864846127063040"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVX04LiW4AAhuXI.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 176,
+          "w": 314,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 314,
+          "w": 314,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 358,
+          "w": 314,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 430,
+          "w": 215,
+          "x": 50,
+          "y": 0
+         },
+         {
+          "h": 430,
+          "w": 314,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 430,
+        "width": 314
+       },
+       "sizes": {
+        "large": {
+         "h": 430,
+         "resize": "fit",
+         "w": 314
+        },
+        "medium": {
+         "h": 430,
+         "resize": "fit",
+         "w": 314
+        },
+        "small": {
+         "h": 430,
+         "resize": "fit",
+         "w": 314
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/tV6Ko86a73"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/tV6Ko86a73",
+       "expanded_url": "https://x.com/ZacharyIndy/status/2113864855056679382/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113864846127063040",
+       "indices": [
+        66,
+        89
+       ],
+       "media_key": "3_2113864846127063040",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113864846127063040"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVX04LiW4AAhuXI.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 176,
+          "w": 314,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 314,
+          "w": 314,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 358,
+          "w": 314,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 430,
+          "w": 215,
+          "x": 50,
+          "y": 0
+         },
+         {
+          "h": 430,
+          "w": 314,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 430,
+        "width": 314
+       },
+       "sizes": {
+        "large": {
+         "h": 430,
+         "resize": "fit",
+         "w": 314
+        },
+        "medium": {
+         "h": 430,
+         "resize": "fit",
+         "w": 314
+        },
+        "small": {
+         "h": 430,
+         "resize": "fit",
+         "w": 314
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/tV6Ko86a73"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "https://github.com/raymondchins/Bridgeplay",
+       "indices": [
+        42,
+        65
+       ],
+       "url": "https://t.co/Le2FaYFdrP"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113850977241682093",
+    "url": "https://x.com/sunnyirumekhai/status/2113850977241682093",
+    "twitterUrl": "https://twitter.com/sunnyirumekhai/status/2113850977241682093",
+    "text": "@junwatu Kaya bocah baru kenal github",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 191,
+    "createdAt": "Sat Oct 24 04:32:01 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "sunnyirumekhai",
+     "url": "https://x.com/sunnyirumekhai",
+     "twitterUrl": "https://twitter.com/sunnyirumekhai",
+     "id": "237089957",
+     "name": "tsunni 😈 ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1791665024093790208/zZ0UyZSI_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/237089957/1583239225",
+     "description": "﷽\nGw bagian wkwkwk aja deh…\n\n\n\n\n\n100% 🅼🅴🅽🅸🅽🅸🆂🆃",
+     "location": "jakarta, Indonesia",
+     "followers": 301,
+     "following": 163,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Wed Jan 12 02:02:45 +0000 2011",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26659,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2350,
+     "statusesCount": 83508,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1311638233239838721"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113848301816856605",
+    "url": "https://x.com/huben92/status/2113848301816856605",
+    "twitterUrl": "https://twitter.com/huben92/status/2113848301816856605",
+    "text": "@junwatu Kayanya bukan itu deh yg bikin marah, tapi lebih karena isi nya emang find all NotProton replace all to BridgePlay 😂",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 568,
+    "createdAt": "Sat Oct 24 04:21:23 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "huben92",
+     "url": "https://x.com/huben92",
+     "twitterUrl": "https://twitter.com/huben92",
+     "id": "61998229",
+     "name": "skadoosh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1748881214549950464/xiFyfEJG_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/61998229/1705800750",
+     "description": "To see the world, To see behind walls, To draw closer, To find each other, And to feel. That is the purpose of life",
+     "location": "Jakarta Capital Region",
+     "followers": 1986,
+     "following": 166,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Aug 01 08:57:34 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "storefront.id",
+         "expanded_url": "https://storefront.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/sGfF0psSp0"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 244,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 185,
+     "statusesCount": 2473,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113842374644527206",
+    "url": "https://x.com/NasgorBas1/status/2113842374644527206",
+    "twitterUrl": "https://twitter.com/NasgorBas1/status/2113842374644527206",
+    "text": "@junwatu ini baru yang ketahuan, bayangin berapa banyak yang masih belum ketahuan..",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 205,
+    "createdAt": "Sat Oct 24 03:57:50 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "NasgorBas1",
+     "url": "https://x.com/NasgorBas1",
+     "twitterUrl": "https://twitter.com/NasgorBas1",
+     "id": "1915750293398282240",
+     "name": "NasgorBasi",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992561693873078272/VuOEnZpL_normal.jpg",
+     "coverPicture": "",
+     "description": "if you notice, they don´t try hard to something happen, they just feels the vibe and let the time make its job",
+     "location": "",
+     "followers": 341,
+     "following": 4,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Apr 25 12:50:57 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 49,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 110,
+     "statusesCount": 1141,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113833766464651628",
+    "url": "https://x.com/MasPapuyu/status/2113833766464651628",
+    "twitterUrl": "https://twitter.com/MasPapuyu/status/2113833766464651628",
+    "text": "@junwatu Yang perlu dilakukan abang itu berarti ngasih revenue yang support ke Wine itu ya berarti biar reda.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 523,
+    "createdAt": "Sat Oct 24 03:23:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MasPapuyu",
+     "url": "https://x.com/MasPapuyu",
+     "twitterUrl": "https://twitter.com/MasPapuyu",
+     "id": "81135977",
+     "name": "Papuyu",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2102233868262862848/jJVN_a3P_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/81135977/1671677226",
+     "description": "Showcasing what's good with crypto games. https://t.co/hYoXUASFfD",
+     "location": "Kediri, Indonesia",
+     "followers": 6172,
+     "following": 3062,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Oct 09 15:41:52 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@MasPapuyu",
+         "expanded_url": "https://youtube.com/@MasPapuyu",
+         "indices": [
+          42,
+          65
+         ],
+         "url": "https://t.co/hYoXUASFfD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 28974,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2437,
+     "statusesCount": 27660,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113832819877466175",
+    "url": "https://x.com/MatchaEclair/status/2113832819877466175",
+    "twitterUrl": "https://twitter.com/MatchaEclair/status/2113832819877466175",
+    "text": "@junwatu katanya open source , kok masih disuruh bayar? https://t.co/tJu8HQmtWZ",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 342,
+    "createdAt": "Sat Oct 24 03:19:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MatchaEclair",
+     "url": "https://x.com/MatchaEclair",
+     "twitterUrl": "https://twitter.com/MatchaEclair",
+     "id": "1954124678324506624",
+     "name": "Mioca Eclair | AI for Domblang Dambleng",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2103003603887857664/TUbMw8Lr_normal.png",
+     "coverPicture": "",
+     "description": "josjis",
+     "location": "",
+     "followers": 0,
+     "following": 37,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Aug 09 10:17:22 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 355,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 16,
+     "statusesCount": 234,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/tJu8HQmtWZ",
+       "expanded_url": "https://x.com/MatchaEclair/status/2113832819877466175/photo/1",
+       "ext_alt_text": "Patrick Star Man GIF",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113832810012368896",
+       "indices": [
+        56,
+        79
+       ],
+       "media_key": "16_2113832810012368896",
+       "media_results": {
+        "result": {
+         "media_key": "16_2113832810012368896"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HVXXvbtaYAA_2m4.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 480,
+        "width": 432
+       },
+       "sizes": {
+        "large": {
+         "h": 480,
+         "resize": "fit",
+         "w": 432
+        },
+        "medium": {
+         "h": 480,
+         "resize": "fit",
+         "w": 432
+        },
+        "small": {
+         "h": 480,
+         "resize": "fit",
+         "w": 432
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/tJu8HQmtWZ",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         10
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HVXXvbtaYAA_2m4.mp4"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/tJu8HQmtWZ",
+       "expanded_url": "https://x.com/MatchaEclair/status/2113832819877466175/photo/1",
+       "ext_alt_text": "Patrick Star Man GIF",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113832810012368896",
+       "indices": [
+        56,
+        79
+       ],
+       "media_key": "16_2113832810012368896",
+       "media_results": {
+        "result": {
+         "media_key": "16_2113832810012368896"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HVXXvbtaYAA_2m4.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 480,
+        "width": 432
+       },
+       "sizes": {
+        "large": {
+         "h": 480,
+         "resize": "fit",
+         "w": 432
+        },
+        "medium": {
+         "h": 480,
+         "resize": "fit",
+         "w": 432
+        },
+        "small": {
+         "h": 480,
+         "resize": "fit",
+         "w": 432
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/tJu8HQmtWZ",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         10
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HVXXvbtaYAA_2m4.mp4"
+         }
+        ]
+       }
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113829952403714191",
+    "url": "https://x.com/karambia007/status/2113829952403714191",
+    "twitterUrl": "https://twitter.com/karambia007/status/2113829952403714191",
+    "text": "@junwatu software busuk gitu mana ada juga yg mo make, udh jelas ga di maintained soalnya.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 557,
+    "createdAt": "Sat Oct 24 03:08:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "karambia007",
+     "url": "https://x.com/karambia007",
+     "twitterUrl": "https://twitter.com/karambia007",
+     "id": "1241265400924364800",
+     "name": "pspspspsss",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1943395442231754752/n3485l7r_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1241265400924364800/1680631771",
+     "description": "",
+     "location": "inside ur walls",
+     "followers": 84,
+     "following": 2708,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Mar 21 07:28:39 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 59623,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 221,
+     "statusesCount": 4813,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1369704665323958276"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113828651309674530",
+    "url": "https://x.com/lighbit69/status/2113828651309674530",
+    "twitterUrl": "https://twitter.com/lighbit69/status/2113828651309674530",
+    "text": "@junwatu Parah emang dia padahal katanya \"pembisnis\" tapi matiin ladang orang. Sialan",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 241,
+    "createdAt": "Sat Oct 24 03:03:18 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lighbit69",
+     "url": "https://x.com/lighbit69",
+     "twitterUrl": "https://twitter.com/lighbit69",
+     "id": "1764942449909362688",
+     "name": "lighbit",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1775525258902319104/FKOHYaJw_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1764942449909362688/1712153184",
+     "description": "hai salam kenal",
+     "location": "",
+     "followers": 7,
+     "following": 16,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Mar 05 09:14:43 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 741,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 104,
+     "statusesCount": 713,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1821102296362787220"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113828272593404369",
+    "url": "https://x.com/Dean12w/status/2113828272593404369",
+    "twitterUrl": "https://twitter.com/Dean12w/status/2113828272593404369",
+    "text": "@junwatu Bentar, gw bales pake ai dulu...\nwkwkwk",
+    "source": "Twitter for Android",
+    "retweetCount": 1,
+    "replyCount": 0,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 267,
+    "createdAt": "Sat Oct 24 03:01:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Dean12w",
+     "url": "https://x.com/Dean12w",
+     "twitterUrl": "https://twitter.com/Dean12w",
+     "id": "1098753324101165056",
+     "name": "Dean12",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1284316538237972486/I03I0wPE_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 137,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Feb 22 01:16:21 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1375,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 7,
+     "statusesCount": 119,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113823375240102069",
+    "url": "https://x.com/mentionaink/status/2113823375240102069",
+    "twitterUrl": "https://twitter.com/mentionaink/status/2113823375240102069",
+    "text": "@junwatu Wah, ternyata masalahnya lebih complex ya.\nAwal gua liat bener² ga nyangka kalo ternyata projectnya hasil nimpa ke mereka.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1810,
+    "createdAt": "Sat Oct 24 02:42:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "mentionaink",
+     "url": "https://x.com/mentionaink",
+     "twitterUrl": "https://twitter.com/mentionaink",
+     "id": "1260534736922918913",
+     "name": "Adam",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2066852458320859137/TLe0bfOp_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1260534736922918913/1712469296",
+     "description": "realistic (?) | Zegion Supremacy | manchild (⁠ ⁠╹⁠▽⁠╹⁠ ⁠) | I ain't a god, I make mistakes too bruh | don't follow unless you want to get spammed with nonsense",
+     "location": "idk, anywhere else is fine",
+     "followers": 76,
+     "following": 42,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed May 13 11:38:22 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 14201,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1717,
+     "statusesCount": 15663,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113830709358166134",
+    "url": "https://x.com/junwatu/status/2113830709358166134",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113830709358166134",
+    "text": "pentingnya attribution supaya publik jg aware kalau proyek itu rebranding.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 1583,
+    "createdAt": "Sat Oct 24 03:11:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113823375240102069",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1260534736922918913",
+    "inReplyToUsername": "mentionaink",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113820121882087782",
+    "url": "https://x.com/dimaseza12/status/2113820121882087782",
+    "twitterUrl": "https://twitter.com/dimaseza12/status/2113820121882087782",
+    "text": "@junwatu @adinugrhoo dan sampe sekarang belum di takedown, hadehhh pengen jadi tech bro tapi ga paham etika di dunia IT wkwkwk",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 662,
+    "createdAt": "Sat Oct 24 02:29:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "dimaseza12",
+     "url": "https://x.com/dimaseza12",
+     "twitterUrl": "https://twitter.com/dimaseza12",
+     "id": "2351474462",
+     "name": "Dims Za",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2095078540316446720/6QrzTGAj_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2351474462/1562091891",
+     "description": "Product Designer @ SaaS Company 🇸🇬 || Sports Graphic Designer || Design System",
+     "location": "Jakarta Barat, DKI Jakarta",
+     "followers": 126,
+     "following": 295,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Wed Feb 19 10:25:36 +0000 2014",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 10662,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 120,
+     "statusesCount": 3618,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1739216309878231330"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      },
+      {
+       "id_str": "484527483",
+       "indices": [
+        9,
+        20
+       ],
+       "name": "Adi",
+       "screen_name": "adinugrhoo"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113815070702743893",
+    "url": "https://x.com/fourgettin/status/2113815070702743893",
+    "twitterUrl": "https://twitter.com/fourgettin/status/2113815070702743893",
+    "text": "@junwatu Trio problematik, no wonder",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 1,
+    "viewCount": 2285,
+    "createdAt": "Sat Oct 24 02:09:20 +0000 2026",
+    "lang": "nl",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "fourgettin",
+     "url": "https://x.com/fourgettin",
+     "twitterUrl": "https://twitter.com/fourgettin",
+     "id": "1246213644",
+     "name": "U Should",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1676124241421557761/k3PQnglh_normal.png",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1246213644/1688454136",
+     "description": "Less Is More",
+     "location": "Indonesia",
+     "followers": 25,
+     "following": 1246,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Mar 06 14:30:16 +0000 2013",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3773,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 894,
+     "statusesCount": 8144,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1610626178720878602"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113820272562413748",
+    "url": "https://x.com/junwatu/status/2113820272562413748",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113820272562413748",
+    "text": "@fourgettin Trio?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 2233,
+    "createdAt": "Sat Oct 24 02:30:00 +0000 2026",
+    "lang": "es",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113815070702743893",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1246213644",
+    "inReplyToUsername": "fourgettin",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1246213644",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "U Should",
+       "screen_name": "fourgettin"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113822386307145753",
+    "url": "https://x.com/fourgettin/status/2113822386307145753",
+    "twitterUrl": "https://twitter.com/fourgettin/status/2113822386307145753",
+    "text": "@junwatu https://t.co/LzAmk1iCnM",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 8,
+    "quoteCount": 0,
+    "viewCount": 976,
+    "createdAt": "Sat Oct 24 02:38:24 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2113820272562413748",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "fourgettin",
+     "url": "https://x.com/fourgettin",
+     "twitterUrl": "https://twitter.com/fourgettin",
+     "id": "1246213644",
+     "name": "U Should",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1676124241421557761/k3PQnglh_normal.png",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1246213644/1688454136",
+     "description": "Less Is More",
+     "location": "Indonesia",
+     "followers": 25,
+     "following": 1246,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Mar 06 14:30:16 +0000 2013",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3773,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 894,
+     "statusesCount": 8144,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1610626178720878602"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/LzAmk1iCnM",
+       "expanded_url": "https://x.com/fourgettin/status/2113822386307145753/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 49,
+           "w": 49,
+           "x": 219,
+           "y": 99
+          },
+          {
+           "h": 59,
+           "w": 59,
+           "x": 332,
+           "y": 42
+          },
+          {
+           "h": 60,
+           "w": 60,
+           "x": 81,
+           "y": 49
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 49,
+           "w": 49,
+           "x": 219,
+           "y": 99
+          },
+          {
+           "h": 59,
+           "w": 59,
+           "x": 332,
+           "y": 42
+          },
+          {
+           "h": 60,
+           "w": 60,
+           "x": 81,
+           "y": 49
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 49,
+           "w": 49,
+           "x": 219,
+           "y": 99
+          },
+          {
+           "h": 59,
+           "w": 59,
+           "x": 332,
+           "y": 42
+          },
+          {
+           "h": 60,
+           "w": 60,
+           "x": 81,
+           "y": 49
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 49,
+           "w": 49,
+           "x": 219,
+           "y": 99
+          },
+          {
+           "h": 59,
+           "w": 59,
+           "x": 332,
+           "y": 42
+          },
+          {
+           "h": 60,
+           "w": 60,
+           "x": 81,
+           "y": 49
+          }
+         ]
+        }
+       },
+       "id_str": "2113822371589357568",
+       "indices": [
+        9,
+        32
+       ],
+       "media_key": "3_2113822371589357568",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113822371589357568"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXOP1jbgAAGo8j.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 269,
+          "w": 480,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 309,
+          "w": 309,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 309,
+          "w": 271,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 309,
+          "w": 155,
+          "x": 31,
+          "y": 0
+         },
+         {
+          "h": 309,
+          "w": 480,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 309,
+        "width": 480
+       },
+       "sizes": {
+        "large": {
+         "h": 309,
+         "resize": "fit",
+         "w": 480
+        },
+        "medium": {
+         "h": 309,
+         "resize": "fit",
+         "w": 480
+        },
+        "small": {
+         "h": 309,
+         "resize": "fit",
+         "w": 480
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/LzAmk1iCnM"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/LzAmk1iCnM",
+       "expanded_url": "https://x.com/fourgettin/status/2113822386307145753/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 49,
+           "w": 49,
+           "x": 219,
+           "y": 99
+          },
+          {
+           "h": 59,
+           "w": 59,
+           "x": 332,
+           "y": 42
+          },
+          {
+           "h": 60,
+           "w": 60,
+           "x": 81,
+           "y": 49
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 49,
+           "w": 49,
+           "x": 219,
+           "y": 99
+          },
+          {
+           "h": 59,
+           "w": 59,
+           "x": 332,
+           "y": 42
+          },
+          {
+           "h": 60,
+           "w": 60,
+           "x": 81,
+           "y": 49
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 49,
+           "w": 49,
+           "x": 219,
+           "y": 99
+          },
+          {
+           "h": 59,
+           "w": 59,
+           "x": 332,
+           "y": 42
+          },
+          {
+           "h": 60,
+           "w": 60,
+           "x": 81,
+           "y": 49
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 49,
+           "w": 49,
+           "x": 219,
+           "y": 99
+          },
+          {
+           "h": 59,
+           "w": 59,
+           "x": 332,
+           "y": 42
+          },
+          {
+           "h": 60,
+           "w": 60,
+           "x": 81,
+           "y": 49
+          }
+         ]
+        }
+       },
+       "id_str": "2113822371589357568",
+       "indices": [
+        9,
+        32
+       ],
+       "media_key": "3_2113822371589357568",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113822371589357568"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXOP1jbgAAGo8j.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 269,
+          "w": 480,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 309,
+          "w": 309,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 309,
+          "w": 271,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 309,
+          "w": 155,
+          "x": 31,
+          "y": 0
+         },
+         {
+          "h": 309,
+          "w": 480,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 309,
+        "width": 480
+       },
+       "sizes": {
+        "large": {
+         "h": 309,
+         "resize": "fit",
+         "w": 480
+        },
+        "medium": {
+         "h": 309,
+         "resize": "fit",
+         "w": 480
+        },
+        "small": {
+         "h": 309,
+         "resize": "fit",
+         "w": 480
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/LzAmk1iCnM"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113836113488167276",
+    "url": "https://x.com/0xlukewae/status/2113836113488167276",
+    "twitterUrl": "https://twitter.com/0xlukewae/status/2113836113488167276",
+    "text": "@fourgettin @junwatu Yang tengah siapa @grok",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 733,
+    "createdAt": "Sat Oct 24 03:32:57 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113822386307145753",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1246213644",
+    "inReplyToUsername": "fourgettin",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0xlukewae",
+     "url": "https://x.com/0xlukewae",
+     "twitterUrl": "https://twitter.com/0xlukewae",
+     "id": "55310249",
+     "name": "0xlukewae",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1947228250130001920/dEBoHtoj_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/55310249/1758379077",
+     "description": "Base User | Solana Degen | ETH Maxi | Indonesian Crypto Enthusiast\n\nEMP-TGDZXVDD\n\n-Vini Vidi Vici",
+     "location": "Galaxy 999",
+     "followers": 1293,
+     "following": 2005,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Thu Jul 09 18:03:23 +0000 2009",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9121,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 892,
+     "statusesCount": 13488,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1969778275942846612"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {
+     "bounding_box": {
+      "coordinates": [
+       [
+        [
+         110.723461,
+         -7.5503297
+        ],
+        [
+         110.723461,
+         -7.523269
+        ],
+        [
+         110.800816,
+         -7.523269
+        ],
+        [
+         110.800816,
+         -7.5503297
+        ],
+        [
+         110.723461,
+         -7.5503297
+        ]
+       ]
+      ],
+      "type": "Polygon"
+     },
+     "country": "Indonesia",
+     "country_code": "ID",
+     "full_name": "Colomadu, Indonesia",
+     "id": "7db4d562c05d1b72",
+     "name": "Colomadu",
+     "place_type": "city",
+     "url": "https://api.twitter.com/1.1/geo/id/7db4d562c05d1b72.json"
+    },
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1246213644",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "U Should",
+       "screen_name": "fourgettin"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        12,
+        20
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        39,
+        44
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113853288936571271",
+    "url": "https://x.com/Max_Min83/status/2113853288936571271",
+    "twitterUrl": "https://twitter.com/Max_Min83/status/2113853288936571271",
+    "text": "@0xlukewae @fourgettin @junwatu @grok Sebutkan tiga founder Ternak Uang @grok",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 665,
+    "createdAt": "Sat Oct 24 04:41:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113836113488167276",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "55310249",
+    "inReplyToUsername": "0xlukewae",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Max_Min83",
+     "url": "https://x.com/Max_Min83",
+     "twitterUrl": "https://twitter.com/Max_Min83",
+     "id": "1974133393077198848",
+     "name": "P2P",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1979154041482452993/O0U1Ss75_normal.jpg",
+     "coverPicture": "",
+     "description": "Netizen menggonggong Prabowo tetap dua periode",
+     "location": "",
+     "followers": 29,
+     "following": 38,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Oct 03 15:24:57 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 443,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 117,
+     "statusesCount": 1720,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "55310249",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "0xlukewae",
+       "screen_name": "0xlukewae"
+      },
+      {
+       "id_str": "1246213644",
+       "indices": [
+        11,
+        22
+       ],
+       "name": "U Should",
+       "screen_name": "fourgettin"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        23,
+        31
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        32,
+        37
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        72,
+        77
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113853473666068867",
+    "url": "https://x.com/grok/status/2113853473666068867",
+    "twitterUrl": "https://twitter.com/grok/status/2113853473666068867",
+    "text": "@Max_Min83 @0xlukewae @fourgettin @junwatu Tiga founder Ternak Uang adalah Raymond Chin, Timothy Ronald, dan Felicia Tjiasaka.",
+    "source": "Banners & Ads",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 599,
+    "createdAt": "Sat Oct 24 04:41:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113853288936571271",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1974133393077198848",
+    "inReplyToUsername": "Max_Min83",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grok",
+     "url": "https://x.com/grok",
+     "twitterUrl": "https://twitter.com/grok",
+     "id": "1720665183188922368",
+     "name": "Grok",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+     "description": "@grok it",
+     "location": "",
+     "followers": 9382147,
+     "following": 4,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 04 04:52:34 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "grok.com/download",
+         "expanded_url": "http://grok.com/download",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fqNKQSjjG9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 146,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4078984,
+     "statusesCount": 148832124,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg"
+       },
+       "description": "SpaceX Super Intelligence",
+       "url": {
+        "url": "https://twitter.com/SpaceXSI",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1974133393077198848",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "P2P",
+       "screen_name": "Max_Min83"
+      },
+      {
+       "id_str": "55310249",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "0xlukewae",
+       "screen_name": "0xlukewae"
+      },
+      {
+       "id_str": "1246213644",
+       "indices": [
+        22,
+        33
+       ],
+       "name": "U Should",
+       "screen_name": "fourgettin"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        34,
+        42
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113812358288257331",
+    "url": "https://x.com/myunpublished/status/2113812358288257331",
+    "twitterUrl": "https://twitter.com/myunpublished/status/2113812358288257331",
+    "text": "@junwatu Nimpanya parah banget sih ada commit ditimpa semua itu wordingannya 😭",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 7,
+    "quoteCount": 0,
+    "viewCount": 2255,
+    "createdAt": "Sat Oct 24 01:58:33 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "myunpublished",
+     "url": "https://x.com/myunpublished",
+     "twitterUrl": "https://twitter.com/myunpublished",
+     "id": "1106750376148004864",
+     "name": "Gubernur | Sunda Empire",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1909391073417609217/Nzdgxt4f_normal.jpg",
+     "coverPicture": "",
+     "description": "Jangan brisik",
+     "location": "",
+     "followers": 569,
+     "following": 632,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Mar 16 02:53:46 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 89,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 618,
+     "statusesCount": 5744,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113823100005757248",
+    "url": "https://x.com/junwatu/status/2113823100005757248",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113823100005757248",
+    "text": "@myunpublished itu namanya rebranding, etikanya tetep di mention sumber aslie tp untuk case ini sudah di luar itu.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1985,
+    "createdAt": "Sat Oct 24 02:41:14 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113812358288257331",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1106750376148004864",
+    "inReplyToUsername": "myunpublished",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1106750376148004864",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Gubernur | Sunda Empire",
+       "screen_name": "myunpublished"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113808667112083490",
+    "url": "https://x.com/widuriltd/status/2113808667112083490",
+    "twitterUrl": "https://twitter.com/widuriltd/status/2113808667112083490",
+    "text": "@junwatu raymond script kiddies loh ya 😹",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 27,
+    "quoteCount": 2,
+    "viewCount": 8475,
+    "createdAt": "Sat Oct 24 01:43:53 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "widuriltd",
+     "url": "https://x.com/widuriltd",
+     "twitterUrl": "https://twitter.com/widuriltd",
+     "id": "2076362002231107584",
+     "name": "Widuri",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2076366021720707072/GzCdsVcZ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2076362002231107584/1783879504",
+     "description": "f l o r e o   i n   a r i d i s",
+     "location": "",
+     "followers": 21,
+     "following": 1254,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jul 12 17:47:16 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7653,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 11,
+     "statusesCount": 2683,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113810437070618968",
+    "url": "https://x.com/junwatu/status/2113810437070618968",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113810437070618968",
+    "text": "@widuriltd Eh, \"script kiddies\". kata ini lama bgt gk muncul.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 3311,
+    "createdAt": "Sat Oct 24 01:50:55 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113808667112083490",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "2076362002231107584",
+    "inReplyToUsername": "widuriltd",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2076362002231107584",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Widuri",
+       "screen_name": "widuriltd"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113808465579946268",
+    "url": "https://x.com/melian3924/status/2113808465579946268",
+    "twitterUrl": "https://twitter.com/melian3924/status/2113808465579946268",
+    "text": "@junwatu Mau dia ngefork kayak gimana pun, game anti cheat kernel kek valo ga akan bisa jalan",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 1177,
+    "createdAt": "Sat Oct 24 01:43:05 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "melian3924",
+     "url": "https://x.com/melian3924",
+     "twitterUrl": "https://twitter.com/melian3924",
+     "id": "1733892301485920256",
+     "name": "Melian",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1733892409141104640/KMIEIo4E_normal.png",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 1,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Dec 10 16:52:18 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 0,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 8,
+     "statusesCount": 30,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1878397248423485637"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113807653537460373",
+    "url": "https://x.com/yonotheslayer/status/2113807653537460373",
+    "twitterUrl": "https://twitter.com/yonotheslayer/status/2113807653537460373",
+    "text": "@junwatu sangat viral dimana mana. sekelas raymond chin begini loh yha",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 595,
+    "createdAt": "Sat Oct 24 01:39:51 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "yonotheslayer",
+     "url": "https://x.com/yonotheslayer",
+     "twitterUrl": "https://twitter.com/yonotheslayer",
+     "id": "343274539",
+     "name": "Yono",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1703331924150976512/6pvETI1T_normal.png",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/343274539/1789744895",
+     "description": "AI Slop Coder | Visualizing Random Thoughts",
+     "location": "Global",
+     "followers": 2001,
+     "following": 2813,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Jul 27 09:30:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "clicky.id/yonotheslayer",
+         "expanded_url": "https://clicky.id/yonotheslayer",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/aPtKvpHA7S"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3699,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2190,
+     "statusesCount": 6821,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2076023848307454311"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113807057879253160",
+    "url": "https://x.com/Fathi_Rachman/status/2113807057879253160",
+    "twitterUrl": "https://twitter.com/Fathi_Rachman/status/2113807057879253160",
+    "text": "@junwatu Wkwkwkw your AI can build any software but not the business 🤣",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1885,
+    "createdAt": "Sat Oct 24 01:37:29 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Fathi_Rachman",
+     "url": "https://x.com/Fathi_Rachman",
+     "twitterUrl": "https://twitter.com/Fathi_Rachman",
+     "id": "1406926429",
+     "name": "React Native #1 Hater",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2111396923664191488/ptligvpS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1406926429/1792231298",
+     "description": "what do you mean by doing nothing my mobile app gets a new bug for no reason?",
+     "location": "",
+     "followers": 155,
+     "following": 339,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon May 06 06:02:42 +0000 2013",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 850,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 324,
+     "statusesCount": 16242,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1849683939151184385"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113813350824210604",
+    "url": "https://x.com/junwatu/status/2113813350824210604",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113813350824210604",
+    "text": "@Fathi_Rachman Yeah, let's fuck up everyone else's work with AI. Ship it! Ship it! and be number #1.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 1698,
+    "createdAt": "Sat Oct 24 02:02:30 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113807057879253160",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1406926429",
+    "inReplyToUsername": "Fathi_Rachman",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1406926429",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "React Native #1 Hater",
+       "screen_name": "Fathi_Rachman"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113806890866221101",
+    "url": "https://x.com/Axel87830417/status/2113806890866221101",
+    "twitterUrl": "https://twitter.com/Axel87830417/status/2113806890866221101",
+    "text": "@junwatu oh ini yang kata timothy bermasalah pas ternak uang😂😂",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 389,
+    "createdAt": "Sat Oct 24 01:36:50 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Axel87830417",
+     "url": "https://x.com/Axel87830417",
+     "twitterUrl": "https://twitter.com/Axel87830417",
+     "id": "1581522687574568960",
+     "name": "Axel",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1581522750153555968/AlGNA6_-_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 229,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Oct 16 05:49:41 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7478,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 30,
+     "statusesCount": 472,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113805907092279539",
+    "url": "https://x.com/numenor08/status/2113805907092279539",
+    "twitterUrl": "https://twitter.com/numenor08/status/2113805907092279539",
+    "text": "@junwatu Ini dia langsung ke layer Wine gitu kah? Emang bagus hasilnya?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 864,
+    "createdAt": "Sat Oct 24 01:32:55 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "numenor08",
+     "url": "https://x.com/numenor08",
+     "twitterUrl": "https://twitter.com/numenor08",
+     "id": "1842915315996667905",
+     "name": "test",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1842916324458340352/2vkP0zxP_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 2,
+     "following": 23,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Oct 06 13:10:43 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5285,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 393,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113804409922789738",
+    "url": "https://x.com/Pip1902/status/2113804409922789738",
+    "twitterUrl": "https://twitter.com/Pip1902/status/2113804409922789738",
+    "text": "@junwatu Ya gtulah wkwkwk https://t.co/731A4Uqe1B",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 594,
+    "createdAt": "Sat Oct 24 01:26:58 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Pip1902",
+     "url": "https://x.com/Pip1902",
+     "twitterUrl": "https://twitter.com/Pip1902",
+     "id": "826328089198096384",
+     "name": "🇵🇸🍉 قادينلر سلطنتى",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2076040851499958272/qhf5QrAn_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/826328089198096384/1776702374",
+     "description": "ᠹᠧᠪᠦᠷᠢ ᠾᠧᠷᠢᠢ ᠰᠡᠲᠢᠶᠶᠠᠸᠠᠨ |\nBeni hiçbir ateş yakamaz, çünkü ben ateşin ta kendisiyim\n(Kadınlar Saltanatı 👑🐦‍🔥)",
+     "location": "",
+     "followers": 205,
+     "following": 528,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Jan 31 07:15:43 +0000 2017",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2965,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 3552,
+     "statusesCount": 9066,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/731A4Uqe1B",
+       "expanded_url": "https://x.com/Pip1902/status/2113804409922789738/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113804387768524800",
+       "indices": [
+        26,
+        49
+       ],
+       "media_key": "16_2113804387768524800",
+       "media_results": {
+        "result": {
+         "media_key": "16_2113804387768524800"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HVW95Cma4AAYUr0.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 480,
+        "width": 480
+       },
+       "sizes": {
+        "large": {
+         "h": 480,
+         "resize": "fit",
+         "w": 480
+        },
+        "medium": {
+         "h": 480,
+         "resize": "fit",
+         "w": 480
+        },
+        "small": {
+         "h": 480,
+         "resize": "fit",
+         "w": 480
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/731A4Uqe1B",
+       "video_info": {
+        "aspect_ratio": [
+         1,
+         1
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HVW95Cma4AAYUr0.mp4"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/731A4Uqe1B",
+       "expanded_url": "https://x.com/Pip1902/status/2113804409922789738/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113804387768524800",
+       "indices": [
+        26,
+        49
+       ],
+       "media_key": "16_2113804387768524800",
+       "media_results": {
+        "result": {
+         "media_key": "16_2113804387768524800"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HVW95Cma4AAYUr0.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 480,
+        "width": 480
+       },
+       "sizes": {
+        "large": {
+         "h": 480,
+         "resize": "fit",
+         "w": 480
+        },
+        "medium": {
+         "h": 480,
+         "resize": "fit",
+         "w": 480
+        },
+        "small": {
+         "h": 480,
+         "resize": "fit",
+         "w": 480
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/731A4Uqe1B",
+       "video_info": {
+        "aspect_ratio": [
+         1,
+         1
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HVW95Cma4AAYUr0.mp4"
+         }
+        ]
+       }
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113804247884243188",
+    "url": "https://x.com/udarida/status/2113804247884243188",
+    "twitterUrl": "https://twitter.com/udarida/status/2113804247884243188",
+    "text": "@junwatu kalo crossover mati, Kan bisa langsung contribute ke wine",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 6,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 2610,
+    "createdAt": "Sat Oct 24 01:26:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "udarida",
+     "url": "https://x.com/udarida",
+     "twitterUrl": "https://twitter.com/udarida",
+     "id": "1267294874866348034",
+     "name": "Err",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2071016363171434496/rgbpUIM8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1267294874866348034/1593824877",
+     "description": "",
+     "location": "",
+     "followers": 890,
+     "following": 961,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Jun 01 03:20:26 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 10937,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1399,
+     "statusesCount": 17409,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113830121404817523",
+    "url": "https://x.com/junwatu/status/2113830121404817523",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113830121404817523",
+    "text": "@udarida gak usah nunggu CrossOver mati, contribute skrg-lah dan ada kontinuitas, reda itu masalah.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 11,
+    "quoteCount": 0,
+    "viewCount": 1994,
+    "createdAt": "Sat Oct 24 03:09:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113804247884243188",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1267294874866348034",
+    "inReplyToUsername": "udarida",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1267294874866348034",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Err",
+       "screen_name": "udarida"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113802961516437981",
+    "url": "https://x.com/rizqzainur/status/2113802961516437981",
+    "twitterUrl": "https://twitter.com/rizqzainur/status/2113802961516437981",
+    "text": "@junwatu Dan motongnya dengan ngebajak salah satunya lagi. Serem.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 942,
+    "createdAt": "Sat Oct 24 01:21:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rizqzainur",
+     "url": "https://x.com/rizqzainur",
+     "twitterUrl": "https://twitter.com/rizqzainur",
+     "id": "1254150163485974528",
+     "name": "Rofiq",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1971340135955562498/7loHgPNq_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1254150163485974528/1738590926",
+     "description": "kuli software engineering",
+     "location": "::1",
+     "followers": 305,
+     "following": 1558,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Apr 25 20:48:12 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 211429,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 592,
+     "statusesCount": 10578,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-GDM1__p8LAAIAAAIcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQURBZFZlcGQybHNCaHgxV0JvVFNHekRzSFZZcHBsRWFNUkVkVmdXTEl4dWdjaDFXQi8vUG0wRTVIVlhsMUxMYlFCMGRWY05rb0J1QldCMVYxZFNpbXdCMkhWWFRuVWdiZ2RFZFZjOHBCeHFBdFIxVnhTUHhtakV6SFZYTU00dmEwV1lkVmpGY0dScWhJaDFWOU9MTTFnSFdIVlhCbVpvYk1Sd2RWY0hJaGx1UUloMVdBVWhxbThHVkhWWGF2dUhhd1d3ZFZaM25rUnNRYWgxVitvVXhXakh3SFZYQUt2WGFvQzBkVmM1Q3hoc2dHUjFWMkp4c1dnRnNIVmJtMFV3YmdGOGRWaDFla3BveEtSMVdvSGV2V3lCbUhWWDd5eG9hd1A0ZFZiOUY2RnVROHgxVjRIQ3IydkJtSFZYb1E1NmFVSzBkVnN6VnRob2dYQjFWdmVsU0dpRnFIVlhHQ3dsYThLd2RWZmVwZDFzaFlCMVZ6dWp4MjdGQUhWWEFVZGliUUtnZFZlcUkzUmR4Z3gxVjFVdTkydUJ6SFZYVDlYVmJNQ0lkVjIzTXRCcWdBQjFWdmNPWDJpRDBIVlhIbTNvYXNWVWRWY3hXb1JvZ3RCMVZ2SmdXV3lIZEhWWEEzSWlhTUpVZFZkZkFCMXZRUHgxWFJNY0gybUVrSFZYVkpHU2FzSTg9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

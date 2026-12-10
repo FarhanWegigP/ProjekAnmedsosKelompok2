@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "notproton_spasi_in_20261028T0000",
+  "label": "notproton_spasi_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((\"not proton\" OR \"bridge play\" OR notprotonnot) lang:in) since_time:1793120400 until_time:1793206800",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T09:42:06Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2115330553994211749",
+    "url": "https://x.com/Rafli221155/status/2115330553994211749",
+    "twitterUrl": "https://twitter.com/Rafli221155/status/2115330553994211749",
+    "text": "@txtpersahaman Kalau nggak mau di clone app-nya, harusnya notprotonnot jangan bikin open source dari awal, kalau tujuannya buat profit.\n\nNgapain bayar kalau ada yg gratis, aku liat pricelist-nya mahal",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 67,
+    "createdAt": "Wed Oct 28 06:31:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113946530847535549",
+    "conversationId": "2113946530847535549",
+    "displayTextRange": [
+     15,
+     200
+    ],
+    "inReplyToUserId": "1132503272072212480",
+    "inReplyToUsername": "txtpersahaman",
+    "author": {
+     "type": "user",
+     "userName": "Rafli221155",
+     "url": "https://x.com/Rafli221155",
+     "twitterUrl": "https://twitter.com/Rafli221155",
+     "id": "1547927356404539392",
+     "name": "Rafli",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1734788148394426368/Y7n0c_Zp_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Indonesia",
+     "followers": 150,
+     "following": 172,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Jul 15 12:53:51 +0000 2022",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 375,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 87,
+     "statusesCount": 495,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1729861302775120200"
+     ],
+     "profile_bio": {
+      "description": "Ads Manager & Finance Manager, Link Affiliate Vikey (API Key) = https://t.co/NM5VRn7QSG",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "vikey.ai/?ref=azska70",
+          "expanded_url": "https://vikey.ai/?ref=azska70",
+          "indices": [
+           64,
+           87
+          ],
+          "url": "https://t.co/NM5VRn7QSG"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1132503272072212480",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Txt dari Saham",
+       "screen_name": "txtpersahaman"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVsp7m1a8aUKAAIdWynubVrxpQAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb-8JYwAnEAoABh1v7wli_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRXeW51YlZyeHBRPT0AAA"
+ }
+}

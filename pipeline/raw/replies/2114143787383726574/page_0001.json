@@ -1,0 +1,642 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114143787383726574",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114143787383726574",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:33:25Z",
+  "n_items": 7
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114143787383726574",
+    "url": "https://x.com/Ikhwanhsn/status/2114143787383726574",
+    "twitterUrl": "https://twitter.com/Ikhwanhsn/status/2114143787383726574",
+    "text": "Pagi\" rame banget drama...\n\nFork lah, Octobull lah\n\nAda\" saja...",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 5,
+    "quoteCount": 0,
+    "viewCount": 740,
+    "createdAt": "Sat Oct 24 23:55:32 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114143787383726574",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Ikhwanhsn",
+     "url": "https://x.com/Ikhwanhsn",
+     "twitterUrl": "https://twitter.com/Ikhwanhsn",
+     "id": "1466949456234905609",
+     "name": "Ikhwan Hsn",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1761939534294761472/LveQ9jIZ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1466949456234905609/1757346335",
+     "description": "22yo | Solo dev building AI agents | Web3 & DeFi\nFounder @syra_agent @s3labs_ @uponly_fund",
+     "location": "Solana",
+     "followers": 8702,
+     "following": 878,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Dec 04 01:56:52 +0000 2021",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ikhwanhsn.site",
+         "expanded_url": "http://ikhwanhsn.site",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/SsqwFMamBo"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7081,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 722,
+     "statusesCount": 8281,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116845491438981366"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114221611654201543",
+    "url": "https://x.com/Elpisnz/status/2114221611654201543",
+    "twitterUrl": "https://twitter.com/Elpisnz/status/2114221611654201543",
+    "text": "@Ikhwanhsn October bull run kah?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 18,
+    "createdAt": "Sun Oct 25 05:04:47 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114143787383726574",
+    "conversationId": "2114143787383726574",
+    "inReplyToUserId": "1466949456234905609",
+    "inReplyToUsername": "Ikhwanhsn",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Elpisnz",
+     "url": "https://x.com/Elpisnz",
+     "twitterUrl": "https://twitter.com/Elpisnz",
+     "id": "1363458481248821248",
+     "name": "E l p i s / エルピス",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110414902137683968/iFMZmC5C_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1363458481248821248/1733114883",
+     "description": "Web 3, mostly. part of @meteoraidn.",
+     "location": "Rongawi",
+     "followers": 172,
+     "following": 580,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Feb 21 12:00:30 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13939,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 286,
+     "statusesCount": 4051,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1866832103863881821"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1466949456234905609",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ikhwan Hsn",
+       "screen_name": "Ikhwanhsn"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114365563241971983",
+    "url": "https://x.com/Ikhwanhsn/status/2114365563241971983",
+    "twitterUrl": "https://twitter.com/Ikhwanhsn/status/2114365563241971983",
+    "text": "@Elpisnz beallrun",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 25,
+    "createdAt": "Sun Oct 25 14:36:47 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114221611654201543",
+    "conversationId": "2114143787383726574",
+    "inReplyToUserId": "1363458481248821248",
+    "inReplyToUsername": "Elpisnz",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Ikhwanhsn",
+     "url": "https://x.com/Ikhwanhsn",
+     "twitterUrl": "https://twitter.com/Ikhwanhsn",
+     "id": "1466949456234905609",
+     "name": "Ikhwan Hsn",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1761939534294761472/LveQ9jIZ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1466949456234905609/1757346335",
+     "description": "22yo | Solo dev building AI agents | Web3 & DeFi\nFounder @syra_agent @s3labs_ @uponly_fund",
+     "location": "Solana",
+     "followers": 8702,
+     "following": 878,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Dec 04 01:56:52 +0000 2021",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ikhwanhsn.site",
+         "expanded_url": "http://ikhwanhsn.site",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/SsqwFMamBo"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7081,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 722,
+     "statusesCount": 8281,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116845491438981366"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1363458481248821248",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "E l p i s / エルピス",
+       "screen_name": "Elpisnz"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114218350587084827",
+    "url": "https://x.com/crzreborn/status/2114218350587084827",
+    "twitterUrl": "https://twitter.com/crzreborn/status/2114218350587084827",
+    "text": "@Ikhwanhsn Makin scroll makin pusing\nPercaya diri pun bisa tergerus 🤣",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 30,
+    "createdAt": "Sun Oct 25 04:51:49 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114143787383726574",
+    "conversationId": "2114143787383726574",
+    "inReplyToUserId": "1466949456234905609",
+    "inReplyToUsername": "Ikhwanhsn",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "crzreborn",
+     "url": "https://x.com/crzreborn",
+     "twitterUrl": "https://twitter.com/crzreborn",
+     "id": "1259981995",
+     "name": "czr 🧐",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2089209024571203584/mrsfPaXT_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1259981995/1657761471",
+     "description": "sic parvis magna",
+     "location": "BA",
+     "followers": 1078,
+     "following": 271,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Mar 11 17:21:35 +0000 2013",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 316,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 163,
+     "statusesCount": 2474,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1479807421795037184"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1466949456234905609",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ikhwan Hsn",
+       "screen_name": "Ikhwanhsn"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114365621131760066",
+    "url": "https://x.com/Ikhwanhsn/status/2114365621131760066",
+    "twitterUrl": "https://twitter.com/Ikhwanhsn/status/2114365621131760066",
+    "text": "@crzreborn wkwk",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 33,
+    "createdAt": "Sun Oct 25 14:37:01 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114218350587084827",
+    "conversationId": "2114143787383726574",
+    "inReplyToUserId": "1259981995",
+    "inReplyToUsername": "crzreborn",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Ikhwanhsn",
+     "url": "https://x.com/Ikhwanhsn",
+     "twitterUrl": "https://twitter.com/Ikhwanhsn",
+     "id": "1466949456234905609",
+     "name": "Ikhwan Hsn",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1761939534294761472/LveQ9jIZ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1466949456234905609/1757346335",
+     "description": "22yo | Solo dev building AI agents | Web3 & DeFi\nFounder @syra_agent @s3labs_ @uponly_fund",
+     "location": "Solana",
+     "followers": 8702,
+     "following": 878,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Dec 04 01:56:52 +0000 2021",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ikhwanhsn.site",
+         "expanded_url": "http://ikhwanhsn.site",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/SsqwFMamBo"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7081,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 722,
+     "statusesCount": 8281,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116845491438981366"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1259981995",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "czr 🧐",
+       "screen_name": "crzreborn"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114152103983870152",
+    "url": "https://x.com/Skyblue_xyzz/status/2114152103983870152",
+    "twitterUrl": "https://twitter.com/Skyblue_xyzz/status/2114152103983870152",
+    "text": "@Ikhwanhsn Oktobear",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 24,
+    "createdAt": "Sun Oct 25 00:28:35 +0000 2026",
+    "lang": "tl",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114143787383726574",
+    "conversationId": "2114143787383726574",
+    "inReplyToUserId": "1466949456234905609",
+    "inReplyToUsername": "Ikhwanhsn",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Skyblue_xyzz",
+     "url": "https://x.com/Skyblue_xyzz",
+     "twitterUrl": "https://twitter.com/Skyblue_xyzz",
+     "id": "2028202578610450433",
+     "name": "skyblue",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2116426037852815360/ctKvR_i2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2028202578610450433/1773244507",
+     "description": "Javanese | BA @cryptocium_id || Servicer at @Priceactionxyz On TG \n\nOfficial Partner @Bitbase_ex",
+     "location": "",
+     "followers": 1401,
+     "following": 1386,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Mar 01 20:16:03 +0000 2026",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "linktr.ee/skybluexyz",
+         "expanded_url": "https://linktr.ee/skybluexyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Hbj1NzeNM8"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 174,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 515,
+     "statusesCount": 6990,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1466949456234905609",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ikhwan Hsn",
+       "screen_name": "Ikhwanhsn"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114154294312325456",
+    "url": "https://x.com/Ikhwanhsn/status/2114154294312325456",
+    "twitterUrl": "https://twitter.com/Ikhwanhsn/status/2114154294312325456",
+    "text": "@Skyblue_xyzz buy more",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 27,
+    "createdAt": "Sun Oct 25 00:37:17 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114152103983870152",
+    "conversationId": "2114143787383726574",
+    "inReplyToUserId": "2028202578610450433",
+    "inReplyToUsername": "Skyblue_xyzz",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Ikhwanhsn",
+     "url": "https://x.com/Ikhwanhsn",
+     "twitterUrl": "https://twitter.com/Ikhwanhsn",
+     "id": "1466949456234905609",
+     "name": "Ikhwan Hsn",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1761939534294761472/LveQ9jIZ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1466949456234905609/1757346335",
+     "description": "22yo | Solo dev building AI agents | Web3 & DeFi\nFounder @syra_agent @s3labs_ @uponly_fund",
+     "location": "Solana",
+     "followers": 8702,
+     "following": 878,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Dec 04 01:56:52 +0000 2021",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ikhwanhsn.site",
+         "expanded_url": "http://ikhwanhsn.site",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/SsqwFMamBo"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7081,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 722,
+     "statusesCount": 8281,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116845491438981366"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2028202578610450433",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "skyblue",
+       "screen_name": "Skyblue_xyzz"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAIhKv__98LAAIAAABoRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFjZFZ2d2hJTnBSVUIxVzhwTExHeUh1SFZiNkl5Y2FjTWdkVjd4SEFsdEJEeDFYT1ZxckdrREhIVmU4Vkh6YlVjSWRWelpqWkZzQUd3PT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

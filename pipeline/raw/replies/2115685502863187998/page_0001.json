@@ -1,0 +1,956 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2115685502863187998",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2115685502863187998",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:40:01Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2115660899617067091",
+    "url": "https://x.com/satyaXBT/status/2115660899617067091",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115660899617067091",
+    "text": "dunia tak lagi sama setelah ada ini https://t.co/hMTQ6DgG85",
+    "source": "",
+    "retweetCount": 138,
+    "replyCount": 36,
+    "likeCount": 1547,
+    "quoteCount": 9,
+    "viewCount": 52103,
+    "createdAt": "Thu Oct 29 04:24:00 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 734,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/hMTQ6DgG85",
+       "expanded_url": "https://x.com/satyaXBT/status/2115660899617067091/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2115645803582894080",
+       "indices": [
+        36,
+        59
+       ],
+       "media_key": "3_2115645803582894080",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115645803582894080"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVxIpjEasAAAnxP.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 506,
+          "w": 903,
+          "x": 0,
+          "y": 175
+         },
+         {
+          "h": 708,
+          "w": 708,
+          "x": 97,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 621,
+          "x": 141,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 354,
+          "x": 274,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 903,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 708,
+        "width": 903
+       },
+       "sizes": {
+        "large": {
+         "h": 708,
+         "resize": "fit",
+         "w": 903
+        },
+        "medium": {
+         "h": 708,
+         "resize": "fit",
+         "w": 903
+        },
+        "small": {
+         "h": 533,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/hMTQ6DgG85"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/hMTQ6DgG85",
+       "expanded_url": "https://x.com/satyaXBT/status/2115660899617067091/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2115645803582894080",
+       "indices": [
+        36,
+        59
+       ],
+       "media_key": "3_2115645803582894080",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115645803582894080"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVxIpjEasAAAnxP.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 506,
+          "w": 903,
+          "x": 0,
+          "y": 175
+         },
+         {
+          "h": 708,
+          "w": 708,
+          "x": 97,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 621,
+          "x": 141,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 354,
+          "x": 274,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 903,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 708,
+        "width": 903
+       },
+       "sizes": {
+        "large": {
+         "h": 708,
+         "resize": "fit",
+         "w": 903
+        },
+        "medium": {
+         "h": 708,
+         "resize": "fit",
+         "w": 903
+        },
+        "small": {
+         "h": 533,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/hMTQ6DgG85"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115673908019966328",
+    "url": "https://x.com/peteripung/status/2115673908019966328",
+    "twitterUrl": "https://twitter.com/peteripung/status/2115673908019966328",
+    "text": "@satyaXBT Terakhir pake itu hasilnya ditimpa dan dirujak netijen",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 4426,
+    "createdAt": "Thu Oct 29 05:15:41 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "peteripung",
+     "url": "https://x.com/peteripung",
+     "twitterUrl": "https://twitter.com/peteripung",
+     "id": "1100457096103882752",
+     "name": "Peter Ipung",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108507547296804864/GvKlLWQn_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1100457096103882752/1791537380",
+     "description": "Hi there, want a cup of coffee?",
+     "location": "Astral Express",
+     "followers": 592,
+     "following": 290,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Feb 26 18:06:31 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "peteripung.vercel.app",
+         "expanded_url": "https://peteripung.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/3Oo5AIy3iT"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2556,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 285,
+     "statusesCount": 2883,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685502863187998",
+    "url": "https://x.com/satyaXBT/status/2115685502863187998",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115685502863187998",
+    "text": "@peteripung Mas raymon kalo mau nimpa dipikir dulu loh mas",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 12,
+    "quoteCount": 0,
+    "viewCount": 3940,
+    "createdAt": "Thu Oct 29 06:01:46 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2115673908019966328",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "1100457096103882752",
+    "inReplyToUsername": "peteripung",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1100457096103882752",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Peter Ipung",
+       "screen_name": "peteripung"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115709963838664905",
+    "url": "https://x.com/selphie_selvy/status/2115709963838664905",
+    "twitterUrl": "https://twitter.com/selphie_selvy/status/2115709963838664905",
+    "text": "@satyaXBT @peteripung Ku kasih meme nya🤣🤣🤣 https://t.co/RkyYwt9yIt",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 49,
+    "createdAt": "Thu Oct 29 07:38:58 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115685502863187998",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "selphie_selvy",
+     "url": "https://x.com/selphie_selvy",
+     "twitterUrl": "https://twitter.com/selphie_selvy",
+     "id": "90778574",
+     "name": "Selvy",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1735837058084868096/bDO32XOJ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/90778574/1785839394",
+     "description": "Co-founder @vikey_ai\n\nFaith. Freedom. Finance.\nWeb3 creator | Crypto dreamer | Kingdom builder | Airdrop Queen",
+     "location": "",
+     "followers": 708,
+     "following": 784,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Nov 18 02:14:35 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "vikey.ai",
+         "expanded_url": "http://vikey.ai",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/bZzfCOaIoi"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11107,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 472,
+     "statusesCount": 5756,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/RkyYwt9yIt",
+       "expanded_url": "https://x.com/selphie_selvy/status/2115709963838664905/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 36,
+           "w": 36,
+           "x": 341,
+           "y": 188
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 36,
+           "w": 36,
+           "x": 341,
+           "y": 188
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 36,
+           "w": 36,
+           "x": 341,
+           "y": 188
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 36,
+           "w": 36,
+           "x": 341,
+           "y": 188
+          }
+         ]
+        }
+       },
+       "id_str": "2115709958251814913",
+       "indices": [
+        43,
+        66
+       ],
+       "media_key": "3_2115709958251814913",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115709958251814913"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVyC_11bIAELvQB.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 260,
+          "w": 465,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 351,
+          "w": 351,
+          "x": 114,
+          "y": 0
+         },
+         {
+          "h": 351,
+          "w": 308,
+          "x": 157,
+          "y": 0
+         },
+         {
+          "h": 351,
+          "w": 176,
+          "x": 289,
+          "y": 0
+         },
+         {
+          "h": 351,
+          "w": 465,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 351,
+        "width": 465
+       },
+       "sizes": {
+        "large": {
+         "h": 351,
+         "resize": "fit",
+         "w": 465
+        },
+        "medium": {
+         "h": 351,
+         "resize": "fit",
+         "w": 465
+        },
+        "small": {
+         "h": 351,
+         "resize": "fit",
+         "w": 465
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/RkyYwt9yIt"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/RkyYwt9yIt",
+       "expanded_url": "https://x.com/selphie_selvy/status/2115709963838664905/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 36,
+           "w": 36,
+           "x": 341,
+           "y": 188
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 36,
+           "w": 36,
+           "x": 341,
+           "y": 188
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 36,
+           "w": 36,
+           "x": 341,
+           "y": 188
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 36,
+           "w": 36,
+           "x": 341,
+           "y": 188
+          }
+         ]
+        }
+       },
+       "id_str": "2115709958251814913",
+       "indices": [
+        43,
+        66
+       ],
+       "media_key": "3_2115709958251814913",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115709958251814913"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVyC_11bIAELvQB.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 260,
+          "w": 465,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 351,
+          "w": 351,
+          "x": 114,
+          "y": 0
+         },
+         {
+          "h": 351,
+          "w": 308,
+          "x": 157,
+          "y": 0
+         },
+         {
+          "h": 351,
+          "w": 176,
+          "x": 289,
+          "y": 0
+         },
+         {
+          "h": 351,
+          "w": 465,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 351,
+        "width": 465
+       },
+       "sizes": {
+        "large": {
+         "h": 351,
+         "resize": "fit",
+         "w": 465
+        },
+        "medium": {
+         "h": 351,
+         "resize": "fit",
+         "w": 465
+        },
+        "small": {
+         "h": 351,
+         "resize": "fit",
+         "w": 465
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/RkyYwt9yIt"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      },
+      {
+       "id_str": "1100457096103882752",
+       "indices": [
+        10,
+        21
+       ],
+       "name": "Peter Ipung",
+       "screen_name": "peteripung"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685895974088910",
+    "url": "https://x.com/peteripung/status/2115685895974088910",
+    "twitterUrl": "https://twitter.com/peteripung/status/2115685895974088910",
+    "text": "@satyaXBT Lawan menghilang dari lane, dan suren setelah sepuh turun gunung.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 905,
+    "createdAt": "Thu Oct 29 06:03:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115685502863187998",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "peteripung",
+     "url": "https://x.com/peteripung",
+     "twitterUrl": "https://twitter.com/peteripung",
+     "id": "1100457096103882752",
+     "name": "Peter Ipung",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108507547296804864/GvKlLWQn_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1100457096103882752/1791537380",
+     "description": "Hi there, want a cup of coffee?",
+     "location": "Astral Express",
+     "followers": 592,
+     "following": 290,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Feb 26 18:06:31 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "peteripung.vercel.app",
+         "expanded_url": "https://peteripung.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/3Oo5AIy3iT"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2556,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 285,
+     "statusesCount": 2883,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAKBtO__9ULAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFhJTUFxbHV3eVIxY1ZtRUMyOUJUSFZ4dEhPM1c4TTRkWEd6QlpwcWdIaDFjWWpYRUY3RjQIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

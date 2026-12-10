@@ -1,0 +1,378 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114217467358961799",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114217467358961799",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:20:29Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113983196841074795",
+    "url": "https://x.com/AAidityas/status/2113983196841074795",
+    "twitterUrl": "https://twitter.com/AAidityas/status/2113983196841074795",
+    "text": "4 Bulan kurang lebih gua ngurusin komunitas Gen AI Labs punya @raymondchin, ga pernah sama sekali gua dapat kompensasi dari itu orang. Dan sekarang malah bikin masalah, let me explain…",
+    "source": "",
+    "retweetCount": 42,
+    "replyCount": 16,
+    "likeCount": 456,
+    "quoteCount": 10,
+    "viewCount": 45019,
+    "createdAt": "Sat Oct 24 13:17:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 130,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113983196841074795",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AAidityas",
+     "url": "https://x.com/AAidityas",
+     "twitterUrl": "https://twitter.com/AAidityas",
+     "id": "1635111694686101505",
+     "name": "Aidityas Adhakim",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1871121388779737088/gl6IyNyc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1635111694686101505/1718726277",
+     "description": "ab esse ad posse.",
+     "location": "",
+     "followers": 1275,
+     "following": 339,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 13 02:53:09 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1165,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 124,
+     "statusesCount": 1033,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "18681992",
+       "indices": [
+        62,
+        74
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchin"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114181398953386084",
+    "url": "https://x.com/whosppam/status/2114181398953386084",
+    "twitterUrl": "https://twitter.com/whosppam/status/2114181398953386084",
+    "text": "@AAidityas @raymondchin wait kok gua curiga, rc rela digoreng dan dirujak buat naikin engagement gen ai ini? wkwwk",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 661,
+    "createdAt": "Sun Oct 25 02:24:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113983196841074795",
+    "conversationId": "2113983196841074795",
+    "inReplyToUserId": "1635111694686101505",
+    "inReplyToUsername": "AAidityas",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "whosppam",
+     "url": "https://x.com/whosppam",
+     "twitterUrl": "https://twitter.com/whosppam",
+     "id": "982877936284876805",
+     "name": "fin ⌘",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1675049853288861696/mnmOt3c0_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 163,
+     "following": 543,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Apr 08 07:08:55 +0000 2018",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1575,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 100,
+     "statusesCount": 2747,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1635111694686101505",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Aidityas Adhakim",
+       "screen_name": "AAidityas"
+      },
+      {
+       "id_str": "18681992",
+       "indices": [
+        11,
+        23
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchin"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114217467358961799",
+    "url": "https://x.com/AAidityas/status/2114217467358961799",
+    "twitterUrl": "https://twitter.com/AAidityas/status/2114217467358961799",
+    "text": "@whosppam @raymondchin Gua akan buat video setelah event ini, gimana gua minta RC jadi “tumbal” demi growth komunitas, biar bisa reach dan kasih impact yg lebih jauh, tapi ga semua org berani ambil cara ini",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 627,
+    "createdAt": "Sun Oct 25 04:48:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2114181398953386084",
+    "conversationId": "2113983196841074795",
+    "inReplyToUserId": "982877936284876805",
+    "inReplyToUsername": "whosppam",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AAidityas",
+     "url": "https://x.com/AAidityas",
+     "twitterUrl": "https://twitter.com/AAidityas",
+     "id": "1635111694686101505",
+     "name": "Aidityas Adhakim",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1871121388779737088/gl6IyNyc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1635111694686101505/1718726277",
+     "description": "ab esse ad posse.",
+     "location": "",
+     "followers": 1275,
+     "following": 339,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 13 02:53:09 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1165,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 124,
+     "statusesCount": 1033,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "982877936284876805",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "fin ⌘",
+       "screen_name": "whosppam"
+      },
+      {
+       "id_str": "18681992",
+       "indices": [
+        10,
+        22
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchin"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114279861942710547",
+    "url": "https://x.com/anjasnat/status/2114279861942710547",
+    "twitterUrl": "https://twitter.com/anjasnat/status/2114279861942710547",
+    "text": "@AAidityas @whosppam @raymondchin jadi ini cuma buat engagement  server aja?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 35,
+    "createdAt": "Sun Oct 25 08:56:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114217467358961799",
+    "conversationId": "2113983196841074795",
+    "inReplyToUserId": "1635111694686101505",
+    "inReplyToUsername": "AAidityas",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "anjasnat",
+     "url": "https://x.com/anjasnat",
+     "twitterUrl": "https://twitter.com/anjasnat",
+     "id": "1455308360287285253",
+     "name": "Anjas Natrium",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1493424466487300097/CQ4MV2DR_normal.jpg",
+     "coverPicture": "",
+     "description": "cek hp pacarmu pasti ada aku",
+     "location": "",
+     "followers": 5,
+     "following": 11,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Nov 01 22:59:07 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1782,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 87,
+     "statusesCount": 1893,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1715556755051258322"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1635111694686101505",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Aidityas Adhakim",
+       "screen_name": "AAidityas"
+      },
+      {
+       "id_str": "982877936284876805",
+       "indices": [
+        11,
+        20
+       ],
+       "name": "fin ⌘",
+       "screen_name": "whosppam"
+      },
+      {
+       "id_str": "18681992",
+       "indices": [
+        21,
+        33
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchin"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-zJ9j__98LAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZ6V1Z2OXRnaHgxV1lJUmsyMkJySFZkdVZSN2JjUk1kVnhUSDYxcmdaQT09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

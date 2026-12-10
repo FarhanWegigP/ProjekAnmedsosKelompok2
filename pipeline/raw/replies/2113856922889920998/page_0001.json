@@ -1,0 +1,725 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113856922889920998",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113856922889920998",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:07:09Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113801159962214470",
+    "url": "https://x.com/fraviato/status/2113801159962214470",
+    "twitterUrl": "https://twitter.com/fraviato/status/2113801159962214470",
+    "text": "Jadi.. bedanya pake NotProton langsung apa?",
+    "source": "",
+    "retweetCount": 11,
+    "replyCount": 8,
+    "likeCount": 259,
+    "quoteCount": 0,
+    "viewCount": 27937,
+    "createdAt": "Sat Oct 24 01:14:03 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 24,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113801159962214470",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "fraviato",
+     "url": "https://x.com/fraviato",
+     "twitterUrl": "https://twitter.com/fraviato",
+     "id": "1051840382319788032",
+     "name": "A. Bobby",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2104821835250761728/M784Cvtu_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1051840382319788032/1787615856",
+     "description": "A compulsive note taker with careful enthusiasm on trivial matters. Tech, football, and gaming in between. 1/4 of #DesignerSetengahMateng - #UTC",
+     "location": "in your following tabs",
+     "followers": 6401,
+     "following": 1684,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Oct 15 14:21:04 +0000 2018",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fraviato.design",
+         "expanded_url": "https://fraviato.design",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/C8eYR2XyeR"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 10835,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4444,
+     "statusesCount": 74510,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2068960612336517406"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322232,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+      "location": "",
+      "followers": 75019,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "genesis.ceo",
+          "expanded_url": "http://genesis.ceo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/WodhkSPBdY"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113829013970170159",
+    "url": "https://x.com/fadalaudza_/status/2113829013970170159",
+    "twitterUrl": "https://twitter.com/fadalaudza_/status/2113829013970170159",
+    "text": "@fraviato NotProton butuh Crossover (bayar), sementara Bridgeplay-nya Raymond langsung nembak WineCX, which is buatan developernya Crossover",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 13,
+    "quoteCount": 0,
+    "viewCount": 5458,
+    "createdAt": "Sat Oct 24 03:04:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2113801159962214470",
+    "conversationId": "2113801159962214470",
+    "inReplyToUserId": "1051840382319788032",
+    "inReplyToUsername": "fraviato",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "fadalaudza_",
+     "url": "https://x.com/fadalaudza_",
+     "twitterUrl": "https://twitter.com/fadalaudza_",
+     "id": "399964700",
+     "name": "Eric Theodore Cartman",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1723045775146721283/TqZShV6e_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/399964700/1665402940",
+     "description": "builds everything in react. even mistakes",
+     "location": "Medford, Texas",
+     "followers": 172,
+     "following": 544,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Oct 28 09:30:15 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fadalaudza.xyz",
+         "expanded_url": "https://fadalaudza.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/QTGtk1tb6K"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 22088,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 330,
+     "statusesCount": 3815,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1664934927173861377"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1051840382319788032",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "A. Bobby",
+       "screen_name": "fraviato"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113833991837192407",
+    "url": "https://x.com/arieagung/status/2113833991837192407",
+    "twitterUrl": "https://twitter.com/arieagung/status/2113833991837192407",
+    "text": "@fadalaudza_ @fraviato selain masalah etika, bukannya dengan model license yg dipakai notproton user bebas sebebasnya mengubah code, termasuk bypass fitur atau re-route fitur ke tempat lain?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 5,
+    "quoteCount": 0,
+    "viewCount": 1916,
+    "createdAt": "Sat Oct 24 03:24:31 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113829013970170159",
+    "conversationId": "2113801159962214470",
+    "inReplyToUserId": "399964700",
+    "inReplyToUsername": "fadalaudza_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "arieagung",
+     "url": "https://x.com/arieagung",
+     "twitterUrl": "https://twitter.com/arieagung",
+     "id": "1069029215155048448",
+     "name": "Arie Agung",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1842093295465615360/ETTk1xdz_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1069029215155048448/1725754588",
+     "description": "Old-school dev, now enjoying vibe coding | Data miner & Digital Hoarder.\n\nhttps://t.co/PQ9wjMKAjt",
+     "location": "Bandung",
+     "followers": 3365,
+     "following": 4755,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Dec 02 00:43:21 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "shop.kreasi.biz.id",
+         "expanded_url": "https://shop.kreasi.biz.id",
+         "indices": [
+          74,
+          97
+         ],
+         "url": "https://t.co/PQ9wjMKAjt"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "marketoptix.com",
+         "expanded_url": "https://marketoptix.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OXXz5cI4zK"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2072,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 500,
+     "statusesCount": 8161,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "399964700",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Eric Theodore Cartman",
+       "screen_name": "fadalaudza_"
+      },
+      {
+       "id_str": "1051840382319788032",
+       "indices": [
+        13,
+        22
+       ],
+       "name": "A. Bobby",
+       "screen_name": "fraviato"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113843294258291154",
+    "url": "https://x.com/AriPrasety77516/status/2113843294258291154",
+    "twitterUrl": "https://twitter.com/AriPrasety77516/status/2113843294258291154",
+    "text": "@arieagung @fadalaudza_ @fraviato Kalo jadi petani ya petani aja diem diem mau lu pake gimana gimana ya is okay lah ini udah di claim di publikasiin trus di tegur ngeyel anjir2",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 659,
+    "createdAt": "Sat Oct 24 04:01:29 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113833991837192407",
+    "conversationId": "2113801159962214470",
+    "inReplyToUserId": "1069029215155048448",
+    "inReplyToUsername": "arieagung",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AriPrasety77516",
+     "url": "https://x.com/AriPrasety77516",
+     "twitterUrl": "https://twitter.com/AriPrasety77516",
+     "id": "1892630681769148419",
+     "name": "whhhzz",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1892630797766574080/NPVogh1n_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1892630681769148419/1774979830",
+     "description": "Shitpost",
+     "location": "Kota Surabaya, Jawa Timur",
+     "followers": 16,
+     "following": 159,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Feb 20 17:41:46 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 130,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 7,
+     "statusesCount": 340,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1069029215155048448",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Arie Agung",
+       "screen_name": "arieagung"
+      },
+      {
+       "id_str": "399964700",
+       "indices": [
+        11,
+        23
+       ],
+       "name": "Eric Theodore Cartman",
+       "screen_name": "fadalaudza_"
+      },
+      {
+       "id_str": "1051840382319788032",
+       "indices": [
+        24,
+        33
+       ],
+       "name": "A. Bobby",
+       "screen_name": "fraviato"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113856922889920998",
+    "url": "https://x.com/fadalaudza_/status/2113856922889920998",
+    "twitterUrl": "https://twitter.com/fadalaudza_/status/2113856922889920998",
+    "text": "@AriPrasety77516 @arieagung @fraviato Gaada yang permasalahin soal license/piracy kok, even NotProtonnya, kejauhan mas. Haknya Raymond juga buat ngefork sama distribusi ulang, as long masih comply sama GPL/LGPL, salah satunya dengan tetep jadi open source.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 237,
+    "createdAt": "Sat Oct 24 04:55:38 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113843294258291154",
+    "conversationId": "2113801159962214470",
+    "inReplyToUserId": "1892630681769148419",
+    "inReplyToUsername": "AriPrasety77516",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "fadalaudza_",
+     "url": "https://x.com/fadalaudza_",
+     "twitterUrl": "https://twitter.com/fadalaudza_",
+     "id": "399964700",
+     "name": "Eric Theodore Cartman",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1723045775146721283/TqZShV6e_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/399964700/1665402940",
+     "description": "builds everything in react. even mistakes",
+     "location": "Medford, Texas",
+     "followers": 172,
+     "following": 544,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Oct 28 09:30:15 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fadalaudza.xyz",
+         "expanded_url": "https://fadalaudza.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/QTGtk1tb6K"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 22088,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 330,
+     "statusesCount": 3815,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1664934927173861377"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1892630681769148419",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "whhhzz",
+       "screen_name": "AriPrasety77516"
+      },
+      {
+       "id_str": "1069029215155048448",
+       "indices": [
+        17,
+        27
+       ],
+       "name": "Arie Agung",
+       "screen_name": "arieagung"
+      },
+      {
+       "id_str": "1051840382319788032",
+       "indices": [
+        28,
+        37
+       ],
+       "name": "A. Bobby",
+       "screen_name": "fraviato"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113859743861362723",
+    "url": "https://x.com/fadalaudza_/status/2113859743861362723",
+    "twitterUrl": "https://twitter.com/fadalaudza_/status/2113859743861362723",
+    "text": "@AriPrasety77516 @arieagung @fraviato Pure soal etika kok di sini. Yang di mana kalo pake Bridgeplay, user ga perlu pake (dan bayar) Crossover lagi, hal yang developer NotProton gamau lakuin. \n\nSementara development Wine di MacOS mostly digendong sama Crossover/CW (both kontribusi lewat code sama finansial)",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 115,
+    "createdAt": "Sat Oct 24 05:06:51 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113856922889920998",
+    "conversationId": "2113801159962214470",
+    "inReplyToUserId": "399964700",
+    "inReplyToUsername": "fadalaudza_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "fadalaudza_",
+     "url": "https://x.com/fadalaudza_",
+     "twitterUrl": "https://twitter.com/fadalaudza_",
+     "id": "399964700",
+     "name": "Eric Theodore Cartman",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1723045775146721283/TqZShV6e_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/399964700/1665402940",
+     "description": "builds everything in react. even mistakes",
+     "location": "Medford, Texas",
+     "followers": 172,
+     "following": 544,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Oct 28 09:30:15 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fadalaudza.xyz",
+         "expanded_url": "https://fadalaudza.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/QTGtk1tb6K"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 22088,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 330,
+     "statusesCount": 3815,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1664934927173861377"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1892630681769148419",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "whhhzz",
+       "screen_name": "AriPrasety77516"
+      },
+      {
+       "id_str": "1069029215155048448",
+       "indices": [
+        17,
+        27
+       ],
+       "name": "Arie Agung",
+       "screen_name": "arieagung"
+      },
+      {
+       "id_str": "1051840382319788032",
+       "indices": [
+        28,
+        37
+       ],
+       "name": "A. Bobby",
+       "screen_name": "fraviato"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_Lkhp__8sLAAIAAABcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFZZFZkalE1Wm9RMXgxVjFFbmxtekV2SFZYd1BNSGEwQ01kVmUycjh0cWg1aDFWNFViSkcySFNIVlc2OUtGYlFFWT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

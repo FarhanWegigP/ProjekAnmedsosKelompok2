@@ -1,0 +1,122 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "rebrand_in_20261028T0000",
+  "label": "rebrand_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((rebrand OR rebranding OR reupload OR \"re-upload\" OR \"ganti nama\") (github OR repo OR project OR projek OR proyek OR app OR aplikasi) lang:in) since_time:1793120400 until_time:1793206800",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T13:49:10Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2115305303474630990",
+    "url": "https://x.com/frommyth12/status/2115305303474630990",
+    "twitterUrl": "https://twitter.com/frommyth12/status/2115305303474630990",
+    "text": "@swarapena @jekriniphol Cek bagian belakang kiri bawah kalo ada QR Code bisa di scan pake aplikasi certieye kalo rebranding dari antam",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 3222,
+    "createdAt": "Wed Oct 28 04:50:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115284631780294956",
+    "conversationId": "2115229931429130724",
+    "displayTextRange": [
+     24,
+     134
+    ],
+    "inReplyToUserId": "902532349040009216",
+    "inReplyToUsername": "swarapena",
+    "author": {
+     "type": "user",
+     "userName": "frommyth12",
+     "url": "https://x.com/frommyth12",
+     "twitterUrl": "https://twitter.com/frommyth12",
+     "id": "773315329",
+     "name": "macciato",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1610071716713332737/0bvPIwny_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/773315329/1604961219",
+     "description": "",
+     "location": "Menteng, Indonesia",
+     "followers": 191,
+     "following": 118,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Aug 22 09:58:41 +0000 2012",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 177,
+     "statusesCount": 7044,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1148775078458302465"
+     ],
+     "profile_bio": {
+      "description": "",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "902532349040009216",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "yhp",
+       "screen_name": "swarapena"
+      },
+      {
+       "id_str": "1294512266767773696",
+       "indices": [
+        11,
+        23
+       ],
+       "name": "LAMBE LURAH",
+       "screen_name": "jekriniphol"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVsS91Ua8U4KAAIdWxL3VRrxTgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcCeWH8AnEAoABh1wJ5Yfv9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRXeEwzVlJyeFRnPT0AAA"
+ }
+}

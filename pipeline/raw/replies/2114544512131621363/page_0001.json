@@ -1,0 +1,872 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114544512131621363",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114544512131621363",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:34:39Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114544512131621363",
+    "url": "https://x.com/AAidityas/status/2114544512131621363",
+    "twitterUrl": "https://twitter.com/AAidityas/status/2114544512131621363",
+    "text": "Ya faktanya emang dia tukang timpa, intinya malam ini dia dirujak di discord. https://t.co/vlRO0zTjpa",
+    "source": "",
+    "retweetCount": 7,
+    "replyCount": 4,
+    "likeCount": 148,
+    "quoteCount": 1,
+    "viewCount": 9793,
+    "createdAt": "Mon Oct 26 02:27:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 15,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114544512131621363",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AAidityas",
+     "url": "https://x.com/AAidityas",
+     "twitterUrl": "https://twitter.com/AAidityas",
+     "id": "1635111694686101505",
+     "name": "Aidityas Adhakim",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1871121388779737088/gl6IyNyc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1635111694686101505/1718726277",
+     "description": "ab esse ad posse.",
+     "location": "",
+     "followers": 1275,
+     "following": 339,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 13 02:53:09 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1165,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 124,
+     "statusesCount": 1033,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/vlRO0zTjpa",
+       "expanded_url": "https://x.com/AAidityas/status/2114544512131621363/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 47,
+           "w": 47,
+           "x": 699,
+           "y": 408
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 39,
+           "w": 39,
+           "x": 581,
+           "y": 339
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 47,
+           "w": 47,
+           "x": 699,
+           "y": 408
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 22,
+           "w": 22,
+           "x": 329,
+           "y": 192
+          }
+         ]
+        }
+       },
+       "id_str": "2114544505701732352",
+       "indices": [
+        78,
+        101
+       ],
+       "media_key": "3_2114544505701732352",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114544505701732352"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVhfBkwbEAAkDeu.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 605,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1080,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1231,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1444,
+          "w": 722,
+          "x": 358,
+          "y": 0
+         },
+         {
+          "h": 1444,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1444,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1444,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 898
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 509
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/vlRO0zTjpa"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/vlRO0zTjpa",
+       "expanded_url": "https://x.com/AAidityas/status/2114544512131621363/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 47,
+           "w": 47,
+           "x": 699,
+           "y": 408
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 39,
+           "w": 39,
+           "x": 581,
+           "y": 339
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 47,
+           "w": 47,
+           "x": 699,
+           "y": 408
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 22,
+           "w": 22,
+           "x": 329,
+           "y": 192
+          }
+         ]
+        }
+       },
+       "id_str": "2114544505701732352",
+       "indices": [
+        78,
+        101
+       ],
+       "media_key": "3_2114544505701732352",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114544505701732352"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVhfBkwbEAAkDeu.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 605,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1080,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1231,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1444,
+          "w": 722,
+          "x": 358,
+          "y": 0
+         },
+         {
+          "h": 1444,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1444,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1444,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 898
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 509
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/vlRO0zTjpa"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2114290347274866934",
+     "url": "https://x.com/MarcelioDA/status/2114290347274866934",
+     "twitterUrl": "https://twitter.com/MarcelioDA/status/2114290347274866934",
+     "text": "BREAKING NEWS: Tekbro baru saja menemukan eksistensi dokumen teks bernama LICENSE di root repository GitHub.\n\nInvestigasi mendalam mengungkapkan bahwa memberi izin orang lain untuk mengubah dan mendistribusikan kode ternyata membuat orang lain mengubah dan mendistribusikan kode. https://t.co/2z3QH1Q2BI",
+     "source": "",
+     "retweetCount": 7,
+     "replyCount": 4,
+     "likeCount": 91,
+     "quoteCount": 2,
+     "viewCount": 20397,
+     "createdAt": "Sun Oct 25 09:37:55 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 18,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2114290347274866934",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "MarcelioDA",
+      "url": "https://x.com/MarcelioDA",
+      "twitterUrl": "https://twitter.com/MarcelioDA",
+      "id": "361867259",
+      "name": "Marcelio",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2097551288510849024/cgGW0inf_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/361867259/1720033078",
+      "description": "Problem exist between keyboard and chair.",
+      "location": "Indonesia",
+      "followers": 82,
+      "following": 202,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Thu Aug 25 13:29:02 +0000 2011",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "marcelio.web.id",
+          "expanded_url": "https://marcelio.web.id/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/KPNdXlagmQ"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 18277,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 29,
+      "statusesCount": 3265,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/2z3QH1Q2BI",
+        "expanded_url": "https://x.com/MarcelioDA/status/2114290347274866934/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2114290084325609472",
+        "indices": [
+         280,
+         303
+        ],
+        "media_key": "3_2114290084325609472",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114290084325609472"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVd3oTRb0AAvZKK.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 513,
+           "w": 916,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 513,
+           "w": 513,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 513,
+           "w": 450,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 513,
+           "w": 257,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 513,
+           "w": 1024,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 513,
+         "width": 1024
+        },
+        "sizes": {
+         "large": {
+          "h": 513,
+          "resize": "fit",
+          "w": 1024
+         },
+         "medium": {
+          "h": 513,
+          "resize": "fit",
+          "w": 1024
+         },
+         "small": {
+          "h": 341,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/2z3QH1Q2BI"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/2z3QH1Q2BI",
+        "expanded_url": "https://x.com/MarcelioDA/status/2114290347274866934/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2114290084325609472",
+        "indices": [
+         280,
+         303
+        ],
+        "media_key": "3_2114290084325609472",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114290084325609472"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVd3oTRb0AAvZKK.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 513,
+           "w": 916,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 513,
+           "w": 513,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 513,
+           "w": 450,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 513,
+           "w": 257,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 513,
+           "w": 1024,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 513,
+         "width": 1024
+        },
+        "sizes": {
+         "large": {
+          "h": 513,
+          "resize": "fit",
+          "w": 1024
+         },
+         "medium": {
+          "h": 513,
+          "resize": "fit",
+          "w": 1024
+         },
+         "small": {
+          "h": 341,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/2z3QH1Q2BI"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114681131580928372",
+    "url": "https://x.com/MoodyxBlue/status/2114681131580928372",
+    "twitterUrl": "https://twitter.com/MoodyxBlue/status/2114681131580928372",
+    "text": "@AAidityas Apasih kampung, ini joks timpa menimpa overused cringe, bawa dari grup toksik imphen. Yg dipermasalahin NotProton itu, RC menghilangkan dependencies CrossOver, yg difokusin sampa kampung kampung ini cuma timpa doang. Pernah fork ga sih kampung?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 404,
+    "createdAt": "Mon Oct 26 11:30:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114544512131621363",
+    "conversationId": "2114544512131621363",
+    "inReplyToUserId": "1635111694686101505",
+    "inReplyToUsername": "AAidityas",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MoodyxBlue",
+     "url": "https://x.com/MoodyxBlue",
+     "twitterUrl": "https://twitter.com/MoodyxBlue",
+     "id": "2092851985364193280",
+     "name": "Moody Bluez",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2119514767316676608/YGaELD7n_normal.jpg",
+     "coverPicture": "",
+     "description": "Gooning account.\nStraight and proud homophobeeeee",
+     "location": "",
+     "followers": 0,
+     "following": 120,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Aug 27 05:51:18 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 278,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 0,
+     "statusesCount": 158,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1635111694686101505",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Aidityas Adhakim",
+       "screen_name": "AAidityas"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114555927080927645",
+    "url": "https://x.com/MarcelioDA/status/2114555927080927645",
+    "twitterUrl": "https://twitter.com/MarcelioDA/status/2114555927080927645",
+    "text": "@AAidityas Masalah dia hapus atribusi dan kredit jelas salah dan harus minta maaf.\n\nTapi dari aturan GPLv3, begitu ditegur dan kreditnya langsung dipulihkan, status lisensinya sah pulih dan legal.\n\nLagipula post saya bukan bahas blunder dia hapus atribusi btw.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 7,
+    "quoteCount": 0,
+    "viewCount": 887,
+    "createdAt": "Mon Oct 26 03:13:14 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2114544512131621363",
+    "conversationId": "2114544512131621363",
+    "inReplyToUserId": "1635111694686101505",
+    "inReplyToUsername": "AAidityas",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MarcelioDA",
+     "url": "https://x.com/MarcelioDA",
+     "twitterUrl": "https://twitter.com/MarcelioDA",
+     "id": "361867259",
+     "name": "Marcelio",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2097551288510849024/cgGW0inf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/361867259/1720033078",
+     "description": "Problem exist between keyboard and chair.",
+     "location": "Indonesia",
+     "followers": 82,
+     "following": 202,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 25 13:29:02 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "marcelio.web.id",
+         "expanded_url": "https://marcelio.web.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/KPNdXlagmQ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18277,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 29,
+     "statusesCount": 3265,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1635111694686101505",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Aidityas Adhakim",
+       "screen_name": "AAidityas"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114544517097664536",
+    "url": "https://x.com/AAidityas/status/2114544517097664536",
+    "twitterUrl": "https://twitter.com/AAidityas/status/2114544517097664536",
+    "text": "https://t.co/fJ7aJNwvB0",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 1055,
+    "createdAt": "Mon Oct 26 02:27:53 +0000 2026",
+    "lang": "zxx",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114544512131621363",
+    "conversationId": "2114544512131621363",
+    "inReplyToUserId": "1635111694686101505",
+    "inReplyToUsername": "AAidityas",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AAidityas",
+     "url": "https://x.com/AAidityas",
+     "twitterUrl": "https://twitter.com/AAidityas",
+     "id": "1635111694686101505",
+     "name": "Aidityas Adhakim",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1871121388779737088/gl6IyNyc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1635111694686101505/1718726277",
+     "description": "ab esse ad posse.",
+     "location": "",
+     "followers": 1275,
+     "following": 339,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 13 02:53:09 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1165,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 124,
+     "statusesCount": 1033,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "discord.gg/genailabs",
+       "expanded_url": "https://discord.gg/genailabs",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/fJ7aJNwvB0"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAIzE8__98LAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFdGOEh5MXRoOHgxWWFXbUxXd0dkSFZqYlNQMGFNWFFkV0Y4STgxc3dHQT09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

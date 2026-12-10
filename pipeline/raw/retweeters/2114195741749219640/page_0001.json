@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114195741749219640",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114195741749219640",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:39:59Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "875660675808280576",
+    "name": "BigShotter",
+    "userName": "Cherrubyl",
+    "location": "",
+    "url": "",
+    "description": "Memento Mori | Minors DNI",
+    "protected": false,
+    "verified": false,
+    "followers": 44,
+    "following": 1595,
+    "favouritesCount": 248180,
+    "statusesCount": 62015,
+    "mediaCount": 319,
+    "createdAt": "2017-06-16T10:25:48.000000Z",
+    "coverPicture": "",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1756949347890249728/MY99wwA4_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiVTBzcjlpcUdabHpRQUFBPT0="
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114244603708850403",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114244603708850403",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:53:26Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "310711305",
+    "name": "Acedia",
+    "userName": "khalid_perwira",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 227,
+    "following": 567,
+    "favouritesCount": 1278,
+    "statusesCount": 17359,
+    "mediaCount": 94,
+    "createdAt": "2011-06-04T06:41:45.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/310711305/1379351889",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1891635898548379648/inZSMj5w_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiMmpJZS9wL0NVbHpRQUFBPT0="
+ }
+}

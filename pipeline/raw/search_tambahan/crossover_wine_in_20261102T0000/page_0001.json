@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "crossover_wine_in_20261102T0000",
+  "label": "crossover_wine_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((crossover OR wine OR winecx) (mac OR macbook OR steam OR game OR gaming) lang:in) since_time:1793552400 until_time:1793638800",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:47:59Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2117218234168709566",
+    "url": "https://x.com/sokodk/status/2117218234168709566",
+    "twitterUrl": "https://twitter.com/sokodk/status/2117218234168709566",
+    "text": "Vaughn tu mukanya terlalu 3d kaya game fantasy gitu.  untuk masuk ke modern au agak aneh jadinya 🤣 pantesan yg sering dipake buat crossover kaelannya aja vaughnnya ga diajak 🥲",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 11,
+    "quoteCount": 0,
+    "viewCount": 2156,
+    "createdAt": "Mon Nov 02 11:32:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2117141200004431994",
+    "conversationId": "2117141200004431994",
+    "displayTextRange": [
+     0,
+     175
+    ],
+    "inReplyToUserId": "1792759690969206784",
+    "inReplyToUsername": "sokodk",
+    "author": {
+     "type": "user",
+     "userName": "sokodk",
+     "url": "https://x.com/sokodk",
+     "twitterUrl": "https://twitter.com/sokodk",
+     "id": "1792759690969206784",
+     "name": "samimawon",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120803712881070080/HmDhh_sX_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1792759690969206784/1791815955",
+     "description": "",
+     "location": "",
+     "followers": 1920,
+     "following": 9,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue May 21 03:30:10 +0000 2024",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 758,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 168,
+     "statusesCount": 1056,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "yapping about bl ai short drama",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHWHexDebEb4KAAIdYd7EN5sRvgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_4d1UAnEAoABh1v_h3VP9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRZZDdFTjVzUnZnPT0AAA"
+ }
+}

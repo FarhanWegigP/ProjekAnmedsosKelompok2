@@ -1,0 +1,123 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "sapaan_ray_20261023T0000",
+  "label": "sapaan_ray",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((\"ko ray\" OR \"koh ray\" OR \"ko raymond\" OR \"koh raymond\" OR \"bang raymond\" OR \"mas raymond\" OR \"pak raymond\") lang:in) since_time:1792688400 until_time:1792774800",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T13:54:02Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113646623092093435",
+    "url": "https://x.com/thonishohib/status/2113646623092093435",
+    "twitterUrl": "https://twitter.com/thonishohib/status/2113646623092093435",
+    "text": "@harippe gatau pastinya, tp kalo baca sekilas itu ko ray bikin open source yg nge fork / nge clone platform berbayar wkwkwk",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 376,
+    "createdAt": "Fri Oct 23 14:59:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113645840422302175",
+    "conversationId": "2113645311076049335",
+    "displayTextRange": [
+     9,
+     123
+    ],
+    "inReplyToUserId": "115599420",
+    "inReplyToUsername": "harippe",
+    "author": {
+     "type": "user",
+     "userName": "thonishohib",
+     "url": "https://x.com/thonishohib",
+     "twitterUrl": "https://twitter.com/thonishohib",
+     "id": "1526640801270231040",
+     "name": "Thoni",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2111493908773609472/QatHBsyU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1526640801270231040/1759207221",
+     "description": "",
+     "location": "Indonesia",
+     "followers": 4678,
+     "following": 1407,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue May 17 19:08:43 +0000 2022",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 84220,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2036,
+     "statusesCount": 44070,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "@anydatatech\n\nhttps://t.co/zx8TIKCrzR",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "anydatatech.com",
+          "expanded_url": "http://anydatatech.com",
+          "indices": [
+           14,
+           37
+          ],
+          "url": "https://t.co/zx8TIKCrzR"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "115599420",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Hari @ lady sunbringer's dream",
+       "screen_name": "harippe"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVUuZ7YbsfsKAAIdVS5nthux-wAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcCizzwAnEAoABh1wKLPO_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRWUzVudGh1eCt3PT0AAA"
+ }
+}

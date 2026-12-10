@@ -1,0 +1,477 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113933316990939632",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113933316990939632",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:25:09Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113922899900047575",
+    "url": "https://x.com/ainunnajib/status/2113922899900047575",
+    "twitterUrl": "https://twitter.com/ainunnajib/status/2113922899900047575",
+    "text": "((( NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya )))",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 18,
+    "likeCount": 74,
+    "quoteCount": 1,
+    "viewCount": 21571,
+    "createdAt": "Sat Oct 24 09:17:48 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 23,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113922899900047575",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ainunnajib",
+     "url": "https://x.com/ainunnajib",
+     "twitterUrl": "https://twitter.com/ainunnajib",
+     "id": "35167068",
+     "name": "Ainun Najib",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2100473723841310720/qxx36mcQ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/35167068/1786260870",
+     "description": "AI, NU, ANNAJIB family - Indonesian 🇮🇩 diaspora",
+     "location": "Singapore",
+     "followers": 157323,
+     "following": 7652,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Apr 25 06:48:03 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "zarruq.com",
+         "expanded_url": "http://zarruq.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/hNvqNEDer7"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 25927,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 10576,
+     "statusesCount": 81881,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2119815322060628044"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113853435615551894",
+     "url": "https://x.com/turfaul/status/2113853435615551894",
+     "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+     "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+     "source": "",
+     "retweetCount": 33,
+     "replyCount": 34,
+     "likeCount": 289,
+     "quoteCount": 19,
+     "viewCount": 92476,
+     "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 97,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113853435615551894",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "turfaul",
+      "url": "https://x.com/turfaul",
+      "twitterUrl": "https://twitter.com/turfaul",
+      "id": "298805140",
+      "name": "dokter turfa",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+      "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+      "location": "Sumedang, Jawa Barat",
+      "followers": 1044,
+      "following": 648,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Sat May 14 23:57:44 +0000 2011",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "turfa.id",
+          "expanded_url": "https://turfa.id/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/wPsM7iC5aX"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 505,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1261,
+      "statusesCount": 23010,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1812448132707270893"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": []
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113933316990939632",
+    "url": "https://x.com/Br__AM/status/2113933316990939632",
+    "twitterUrl": "https://twitter.com/Br__AM/status/2113933316990939632",
+    "text": "@ainunnajib Bukan masalah lisensi tapi masalah etika. Ya terserah beliau sebenarnya, dari sini jadi tau karakter beliau itu seperti apa.\n\nRebranding someone else's sweat is just unearned glory 🫩",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 10,
+    "quoteCount": 0,
+    "viewCount": 3945,
+    "createdAt": "Sat Oct 24 09:59:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113922899900047575",
+    "conversationId": "2113922899900047575",
+    "inReplyToUserId": "35167068",
+    "inReplyToUsername": "ainunnajib",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Br__AM",
+     "url": "https://x.com/Br__AM",
+     "twitterUrl": "https://twitter.com/Br__AM",
+     "id": "91712406",
+     "name": "average joe (the unkindled one)",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1949417037991989248/gK7ay300_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/91712406/1768990038",
+     "description": "today's plan: complain a little, try a little, win a little",
+     "location": "",
+     "followers": 1100,
+     "following": 866,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 22 03:22:22 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "itsmebhas.net",
+         "expanded_url": "http://itsmebhas.net",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/mbC7lQxSCX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 51691,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4763,
+     "statusesCount": 32466,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1921067426327773584"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "35167068",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Ainun Najib",
+       "screen_name": "ainunnajib"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113962967708643710",
+    "url": "https://x.com/ribowo78/status/2113962967708643710",
+    "twitterUrl": "https://twitter.com/ribowo78/status/2113962967708643710",
+    "text": "@Br__AM @ainunnajib Raymond hanya ngikutin presidennya, \"ndasmu etik\"",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 50,
+    "createdAt": "Sat Oct 24 11:57:01 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113933316990939632",
+    "conversationId": "2113922899900047575",
+    "inReplyToUserId": "91712406",
+    "inReplyToUsername": "Br__AM",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ribowo78",
+     "url": "https://x.com/ribowo78",
+     "twitterUrl": "https://twitter.com/ribowo78",
+     "id": "2025059962163265539",
+     "name": "Ribowo",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2105940251248300032/O-tRt3AV_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 3,
+     "following": 23,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Feb 21 04:08:31 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 23,
+     "statusesCount": 639,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "91712406",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "average joe (the unkindled one)",
+       "screen_name": "Br__AM"
+      },
+      {
+       "id_str": "35167068",
+       "indices": [
+        8,
+        19
+       ],
+       "name": "Ainun Najib",
+       "screen_name": "ainunnajib"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113935046054912079",
+    "url": "https://x.com/ainunnajib/status/2113935046054912079",
+    "twitterUrl": "https://twitter.com/ainunnajib/status/2113935046054912079",
+    "text": "@Br__AM why is it unethical? wdyt @grok ?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 5,
+    "likeCount": 0,
+    "quoteCount": 1,
+    "viewCount": 4155,
+    "createdAt": "Sat Oct 24 10:06:04 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113933316990939632",
+    "conversationId": "2113922899900047575",
+    "inReplyToUserId": "91712406",
+    "inReplyToUsername": "Br__AM",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ainunnajib",
+     "url": "https://x.com/ainunnajib",
+     "twitterUrl": "https://twitter.com/ainunnajib",
+     "id": "35167068",
+     "name": "Ainun Najib",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2100473723841310720/qxx36mcQ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/35167068/1786260870",
+     "description": "AI, NU, ANNAJIB family - Indonesian 🇮🇩 diaspora",
+     "location": "Singapore",
+     "followers": 157323,
+     "following": 7652,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Apr 25 06:48:03 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "zarruq.com",
+         "expanded_url": "http://zarruq.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/hNvqNEDer7"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 25927,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 10576,
+     "statusesCount": 81881,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2119815322060628044"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "91712406",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "average joe (the unkindled one)",
+       "screen_name": "Br__AM"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        34,
+        39
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-0OUb__98LAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZrNGVicHF4ZmgxV0thMXJHeURYSFZZMHVXcGFJRThkVmpNbTFodXg4QT09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

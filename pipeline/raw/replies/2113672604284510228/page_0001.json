@@ -1,0 +1,527 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113672604284510228",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113672604284510228",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T04:57:43Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113644940366655836",
+    "url": "https://x.com/orpheuskaze/status/2113644940366655836",
+    "twitterUrl": "https://twitter.com/orpheuskaze/status/2113644940366655836",
+    "text": "Bahkan sekelas Raymon Chin overclaim😌 https://t.co/fRy97nFfht",
+    "source": "",
+    "retweetCount": 21,
+    "replyCount": 34,
+    "likeCount": 330,
+    "quoteCount": 10,
+    "viewCount": 56050,
+    "createdAt": "Fri Oct 23 14:53:18 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 69,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orpheuskaze",
+     "url": "https://x.com/orpheuskaze",
+     "twitterUrl": "https://twitter.com/orpheuskaze",
+     "id": "1915345296017727488",
+     "name": "orpheuzkaze | Crypto & AI",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081239137693396992/WvRAAZ-d_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1915345296017727488/1758366201",
+     "description": "CRYPTO & AI enthusiast. Admin : @StressCapitals !\n\nTeam : @lilstarrrs @ChogNFT BD : @4uaicrypto\n\nPrev : @KHUGAverse, @playSparkball @capricorn_tech",
+     "location": "",
+     "followers": 22282,
+     "following": 5676,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Apr 24 10:01:30 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "orpheuzkaze-portfolio.vercel.app",
+         "expanded_url": "https://orpheuzkaze-portfolio.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/vOYvaKURCw"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26234,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1955,
+     "statusesCount": 31658,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2079654135805153280/yNam7CTg_bigger.jpg"
+       },
+       "description": "Dirol",
+       "url": {
+        "url": "https://twitter.com/DirolLabsX",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2104756857831387288"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/fRy97nFfht",
+       "expanded_url": "https://x.com/orpheuskaze/status/2113644940366655836/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113644818048094208",
+       "indices": [
+        38,
+        61
+       ],
+       "media_key": "3_2113644818048094208",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113644818048094208"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVUsw3EaEAAv-Gt.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 340,
+          "w": 608,
+          "x": 0,
+          "y": 97
+         },
+         {
+          "h": 608,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 693,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 487,
+          "x": 24,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 974,
+        "width": 608
+       },
+       "sizes": {
+        "large": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "medium": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 424
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/fRy97nFfht"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/fRy97nFfht",
+       "expanded_url": "https://x.com/orpheuskaze/status/2113644940366655836/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113644818048094208",
+       "indices": [
+        38,
+        61
+       ],
+       "media_key": "3_2113644818048094208",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113644818048094208"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVUsw3EaEAAv-Gt.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 340,
+          "w": 608,
+          "x": 0,
+          "y": 97
+         },
+         {
+          "h": 608,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 693,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 487,
+          "x": 24,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 974,
+        "width": 608
+       },
+       "sizes": {
+        "large": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "medium": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 424
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/fRy97nFfht"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113672604284510228",
+    "url": "https://x.com/derymars/status/2113672604284510228",
+    "twitterUrl": "https://twitter.com/derymars/status/2113672604284510228",
+    "text": "@orpheuskaze kebelet dev",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 5,
+    "quoteCount": 0,
+    "viewCount": 642,
+    "createdAt": "Fri Oct 23 16:43:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113644940366655836",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "1915345296017727488",
+    "inReplyToUsername": "orpheuskaze",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "derymars",
+     "url": "https://x.com/derymars",
+     "twitterUrl": "https://twitter.com/derymars",
+     "id": "4652969478",
+     "name": "derymars",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2099882609195257856/nH22HucI_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/4652969478/1767604528",
+     "description": "BD guy @gmgnai 🐊\nPartnerships / KOLs / Trenches/ Cashback upgrade — DMs open\nex @nearprotocol @auroraisnear @archwayHQ\nViews are my own",
+     "location": "Singapore",
+     "followers": 5855,
+     "following": 6000,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Dec 26 03:58:09 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "t.me/dery_gmgn",
+         "expanded_url": "https://t.me/dery_gmgn",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cRQvBrDOn7"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8444,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 325,
+     "statusesCount": 4475,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2117166771639865344/wWSHWa1i_bigger.jpg"
+       },
+       "description": "GMGN.Ai",
+       "url": {
+        "url": "https://twitter.com/gmgnai",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118251101367492976"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113711274899161334",
+    "url": "https://x.com/kodokzxs/status/2113711274899161334",
+    "twitterUrl": "https://twitter.com/kodokzxs/status/2113711274899161334",
+    "text": "@derymars @orpheuskaze Kasih tau guruw",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 66,
+    "createdAt": "Fri Oct 23 19:16:53 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113672604284510228",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "4652969478",
+    "inReplyToUsername": "derymars",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kodokzxs",
+     "url": "https://x.com/kodokzxs",
+     "twitterUrl": "https://twitter.com/kodokzxs",
+     "id": "4892865072",
+     "name": "kodokzx | AI & Crypto",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2102688331708669952/Zwxrit1q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/4892865072/1787785947",
+     "description": "Rectify all my affairs for me, and do not leave me to myself even for a blink of an eye.",
+     "location": "swamp",
+     "followers": 4336,
+     "following": 597,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Thu Feb 11 14:14:28 +0000 2016",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "btcfundflows.com",
+         "expanded_url": "http://www.btcfundflows.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/JZe8Qt976M"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11047,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 616,
+     "statusesCount": 13049,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2098045665381335338"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "4652969478",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "derymars",
+       "screen_name": "derymars"
+      },
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        10,
+        22
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-t8iK__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZXazBvaHBBOWgxVlJnanQybUFVSFZVczMrdmJNVnc9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

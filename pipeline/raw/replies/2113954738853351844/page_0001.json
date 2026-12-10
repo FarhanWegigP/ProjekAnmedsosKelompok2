@@ -1,0 +1,735 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113954738853351844",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113954738853351844",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:37:35Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113954738853351844",
+    "url": "https://x.com/kuswanto/status/2113954738853351844",
+    "twitterUrl": "https://twitter.com/kuswanto/status/2113954738853351844",
+    "text": "Dia ngefork ya? https://t.co/VOz7U37mGU",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 110,
+    "createdAt": "Sat Oct 24 11:24:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113954738853351844",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kuswanto",
+     "url": "https://x.com/kuswanto",
+     "twitterUrl": "https://twitter.com/kuswanto",
+     "id": "636723",
+     "name": "MasChoose 🎮🎨",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2074839362332950528/hbm_LV6W_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/636723/1782387405",
+     "description": "Desain + Gaming + AI for Productivity colided.\nShared some YT tips to grow your channel.",
+     "location": "Bandung, Indonesia.",
+     "followers": 1808,
+     "following": 973,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Jan 15 17:45:46 +0000 2007",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "wanto.work",
+         "expanded_url": "https://wanto.work",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/R5RNemKbP1"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6021,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3672,
+     "statusesCount": 50844,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/VOz7U37mGU",
+       "expanded_url": "https://x.com/kuswanto/status/2113954738853351844/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 97,
+           "w": 97,
+           "x": 377,
+           "y": 1280
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 82,
+           "w": 82,
+           "x": 320,
+           "y": 1088
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 97,
+           "w": 97,
+           "x": 377,
+           "y": 1280
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 46,
+           "w": 46,
+           "x": 181,
+           "y": 616
+          }
+         ]
+        }
+       },
+       "id_str": "2113954731496534016",
+       "indices": [
+        16,
+        39
+       ],
+       "media_key": "3_2113954731496534016",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113954731496534016"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZGoMobcAAldh3.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 660,
+          "w": 1179,
+          "x": 0,
+          "y": 410
+         },
+         {
+          "h": 1179,
+          "w": 1179,
+          "x": 0,
+          "y": 151
+         },
+         {
+          "h": 1344,
+          "w": 1179,
+          "x": 0,
+          "y": 67
+         },
+         {
+          "h": 1411,
+          "w": 706,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1411,
+          "w": 1179,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1411,
+        "width": 1179
+       },
+       "sizes": {
+        "large": {
+         "h": 1411,
+         "resize": "fit",
+         "w": 1179
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 1003
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 568
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/VOz7U37mGU"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/VOz7U37mGU",
+       "expanded_url": "https://x.com/kuswanto/status/2113954738853351844/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 97,
+           "w": 97,
+           "x": 377,
+           "y": 1280
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 82,
+           "w": 82,
+           "x": 320,
+           "y": 1088
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 97,
+           "w": 97,
+           "x": 377,
+           "y": 1280
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 46,
+           "w": 46,
+           "x": 181,
+           "y": 616
+          }
+         ]
+        }
+       },
+       "id_str": "2113954731496534016",
+       "indices": [
+        16,
+        39
+       ],
+       "media_key": "3_2113954731496534016",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113954731496534016"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZGoMobcAAldh3.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 660,
+          "w": 1179,
+          "x": 0,
+          "y": 410
+         },
+         {
+          "h": 1179,
+          "w": 1179,
+          "x": 0,
+          "y": 151
+         },
+         {
+          "h": 1344,
+          "w": 1179,
+          "x": 0,
+          "y": 67
+         },
+         {
+          "h": 1411,
+          "w": 706,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1411,
+          "w": 1179,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1411,
+        "width": 1179
+       },
+       "sizes": {
+        "large": {
+         "h": 1411,
+         "resize": "fit",
+         "w": 1179
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 1003
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 568
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/VOz7U37mGU"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113958026038399055",
+    "url": "https://x.com/ibnutri/status/2113958026038399055",
+    "twitterUrl": "https://twitter.com/ibnutri/status/2113958026038399055",
+    "text": "@kuswanto kayaknya lebih ke ngambil project open-source (bukan make fitur fork), remove branding terus bilang \"gw open source\" https://t.co/ipouX91Bus",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 57,
+    "createdAt": "Sat Oct 24 11:37:23 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113954738853351844",
+    "conversationId": "2113954738853351844",
+    "inReplyToUserId": "636723",
+    "inReplyToUsername": "kuswanto",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibnutri",
+     "url": "https://x.com/ibnutri",
+     "twitterUrl": "https://twitter.com/ibnutri",
+     "id": "45810676",
+     "name": "Ibnu Triyono",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/469182701660958720/Sw4Vm9Vh_normal.png",
+     "coverPicture": "",
+     "description": "pengennya sih nulis bio yang keren gitu. tapi taunya cuma lorem ipsum.... aku kudu piye?",
+     "location": "bandung",
+     "followers": 995,
+     "following": 452,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Jun 09 10:41:32 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "cangkirkosong.com",
+         "expanded_url": "http://cangkirkosong.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/oeV7vTt0Cp"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 629,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 507,
+     "statusesCount": 43558,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "531760972466110464"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+       "indices": [
+        127,
+        150
+       ],
+       "url": "https://t.co/ipouX91Bus"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "636723",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "MasChoose 🎮🎨",
+       "screen_name": "kuswanto"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113958370067853349",
+    "url": "https://x.com/kuswanto/status/2113958370067853349",
+    "twitterUrl": "https://twitter.com/kuswanto/status/2113958370067853349",
+    "text": "@ibnutri Dih lebih nista lagi donk.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 20,
+    "createdAt": "Sat Oct 24 11:38:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113958026038399055",
+    "conversationId": "2113954738853351844",
+    "inReplyToUserId": "45810676",
+    "inReplyToUsername": "ibnutri",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kuswanto",
+     "url": "https://x.com/kuswanto",
+     "twitterUrl": "https://twitter.com/kuswanto",
+     "id": "636723",
+     "name": "MasChoose 🎮🎨",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2074839362332950528/hbm_LV6W_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/636723/1782387405",
+     "description": "Desain + Gaming + AI for Productivity colided.\nShared some YT tips to grow your channel.",
+     "location": "Bandung, Indonesia.",
+     "followers": 1808,
+     "following": 973,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Jan 15 17:45:46 +0000 2007",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "wanto.work",
+         "expanded_url": "https://wanto.work",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/R5RNemKbP1"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6021,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3672,
+     "statusesCount": 50844,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "45810676",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Ibnu Triyono",
+       "screen_name": "ibnutri"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113958908561863149",
+    "url": "https://x.com/ibnutri/status/2113958908561863149",
+    "twitterUrl": "https://twitter.com/ibnutri/status/2113958908561863149",
+    "text": "@kuswanto iya itu sampe yang punya repo yang di\"fork\" bikin issue buat bahas ini.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 23,
+    "createdAt": "Sat Oct 24 11:40:53 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113958370067853349",
+    "conversationId": "2113954738853351844",
+    "inReplyToUserId": "636723",
+    "inReplyToUsername": "kuswanto",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibnutri",
+     "url": "https://x.com/ibnutri",
+     "twitterUrl": "https://twitter.com/ibnutri",
+     "id": "45810676",
+     "name": "Ibnu Triyono",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/469182701660958720/Sw4Vm9Vh_normal.png",
+     "coverPicture": "",
+     "description": "pengennya sih nulis bio yang keren gitu. tapi taunya cuma lorem ipsum.... aku kudu piye?",
+     "location": "bandung",
+     "followers": 995,
+     "following": 452,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Jun 09 10:41:32 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "cangkirkosong.com",
+         "expanded_url": "http://cangkirkosong.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/oeV7vTt0Cp"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 629,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 507,
+     "statusesCount": 43558,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "531760972466110464"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "636723",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "MasChoose 🎮🎨",
+       "screen_name": "kuswanto"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114257008128090578",
+    "url": "https://x.com/kuswanto/status/2114257008128090578",
+    "twitterUrl": "https://twitter.com/kuswanto/status/2114257008128090578",
+    "text": "@ibnutri Eh ternyata dia nge clone tapi lupa ngecek file dot. Jadi weh ketahuan sama yg punya repo",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 9,
+    "createdAt": "Sun Oct 25 07:25:26 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113958908561863149",
+    "conversationId": "2113954738853351844",
+    "inReplyToUserId": "45810676",
+    "inReplyToUsername": "ibnutri",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kuswanto",
+     "url": "https://x.com/kuswanto",
+     "twitterUrl": "https://twitter.com/kuswanto",
+     "id": "636723",
+     "name": "MasChoose 🎮🎨",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2074839362332950528/hbm_LV6W_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/636723/1782387405",
+     "description": "Desain + Gaming + AI for Productivity colided.\nShared some YT tips to grow your channel.",
+     "location": "Bandung, Indonesia.",
+     "followers": 1808,
+     "following": 973,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Jan 15 17:45:46 +0000 2007",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "wanto.work",
+         "expanded_url": "https://wanto.work",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/R5RNemKbP1"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6021,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3672,
+     "statusesCount": 50844,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "45810676",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Ibnu Triyono",
+       "screen_name": "ibnutri"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAJeJm___MLAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFYxbU1EVnJoMGgxV1NlLzEyN0FsSFZaR29vQ2JrYVFkVmttZjNCclFUeDFXU20xV21qSHQIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

@@ -1,0 +1,683 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113294217262874962",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113294217262874962",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T02:20:13Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113294217262874962",
+    "url": "https://x.com/yorayemyu/status/2113294217262874962",
+    "twitterUrl": "https://twitter.com/yorayemyu/status/2113294217262874962",
+    "text": "Dan ini gw minta bikin ulang ala2 Raymond chin\n\nWowww https://t.co/iBDsFcqjnO",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 12,
+    "quoteCount": 0,
+    "viewCount": 1747,
+    "createdAt": "Thu Oct 22 15:39:39 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 11,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113294217262874962",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "yorayemyu",
+     "url": "https://x.com/yorayemyu",
+     "twitterUrl": "https://twitter.com/yorayemyu",
+     "id": "919963325848358912",
+     "name": "Yori Zeuwkatra 🇮🇩🇶🇦",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2018869198496133120/drTuzejO_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/919963325848358912/1768977745",
+     "description": "seorang mekanik pesawat, suami, dan fans KING EMYU yang tinggal di Qatar | Suka share kerjaan termasuk side job | #GGMU",
+     "location": "Doha, Qatar",
+     "followers": 15061,
+     "following": 3301,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Oct 16 16:28:43 +0000 2017",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5179,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3983,
+     "statusesCount": 38441,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117930096220631471"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/iBDsFcqjnO",
+       "expanded_url": "https://x.com/yorayemyu/status/2113294217262874962/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113294159700189184",
+       "indices": [
+        54,
+        77
+       ],
+       "media_key": "13_2113294159700189184",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113294159700189184"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2113294159700189184/img/oeMQJ-ABO3uhDXR1.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1920,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1920,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/iBDsFcqjnO",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 36050,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113294159700189184/pl/2oxoNZ9wD4XtLtSm.m3u8?tag=29&v=0ea"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113294159700189184/vid/avc1/320x568/FiSwEZRQEKqTlSVv.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113294159700189184/vid/avc1/480x852/KZe9tQM4NO6wsXNd.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113294159700189184/vid/avc1/720x1280/7UmvuVRmW7SQPatG.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113294159700189184/vid/avc1/1080x1920/xd3TUiAv7IDMEzdD.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/iBDsFcqjnO",
+       "expanded_url": "https://x.com/yorayemyu/status/2113294217262874962/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113294159700189184",
+       "indices": [
+        54,
+        77
+       ],
+       "media_key": "13_2113294159700189184",
+       "media_results": {
+        "result": {
+         "media_key": "13_2113294159700189184"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2113294159700189184/img/oeMQJ-ABO3uhDXR1.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1920,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1920,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/iBDsFcqjnO",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 36050,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2113294159700189184/pl/2oxoNZ9wD4XtLtSm.m3u8?tag=29&v=0ea"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113294159700189184/vid/avc1/320x568/FiSwEZRQEKqTlSVv.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113294159700189184/vid/avc1/480x852/KZe9tQM4NO6wsXNd.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113294159700189184/vid/avc1/720x1280/7UmvuVRmW7SQPatG.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2113294159700189184/vid/avc1/1080x1920/xd3TUiAv7IDMEzdD.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113255941592256765",
+     "url": "https://x.com/yorayemyu/status/2113255941592256765",
+     "twitterUrl": "https://twitter.com/yorayemyu/status/2113255941592256765",
+     "text": "Setelah sliweran kreator2 yang ngedit video cuma lewat claude\n\nDan gw cobain sendiri, ternyata hasilnya lebih pinter daripada gw yang ngedit 😭😂🙏\n\nKek gini semua orang bisa jadi konten kreator dengan video yang bagus sih https://t.co/uzgZyIT3Cm",
+     "source": "",
+     "retweetCount": 34,
+     "replyCount": 5,
+     "likeCount": 215,
+     "quoteCount": 1,
+     "viewCount": 8288,
+     "createdAt": "Thu Oct 22 13:07:33 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 127,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113255941592256765",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "yorayemyu",
+      "url": "https://x.com/yorayemyu",
+      "twitterUrl": "https://twitter.com/yorayemyu",
+      "id": "919963325848358912",
+      "name": "Yori Zeuwkatra 🇮🇩🇶🇦",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2018869198496133120/drTuzejO_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/919963325848358912/1768977745",
+      "description": "seorang mekanik pesawat, suami, dan fans KING EMYU yang tinggal di Qatar | Suka share kerjaan termasuk side job | #GGMU",
+      "location": "Doha, Qatar",
+      "followers": 15061,
+      "following": 3301,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Mon Oct 16 16:28:43 +0000 2017",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 5179,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 3983,
+      "statusesCount": 38441,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2117930096220631471"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "additional_media_info": {
+         "monetizable": false
+        },
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/uzgZyIT3Cm",
+        "expanded_url": "https://x.com/yorayemyu/status/2113255941592256765/video/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "id_str": "2113255824420110336",
+        "indices": [
+         220,
+         243
+        ],
+        "media_key": "13_2113255824420110336",
+        "media_results": {
+         "result": {
+          "media_key": "13_2113255824420110336"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2113255824420110336/img/WSLZgchaBFB6bW70.jpg",
+        "original_info": {
+         "focus_rects": [],
+         "height": 1920,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 1920,
+          "resize": "fit",
+          "w": 1080
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 675
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 383
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "video",
+        "url": "https://t.co/uzgZyIT3Cm",
+        "video_info": {
+         "aspect_ratio": [
+          9,
+          16
+         ],
+         "duration_millis": 36050,
+         "variants": [
+          {
+           "content_type": "application/x-mpegURL",
+           "url": "https://video.twimg.com/amplify_video/2113255824420110336/pl/jUUH_wcoWVCFyAaW.m3u8?tag=29&v=e06"
+          },
+          {
+           "bitrate": 632000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2113255824420110336/vid/avc1/320x568/h9g1T_3PPRP1J4yR.mp4?tag=29"
+          },
+          {
+           "bitrate": 950000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2113255824420110336/vid/avc1/480x852/ZwxB5qtCGAuFo4t-.mp4?tag=29"
+          },
+          {
+           "bitrate": 2176000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2113255824420110336/vid/avc1/720x1280/ntU8xvsRV413qg6z.mp4?tag=29"
+          },
+          {
+           "bitrate": 10368000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2113255824420110336/vid/avc1/1080x1920/LWnGBmc36NkPlDgX.mp4?tag=29"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "additional_media_info": {
+         "monetizable": false
+        },
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/uzgZyIT3Cm",
+        "expanded_url": "https://x.com/yorayemyu/status/2113255941592256765/video/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "id_str": "2113255824420110336",
+        "indices": [
+         220,
+         243
+        ],
+        "media_key": "13_2113255824420110336",
+        "media_results": {
+         "result": {
+          "media_key": "13_2113255824420110336"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2113255824420110336/img/WSLZgchaBFB6bW70.jpg",
+        "original_info": {
+         "focus_rects": [],
+         "height": 1920,
+         "width": 1080
+        },
+        "sizes": {
+         "large": {
+          "h": 1920,
+          "resize": "fit",
+          "w": 1080
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 675
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 383
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "video",
+        "url": "https://t.co/uzgZyIT3Cm",
+        "video_info": {
+         "aspect_ratio": [
+          9,
+          16
+         ],
+         "duration_millis": 36050,
+         "variants": [
+          {
+           "content_type": "application/x-mpegURL",
+           "url": "https://video.twimg.com/amplify_video/2113255824420110336/pl/jUUH_wcoWVCFyAaW.m3u8?tag=29&v=e06"
+          },
+          {
+           "bitrate": 632000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2113255824420110336/vid/avc1/320x568/h9g1T_3PPRP1J4yR.mp4?tag=29"
+          },
+          {
+           "bitrate": 950000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2113255824420110336/vid/avc1/480x852/ZwxB5qtCGAuFo4t-.mp4?tag=29"
+          },
+          {
+           "bitrate": 2176000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2113255824420110336/vid/avc1/720x1280/ntU8xvsRV413qg6z.mp4?tag=29"
+          },
+          {
+           "bitrate": 10368000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2113255824420110336/vid/avc1/1080x1920/LWnGBmc36NkPlDgX.mp4?tag=29"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113418174867849522",
+    "url": "https://x.com/ZoaCocos/status/2113418174867849522",
+    "twitterUrl": "https://twitter.com/ZoaCocos/status/2113418174867849522",
+    "text": "@yorayemyu Dengan durasi segini, ngabisin berapa token atau dollar pak?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 33,
+    "createdAt": "Thu Oct 22 23:52:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113294217262874962",
+    "conversationId": "2113294217262874962",
+    "inReplyToUserId": "919963325848358912",
+    "inReplyToUsername": "yorayemyu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ZoaCocos",
+     "url": "https://x.com/ZoaCocos",
+     "twitterUrl": "https://twitter.com/ZoaCocos",
+     "id": "1830864402603761664",
+     "name": "Zoa coco",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2098158546445885440/LgQ-mDV6_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1830864402603761664/1788814177",
+     "description": "Ular melingkar di atas pagar bundar bundar",
+     "location": "",
+     "followers": 55,
+     "following": 74,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Sep 03 07:04:58 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 202,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 36,
+     "statusesCount": 214,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1989757826009595972"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "919963325848358912",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Yori Zeuwkatra 🇮🇩🇶🇦",
+       "screen_name": "yorayemyu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113463150670422421",
+    "url": "https://x.com/yorayemyu/status/2113463150670422421",
+    "twitterUrl": "https://twitter.com/yorayemyu/status/2113463150670422421",
+    "text": "@ZoaCocos Belum gw itung2 pak, gw subsnya yang pro, dan udah jadi 8 video, baru kepake 30% token mingguan",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 40,
+    "createdAt": "Fri Oct 23 02:50:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113418174867849522",
+    "conversationId": "2113294217262874962",
+    "inReplyToUserId": "1830864402603761664",
+    "inReplyToUsername": "ZoaCocos",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "yorayemyu",
+     "url": "https://x.com/yorayemyu",
+     "twitterUrl": "https://twitter.com/yorayemyu",
+     "id": "919963325848358912",
+     "name": "Yori Zeuwkatra 🇮🇩🇶🇦",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2018869198496133120/drTuzejO_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/919963325848358912/1768977745",
+     "description": "seorang mekanik pesawat, suami, dan fans KING EMYU yang tinggal di Qatar | Suka share kerjaan termasuk side job | #GGMU",
+     "location": "Doha, Qatar",
+     "followers": 15061,
+     "following": 3301,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Oct 16 16:28:43 +0000 2017",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5179,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3983,
+     "statusesCount": 38441,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117930096220631471"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1830864402603761664",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Zoa coco",
+       "screen_name": "ZoaCocos"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-J5T7___MLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZJZUp0WmFobFIxVVhxSDIya0V5SFZQdDVOWFhRVkk9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

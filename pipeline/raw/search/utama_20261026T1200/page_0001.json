@@ -1,0 +1,612 @@
+{
+ "meta": {
+  "kind": "search",
+  "job_id": "utama_20261026T1200",
+  "label": "utama",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(bridgeplay OR notproton OR \"raymond chin\" OR raymondchins) since_time:1792990800 until_time:1793012400",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T01:50:41Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114620982979928358",
+    "url": "https://x.com/lydiaatin/status/2114620982979928358",
+    "twitterUrl": "https://twitter.com/lydiaatin/status/2114620982979928358",
+    "text": "@orpheuskaze @raymondchins Hnya karena legal bkn berarti etis dilakukan wkwkw",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 44,
+    "createdAt": "Mon Oct 26 07:31:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114264168387969527",
+    "conversationId": "2114264168387969527",
+    "displayTextRange": [
+     27,
+     77
+    ],
+    "inReplyToUserId": "1915345296017727488",
+    "inReplyToUsername": "orpheuskaze",
+    "author": {
+     "type": "user",
+     "userName": "lydiaatin",
+     "url": "https://x.com/lydiaatin",
+     "twitterUrl": "https://twitter.com/lydiaatin",
+     "id": "3801469693",
+     "name": "Lydia",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1486756333479100423/RG5FVt93_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3801469693/1791560632",
+     "description": "",
+     "location": "",
+     "followers": 139,
+     "following": 110,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Oct 06 08:45:42 +0000 2015",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9169,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 386,
+     "statusesCount": 2709,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2108481081800540162"
+     ],
+     "profile_bio": {
+      "description": "Damnatio Memoriae 🥀",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        13,
+        26
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114600376347562444",
+    "url": "https://x.com/krisutou/status/2114600376347562444",
+    "twitterUrl": "https://twitter.com/krisutou/status/2114600376347562444",
+    "text": "Hi @CodeWeavers\n\nThere's drama around Mac gaming\n\nAn influencer created a hard fork of NotProton called Bridgeplay, replacing the CrossOver license requirement with WineDK. Making it free.\nSome argue this could hurt your revenue big time.\nIs that true? I'd love to hear your take.",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 402,
+    "createdAt": "Mon Oct 26 06:09:51 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114600376347562444",
+    "displayTextRange": [
+     0,
+     280
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "krisutou",
+     "url": "https://x.com/krisutou",
+     "twitterUrl": "https://twitter.com/krisutou",
+     "id": "1057296583350345728",
+     "name": "Kristian Utomo",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1862060592221257728/P9AyC6hy_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1057296583350345728/1732363860",
+     "description": "",
+     "location": "",
+     "followers": 217,
+     "following": 199,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Oct 30 15:42:03 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2335,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 175,
+     "statusesCount": 1096,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Building Games |\nGame Producer @stairwaygames |\nEx-Product Manager @playriftstorm @agateint |\nCo-founder @freemergency",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "34625529",
+       "indices": [
+        3,
+        15
+       ],
+       "name": "CodeWeavers",
+       "screen_name": "CodeWeavers"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114595232763498627",
+    "url": "https://x.com/Metro_TV/status/2114595232763498627",
+    "twitterUrl": "https://twitter.com/Metro_TV/status/2114595232763498627",
+    "text": "Kupas tuntas peluang industri jasa di era otomatisasi dan sisi negatifnya bersama Raymond Chin.\n\nSaksikan #MeetNiteLiveMetroTV Setiap Jumat pukul 21.05 WIB hanya di #MetroTV Tonton juga di YouTube 'Metrotvnews' melalui link berikut https://t.co/h84SDuiltW\n\n#MeetNiteLiveMetroTV https://t.co/5MCemR4P0v",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 1338,
+    "createdAt": "Mon Oct 26 05:49:25 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114595232763498627",
+    "displayTextRange": [
+     0,
+     277
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "Metro_TV",
+     "url": "https://x.com/Metro_TV",
+     "twitterUrl": "https://twitter.com/Metro_TV",
+     "id": "57261519",
+     "name": "METRO TV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1600314665216925696/cGfZREZ6_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/57261519/1793494559",
+     "description": "",
+     "location": "",
+     "followers": 8743006,
+     "following": 36,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 16 06:19:23 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 41473,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 597397,
+     "statusesCount": 1323816,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Official X of METRO TV | The Election Channel\nFB: Metro TV  IG: @metrotv Tiktok: @Metro_TV Youtube: metrotvnews, https://t.co/voT8kbHBCh",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "metrotvnews.com",
+          "expanded_url": "http://metrotvnews.com",
+          "indices": [
+           113,
+           136
+          ],
+          "url": "https://t.co/voT8kbHBCh"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "metrotvnews.com",
+          "expanded_url": "http://www.metrotvnews.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/wlXUQD3Bki"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "display_url": "pic.x.com/5MCemR4P0v",
+       "expanded_url": "https://x.com/Metro_TV/status/2114595232763498627/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114594157046206464",
+       "indices": [
+        278,
+        301
+       ],
+       "media_key": "13_2114594157046206464",
+       "media_results": {
+        "result": {
+         "media_key": "13_2114594157046206464"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114594157046206464/img/dNpOcwG2grpRrATk.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1920,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1920,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/5MCemR4P0v",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 146833,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2114594157046206464/pl/94nYQZ-r6MQ4V6Yx.m3u8?tag=29"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114594157046206464/vid/avc1/320x568/UV9J6Nr9GqH0BV4q.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114594157046206464/vid/avc1/480x852/DZeCczKxscHp-Nfu.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114594157046206464/vid/avc1/720x1280/_Yt8eotOmm_Ke8l2.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114594157046206464/vid/avc1/1080x1920/InUG_7FW9NItxIJ8.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [
+      {
+       "indices": [
+        106,
+        126
+       ],
+       "text": "MeetNiteLiveMetroTV"
+      },
+      {
+       "indices": [
+        165,
+        173
+       ],
+       "text": "MetroTV"
+      },
+      {
+       "indices": [
+        257,
+        277
+       ],
+       "text": "MeetNiteLiveMetroTV"
+      }
+     ],
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "display_url": "pic.x.com/5MCemR4P0v",
+       "expanded_url": "https://x.com/Metro_TV/status/2114595232763498627/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114594157046206464",
+       "indices": [
+        278,
+        301
+       ],
+       "media_key": "13_2114594157046206464",
+       "media_results": {
+        "result": {
+         "media_key": "13_2114594157046206464"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114594157046206464/img/dNpOcwG2grpRrATk.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1920,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1920,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/5MCemR4P0v",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 146833,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2114594157046206464/pl/94nYQZ-r6MQ4V6Yx.m3u8?tag=29"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114594157046206464/vid/avc1/320x568/UV9J6Nr9GqH0BV4q.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114594157046206464/vid/avc1/480x852/DZeCczKxscHp-Nfu.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114594157046206464/vid/avc1/720x1280/_Yt8eotOmm_Ke8l2.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114594157046206464/vid/avc1/1080x1920/InUG_7FW9NItxIJ8.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "youtu.be/q49XM4gLYn8?si…",
+       "expanded_url": "https://youtu.be/q49XM4gLYn8?si=MVn-IXR21Yu1Fl5l",
+       "indices": [
+        232,
+        255
+       ],
+       "url": "https://t.co/h84SDuiltW"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114593091793678487",
+    "url": "https://x.com/hanssandreass/status/2114593091793678487",
+    "twitterUrl": "https://twitter.com/hanssandreass/status/2114593091793678487",
+    "text": "@cipherr_exe Bridgeplay punya dia Fork dari NotProton yg open source, masalahnya beliau ini claim sepihak dan malah defensif. Level CTO dan Founder padahal wkwk",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 238,
+    "createdAt": "Mon Oct 26 05:40:54 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114302774708162703",
+    "conversationId": "2114302774708162703",
+    "displayTextRange": [
+     13,
+     160
+    ],
+    "inReplyToUserId": "1505110874104639488",
+    "inReplyToUsername": "cipherr_exe",
+    "author": {
+     "type": "user",
+     "userName": "hanssandreass",
+     "url": "https://x.com/hanssandreass",
+     "twitterUrl": "https://twitter.com/hanssandreass",
+     "id": "885780990987087872",
+     "name": "HANS",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2100194199039889408/PrpXWkae_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/885780990987087872/1789560293",
+     "description": "",
+     "location": "Vancouver",
+     "followers": 106,
+     "following": 302,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Jul 14 08:40:20 +0000 2017",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 450,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 14,
+     "statusesCount": 310,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2115705395742437497"
+     ],
+     "profile_bio": {
+      "description": "AI Explorer | WEB3 Researcher\n\nStay hungry, Stay foolish.",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1505110874104639488",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Cipher | AI & Web3",
+       "screen_name": "cipherr_exe"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHViklI0bISYKAAIdWIs2oNtwlwAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb4MjW0AnEAoABh1vgyNbP9jwCwAHAAAASEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBUWRXSkhXc2hxUnpCMVlwSlNOR3lFbUhWaU5LUnlhVUlNZFdJczJvTnR3bHc9PQAA"
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113679014401613850",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113679014401613850",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:34:07Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113679014401613850",
+    "url": "https://x.com/chaosisrandom/status/2113679014401613850",
+    "twitterUrl": "https://twitter.com/chaosisrandom/status/2113679014401613850",
+    "text": "TIL, Raymond Chin is an LLM.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 161,
+    "createdAt": "Fri Oct 23 17:08:41 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113679014401613850",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "chaosisrandom",
+     "url": "https://x.com/chaosisrandom",
+     "twitterUrl": "https://twitter.com/chaosisrandom",
+     "id": "465551433",
+     "name": "chaosisrandom",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1883551022125334528/fAqf6LVm_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/465551433/1531988292",
+     "description": "",
+     "location": "",
+     "followers": 262,
+     "following": 383,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Jan 16 13:42:28 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4381,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 6087,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1269121929824178176"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113703573968371917",
+    "url": "https://x.com/SifNoiraeth/status/2113703573968371917",
+    "twitterUrl": "https://twitter.com/SifNoiraeth/status/2113703573968371917",
+    "text": "@chaosisrandom Nah, he's a Kanger",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 29,
+    "createdAt": "Fri Oct 23 18:46:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113679014401613850",
+    "conversationId": "2113679014401613850",
+    "inReplyToUserId": "465551433",
+    "inReplyToUsername": "chaosisrandom",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "SifNoiraeth",
+     "url": "https://x.com/SifNoiraeth",
+     "twitterUrl": "https://twitter.com/SifNoiraeth",
+     "id": "2101518134603894784",
+     "name": "Sif Noiraeth",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101518319421648896/R7l5c_W4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2101518134603894784/1789876530",
+     "description": "sleeb",
+     "location": "beep boop",
+     "followers": 6,
+     "following": 40,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 20 03:46:15 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 174,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 138,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "465551433",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "chaosisrandom",
+       "screen_name": "chaosisrandom"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAIrWl___MLAAIAAAAwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFJZFZXSXpudHZBelIxVlM5MW1teUFhCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

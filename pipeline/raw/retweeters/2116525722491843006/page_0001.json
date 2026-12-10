@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2116525722491843006",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2116525722491843006",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:53:16Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "150463035",
+    "name": "husni",
+    "userName": "husni_kaf",
+    "location": "Tangerang Selatan",
+    "url": "",
+    "description": "Volunteer on Map https://t.co/gkcQSFQSui",
+    "protected": false,
+    "verified": false,
+    "followers": 636,
+    "following": 1894,
+    "favouritesCount": 6960,
+    "statusesCount": 3055,
+    "mediaCount": 252,
+    "createdAt": "2010-06-01T00:39:49.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/150463035/1398835004",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2023003838127759360/TlSIrMGr_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJieTFNbmJxN2lybVRRQUFBPT0="
+ }
+}

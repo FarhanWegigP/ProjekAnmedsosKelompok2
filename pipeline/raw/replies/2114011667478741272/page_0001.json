@@ -1,0 +1,1490 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114011667478741272",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114011667478741272",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:38:49Z",
+  "n_items": 10
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113853435615551894",
+    "url": "https://x.com/turfaul/status/2113853435615551894",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+    "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+    "source": "",
+    "retweetCount": 33,
+    "replyCount": 34,
+    "likeCount": 288,
+    "quoteCount": 19,
+    "viewCount": 92481,
+    "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 97,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322258,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+      "location": "",
+      "followers": 75019,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "genesis.ceo",
+          "expanded_url": "http://genesis.ceo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/WodhkSPBdY"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113913962060525878",
+    "url": "https://x.com/turfaul/status/2113913962060525878",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113913962060525878",
+    "text": "@sapiwwwww - Nothing wrong with forking and rebranding. \n- Dari sini kayaknya gak ada claim built from scratch. Atau ada tempat lain? https://t.co/m60bPVYpis",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 1676,
+    "createdAt": "Sat Oct 24 08:42:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113913139846918506",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1887474044532105218",
+    "inReplyToUsername": "sapiwwwww",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/m60bPVYpis",
+       "expanded_url": "https://x.com/turfaul/status/2113913962060525878/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113913955311886336",
+       "indices": [
+        134,
+        157
+       ],
+       "media_key": "3_2113913955311886336",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113913955311886336"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVYhitgbIAAlZzR.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 660,
+          "w": 1179,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 660,
+          "w": 660,
+          "x": 303,
+          "y": 0
+         },
+         {
+          "h": 660,
+          "w": 579,
+          "x": 344,
+          "y": 0
+         },
+         {
+          "h": 660,
+          "w": 330,
+          "x": 468,
+          "y": 0
+         },
+         {
+          "h": 660,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 660,
+        "width": 1206
+       },
+       "sizes": {
+        "large": {
+         "h": 660,
+         "resize": "fit",
+         "w": 1206
+        },
+        "medium": {
+         "h": 657,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 372,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/m60bPVYpis"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/m60bPVYpis",
+       "expanded_url": "https://x.com/turfaul/status/2113913962060525878/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113913955311886336",
+       "indices": [
+        134,
+        157
+       ],
+       "media_key": "3_2113913955311886336",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113913955311886336"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVYhitgbIAAlZzR.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 660,
+          "w": 1179,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 660,
+          "w": 660,
+          "x": 303,
+          "y": 0
+         },
+         {
+          "h": 660,
+          "w": 579,
+          "x": 344,
+          "y": 0
+         },
+         {
+          "h": 660,
+          "w": 330,
+          "x": 468,
+          "y": 0
+         },
+         {
+          "h": 660,
+          "w": 1206,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 660,
+        "width": 1206
+       },
+       "sizes": {
+        "large": {
+         "h": 660,
+         "resize": "fit",
+         "w": 1206
+        },
+        "medium": {
+         "h": 657,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 372,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/m60bPVYpis"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1887474044532105218",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "🐂",
+       "screen_name": "sapiwwwww"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113925589501702490",
+    "url": "https://x.com/Smolbea16749371/status/2113925589501702490",
+    "twitterUrl": "https://twitter.com/Smolbea16749371/status/2113925589501702490",
+    "text": "@turfaul @sapiwwwww nah masalahnya itu dia ngeclone (yang bedanya, kalau porting itu ada original reponya, ini ga ada).\n+ di postnya (sebelum kena goreng dev nonProton) ga ada mention nonProton dsb",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 619,
+    "createdAt": "Sat Oct 24 09:28:30 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113913962060525878",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Smolbea16749371",
+     "url": "https://x.com/Smolbea16749371",
+     "twitterUrl": "https://twitter.com/Smolbea16749371",
+     "id": "1572115774432772096",
+     "name": "Smolbeans",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2086614133571784704/jWjWy8wd_normal.jpg",
+     "coverPicture": "",
+     "description": "Karbitmaxxing",
+     "location": "Karbit, Tokyo",
+     "followers": 13,
+     "following": 420,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Sep 20 06:50:02 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 28150,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 2137,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2095527766456500307"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "1887474044532105218",
+       "indices": [
+        9,
+        19
+       ],
+       "name": "🐂",
+       "screen_name": "sapiwwwww"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113926307918860362",
+    "url": "https://x.com/turfaul/status/2113926307918860362",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113926307918860362",
+    "text": "@Smolbea16749371 @sapiwwwww Ini 4 hari lalu, sebelum ada protes dari NotProton\n\nhttps://t.co/vAUR7KTuxz",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 674,
+    "createdAt": "Sat Oct 24 09:31:21 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113925589501702490",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1572115774432772096",
+    "inReplyToUsername": "Smolbea16749371",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "https://github.com/raymondchins/Bridgeplay/blob/847ee06f860eb81f24cda623640bcc4284e956d1/NOTICE",
+       "indices": [
+        80,
+        103
+       ],
+       "url": "https://t.co/vAUR7KTuxz"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1572115774432772096",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Smolbeans",
+       "screen_name": "Smolbea16749371"
+      },
+      {
+       "id_str": "1887474044532105218",
+       "indices": [
+        17,
+        27
+       ],
+       "name": "🐂",
+       "screen_name": "sapiwwwww"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113935298895950008",
+    "url": "https://x.com/Smolbea16749371/status/2113935298895950008",
+    "twitterUrl": "https://twitter.com/Smolbea16749371/status/2113935298895950008",
+    "text": "@turfaul @sapiwwwww seharusnya kalau fork itu ada tanda nya di atas, disclosure forknya cuma ada di notice.md https://t.co/6PBLhWuJt5",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 528,
+    "createdAt": "Sat Oct 24 10:07:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113926307918860362",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Smolbea16749371",
+     "url": "https://x.com/Smolbea16749371",
+     "twitterUrl": "https://twitter.com/Smolbea16749371",
+     "id": "1572115774432772096",
+     "name": "Smolbeans",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2086614133571784704/jWjWy8wd_normal.jpg",
+     "coverPicture": "",
+     "description": "Karbitmaxxing",
+     "location": "Karbit, Tokyo",
+     "followers": 13,
+     "following": 420,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Sep 20 06:50:02 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 28150,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 2137,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2095527766456500307"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/6PBLhWuJt5",
+       "expanded_url": "https://x.com/Smolbea16749371/status/2113935298895950008/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113935241291440128",
+       "indices": [
+        110,
+        133
+       ],
+       "media_key": "3_2113935241291440128",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113935241291440128"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVY05t9bIAAf4Hw.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 67,
+          "w": 120,
+          "x": 51,
+          "y": 0
+         },
+         {
+          "h": 67,
+          "w": 67,
+          "x": 78,
+          "y": 0
+         },
+         {
+          "h": 67,
+          "w": 59,
+          "x": 82,
+          "y": 0
+         },
+         {
+          "h": 67,
+          "w": 34,
+          "x": 94,
+          "y": 0
+         },
+         {
+          "h": 67,
+          "w": 299,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 67,
+        "width": 299
+       },
+       "sizes": {
+        "large": {
+         "h": 67,
+         "resize": "fit",
+         "w": 299
+        },
+        "medium": {
+         "h": 67,
+         "resize": "fit",
+         "w": 299
+        },
+        "small": {
+         "h": 67,
+         "resize": "fit",
+         "w": 299
+        },
+        "thumb": {
+         "h": 67,
+         "resize": "crop",
+         "w": 67
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/6PBLhWuJt5"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/6PBLhWuJt5",
+       "expanded_url": "https://x.com/Smolbea16749371/status/2113935298895950008/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113935241291440128",
+       "indices": [
+        110,
+        133
+       ],
+       "media_key": "3_2113935241291440128",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113935241291440128"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVY05t9bIAAf4Hw.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 67,
+          "w": 120,
+          "x": 51,
+          "y": 0
+         },
+         {
+          "h": 67,
+          "w": 67,
+          "x": 78,
+          "y": 0
+         },
+         {
+          "h": 67,
+          "w": 59,
+          "x": 82,
+          "y": 0
+         },
+         {
+          "h": 67,
+          "w": 34,
+          "x": 94,
+          "y": 0
+         },
+         {
+          "h": 67,
+          "w": 299,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 67,
+        "width": 299
+       },
+       "sizes": {
+        "large": {
+         "h": 67,
+         "resize": "fit",
+         "w": 299
+        },
+        "medium": {
+         "h": 67,
+         "resize": "fit",
+         "w": 299
+        },
+        "small": {
+         "h": 67,
+         "resize": "fit",
+         "w": 299
+        },
+        "thumb": {
+         "h": 67,
+         "resize": "crop",
+         "w": 67
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/6PBLhWuJt5"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "1887474044532105218",
+       "indices": [
+        9,
+        19
+       ],
+       "name": "🐂",
+       "screen_name": "sapiwwwww"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113938186116444558",
+    "url": "https://x.com/turfaul/status/2113938186116444558",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113938186116444558",
+    "text": "@Smolbea16749371 @sapiwwwww Valkey is a fork of redis. Apakah ada tanda itu di  repo valkey?\n\nForgejo is a fork of gitea. Apakah ada tanda itu di repo forgejo? \n\nOpenTofu, OpenSearch, you name it\n\n----\n\nGithub nyediain fitur detach karena itu bukan gak etis ---  cuma jadi a new product aja.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 5,
+    "quoteCount": 1,
+    "viewCount": 641,
+    "createdAt": "Sat Oct 24 10:18:33 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113935298895950008",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1572115774432772096",
+    "inReplyToUsername": "Smolbea16749371",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1572115774432772096",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Smolbeans",
+       "screen_name": "Smolbea16749371"
+      },
+      {
+       "id_str": "1887474044532105218",
+       "indices": [
+        17,
+        27
+       ],
+       "name": "🐂",
+       "screen_name": "sapiwwwww"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114005816693178540",
+    "url": "https://x.com/ahmadnurfais_/status/2114005816693178540",
+    "twitterUrl": "https://twitter.com/ahmadnurfais_/status/2114005816693178540",
+    "text": "@turfaul @Smolbea16749371 Ini sebut banyak contoh sebenarnya tahu gak latar belakang dari dibuatnya Valkey, OpenSearch, dan contoh-contoh yang disebut di atas?\n\nBtw, saya setuju bahwa fork tidak terbatas pada flag yang ada di public repo saja.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 221,
+    "createdAt": "Sat Oct 24 14:47:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113938186116444558",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ahmadnurfais_",
+     "url": "https://x.com/ahmadnurfais_",
+     "twitterUrl": "https://twitter.com/ahmadnurfais_",
+     "id": "1130140972606607361",
+     "name": "Ahmad Nur Fais",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1805722101535719426/-zpajpRE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1130140972606607361/1598535577",
+     "description": "Even if I see you again, I will never see you again.",
+     "location": "Kolaka, Sulawesi Tenggara",
+     "followers": 1,
+     "following": 44,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun May 19 15:59:39 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ahmadnurfais.my.id",
+         "expanded_url": "https://ahmadnurfais.my.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Ek5SPQxN8v"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 666,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 31,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "1572115774432772096",
+       "indices": [
+        9,
+        25
+       ],
+       "name": "Smolbeans",
+       "screen_name": "Smolbea16749371"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114007326076350924",
+    "url": "https://x.com/ftl_ftl/status/2114007326076350924",
+    "twitterUrl": "https://twitter.com/ftl_ftl/status/2114007326076350924",
+    "text": "@ahmadnurfais_ @turfaul @Smolbea16749371 Nah seharusnya si NotProton tinggal ngikutin jejak Redis dan ES aja klo emang ga mau digituin 😂",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 73,
+    "createdAt": "Sat Oct 24 14:53:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114005816693178540",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1130140972606607361",
+    "inReplyToUsername": "ahmadnurfais_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ftl_ftl",
+     "url": "https://x.com/ftl_ftl",
+     "twitterUrl": "https://twitter.com/ftl_ftl",
+     "id": "942307770",
+     "name": "call me vin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1159347940923588610/Kdjk_vpx_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 154,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 11 21:56:29 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 844,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 828,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1563860866633592832"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1130140972606607361",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Ahmad Nur Fais",
+       "screen_name": "ahmadnurfais_"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        15,
+        23
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "1572115774432772096",
+       "indices": [
+        24,
+        40
+       ],
+       "name": "Smolbeans",
+       "screen_name": "Smolbea16749371"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114008281194930177",
+    "url": "https://x.com/ahmadnurfais_/status/2114008281194930177",
+    "twitterUrl": "https://twitter.com/ahmadnurfais_/status/2114008281194930177",
+    "text": "@ftl_ftl @turfaul @Smolbea16749371 Ha? Gimana? Gak paham saya maksudnya.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 64,
+    "createdAt": "Sat Oct 24 14:57:05 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114007326076350924",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "942307770",
+    "inReplyToUsername": "ftl_ftl",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ahmadnurfais_",
+     "url": "https://x.com/ahmadnurfais_",
+     "twitterUrl": "https://twitter.com/ahmadnurfais_",
+     "id": "1130140972606607361",
+     "name": "Ahmad Nur Fais",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1805722101535719426/-zpajpRE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1130140972606607361/1598535577",
+     "description": "Even if I see you again, I will never see you again.",
+     "location": "Kolaka, Sulawesi Tenggara",
+     "followers": 1,
+     "following": 44,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun May 19 15:59:39 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ahmadnurfais.my.id",
+         "expanded_url": "https://ahmadnurfais.my.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Ek5SPQxN8v"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 666,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 31,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "942307770",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "call me vin",
+       "screen_name": "ftl_ftl"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        9,
+        17
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "1572115774432772096",
+       "indices": [
+        18,
+        34
+       ],
+       "name": "Smolbeans",
+       "screen_name": "Smolbea16749371"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114011667478741272",
+    "url": "https://x.com/ftl_ftl/status/2114011667478741272",
+    "twitterUrl": "https://twitter.com/ftl_ftl/status/2114011667478741272",
+    "text": "@ahmadnurfais_ @turfaul @Smolbea16749371 Ganti lisensi maksudnya. Don't use copyleft if u don't want people cloning your project",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 63,
+    "createdAt": "Sat Oct 24 15:10:32 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114008281194930177",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1130140972606607361",
+    "inReplyToUsername": "ahmadnurfais_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ftl_ftl",
+     "url": "https://x.com/ftl_ftl",
+     "twitterUrl": "https://twitter.com/ftl_ftl",
+     "id": "942307770",
+     "name": "call me vin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1159347940923588610/Kdjk_vpx_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 154,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 11 21:56:29 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 844,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 828,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1563860866633592832"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1130140972606607361",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Ahmad Nur Fais",
+       "screen_name": "ahmadnurfais_"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        15,
+        23
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "1572115774432772096",
+       "indices": [
+        24,
+        40
+       ],
+       "name": "Smolbeans",
+       "screen_name": "Smolbea16749371"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAJv_g__5kLAAIAAACQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFzZFZucHBPeG9CR0IxV0lNejZtekZxSFZaMUZ2MGJRS3dkVml3Zm85dHhXaDFXSVl4cVd6RTJIVlhxZ0FFYW9aWWRWbloyYTFxeHpCMVdkMVRNMjZBQkhWWTA5RWphTUxnZFZpekc2TnRRU2gxV041U0VtckdPCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

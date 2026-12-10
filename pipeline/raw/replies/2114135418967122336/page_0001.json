@@ -1,0 +1,888 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114135418967122336",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114135418967122336",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:56:17Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113945970572660805",
+    "url": "https://x.com/MorphoMenelausX/status/2113945970572660805",
+    "twitterUrl": "https://twitter.com/MorphoMenelausX/status/2113945970572660805",
+    "text": "\"The license I opted to use gives them the right to do what they are doing\"\n\nudah kelar. there is no problem in here. \n\nkalau secara legal udah bener ya secara etis udah bener. dasar dari hukum itu ya etika.",
+    "source": "",
+    "retweetCount": 2,
+    "replyCount": 10,
+    "likeCount": 26,
+    "quoteCount": 3,
+    "viewCount": 5662,
+    "createdAt": "Sat Oct 24 10:49:29 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 6,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MorphoMenelausX",
+     "url": "https://x.com/MorphoMenelausX",
+     "twitterUrl": "https://twitter.com/MorphoMenelausX",
+     "id": "1397729807564111873",
+     "name": "Yuki Anastasya 🦋",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101979904300703744/e9-5Yqf9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1397729807564111873/1789822366",
+     "description": "✨ Always Learning | ✍️ Writing smut stories on https://t.co/GVpIobOHgM | 🎨 Locally Generated Art with Stable Diffusion",
+     "location": "Capital of Internet City",
+     "followers": 9304,
+     "following": 1649,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu May 27 01:45:23 +0000 2021",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "JanitorAI.com",
+         "expanded_url": "http://JanitorAI.com",
+         "indices": [
+          47,
+          70
+         ],
+         "url": "https://t.co/GVpIobOHgM"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "discord.gg/eRhtXCfnY9",
+         "expanded_url": "https://discord.gg/eRhtXCfnY9",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/rlp5UTj2oh"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 15968,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2754,
+     "statusesCount": 48193,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1986825422454300991"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113846579136455132",
+     "url": "https://x.com/baliboyish/status/2113846579136455132",
+     "twitterUrl": "https://twitter.com/baliboyish/status/2113846579136455132",
+     "text": "@adith_wp \"Gw bikin\" - Raymond Chin https://t.co/8QQy0cuS4N",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 1,
+     "likeCount": 35,
+     "quoteCount": 3,
+     "viewCount": 8221,
+     "createdAt": "Sat Oct 24 04:14:32 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 6,
+     "isReply": true,
+     "inReplyToId": "2113793159012733078",
+     "conversationId": "2113793159012733078",
+     "inReplyToUserId": "246398684",
+     "inReplyToUsername": "adith_wp",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "baliboyish",
+      "url": "https://x.com/baliboyish",
+      "twitterUrl": "https://twitter.com/baliboyish",
+      "id": "3901305445",
+      "name": "Bali",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2072532636304863232/fr2-At1-_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3901305445/1774232369",
+      "description": "Here you are checking my re/post - likes, hoping to find something horrible in me.",
+      "location": "Miami, FL",
+      "followers": 188,
+      "following": 343,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Thu Oct 15 09:24:47 +0000 2015",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 4136,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 3710,
+      "statusesCount": 10781,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2037245445559509165"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/8QQy0cuS4N",
+        "expanded_url": "https://x.com/baliboyish/status/2113846579136455132/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 75,
+            "w": 75,
+            "x": 18,
+            "y": 205
+           },
+           {
+            "h": 71,
+            "w": 71,
+            "x": 479,
+            "y": 277
+           }
+          ]
+         }
+        },
+        "id_str": "2113846573256060928",
+        "indices": [
+         36,
+         59
+        ],
+        "media_key": "3_2113846573256060928",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113846573256060928"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXkQjyasAA7J4s.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 604,
+           "w": 1079,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 979,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 859,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 490,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 1079,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 979,
+         "width": 1079
+        },
+        "sizes": {
+         "large": {
+          "h": 979,
+          "resize": "fit",
+          "w": 1079
+         },
+         "medium": {
+          "h": 979,
+          "resize": "fit",
+          "w": 1079
+         },
+         "small": {
+          "h": 617,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/8QQy0cuS4N"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/8QQy0cuS4N",
+        "expanded_url": "https://x.com/baliboyish/status/2113846579136455132/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 120,
+            "w": 120,
+            "x": 29,
+            "y": 326
+           },
+           {
+            "h": 114,
+            "w": 114,
+            "x": 761,
+            "y": 440
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 75,
+            "w": 75,
+            "x": 18,
+            "y": 205
+           },
+           {
+            "h": 71,
+            "w": 71,
+            "x": 479,
+            "y": 277
+           }
+          ]
+         }
+        },
+        "id_str": "2113846573256060928",
+        "indices": [
+         36,
+         59
+        ],
+        "media_key": "3_2113846573256060928",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113846573256060928"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXkQjyasAA7J4s.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 604,
+           "w": 1079,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 979,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 859,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 490,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 979,
+           "w": 1079,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 979,
+         "width": 1079
+        },
+        "sizes": {
+         "large": {
+          "h": 979,
+          "resize": "fit",
+          "w": 1079
+         },
+         "medium": {
+          "h": 979,
+          "resize": "fit",
+          "w": 1079
+         },
+         "small": {
+          "h": 617,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/8QQy0cuS4N"
+       }
+      ],
+      "user_mentions": [
+       {
+        "id_str": "246398684",
+        "indices": [
+         0,
+         9
+        ],
+        "name": "AWP 🇵🇸",
+        "screen_name": "adith_wp"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114135418967122336",
+    "url": "https://x.com/9_12_25_1_19/status/2114135418967122336",
+    "twitterUrl": "https://twitter.com/9_12_25_1_19/status/2114135418967122336",
+    "text": "@MorphoMenelausX notice dia permasalahin \"harmful to codeweaver not to me\" ?\n\nkarena dia cma mau bikin feature komunitas buat crossover, tapi malah disalah gunakan buat harming crossover.\n\nnot proton != codeweaver\n\nada alasan knp codeweaver bkin crossover di Mac, padahal codeweaver jg bikin wine.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 183,
+    "createdAt": "Sat Oct 24 23:22:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113945970572660805",
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "1397729807564111873",
+    "inReplyToUsername": "MorphoMenelausX",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "9_12_25_1_19",
+     "url": "https://x.com/9_12_25_1_19",
+     "twitterUrl": "https://twitter.com/9_12_25_1_19",
+     "id": "1246913295358935040",
+     "name": "Ilyas",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2030868546562179072/kjgFjheS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1246913295358935040/1628498786",
+     "description": "name is ilyas,\na Dev and also an Artist @IlyaSuperGlue",
+     "location": "127.0.0.1",
+     "followers": 22,
+     "following": 351,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 05 21:31:21 +0000 2020",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ilyasuperglue.github.io",
+         "expanded_url": "https://ilyasuperglue.github.io/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/AcEM4qB4HN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8660,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 523,
+     "statusesCount": 3121,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1397729807564111873",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Yuki Anastasya 🦋",
+       "screen_name": "MorphoMenelausX"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114156688857243787",
+    "url": "https://x.com/ikiruhan/status/2114156688857243787",
+    "twitterUrl": "https://twitter.com/ikiruhan/status/2114156688857243787",
+    "text": "@9_12_25_1_19 @MorphoMenelausX Codeweaver kagak bikin Wine, codeweaver bikin crossover. Codeweaver itu main sponsor nya Wine baru bener.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 43,
+    "createdAt": "Sun Oct 25 00:46:48 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114135418967122336",
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "1246913295358935040",
+    "inReplyToUsername": "9_12_25_1_19",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ikiruhan",
+     "url": "https://x.com/ikiruhan",
+     "twitterUrl": "https://twitter.com/ikiruhan",
+     "id": "219260351",
+     "name": "ₕₐₙ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1407522734783942659/Y9qm-zNk_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/219260351/1624414606",
+     "description": "weebs.",
+     "location": "",
+     "followers": 514,
+     "following": 1737,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Nov 24 11:10:06 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "misskey.io/@ikiru",
+         "expanded_url": "https://misskey.io/@ikiru",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/GCDwQrCWs8"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 340818,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 143,
+     "statusesCount": 5351,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1246913295358935040",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Ilyas",
+       "screen_name": "9_12_25_1_19"
+      },
+      {
+       "id_str": "1397729807564111873",
+       "indices": [
+        14,
+        30
+       ],
+       "name": "Yuki Anastasya 🦋",
+       "screen_name": "MorphoMenelausX"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114162619259166890",
+    "url": "https://x.com/9_12_25_1_19/status/2114162619259166890",
+    "twitterUrl": "https://twitter.com/9_12_25_1_19/status/2114162619259166890",
+    "text": "@ikiruhan @MorphoMenelausX nah iya, contributor and sponsor.\n\n60% code wine kan contribusi dev nya vodeweaver",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 33,
+    "createdAt": "Sun Oct 25 01:10:22 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114156688857243787",
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "219260351",
+    "inReplyToUsername": "ikiruhan",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "9_12_25_1_19",
+     "url": "https://x.com/9_12_25_1_19",
+     "twitterUrl": "https://twitter.com/9_12_25_1_19",
+     "id": "1246913295358935040",
+     "name": "Ilyas",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2030868546562179072/kjgFjheS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1246913295358935040/1628498786",
+     "description": "name is ilyas,\na Dev and also an Artist @IlyaSuperGlue",
+     "location": "127.0.0.1",
+     "followers": 22,
+     "following": 351,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 05 21:31:21 +0000 2020",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ilyasuperglue.github.io",
+         "expanded_url": "https://ilyasuperglue.github.io/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/AcEM4qB4HN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8660,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 523,
+     "statusesCount": 3121,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "219260351",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "ₕₐₙ",
+       "screen_name": "ikiruhan"
+      },
+      {
+       "id_str": "1397729807564111873",
+       "indices": [
+        10,
+        26
+       ],
+       "name": "Yuki Anastasya 🦋",
+       "screen_name": "MorphoMenelausX"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114165037694964122",
+    "url": "https://x.com/ikiruhan/status/2114165037694964122",
+    "twitterUrl": "https://twitter.com/ikiruhan/status/2114165037694964122",
+    "text": "@9_12_25_1_19 @MorphoMenelausX Betul. \n\nAngka 60% itu muncul karena beberapa contributor senior Wine di-hire sama Codeweavers.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 35,
+    "createdAt": "Sun Oct 25 01:19:58 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114162619259166890",
+    "conversationId": "2113945970572660805",
+    "inReplyToUserId": "1246913295358935040",
+    "inReplyToUsername": "9_12_25_1_19",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ikiruhan",
+     "url": "https://x.com/ikiruhan",
+     "twitterUrl": "https://twitter.com/ikiruhan",
+     "id": "219260351",
+     "name": "ₕₐₙ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1407522734783942659/Y9qm-zNk_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/219260351/1624414606",
+     "description": "weebs.",
+     "location": "",
+     "followers": 514,
+     "following": 1737,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Nov 24 11:10:06 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "misskey.io/@ikiru",
+         "expanded_url": "https://misskey.io/@ikiru",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/GCDwQrCWs8"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 340818,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 143,
+     "statusesCount": 5351,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1246913295358935040",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Ilyas",
+       "screen_name": "9_12_25_1_19"
+      },
+      {
+       "id_str": "1397729807564111873",
+       "indices": [
+        14,
+        30
+       ],
+       "name": "Yuki Anastasya 🦋",
+       "screen_name": "MorphoMenelausX"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_JFbk__-kLAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFZqNm8rbG9RUlIxWEE3TnVXaUNxSFZicTlsNmJZYUFkVnY1T3B0b2dpeDFYQmVhRVc5R2EIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

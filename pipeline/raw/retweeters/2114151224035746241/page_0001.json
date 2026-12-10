@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114151224035746241",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114151224035746241",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T13:47:19Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "18580717",
+    "name": "Johnkecops",
+    "userName": "johnkecops",
+    "location": "Depok, Jawa Barat",
+    "url": "https://t.co/vIF5s8TdQa",
+    "description": "Frequent #AI user, and sometimes help to develop some pipeline. Love more taste in #AI development. Always wants to be a soccer commentator on TV 😃",
+    "protected": false,
+    "verified": false,
+    "followers": 3300,
+    "following": 2420,
+    "favouritesCount": 3627,
+    "statusesCount": 56583,
+    "mediaCount": 1480,
+    "createdAt": "2009-01-03T15:34:52.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/18580717/1732854621",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2043189452856811520/_v9DUJWl_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhVWgvVHo4OUdEbHpRQUFBPT0="
+ }
+}

@@ -1,0 +1,629 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113677817145888771",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113677817145888771",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:11:14Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113622052536229942",
+    "url": "https://x.com/depapp/status/2113622052536229942",
+    "twitterUrl": "https://twitter.com/depapp/status/2113622052536229942",
+    "text": "oh jadi ini tekbro yang lagi rame-rame itu?\nhttps://t.co/MabugjNEJ6 https://t.co/lABIavDXeB",
+    "source": "",
+    "retweetCount": 148,
+    "replyCount": 53,
+    "likeCount": 1825,
+    "quoteCount": 23,
+    "viewCount": 136031,
+    "createdAt": "Fri Oct 23 13:22:21 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 565,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113622052536229942",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "depapp",
+     "url": "https://x.com/depapp",
+     "twitterUrl": "https://twitter.com/depapp",
+     "id": "82809974",
+     "name": "depa |-/",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1583839848653156352/qXXxOn80_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/82809974/1786801317",
+     "description": "Up the Boro",
+     "location": "Cianjur, Indonesia",
+     "followers": 2550,
+     "following": 1310,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Oct 16 05:47:47 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamerin.id",
+         "expanded_url": "https://pamerin.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/QUgU4kfJvD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1291,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 615,
+     "statusesCount": 8708,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2091693510886072735"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/lABIavDXeB",
+       "expanded_url": "https://x.com/depapp/status/2113622052536229942/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 145,
+           "w": 145,
+           "x": 37,
+           "y": 78
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 90,
+           "w": 90,
+           "x": 23,
+           "y": 48
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 145,
+           "w": 145,
+           "x": 37,
+           "y": 78
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 51,
+           "w": 51,
+           "x": 13,
+           "y": 27
+          }
+         ]
+        }
+       },
+       "id_str": "2113621467770617856",
+       "indices": [
+        68,
+        91
+       ],
+       "media_key": "3_2113621467770617856",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113621467770617856"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVUXhsgbgAAORX0.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 334,
+          "w": 596,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 334,
+          "w": 334,
+          "x": 71,
+          "y": 0
+         },
+         {
+          "h": 334,
+          "w": 293,
+          "x": 92,
+          "y": 0
+         },
+         {
+          "h": 334,
+          "w": 167,
+          "x": 155,
+          "y": 0
+         },
+         {
+          "h": 334,
+          "w": 1914,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 334,
+        "width": 1914
+       },
+       "sizes": {
+        "large": {
+         "h": 334,
+         "resize": "fit",
+         "w": 1914
+        },
+        "medium": {
+         "h": 209,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 119,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/lABIavDXeB"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/lABIavDXeB",
+       "expanded_url": "https://x.com/depapp/status/2113622052536229942/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 145,
+           "w": 145,
+           "x": 37,
+           "y": 78
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 90,
+           "w": 90,
+           "x": 23,
+           "y": 48
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 145,
+           "w": 145,
+           "x": 37,
+           "y": 78
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 51,
+           "w": 51,
+           "x": 13,
+           "y": 27
+          }
+         ]
+        }
+       },
+       "id_str": "2113621467770617856",
+       "indices": [
+        68,
+        91
+       ],
+       "media_key": "3_2113621467770617856",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113621467770617856"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVUXhsgbgAAORX0.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 334,
+          "w": 596,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 334,
+          "w": 334,
+          "x": 71,
+          "y": 0
+         },
+         {
+          "h": 334,
+          "w": 293,
+          "x": 92,
+          "y": 0
+         },
+         {
+          "h": 334,
+          "w": 167,
+          "x": 155,
+          "y": 0
+         },
+         {
+          "h": 334,
+          "w": 1914,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 334,
+        "width": 1914
+       },
+       "sizes": {
+        "large": {
+         "h": 334,
+         "resize": "fit",
+         "w": 1914
+        },
+        "medium": {
+         "h": 209,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 119,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/lABIavDXeB"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+       "indices": [
+        44,
+        67
+       ],
+       "url": "https://t.co/MabugjNEJ6"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322221,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+      "location": "",
+      "followers": 75020,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "genesis.ceo",
+          "expanded_url": "http://genesis.ceo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/WodhkSPBdY"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113677817145888771",
+    "url": "https://x.com/cabronfibaro/status/2113677817145888771",
+    "twitterUrl": "https://twitter.com/cabronfibaro/status/2113677817145888771",
+    "text": "@depapp apakah ini wujud aseli \"Ingin menjadi programmer handal, namun nggan ngoding\" hmmm?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 33,
+    "quoteCount": 0,
+    "viewCount": 3185,
+    "createdAt": "Fri Oct 23 17:03:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113622052536229942",
+    "conversationId": "2113622052536229942",
+    "inReplyToUserId": "82809974",
+    "inReplyToUsername": "depapp",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "cabronfibaro",
+     "url": "https://x.com/cabronfibaro",
+     "twitterUrl": "https://twitter.com/cabronfibaro",
+     "id": "1945722714259701760",
+     "name": "Cabron Fibaro",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2116880631993163776/ST5BftuP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1945722714259701760/1753549449",
+     "description": "",
+     "location": "Indonesia",
+     "followers": 0,
+     "following": 31,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Jul 17 05:50:24 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 539,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 8,
+     "statusesCount": 49,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "82809974",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "depa |-/",
+       "screen_name": "depapp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113825290304840114",
+    "url": "https://x.com/ryzentics/status/2113825290304840114",
+    "twitterUrl": "https://twitter.com/ryzentics/status/2113825290304840114",
+    "text": "@cabronfibaro @depapp Lebih ke yang ini sih bang \"jadi programmer dalam 1 jam\"",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 153,
+    "createdAt": "Sat Oct 24 02:49:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113677817145888771",
+    "conversationId": "2113622052536229942",
+    "inReplyToUserId": "1945722714259701760",
+    "inReplyToUsername": "cabronfibaro",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ryzentics",
+     "url": "https://x.com/ryzentics",
+     "twitterUrl": "https://twitter.com/ryzentics",
+     "id": "1944404152324616192",
+     "name": "jen",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2119431320866844672/4GO2ne0M_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1944404152324616192/1774930971",
+     "description": "21 | INFJ",
+     "location": "BE",
+     "followers": 234,
+     "following": 257,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Jul 13 14:31:23 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5216,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 134,
+     "statusesCount": 2882,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1945722714259701760",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Cabron Fibaro",
+       "screen_name": "cabronfibaro"
+      },
+      {
+       "id_str": "82809974",
+       "indices": [
+        14,
+        21
+       ],
+       "name": "depa |-/",
+       "screen_name": "depapp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-xCVU__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZkRG02ZHRoc2gxVlNzYWttcEFESFZVWUR1N2FvRFk9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

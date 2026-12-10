@@ -1,0 +1,777 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113653265388994873",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113653265388994873",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:02:50Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113644940366655836",
+    "url": "https://x.com/orpheuskaze/status/2113644940366655836",
+    "twitterUrl": "https://twitter.com/orpheuskaze/status/2113644940366655836",
+    "text": "Bahkan sekelas Raymon Chin overclaim😌 https://t.co/fRy97nFfht",
+    "source": "",
+    "retweetCount": 21,
+    "replyCount": 34,
+    "likeCount": 330,
+    "quoteCount": 10,
+    "viewCount": 56050,
+    "createdAt": "Fri Oct 23 14:53:18 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 69,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orpheuskaze",
+     "url": "https://x.com/orpheuskaze",
+     "twitterUrl": "https://twitter.com/orpheuskaze",
+     "id": "1915345296017727488",
+     "name": "orpheuzkaze | Crypto & AI",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081239137693396992/WvRAAZ-d_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1915345296017727488/1758366201",
+     "description": "CRYPTO & AI enthusiast. Admin : @StressCapitals !\n\nTeam : @lilstarrrs @ChogNFT BD : @4uaicrypto\n\nPrev : @KHUGAverse, @playSparkball @capricorn_tech",
+     "location": "",
+     "followers": 22282,
+     "following": 5676,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Apr 24 10:01:30 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "orpheuzkaze-portfolio.vercel.app",
+         "expanded_url": "https://orpheuzkaze-portfolio.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/vOYvaKURCw"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26234,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1955,
+     "statusesCount": 31658,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2079654135805153280/yNam7CTg_bigger.jpg"
+       },
+       "description": "Dirol",
+       "url": {
+        "url": "https://twitter.com/DirolLabsX",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2104756857831387288"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/fRy97nFfht",
+       "expanded_url": "https://x.com/orpheuskaze/status/2113644940366655836/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113644818048094208",
+       "indices": [
+        38,
+        61
+       ],
+       "media_key": "3_2113644818048094208",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113644818048094208"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVUsw3EaEAAv-Gt.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 340,
+          "w": 608,
+          "x": 0,
+          "y": 97
+         },
+         {
+          "h": 608,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 693,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 487,
+          "x": 24,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 974,
+        "width": 608
+       },
+       "sizes": {
+        "large": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "medium": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 424
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/fRy97nFfht"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/fRy97nFfht",
+       "expanded_url": "https://x.com/orpheuskaze/status/2113644940366655836/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113644818048094208",
+       "indices": [
+        38,
+        61
+       ],
+       "media_key": "3_2113644818048094208",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113644818048094208"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVUsw3EaEAAv-Gt.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 340,
+          "w": 608,
+          "x": 0,
+          "y": 97
+         },
+         {
+          "h": 608,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 693,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 487,
+          "x": 24,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 974,
+        "width": 608
+       },
+       "sizes": {
+        "large": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "medium": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 424
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/fRy97nFfht"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113653265388994873",
+    "url": "https://x.com/luckziv/status/2113653265388994873",
+    "twitterUrl": "https://twitter.com/luckziv/status/2113653265388994873",
+    "text": "@orpheuskaze what's the point gaming di mac",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 2301,
+    "createdAt": "Fri Oct 23 15:26:22 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113644940366655836",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "1915345296017727488",
+    "inReplyToUsername": "orpheuskaze",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "luckziv",
+     "url": "https://x.com/luckziv",
+     "twitterUrl": "https://twitter.com/luckziv",
+     "id": "1840276002347593729",
+     "name": "Lucky Ivanius",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2083257970344022016/VPK28ZZE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1840276002347593729/1793034171",
+     "description": "Build shit into \"holy shit\" \n\nFounder a.k.a. unemployed with a pitch deck\n\n@0verlabs",
+     "location": "",
+     "followers": 42,
+     "following": 453,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 29 06:22:53 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 711,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 14,
+     "statusesCount": 304,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113694953050419679",
+    "url": "https://x.com/FocusRude/status/2113694953050419679",
+    "twitterUrl": "https://twitter.com/FocusRude/status/2113694953050419679",
+    "text": "@luckziv @orpheuskaze Sejak M1 rilis market games Mac ini gede bgt. \nSubreddit pun gede bgt sekarang /r/macgaming/\nMac Arm Series ini game changer banget.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 40,
+    "createdAt": "Fri Oct 23 18:12:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113653265388994873",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "1840276002347593729",
+    "inReplyToUsername": "luckziv",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "FocusRude",
+     "url": "https://x.com/FocusRude",
+     "twitterUrl": "https://twitter.com/FocusRude",
+     "id": "35175039",
+     "name": "j(.)",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/761360504421965824/lgMHzFOt_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/35175039/1409566850",
+     "description": "",
+     "location": "Indonesia",
+     "followers": 412,
+     "following": 179,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Apr 25 08:05:15 +0000 2009",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4001,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1176,
+     "statusesCount": 26785,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1840276002347593729",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Lucky Ivanius",
+       "screen_name": "luckziv"
+      },
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        9,
+        21
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113654177826320717",
+    "url": "https://x.com/orpheuskaze/status/2113654177826320717",
+    "twitterUrl": "https://twitter.com/orpheuskaze/status/2113654177826320717",
+    "text": "@luckziv Some raytracing womt even work😹",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 2165,
+    "createdAt": "Fri Oct 23 15:30:00 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113653265388994873",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "1840276002347593729",
+    "inReplyToUsername": "luckziv",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orpheuskaze",
+     "url": "https://x.com/orpheuskaze",
+     "twitterUrl": "https://twitter.com/orpheuskaze",
+     "id": "1915345296017727488",
+     "name": "orpheuzkaze | Crypto & AI",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081239137693396992/WvRAAZ-d_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1915345296017727488/1758366201",
+     "description": "CRYPTO & AI enthusiast. Admin : @StressCapitals !\n\nTeam : @lilstarrrs @ChogNFT BD : @4uaicrypto\n\nPrev : @KHUGAverse, @playSparkball @capricorn_tech",
+     "location": "",
+     "followers": 22282,
+     "following": 5676,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Apr 24 10:01:30 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "orpheuzkaze-portfolio.vercel.app",
+         "expanded_url": "https://orpheuzkaze-portfolio.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/vOYvaKURCw"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26234,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1955,
+     "statusesCount": 31658,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2079654135805153280/yNam7CTg_bigger.jpg"
+       },
+       "description": "Dirol",
+       "url": {
+        "url": "https://twitter.com/DirolLabsX",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2104756857831387288"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1840276002347593729",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Lucky Ivanius",
+       "screen_name": "luckziv"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113655353959490003",
+    "url": "https://x.com/luckziv/status/2113655353959490003",
+    "twitterUrl": "https://twitter.com/luckziv/status/2113655353959490003",
+    "text": "@orpheuskaze Pernah main LoL yg native MacOS aja pn serasa kurang. Mac not for gamers mau dipaksa gmn pun",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 404,
+    "createdAt": "Fri Oct 23 15:34:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113654177826320717",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "1915345296017727488",
+    "inReplyToUsername": "orpheuskaze",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "luckziv",
+     "url": "https://x.com/luckziv",
+     "twitterUrl": "https://twitter.com/luckziv",
+     "id": "1840276002347593729",
+     "name": "Lucky Ivanius",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2083257970344022016/VPK28ZZE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1840276002347593729/1793034171",
+     "description": "Build shit into \"holy shit\" \n\nFounder a.k.a. unemployed with a pitch deck\n\n@0verlabs",
+     "location": "",
+     "followers": 42,
+     "following": 453,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 29 06:22:53 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 711,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 14,
+     "statusesCount": 304,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113655630733209846",
+    "url": "https://x.com/orpheuskaze/status/2113655630733209846",
+    "twitterUrl": "https://twitter.com/orpheuskaze/status/2113655630733209846",
+    "text": "@luckziv True as gamer i felt that too\n\nTpi ya namanya ad marketnya makanya dev buat not proton",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 397,
+    "createdAt": "Fri Oct 23 15:35:46 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113655353959490003",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "1840276002347593729",
+    "inReplyToUsername": "luckziv",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orpheuskaze",
+     "url": "https://x.com/orpheuskaze",
+     "twitterUrl": "https://twitter.com/orpheuskaze",
+     "id": "1915345296017727488",
+     "name": "orpheuzkaze | Crypto & AI",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081239137693396992/WvRAAZ-d_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1915345296017727488/1758366201",
+     "description": "CRYPTO & AI enthusiast. Admin : @StressCapitals !\n\nTeam : @lilstarrrs @ChogNFT BD : @4uaicrypto\n\nPrev : @KHUGAverse, @playSparkball @capricorn_tech",
+     "location": "",
+     "followers": 22282,
+     "following": 5676,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Apr 24 10:01:30 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "orpheuzkaze-portfolio.vercel.app",
+         "expanded_url": "https://orpheuzkaze-portfolio.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/vOYvaKURCw"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26234,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1955,
+     "statusesCount": 31658,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2079654135805153280/yNam7CTg_bigger.jpg"
+       },
+       "description": "Dirol",
+       "url": {
+        "url": "https://twitter.com/DirolLabsX",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2104756857831387288"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1840276002347593729",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Lucky Ivanius",
+       "screen_name": "luckziv"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-vHbt__98LAAIAAABcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFZZFZUUnlQZHNCT1IxVk5wajNXM0QySFZVMVJxOWJzVTBkVlZwY2FCc3gzeDFWTE4vcjJ6RmNIVlUyV0laYm9kTT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

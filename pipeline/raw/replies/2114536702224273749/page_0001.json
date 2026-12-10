@@ -1,0 +1,636 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114536702224273749",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114536702224273749",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:12:38Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114491272002216037",
+    "url": "https://x.com/kangcahyakeren/status/2114491272002216037",
+    "twitterUrl": "https://twitter.com/kangcahyakeren/status/2114491272002216037",
+    "text": "Menurut yang saya tahu, untuk case \"Raymond Chins\" ini lebih ke persoalan \"open source ethics\". 😌\n\nSederhananya, secara lisensi GPL, melakukan fork proyek open source seperti NotProton itu sah-sah saja, selama tetap mematuhi ketentuan lisensinya.\n\nNamun, yang dipermasalahkan komunitas bukan sekadar fork-nya, melainkan soal etika dalam ekosistem open source. Mulai dari pemberian kredit kepada pengembang asli, cara mempromosikan proyek, hingga kontribusi balik ke upstream (NotProton), meskipun kontribusi balik ini bukan kewajiban GPL.\n\nJadi, sesuatu yang legal secara lisensi belum tentu dianggap etis oleh komunitas. 😄\n\nMenurut saya, kritik komunitas ada dasarnya, tetapi bukan berarti serangan personal terhadap Raymond bisa dibenarkan. Kedua hal ini perlu dibedakan.\n\nCMIIW.",
+    "source": "Twitter for Android",
+    "retweetCount": 7,
+    "replyCount": 15,
+    "likeCount": 94,
+    "quoteCount": 3,
+    "viewCount": 11615,
+    "createdAt": "Sun Oct 25 22:56:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 26,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114491272002216037",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kangcahyakeren",
+     "url": "https://x.com/kangcahyakeren",
+     "twitterUrl": "https://twitter.com/kangcahyakeren",
+     "id": "240676874",
+     "name": "Kang Cahya Keren 🛡️➡️",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2064347071713624064/vQqT4Ovs_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/240676874/1781706000",
+     "description": "Penggiat IT, blogger & penulis kode dari Tanah Sunda 😌 🧑‍💻 |  Sekadar berbagi untuk teman2 yang suka IT. Semoga tulisan saya bisa bermanfaat untuk semua 🙃",
+     "location": "Earth",
+     "followers": 1234,
+     "following": 352,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu Jan 20 13:44:54 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/dyazincahya",
+         "expanded_url": "https://github.com/dyazincahya",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/I7dn0S5i83"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2004,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1055,
+     "statusesCount": 6036,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2080283897322156427"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2114210130984423780",
+     "url": "https://x.com/suncomeinrain/status/2114210130984423780",
+     "twitterUrl": "https://twitter.com/suncomeinrain/status/2114210130984423780",
+     "text": "Ini Raymond chins lagi rame di apk sebelah, banyak yang hujat dsb. \nTapi unik bener emang orang indo, kalo hujat bisa sambil dukulik ke akar akarnya😅 https://t.co/GOFvlap9Wk",
+     "source": "",
+     "retweetCount": 4,
+     "replyCount": 11,
+     "likeCount": 49,
+     "quoteCount": 3,
+     "viewCount": 23133,
+     "createdAt": "Sun Oct 25 04:19:10 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 20,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2114210130984423780",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "suncomeinrain",
+      "url": "https://x.com/suncomeinrain",
+      "twitterUrl": "https://twitter.com/suncomeinrain",
+      "id": "1389107518702374915",
+      "name": "Mars🍀",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2115072318447951872/M3EwbpLi_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1389107518702374915/1790177849",
+      "description": "𐙚 Beauty,News & Lifestyle ✦",
+      "location": "",
+      "followers": 11851,
+      "following": 9707,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Mon May 03 06:40:32 +0000 2021",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 22782,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 1473,
+      "statusesCount": 23301,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2118664461389377580"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/GOFvlap9Wk",
+        "expanded_url": "https://x.com/suncomeinrain/status/2114210130984423780/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2114210122327371776",
+        "indices": [
+         150,
+         173
+        ],
+        "media_key": "3_2114210122327371776",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114210122327371776"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVcu55nbsAAsW32.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 1029,
+           "w": 1838,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1356,
+           "w": 1356,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1356,
+           "w": 1189,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1356,
+           "w": 678,
+           "x": 166,
+           "y": 0
+          },
+          {
+           "h": 1356,
+           "w": 1838,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1356,
+         "width": 1838
+        },
+        "sizes": {
+         "large": {
+          "h": 1356,
+          "resize": "fit",
+          "w": 1838
+         },
+         "medium": {
+          "h": 885,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 502,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/GOFvlap9Wk"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/GOFvlap9Wk",
+        "expanded_url": "https://x.com/suncomeinrain/status/2114210130984423780/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2114210122327371776",
+        "indices": [
+         150,
+         173
+        ],
+        "media_key": "3_2114210122327371776",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114210122327371776"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVcu55nbsAAsW32.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 1029,
+           "w": 1838,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1356,
+           "w": 1356,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1356,
+           "w": 1189,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1356,
+           "w": 678,
+           "x": 166,
+           "y": 0
+          },
+          {
+           "h": 1356,
+           "w": 1838,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1356,
+         "width": 1838
+        },
+        "sizes": {
+         "large": {
+          "h": 1356,
+          "resize": "fit",
+          "w": 1838
+         },
+         "medium": {
+          "h": 885,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 502,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/GOFvlap9Wk"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114536702224273749",
+    "url": "https://x.com/fedezoku/status/2114536702224273749",
+    "twitterUrl": "https://twitter.com/fedezoku/status/2114536702224273749",
+    "text": "@kangcahyakeren hanya di Indonesia, etika dibilang 'cuman', pantes abuse Claude, Cursor dll ada terus, ga punya etika tetep ada yg bela. tinggal nunggu, walau open source.. Indonesia bakal kena blacklist juga",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 451,
+    "createdAt": "Mon Oct 26 01:56:50 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114491272002216037",
+    "conversationId": "2114491272002216037",
+    "inReplyToUserId": "240676874",
+    "inReplyToUsername": "kangcahyakeren",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "fedezoku",
+     "url": "https://x.com/fedezoku",
+     "twitterUrl": "https://twitter.com/fedezoku",
+     "id": "293360062",
+     "name": "ຸ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1967582191854276608/p4Wve6Mu_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/293360062/1483886727",
+     "description": "",
+     "location": "ຸフェデ族",
+     "followers": 338,
+     "following": 247,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 05 06:34:31 +0000 2011",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2922,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 0,
+     "statusesCount": 18870,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "818806678074163201"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "240676874",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "Kang Cahya Keren 🛡️➡️",
+       "screen_name": "kangcahyakeren"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114607243933229424",
+    "url": "https://x.com/kangcahyakeren/status/2114607243933229424",
+    "twitterUrl": "https://twitter.com/kangcahyakeren/status/2114607243933229424",
+    "text": "@fedezoku Saya tidak membela, hanya konsen dengan orang yang sampai menyerang ranah pribadi.\n\nKalau memang ada yang salah bisa protes tidak apa-apa. 🙃",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 172,
+    "createdAt": "Mon Oct 26 06:37:09 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114536702224273749",
+    "conversationId": "2114491272002216037",
+    "inReplyToUserId": "293360062",
+    "inReplyToUsername": "fedezoku",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kangcahyakeren",
+     "url": "https://x.com/kangcahyakeren",
+     "twitterUrl": "https://twitter.com/kangcahyakeren",
+     "id": "240676874",
+     "name": "Kang Cahya Keren 🛡️➡️",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2064347071713624064/vQqT4Ovs_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/240676874/1781706000",
+     "description": "Penggiat IT, blogger & penulis kode dari Tanah Sunda 😌 🧑‍💻 |  Sekadar berbagi untuk teman2 yang suka IT. Semoga tulisan saya bisa bermanfaat untuk semua 🙃",
+     "location": "Earth",
+     "followers": 1234,
+     "following": 352,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu Jan 20 13:44:54 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/dyazincahya",
+         "expanded_url": "https://github.com/dyazincahya",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/I7dn0S5i83"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2004,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1055,
+     "statusesCount": 6036,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2080283897322156427"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "293360062",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "ຸ",
+       "screen_name": "fedezoku"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114592369970696273",
+    "url": "https://x.com/__gimmelatte/status/2114592369970696273",
+    "twitterUrl": "https://twitter.com/__gimmelatte/status/2114592369970696273",
+    "text": "@fedezoku @kangcahyakeren terlalu menganggap sepele org org ini, padahal inti permasalahannya itu bakal harming developmen WineHQ kedepannya",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 25,
+    "createdAt": "Mon Oct 26 05:38:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114536702224273749",
+    "conversationId": "2114491272002216037",
+    "inReplyToUserId": "293360062",
+    "inReplyToUsername": "fedezoku",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "__gimmelatte",
+     "url": "https://x.com/__gimmelatte",
+     "twitterUrl": "https://twitter.com/__gimmelatte",
+     "id": "2055663012376428544",
+     "name": "📚🎮🧑‍💻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101272929845882881/ih4ge26R_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "127.0.0.1",
+     "followers": 4,
+     "following": 16,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat May 16 14:54:14 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1665,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 30,
+     "statusesCount": 1013,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2107893624432414880"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "293360062",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "ຸ",
+       "screen_name": "fedezoku"
+      },
+      {
+       "id_str": "240676874",
+       "indices": [
+        10,
+        25
+       ],
+       "name": "Kang Cahya Keren 🛡️➡️",
+       "screen_name": "kangcahyakeren"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-xXAr__98LAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFdDNmIzRnNnWlIxWW1CV3VHNkZ3SFZpS2pwRGEwRkVkV0ZmdGFKcVJWUT09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

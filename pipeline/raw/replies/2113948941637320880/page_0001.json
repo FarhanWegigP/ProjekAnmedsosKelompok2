@@ -1,0 +1,1739 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113948941637320880",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113948941637320880",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T04:55:39Z",
+  "n_items": 16
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113897454211039405",
+    "url": "https://x.com/gibranfahrel/status/2113897454211039405",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113897454211039405",
+    "text": "Pertanyaan gue darj case ini, kalo emg gamau ada project yg on top of it kenapa mereka open source in the first place tuh yg bikin gue bingung. Terlepas masalah etis atau enggak, tp brrti NotProton ini pengennya org contribute tapi nggak ngefork atau gimana sih?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 44,
+    "likeCount": 75,
+    "quoteCount": 6,
+    "viewCount": 22007,
+    "createdAt": "Sat Oct 24 07:36:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 31,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113853435615551894",
+     "url": "https://x.com/turfaul/status/2113853435615551894",
+     "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+     "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+     "source": "",
+     "retweetCount": 33,
+     "replyCount": 34,
+     "likeCount": 289,
+     "quoteCount": 19,
+     "viewCount": 92477,
+     "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 97,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113853435615551894",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "turfaul",
+      "url": "https://x.com/turfaul",
+      "twitterUrl": "https://twitter.com/turfaul",
+      "id": "298805140",
+      "name": "dokter turfa",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+      "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+      "location": "Sumedang, Jawa Barat",
+      "followers": 1044,
+      "following": 648,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Sat May 14 23:57:44 +0000 2011",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "turfa.id",
+          "expanded_url": "https://turfa.id/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/wPsM7iC5aX"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 505,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1261,
+      "statusesCount": 23010,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1812448132707270893"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": []
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113901178245541906",
+    "url": "https://x.com/LucidLoaf_/status/2113901178245541906",
+    "twitterUrl": "https://twitter.com/LucidLoaf_/status/2113901178245541906",
+    "text": "@gibranfahrel raymond selalu bilang secara hukum sah secara etika perlu di pertanyakan sekarang dia kena omongan sendiri,\n\nbukan karena not proton gamau di fork atau projectnya mati tapi secara etika dan ekosistem bridgeplay ini ga sehat.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 10,
+    "quoteCount": 0,
+    "viewCount": 2572,
+    "createdAt": "Sat Oct 24 07:51:29 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113897454211039405",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "LucidLoaf_",
+     "url": "https://x.com/LucidLoaf_",
+     "twitterUrl": "https://twitter.com/LucidLoaf_",
+     "id": "1772503215638298625",
+     "name": "Heart'Z",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1772504896128045056/u5uwOmQU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1772503215638298625/1711433076",
+     "description": "I am a Digital Artist & AI Prompt Engineer active since May 13, 2023, specializing in hyper‐detailed, 4K HDR AI–driven illustrations.",
+     "location": "MOON",
+     "followers": 3,
+     "following": 35,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Mar 26 05:58:10 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 82,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4,
+     "statusesCount": 19,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113922866467291600",
+    "url": "https://x.com/gibranfahrel/status/2113922866467291600",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113922866467291600",
+    "text": "@LucidLoaf_ balik ke pertanyaan awal gue bang, terus kenapa di-open source? apa ekspektasi dr open sourcenya?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 2470,
+    "createdAt": "Sat Oct 24 09:17:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113901178245541906",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1772503215638298625",
+    "inReplyToUsername": "LucidLoaf_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113927169189826943",
+    "url": "https://x.com/capede177822/status/2113927169189826943",
+    "twitterUrl": "https://twitter.com/capede177822/status/2113927169189826943",
+    "text": "@gibranfahrel @LucidLoaf_ karena berharap orang contribute? and well, many people do really contribute?\nare you being serious right now, bro?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 11,
+    "quoteCount": 0,
+    "viewCount": 1168,
+    "createdAt": "Sat Oct 24 09:34:46 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113922866467291600",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "capede177822",
+     "url": "https://x.com/capede177822",
+     "twitterUrl": "https://twitter.com/capede177822",
+     "id": "2050292425676185600",
+     "name": "capedeh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2050294650335092736/0-BHqDXY_normal.jpg",
+     "coverPicture": "",
+     "description": "udah cape bgt\nyour idiocy blown me away\npembela koruptor kagak usah kepo cek2 profil, malu atuh",
+     "location": "Bekasi",
+     "followers": 5,
+     "following": 9,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri May 01 19:15:49 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4377,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 40,
+     "statusesCount": 1090,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      },
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        14,
+        25
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113936264655478860",
+    "url": "https://x.com/gibranfahrel/status/2113936264655478860",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113936264655478860",
+    "text": "@capede177822 @LucidLoaf_ buset kalem bang, orang nanya di-savage-in gimana mau ngerti bang, justru gue nanya ini supaya bisa punya pemahaman yang lebih bener, pertanyaan gue selanjutnya, emang nggak ada license yang protect case kaya gini? bener-bener pilihannya cuma GPL-3?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 1202,
+    "createdAt": "Sat Oct 24 10:10:55 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113927169189826943",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "2050292425676185600",
+    "inReplyToUsername": "capede177822",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2050292425676185600",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "capedeh",
+       "screen_name": "capede177822"
+      },
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        14,
+        25
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113948941637320880",
+    "url": "https://x.com/capede177822/status/2113948941637320880",
+    "twitterUrl": "https://twitter.com/capede177822/status/2113948941637320880",
+    "text": "@gibranfahrel @LucidLoaf_ \"Terlepas masalah etis atau enggak, tp brrti NotProton ini pengennya org contribute tapi nggak ngefork atau gimana sih?\", that's not how to ask properly dodol\ngpl v3 itu gak sepermissive itu, baca https://t.co/wrnbgbmdKV\nRC udah ngefix termasuk dibantu https://t.co/hqfM1jffGJ",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 8,
+    "quoteCount": 0,
+    "viewCount": 1368,
+    "createdAt": "Sat Oct 24 11:01:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113936264655478860",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "capede177822",
+     "url": "https://x.com/capede177822",
+     "twitterUrl": "https://twitter.com/capede177822",
+     "id": "2050292425676185600",
+     "name": "capedeh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2050294650335092736/0-BHqDXY_normal.jpg",
+     "coverPicture": "",
+     "description": "udah cape bgt\nyour idiocy blown me away\npembela koruptor kagak usah kepo cek2 profil, malu atuh",
+     "location": "Bekasi",
+     "followers": 5,
+     "following": 9,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri May 01 19:15:49 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4377,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 40,
+     "statusesCount": 1090,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "medium.com/@pardesimugdha…",
+       "expanded_url": "https://medium.com/@pardesimugdha/mit-v-s-gpl-software-licensing-10d08600fc67",
+       "indices": [
+        223,
+        246
+       ],
+       "url": "https://t.co/wrnbgbmdKV"
+      },
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "https://github.com/raymondchins/Bridgeplay/pull/738",
+       "indices": [
+        279,
+        302
+       ],
+       "url": "https://t.co/hqfM1jffGJ"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      },
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        14,
+        25
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113958371309334820",
+    "url": "https://x.com/gibranfahrel/status/2113958371309334820",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113958371309334820",
+    "text": "@capede177822 @LucidLoaf_ buset bang marah mulu, intinya poinlu apa bangg lebih panjang bridging buat marah-marahnya gue ganangkep poinnya sorry banget ini 😭 jangan marahin aku lagi bang 😭",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 201,
+    "createdAt": "Sat Oct 24 11:38:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113948941637320880",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "2050292425676185600",
+    "inReplyToUsername": "capede177822",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2050292425676185600",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "capedeh",
+       "screen_name": "capede177822"
+      },
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        14,
+        25
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114012856832446791",
+    "url": "https://x.com/capede177822/status/2114012856832446791",
+    "twitterUrl": "https://twitter.com/capede177822/status/2114012856832446791",
+    "text": "@gibranfahrel @LucidLoaf_ anjrit udah dijelasin, kasih link, itu banyak yang bantu jelasin lu kagak ngerti2 juga? tipe2 mudah digantikan ai kamu bro2",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 121,
+    "createdAt": "Sat Oct 24 15:15:16 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113958371309334820",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "capede177822",
+     "url": "https://x.com/capede177822",
+     "twitterUrl": "https://twitter.com/capede177822",
+     "id": "2050292425676185600",
+     "name": "capedeh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2050294650335092736/0-BHqDXY_normal.jpg",
+     "coverPicture": "",
+     "description": "udah cape bgt\nyour idiocy blown me away\npembela koruptor kagak usah kepo cek2 profil, malu atuh",
+     "location": "Bekasi",
+     "followers": 5,
+     "following": 9,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri May 01 19:15:49 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4377,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 40,
+     "statusesCount": 1090,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      },
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        14,
+        25
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114017384239694200",
+    "url": "https://x.com/gibranfahrel/status/2114017384239694200",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2114017384239694200",
+    "text": "@capede177822 @LucidLoaf_ gini bang, link yg lu kasih soal gpl vs mit dan argumenlu soal ga terlalu permisif poinnya apa? karena dari yg gue pahamin, nggak ngejawab pertanyaan gue soal “kenapa pake gpl3 in the first place?” \n\nini salah satu jawaban yang menurut gue bagus",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 111,
+    "createdAt": "Sat Oct 24 15:33:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114012856832446791",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "2050292425676185600",
+    "inReplyToUsername": "capede177822",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2050292425676185600",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "capedeh",
+       "screen_name": "capede177822"
+      },
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        14,
+        25
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113992653432050047",
+     "url": "https://x.com/bukaninibeda/status/2113992653432050047",
+     "twitterUrl": "https://twitter.com/bukaninibeda/status/2113992653432050047",
+     "text": "@gibranfahrel Ketika NotProton melisensikan dengan GPL, sepertinya mereka nggak nyangka ada orang yang bisa forking dan improve dengan bantuan AI, di zaman yang bahkan operating system kulkas aja bisa di-RE. Kalau bukan RC, akan RC lain yang melakukan itu,",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 2,
+     "likeCount": 1,
+     "quoteCount": 1,
+     "viewCount": 335,
+     "createdAt": "Sat Oct 24 13:54:59 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 1,
+     "isReply": true,
+     "inReplyToId": "2113897454211039405",
+     "conversationId": "2113897454211039405",
+     "inReplyToUserId": "1083647508604022784",
+     "inReplyToUsername": "gibranfahrel",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "bukaninibeda",
+      "url": "https://x.com/bukaninibeda",
+      "twitterUrl": "https://twitter.com/bukaninibeda",
+      "id": "1390244910930956290",
+      "name": "Krustacea",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1420946884869320711/G89j-RSa_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1390244910930956290/1628427386",
+      "description": "Dekapodian yang terdampar di negeri +62",
+      "location": "",
+      "followers": 3,
+      "following": 48,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Thu May 06 10:00:13 +0000 2021",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 606,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 22,
+      "statusesCount": 990,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "user_mentions": [
+       {
+        "id_str": "1083647508604022784",
+        "indices": [
+         0,
+         13
+        ],
+        "name": "Fahrel Gibran",
+        "screen_name": "gibranfahrel"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114017502988755328",
+    "url": "https://x.com/gibranfahrel/status/2114017502988755328",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2114017502988755328",
+    "text": "@capede177822 @LucidLoaf_ ini juga jawaban yang ngejawab pertanyaan gue dan bagus bgt",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 137,
+    "createdAt": "Sat Oct 24 15:33:43 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114017384239694200",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2050292425676185600",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "capedeh",
+       "screen_name": "capede177822"
+      },
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        14,
+        25
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113985942856118548",
+     "url": "https://x.com/penguvyn/status/2113985942856118548",
+     "twitterUrl": "https://twitter.com/penguvyn/status/2113985942856118548",
+     "text": "Kalau pegangannya OSI license memang gak terhindarkan sih. Jadi tuntutan NotProton juga tidak berdasar secara legal. Terlepas dari masalah atribusi yang eventually dia udah benerin ya, jadinya sebatas masalah etika. Kecuali kalau dari awal memang sebatas dibuat source-available tapi gak pake open source license untuk menghindari yg kayak gini.",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 0,
+     "likeCount": 2,
+     "quoteCount": 1,
+     "viewCount": 319,
+     "createdAt": "Sat Oct 24 13:28:19 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 1,
+     "isReply": true,
+     "inReplyToId": "2113897454211039405",
+     "conversationId": "2113897454211039405",
+     "inReplyToUserId": "1083647508604022784",
+     "inReplyToUsername": "gibranfahrel",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "penguvyn",
+      "url": "https://x.com/penguvyn",
+      "twitterUrl": "https://twitter.com/penguvyn",
+      "id": "1457006894996869126",
+      "name": "Penguvyn 🗼🐧",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1495792614280679426/YQ_PO-87_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1457006894996869126/1781450393",
+      "description": "software engineer • music producer • loser at chess, maimai, オンゲキ • 🇮🇩 in 🗼",
+      "location": "Tokyo",
+      "followers": 233,
+      "following": 246,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sat Nov 06 15:28:34 +0000 2021",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 14,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 22,
+      "statusesCount": 221,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2094029139292614938"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": []
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114017917889368389",
+    "url": "https://x.com/capede177822/status/2114017917889368389",
+    "twitterUrl": "https://twitter.com/capede177822/status/2114017917889368389",
+    "text": "@gibranfahrel @LucidLoaf_ you're so slow",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 4,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 117,
+    "createdAt": "Sat Oct 24 15:35:22 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114017502988755328",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "capede177822",
+     "url": "https://x.com/capede177822",
+     "twitterUrl": "https://twitter.com/capede177822",
+     "id": "2050292425676185600",
+     "name": "capedeh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2050294650335092736/0-BHqDXY_normal.jpg",
+     "coverPicture": "",
+     "description": "udah cape bgt\nyour idiocy blown me away\npembela koruptor kagak usah kepo cek2 profil, malu atuh",
+     "location": "Bekasi",
+     "followers": 5,
+     "following": 9,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri May 01 19:15:49 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4377,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 40,
+     "statusesCount": 1090,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      },
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        14,
+        25
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114174454398169553",
+    "url": "https://x.com/LucidLoaf_/status/2114174454398169553",
+    "twitterUrl": "https://twitter.com/LucidLoaf_/status/2114174454398169553",
+    "text": "@capede177822 @gibranfahrel di cuekin aja anggap noise ini OP sengaja nyari yang sejalan sama dia jelas² issuenya bukan license udah terpapar jelas juga di https://t.co/2iR1ADSZRt\nemang penyefonk gitu cuekkin aje",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 39,
+    "createdAt": "Sun Oct 25 01:57:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2114017917889368389",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "2050292425676185600",
+    "inReplyToUsername": "capede177822",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "LucidLoaf_",
+     "url": "https://x.com/LucidLoaf_",
+     "twitterUrl": "https://twitter.com/LucidLoaf_",
+     "id": "1772503215638298625",
+     "name": "Heart'Z",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1772504896128045056/u5uwOmQU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1772503215638298625/1711433076",
+     "description": "I am a Digital Artist & AI Prompt Engineer active since May 13, 2023, specializing in hyper‐detailed, 4K HDR AI–driven illustrations.",
+     "location": "MOON",
+     "followers": 3,
+     "following": 35,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Mar 26 05:58:10 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 82,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4,
+     "statusesCount": 19,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "codeweavers.com/blog/jramey/20…",
+       "expanded_url": "https://www.codeweavers.com/blog/jramey/2025/04/18/whisky-s-legacy-and-the-spirit-it-leaves-behind#1",
+       "indices": [
+        156,
+        179
+       ],
+       "url": "https://t.co/2iR1ADSZRt"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "2050292425676185600",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "capedeh",
+       "screen_name": "capede177822"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        14,
+        27
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114232412989534295",
+    "url": "https://x.com/capede177822/status/2114232412989534295",
+    "twitterUrl": "https://twitter.com/capede177822/status/2114232412989534295",
+    "text": "@LucidLoaf_ @gibranfahrel yes, how stupid I am to waste my time for an idiot penyefonk",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 24,
+    "createdAt": "Sun Oct 25 05:47:42 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114174454398169553",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1772503215638298625",
+    "inReplyToUsername": "LucidLoaf_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "capede177822",
+     "url": "https://x.com/capede177822",
+     "twitterUrl": "https://twitter.com/capede177822",
+     "id": "2050292425676185600",
+     "name": "capedeh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2050294650335092736/0-BHqDXY_normal.jpg",
+     "coverPicture": "",
+     "description": "udah cape bgt\nyour idiocy blown me away\npembela koruptor kagak usah kepo cek2 profil, malu atuh",
+     "location": "Bekasi",
+     "followers": 5,
+     "following": 9,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri May 01 19:15:49 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4377,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 40,
+     "statusesCount": 1090,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        12,
+        25
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113951011421536615",
+    "url": "https://x.com/LucidLoaf_/status/2113951011421536615",
+    "twitterUrl": "https://twitter.com/LucidLoaf_/status/2113951011421536615",
+    "text": "@capede177822 @gibranfahrel nggak dong masalah aslinya baca issue 79 notproton minta bridgeplay jangan pakai wine langsung karena notproton sendiri pakai crossover nah crossover ini berbayar licensenya nah RC modifikasi lah tuh biar pakai free tapi menurut author ini menganggu keuangan codeweavers",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 8,
+    "quoteCount": 0,
+    "viewCount": 930,
+    "createdAt": "Sat Oct 24 11:09:31 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113948941637320880",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "2050292425676185600",
+    "inReplyToUsername": "capede177822",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "LucidLoaf_",
+     "url": "https://x.com/LucidLoaf_",
+     "twitterUrl": "https://twitter.com/LucidLoaf_",
+     "id": "1772503215638298625",
+     "name": "Heart'Z",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1772504896128045056/u5uwOmQU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1772503215638298625/1711433076",
+     "description": "I am a Digital Artist & AI Prompt Engineer active since May 13, 2023, specializing in hyper‐detailed, 4K HDR AI–driven illustrations.",
+     "location": "MOON",
+     "followers": 3,
+     "following": 35,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Mar 26 05:58:10 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 82,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4,
+     "statusesCount": 19,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2050292425676185600",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "capedeh",
+       "screen_name": "capede177822"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        14,
+        27
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113951853260296298",
+    "url": "https://x.com/capede177822/status/2113951853260296298",
+    "twitterUrl": "https://twitter.com/capede177822/status/2113951853260296298",
+    "text": "@LucidLoaf_ @gibranfahrel betul, but I tried to answer his question\ndan sebetulnya RC juga ngelanggar kok, itu liat changesnya banyak nutup terkait attribution ini",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 968,
+    "createdAt": "Sat Oct 24 11:12:51 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113951011421536615",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1772503215638298625",
+    "inReplyToUsername": "LucidLoaf_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "capede177822",
+     "url": "https://x.com/capede177822",
+     "twitterUrl": "https://twitter.com/capede177822",
+     "id": "2050292425676185600",
+     "name": "capedeh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2050294650335092736/0-BHqDXY_normal.jpg",
+     "coverPicture": "",
+     "description": "udah cape bgt\nyour idiocy blown me away\npembela koruptor kagak usah kepo cek2 profil, malu atuh",
+     "location": "Bekasi",
+     "followers": 5,
+     "following": 9,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri May 01 19:15:49 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4377,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 40,
+     "statusesCount": 1090,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1772503215638298625",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Heart'Z",
+       "screen_name": "LucidLoaf_"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        12,
+        25
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113952969544888634",
+    "url": "https://x.com/LucidLoaf_/status/2113952969544888634",
+    "twitterUrl": "https://twitter.com/LucidLoaf_/status/2113952969544888634",
+    "text": "@capede177822 @gibranfahrel iya memang secara legal ga melanggar orang miskonsepsi soal ini padahal issue aslinya dari #79 yang di pertanyakan etika dan moral sama authornya karena beli lisensi codeweavers dapat duid doi bisa kontribut ke wine sementara orang yg gratis begini contributenya apa ke wine",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 5,
+    "quoteCount": 0,
+    "viewCount": 889,
+    "createdAt": "Sat Oct 24 11:17:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113951853260296298",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "2050292425676185600",
+    "inReplyToUsername": "capede177822",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "LucidLoaf_",
+     "url": "https://x.com/LucidLoaf_",
+     "twitterUrl": "https://twitter.com/LucidLoaf_",
+     "id": "1772503215638298625",
+     "name": "Heart'Z",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1772504896128045056/u5uwOmQU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1772503215638298625/1711433076",
+     "description": "I am a Digital Artist & AI Prompt Engineer active since May 13, 2023, specializing in hyper‐detailed, 4K HDR AI–driven illustrations.",
+     "location": "MOON",
+     "followers": 3,
+     "following": 35,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Mar 26 05:58:10 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 82,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4,
+     "statusesCount": 19,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2050292425676185600",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "capedeh",
+       "screen_name": "capede177822"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        14,
+        27
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-teG8__7cLAAIAAADIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJBZFZoWHI4NXJ3RWgxWERuY0RtN0hSSFZaL25FU2JnWGdkVmpYVkpKc2dUQjFXZTM0bUcxRkhIVllTaU9IYUFLMGRWbiszNnBwaGdCMVdRVnk3bXdDd0hWZERMWXpic0ZjZFZpMlBjSnRSZngxV1F6NmtXOEZuSFZhQUdJU2JVVVVkVmtVR2pacnhPaDFXUkFLbDI5QnFIVllwcGFKYndkQWRWa253UDlzeEpBPT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

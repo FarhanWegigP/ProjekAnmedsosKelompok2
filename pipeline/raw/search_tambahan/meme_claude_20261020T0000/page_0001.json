@@ -1,0 +1,470 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "meme_claude_20261020T0000",
+  "label": "meme_claude",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((\"make no mistake\" OR \"make no mistakes\" OR \"hey claude\" OR \"claude tolong\") (fork OR rebrand OR replace OR ganti OR timpa OR repo OR notproton OR bridgeplay) lang:in) since_time:1792429200 until_time:1793725200",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T15:30:17Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113840831010595088",
+    "url": "https://x.com/aptabeenhere/status/2113840831010595088",
+    "twitterUrl": "https://twitter.com/aptabeenhere/status/2113840831010595088",
+    "text": "@raymondchins pasti prompt AI nya kurang lebih kek gini:\n\n\"tolong fork repository ini lalu ganti dengan nama Bridge play, make no mistake\" https://t.co/AkGBKgLQre",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 3,
+    "likeCount": 60,
+    "quoteCount": 1,
+    "viewCount": 16633,
+    "createdAt": "Sat Oct 24 03:51:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 4,
+    "isReply": true,
+    "inReplyToId": "2113840486138188004",
+    "conversationId": "2113840486138188004",
+    "displayTextRange": [
+     14,
+     138
+    ],
+    "inReplyToUserId": "1290115182287441920",
+    "inReplyToUsername": "aptabeenhere",
+    "author": {
+     "type": "user",
+     "userName": "aptabeenhere",
+     "url": "https://x.com/aptabeenhere",
+     "twitterUrl": "https://twitter.com/aptabeenhere",
+     "id": "1290115182287441920",
+     "name": "Magistra Apta",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1777021875962691584/WJnAC1aT_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1290115182287441920/1775275116",
+     "description": "",
+     "location": "",
+     "followers": 2006,
+     "following": 866,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 03 02:40:15 +0000 2020",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11742,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 997,
+     "statusesCount": 10183,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2030245502227517553"
+     ],
+     "profile_bio": {
+      "description": "ngakunya engineer.",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/AkGBKgLQre",
+       "expanded_url": "https://x.com/aptabeenhere/status/2113840831010595088/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 72,
+           "w": 72,
+           "x": 669,
+           "y": 284
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 72,
+           "w": 72,
+           "x": 669,
+           "y": 284
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 72,
+           "w": 72,
+           "x": 669,
+           "y": 284
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 58,
+           "w": 58,
+           "x": 539,
+           "y": 229
+          }
+         ]
+        }
+       },
+       "id_str": "2113840821028245504",
+       "indices": [
+        139,
+        162
+       ],
+       "media_key": "3_2113840821028245504",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113840821028245504"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXfBvEb0AAutL_.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 456,
+          "w": 814,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 814,
+          "w": 814,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 843,
+          "w": 739,
+          "x": 75,
+          "y": 0
+         },
+         {
+          "h": 843,
+          "w": 422,
+          "x": 273,
+          "y": 0
+         },
+         {
+          "h": 843,
+          "w": 814,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 843,
+        "width": 814
+       },
+       "sizes": {
+        "large": {
+         "h": 843,
+         "resize": "fit",
+         "w": 814
+        },
+        "medium": {
+         "h": 843,
+         "resize": "fit",
+         "w": 814
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 657
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/AkGBKgLQre"
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/AkGBKgLQre",
+       "expanded_url": "https://x.com/aptabeenhere/status/2113840831010595088/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 72,
+           "w": 72,
+           "x": 669,
+           "y": 284
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 72,
+           "w": 72,
+           "x": 669,
+           "y": 284
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 72,
+           "w": 72,
+           "x": 669,
+           "y": 284
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 58,
+           "w": 58,
+           "x": 539,
+           "y": 229
+          }
+         ]
+        }
+       },
+       "id_str": "2113840821028245504",
+       "indices": [
+        139,
+        162
+       ],
+       "media_key": "3_2113840821028245504",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113840821028245504"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXfBvEb0AAutL_.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 456,
+          "w": 814,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 814,
+          "w": 814,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 843,
+          "w": 739,
+          "x": 75,
+          "y": 0
+         },
+         {
+          "h": 843,
+          "w": 422,
+          "x": 273,
+          "y": 0
+         },
+         {
+          "h": 843,
+          "w": 814,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 843,
+        "width": 814
+       },
+       "sizes": {
+        "large": {
+         "h": 843,
+         "resize": "fit",
+         "w": 814
+        },
+        "medium": {
+         "h": 843,
+         "resize": "fit",
+         "w": 814
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 657
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/AkGBKgLQre"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "3021558506",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113784819419402533",
+    "url": "https://x.com/anvie/status/2113784819419402533",
+    "twitterUrl": "https://twitter.com/anvie/status/2113784819419402533",
+    "text": "@overclocked_cat Bisa jadi dia hanya next-next aja ketika AI-nya kasih saran pakai NotProton, karena dia gak paham juga itu untuk apa ketika baca penjelasannya, terus dia balesin: “Just go with whatever you recommend, make no mistake”\n\nJadilah seperti itu…",
+    "source": "Twitter for iPhone",
+    "retweetCount": 1,
+    "replyCount": 0,
+    "likeCount": 21,
+    "quoteCount": 1,
+    "viewCount": 1784,
+    "createdAt": "Sat Oct 24 00:09:07 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113697070741962886",
+    "conversationId": "2113697070741962886",
+    "displayTextRange": [
+     17,
+     256
+    ],
+    "inReplyToUserId": "1677339551491297285",
+    "inReplyToUsername": "overclocked_cat",
+    "author": {
+     "type": "user",
+     "userName": "anvie",
+     "url": "https://x.com/anvie",
+     "twitterUrl": "https://twitter.com/anvie",
+     "id": "18665244",
+     "name": "Robin Syihab",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/72724030/re_col_normal.gif",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/18665244/1736553447",
+     "description": "",
+     "location": "Jakarta",
+     "followers": 16156,
+     "following": 518,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Jan 06 06:28:33 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2882,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1391,
+     "statusesCount": 11605,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118749216491319303"
+     ],
+     "profile_bio": {
+      "description": "Retired Reverse Engineer. Suka sharing ilmu2 aneh, Nahdliyin. ✉️ robin@syihab.st  @evonic_ai",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "robin.syihab.st",
+          "expanded_url": "https://robin.syihab.st",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/YKS0UzVVep"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVXfCUQaYRAKAAIdVawYDRtRJQAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcD68FcAnEAoABh1wPrwVv9jwCwAHAAAAMEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBSWRWYXdZRFJ0UkpSMVYzd2xFR21FUQAA"
+ }
+}

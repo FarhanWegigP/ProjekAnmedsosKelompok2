@@ -1,0 +1,589 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114013626055204884",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114013626055204884",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:09:47Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114013626055204884",
+    "url": "https://x.com/tanganjojo/status/2114013626055204884",
+    "twitterUrl": "https://twitter.com/tanganjojo/status/2114013626055204884",
+    "text": "Terkait tech talks, w ga nyangka orang yg bikin w kagum sama react, ngenalin cara buat \"smart\" component sampe jadi petunjuk w nikah adalah @__r17x .\n\nKejadiannya 2018, spillednya 2025 😁🤌",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 26,
+    "quoteCount": 1,
+    "viewCount": 3931,
+    "createdAt": "Sat Oct 24 15:18:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 6,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114013626055204884",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "tanganjojo",
+     "url": "https://x.com/tanganjojo",
+     "twitterUrl": "https://twitter.com/tanganjojo",
+     "id": "460806698",
+     "name": "Jojo*",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2070155786387677184/2-Onnqug_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/460806698/1677651189",
+     "description": " \nHalf time developer, full time deeplover. \nVisit https://t.co/Sw74rbb1Fw to get ur sugar info now!",
+     "location": "United States",
+     "followers": 1788,
+     "following": 836,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Jan 11 04:20:20 +0000 2012",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "cari-manis.my.id",
+         "expanded_url": "http://cari-manis.my.id",
+         "indices": [
+          52,
+          75
+         ],
+         "url": "https://t.co/Sw74rbb1Fw"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "jojo.the-friday.my.id",
+         "expanded_url": "http://jojo.the-friday.my.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ukCaDxtEk6"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5847,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3768,
+     "statusesCount": 164702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1625455961912782848"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "443851812",
+       "indices": [
+        140,
+        147
+       ],
+       "name": "r17𝕏",
+       "screen_name": "__r17x"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113853921399857330",
+     "url": "https://x.com/lynxluna/status/2113853921399857330",
+     "twitterUrl": "https://twitter.com/lynxluna/status/2113853921399857330",
+     "text": "HEY ANDAAAA~\n\nOiya dulu kan juga tech talk/conference banyak yang pamer kode orang lain (e.g. framework).",
+     "source": "",
+     "retweetCount": 0,
+     "replyCount": 2,
+     "likeCount": 10,
+     "quoteCount": 1,
+     "viewCount": 4273,
+     "createdAt": "Sat Oct 24 04:43:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 2,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113853921399857330",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "lynxluna",
+      "url": "https://x.com/lynxluna",
+      "twitterUrl": "https://twitter.com/lynxluna",
+      "id": "69194832",
+      "name": "Clair 光",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1918207936607993858/qqnyKM9z_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/69194832/1745469783",
+      "description": "Old 20+ YoE Coder @suariseID @clair_labs . Pemecut Clanker & Old Console Gamer. ClairEmu & BSW Author. Antek Aseng. Tweet ga bole di Screenshot. 印尼萬歲！🫵🏼",
+      "location": "Secang",
+      "followers": 19722,
+      "following": 2235,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Thu Aug 27 03:59:35 +0000 2009",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "emu.kadcom.dev",
+          "expanded_url": "https://emu.kadcom.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/UfHrpElKWp"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 54159,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 7643,
+      "statusesCount": 81868,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2121133257572171917"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {},
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114100995345256687",
+    "url": "https://x.com/mgppap/status/2114100995345256687",
+    "twitterUrl": "https://twitter.com/mgppap/status/2114100995345256687",
+    "text": "@tanganjojo @__r17x suhu core of the core",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 471,
+    "createdAt": "Sat Oct 24 21:05:30 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114013626055204884",
+    "conversationId": "2114013626055204884",
+    "inReplyToUserId": "460806698",
+    "inReplyToUsername": "tanganjojo",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "mgppap",
+     "url": "https://x.com/mgppap",
+     "twitterUrl": "https://twitter.com/mgppap",
+     "id": "711326400",
+     "name": "Gilang",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1985580885669003264/4Od11s2b_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/711326400/1747834947",
+     "description": "kang jahit | https://t.co/DuOmzssd7b | https://t.co/FTORwAZLBW | https://t.co/ptP35vU7AG | https://t.co/npbk3T2hUX | https://t.co/fRSzRgrf4Z | https://t.co/Ja38VKWwbc",
+     "location": "grombyang city",
+     "followers": 2238,
+     "following": 406,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Jul 22 21:52:25 +0000 2012",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "jetvm.com",
+         "expanded_url": "http://jetvm.com",
+         "indices": [
+          13,
+          36
+         ],
+         "url": "https://t.co/DuOmzssd7b"
+        },
+        {
+         "display_url": "stockbro.id",
+         "expanded_url": "http://stockbro.id",
+         "indices": [
+          39,
+          62
+         ],
+         "url": "https://t.co/FTORwAZLBW"
+        },
+        {
+         "display_url": "domainbro.id",
+         "expanded_url": "http://domainbro.id",
+         "indices": [
+          65,
+          88
+         ],
+         "url": "https://t.co/ptP35vU7AG"
+        },
+        {
+         "display_url": "phpbro.com",
+         "expanded_url": "http://phpbro.com",
+         "indices": [
+          91,
+          114
+         ],
+         "url": "https://t.co/npbk3T2hUX"
+        },
+        {
+         "display_url": "dalilnya.com",
+         "expanded_url": "http://dalilnya.com",
+         "indices": [
+          117,
+          140
+         ],
+         "url": "https://t.co/fRSzRgrf4Z"
+        },
+        {
+         "display_url": "nasijumat.my.id",
+         "expanded_url": "https://nasijumat.my.id",
+         "indices": [
+          143,
+          166
+         ],
+         "url": "https://t.co/Ja38VKWwbc"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "Jetorbit.com",
+         "expanded_url": "http://Jetorbit.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/EWnXrxJQJO"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18542,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2929,
+     "statusesCount": 16633,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120686942211940492"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "460806698",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Jojo*",
+       "screen_name": "tanganjojo"
+      },
+      {
+       "id_str": "443851812",
+       "indices": [
+        12,
+        19
+       ],
+       "name": "r17𝕏",
+       "screen_name": "__r17x"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114013894838825098",
+    "url": "https://x.com/lynxluna/status/2114013894838825098",
+    "twitterUrl": "https://twitter.com/lynxluna/status/2114013894838825098",
+    "text": "@tanganjojo @__r17x Ternyata abang2an fungsional ini banyak jasanya.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 700,
+    "createdAt": "Sat Oct 24 15:19:23 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114013626055204884",
+    "conversationId": "2114013626055204884",
+    "inReplyToUserId": "460806698",
+    "inReplyToUsername": "tanganjojo",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lynxluna",
+     "url": "https://x.com/lynxluna",
+     "twitterUrl": "https://twitter.com/lynxluna",
+     "id": "69194832",
+     "name": "Clair 光",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1918207936607993858/qqnyKM9z_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/69194832/1745469783",
+     "description": "Old 20+ YoE Coder @suariseID @clair_labs . Pemecut Clanker & Old Console Gamer. ClairEmu & BSW Author. Antek Aseng. Tweet ga bole di Screenshot. 印尼萬歲！🫵🏼",
+     "location": "Secang",
+     "followers": 19722,
+     "following": 2235,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Aug 27 03:59:35 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "emu.kadcom.dev",
+         "expanded_url": "https://emu.kadcom.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/UfHrpElKWp"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54159,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 7643,
+     "statusesCount": 81868,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121133257572171917"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "460806698",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Jojo*",
+       "screen_name": "tanganjojo"
+      },
+      {
+       "id_str": "443851812",
+       "indices": [
+        12,
+        19
+       ],
+       "name": "r17𝕏",
+       "screen_name": "__r17x"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114014613608259635",
+    "url": "https://x.com/tanganjojo/status/2114014613608259635",
+    "twitterUrl": "https://twitter.com/tanganjojo/status/2114014613608259635",
+    "text": "@lynxluna @__r17x Asli, ampe bingung gmn bersikapnya ke bliau",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 580,
+    "createdAt": "Sat Oct 24 15:22:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114013894838825098",
+    "conversationId": "2114013626055204884",
+    "inReplyToUserId": "69194832",
+    "inReplyToUsername": "lynxluna",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "tanganjojo",
+     "url": "https://x.com/tanganjojo",
+     "twitterUrl": "https://twitter.com/tanganjojo",
+     "id": "460806698",
+     "name": "Jojo*",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2070155786387677184/2-Onnqug_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/460806698/1677651189",
+     "description": " \nHalf time developer, full time deeplover. \nVisit https://t.co/Sw74rbb1Fw to get ur sugar info now!",
+     "location": "United States",
+     "followers": 1788,
+     "following": 836,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Jan 11 04:20:20 +0000 2012",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "cari-manis.my.id",
+         "expanded_url": "http://cari-manis.my.id",
+         "indices": [
+          52,
+          75
+         ],
+         "url": "https://t.co/Sw74rbb1Fw"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "jojo.the-friday.my.id",
+         "expanded_url": "http://jojo.the-friday.my.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ukCaDxtEk6"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5847,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3768,
+     "statusesCount": 164702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1625455961912782848"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "69194832",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Clair 光",
+       "screen_name": "lynxluna"
+      },
+      {
+       "id_str": "443851812",
+       "indices": [
+        10,
+        17
+       ],
+       "name": "r17𝕏",
+       "screen_name": "__r17x"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_MLFB__-kLAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZzdW5mdHFRN3gxV2ZERS9XeUFVSFZaOUZ5NGE0RE1kVm54djFCdXdpZz09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

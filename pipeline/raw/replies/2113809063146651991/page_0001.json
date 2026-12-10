@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113809063146651991",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113809063146651991",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T14:37:48Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113809063146651991",
+    "url": "https://x.com/shrotavre/status/2113809063146651991",
+    "twitterUrl": "https://twitter.com/shrotavre/status/2113809063146651991",
+    "text": "why these people bash @raymondchins? i dont see major ethical mistake, it feels to me they bash just because hes rich ey 😄",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 31,
+    "createdAt": "Sat Oct 24 01:45:27 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113809063146651991",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "shrotavre",
+     "url": "https://x.com/shrotavre",
+     "twitterUrl": "https://twitter.com/shrotavre",
+     "id": "513275899",
+     "name": "shrot",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1743073499223314432/RI0KJhF2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/513275899/1711194774",
+     "description": "Akun dikelola rakun.",
+     "location": "Indonesia",
+     "followers": 172,
+     "following": 422,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Mar 03 15:19:52 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 12550,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 225,
+     "statusesCount": 10943,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1927162376345759957"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3021558506",
+       "indices": [
+        22,
+        35
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113810120128028843",
+    "url": "https://x.com/shrotavre/status/2113810120128028843",
+    "twitterUrl": "https://twitter.com/shrotavre/status/2113810120128028843",
+    "text": "havent seen the licensing but looks like no issue on that department, seeing the  PR message.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 15,
+    "createdAt": "Sat Oct 24 01:49:39 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113809063146651991",
+    "conversationId": "2113809063146651991",
+    "inReplyToUserId": "513275899",
+    "inReplyToUsername": "shrotavre",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "shrotavre",
+     "url": "https://x.com/shrotavre",
+     "twitterUrl": "https://twitter.com/shrotavre",
+     "id": "513275899",
+     "name": "shrot",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1743073499223314432/RI0KJhF2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/513275899/1711194774",
+     "description": "Akun dikelola rakun.",
+     "location": "Indonesia",
+     "followers": 172,
+     "following": 422,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Mar 03 15:19:52 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 12550,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 225,
+     "statusesCount": 10943,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1927162376345759957"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAyuM2___MLAAIAAAAwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFJZFZjTWExTnRncXgxVndpUzcyNEZYCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

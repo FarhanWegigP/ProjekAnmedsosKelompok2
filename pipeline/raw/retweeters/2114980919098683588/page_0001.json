@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114980919098683588",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114980919098683588",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:24:12Z",
+  "n_items": 3
+ },
+ "response": {
+  "users": [
+   {
+    "id": "775325702241472512",
+    "name": "Vincent Louie",
+    "userName": "delete_029",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 7,
+    "following": 76,
+    "favouritesCount": 1547,
+    "statusesCount": 1246,
+    "mediaCount": 24,
+    "createdAt": "2016-09-12T13:30:27.000000Z",
+    "coverPicture": "",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1771816384638717952/JhYkXqBg_normal.jpg",
+    "canDm": false
+   },
+   {
+    "id": "815901455089401856",
+    "name": "Dayu",
+    "userName": "another_dayu",
+    "location": "United kingdom",
+    "url": "https://t.co/M1Slc1DRTh",
+    "description": "📷🚶 走来走去，路上观察，街头摄影。",
+    "protected": false,
+    "verified": true,
+    "followers": 3706,
+    "following": 1713,
+    "favouritesCount": 9248,
+    "statusesCount": 7577,
+    "mediaCount": 2192,
+    "createdAt": "2017-01-02T12:44:00.000000Z",
+    "coverPicture": "",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2028868913992257536/uIrPG6hM_normal.jpg",
+    "canDm": false
+   },
+   {
+    "id": "237972429",
+    "name": "Nova",
+    "userName": "final_object",
+    "location": "",
+    "url": "",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "protected": false,
+    "verified": false,
+    "followers": 605,
+    "following": 5734,
+    "favouritesCount": 84942,
+    "statusesCount": 9173,
+    "mediaCount": 134,
+    "createdAt": "2011-01-14T02:14:48.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/237972429/1705222829",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2055653650371125248/vT3pjKmZ_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhK2pxbnQ5cnZqbHpRQUFBPT0="
+ }
+}

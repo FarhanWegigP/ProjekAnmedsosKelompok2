@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114562713078903063",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114562713078903063",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:31:30Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1315750080",
+    "name": "londom",
+    "userName": "k124k3n_",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 55,
+    "following": 103,
+    "favouritesCount": 1816,
+    "statusesCount": 3153,
+    "mediaCount": 3,
+    "createdAt": "2013-03-30T04:42:17.000000Z",
+    "coverPicture": "",
+    "profilePicture": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiMHFMV0xwWUs3bHpRQUFBPT0="
+ }
+}

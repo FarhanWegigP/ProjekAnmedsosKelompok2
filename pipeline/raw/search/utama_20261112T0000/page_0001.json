@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "kind": "search",
+  "job_id": "utama_20261112T0000",
+  "label": "utama",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(bridgeplay OR notproton OR \"raymond chin\" OR raymondchins) since_time:1794416400 until_time:1794438000",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:17:07Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2120638103014748411",
+    "url": "https://x.com/uhhhhhhhhh3496/status/2120638103014748411",
+    "twitterUrl": "https://twitter.com/uhhhhhhhhh3496/status/2120638103014748411",
+    "text": "@CoreyJMahler @TheOtherPaul2 Already closed! Outside of games with anti cheat, using a combo of @CodeWeavers crossover and notproton you can play a huge catalogue of games on Apple silicon basically seamlessly on steam.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 17,
+    "createdAt": "Wed Nov 11 22:01:37 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2120265623226003882",
+    "conversationId": "2119970294492221726",
+    "displayTextRange": [
+     29,
+     219
+    ],
+    "inReplyToUserId": "984218310",
+    "inReplyToUsername": "CoreyJMahler",
+    "author": {
+     "type": "user",
+     "userName": "uhhhhhhhhh3496",
+     "url": "https://x.com/uhhhhhhhhh3496",
+     "twitterUrl": "https://twitter.com/uhhhhhhhhh3496",
+     "id": "1699826853496909824",
+     "name": "uhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1814343348792279040/3lDIflVY_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Your walls probably",
+     "followers": 427,
+     "following": 1164,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Sep 07 16:48:04 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 110330,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 535,
+     "statusesCount": 15634,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2041960351395410078"
+     ],
+     "profile_bio": {
+      "description": "Blessed to be a Christian and Christian Nationalist. Lutheran. Very young Millenial, identify as Zoomer. Seeking a wife to lead and cherish in a covenant home.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "something.com",
+          "expanded_url": "http://www.something.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/QRI71vGdX1"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "984218310",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Corey J. Mahler",
+       "screen_name": "CoreyJMahler"
+      },
+      {
+       "id_str": "1237875593829584898",
+       "indices": [
+        14,
+        28
+       ],
+       "name": "The Other Paul",
+       "screen_name": "TheOtherPaul2"
+      },
+      {
+       "id_str": "34625529",
+       "indices": [
+        96,
+        108
+       ],
+       "name": "CodeWeavers",
+       "screen_name": "CodeWeavers"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHW4FHntaMPsKAAIdbgUee1ow-wAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb8Ad1UAnEAoABh1vwB3VP9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRiZ1VlZTFvdyt3PT0AAA"
+ }
+}

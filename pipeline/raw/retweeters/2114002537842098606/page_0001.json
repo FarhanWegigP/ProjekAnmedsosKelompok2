@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114002537842098606",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114002537842098606",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:23:52Z",
+  "n_items": 2
+ },
+ "response": {
+  "users": [
+   {
+    "id": "736718246",
+    "name": "mgadib",
+    "userName": "gusadib",
+    "location": "Surabaya",
+    "url": "https://t.co/cYhMYu73Ve",
+    "description": "building a small ai-native team at @kerjabaiklabs 🌻 \nlearning at https://t.co/QpcLWX2lZk\nsemetimes writing at https://t.co/LQJSMLjpq4",
+    "protected": false,
+    "verified": true,
+    "followers": 348,
+    "following": 210,
+    "favouritesCount": 227,
+    "statusesCount": 4567,
+    "mediaCount": 453,
+    "createdAt": "2012-08-04T13:14:53.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/736718246/1784367734",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2078417058447122432/VLICrYJD_normal.jpg",
+    "canDm": false
+   },
+   {
+    "id": "587439290",
+    "name": "Manda Putra",
+    "userName": "_mandaputtra",
+    "location": "West Prog, INA",
+    "url": "https://t.co/A2FaHahPJy",
+    "description": "Life journaling of mas - mas kabupaten that do one thing or another. \n\n🖥️/💪/📚/🧠/🎬/🎶",
+    "protected": false,
+    "verified": false,
+    "followers": 1116,
+    "following": 1092,
+    "favouritesCount": 42054,
+    "statusesCount": 24155,
+    "mediaCount": 1031,
+    "createdAt": "2012-05-22T13:50:36.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/587439290/1643838592",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2094688501057163264/HsMHMh7N_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiZ3Nxdk9yZXp5bGpRQUFBPT0="
+ }
+}

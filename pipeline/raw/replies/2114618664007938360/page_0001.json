@@ -1,0 +1,1398 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114618664007938360",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114618664007938360",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:34:49Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114618664007938360",
+    "url": "https://x.com/dr_sensor/status/2114618664007938360",
+    "twitterUrl": "https://twitter.com/dr_sensor/status/2114618664007938360",
+    "text": "meanwhile in OSHW\n\ntimpa v2",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 48,
+    "createdAt": "Mon Oct 26 07:22:31 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114618664007938360",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "dr_sensor",
+     "url": "https://x.com/dr_sensor",
+     "twitterUrl": "https://twitter.com/dr_sensor",
+     "id": "1025331659363610624",
+     "name": "૮༼⚆︿⚆༽つ #janganprabowolagi #nottrumpagain",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1025332416213184512/IrqFl_ob_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1025331659363610624/1674025714",
+     "description": "former FW & SW Eng, now I&C Eng.\n#!/bin/sh ‹self delete account after follow›",
+     "location": "muterin Jateng",
+     "followers": 338,
+     "following": 2368,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Aug 03 10:44:52 +0000 2018",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fosstodon.org/@drsensor",
+         "expanded_url": "https://fosstodon.org/@drsensor",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/6s8eeB2ZIb"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 25320,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1002,
+     "statusesCount": 12402,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2113775233584988496"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2114153425227366576",
+     "url": "https://x.com/justinplaygame/status/2114153425227366576",
+     "twitterUrl": "https://twitter.com/justinplaygame/status/2114153425227366576",
+     "text": "I'm open-sourcing my Charizard ESP32-S3 dev board\nhttps://t.co/KVAKbkMrKC https://t.co/dEdLX21p2p",
+     "source": "",
+     "retweetCount": 34,
+     "replyCount": 29,
+     "likeCount": 546,
+     "quoteCount": 8,
+     "viewCount": 29903,
+     "createdAt": "Sun Oct 25 00:33:50 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 260,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2114153425227366576",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "justinplaygame",
+      "url": "https://x.com/justinplaygame",
+      "twitterUrl": "https://twitter.com/justinplaygame",
+      "id": "1780680319068508160",
+      "name": "Justin Kim",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2099720160898854912/kBUK_oPf_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1780680319068508160/1785988595",
+      "description": "Open Sourcing Hardware\n\nBuilding @heypcbai",
+      "location": "",
+      "followers": 3231,
+      "following": 1023,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Wed Apr 17 19:30:57 +0000 2024",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "heypcb.ai",
+          "expanded_url": "http://heypcb.ai",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/zMPWmKkEch"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 3317,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 72,
+      "statusesCount": 1304,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2103955275640447314"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/dEdLX21p2p",
+        "expanded_url": "https://x.com/justinplaygame/status/2114153425227366576/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 139,
+            "w": 139,
+            "x": 1210,
+            "y": 119
+           },
+           {
+            "h": 204,
+            "w": 204,
+            "x": 904,
+            "y": 132
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 95,
+            "w": 95,
+            "x": 832,
+            "y": 81
+           },
+           {
+            "h": 140,
+            "w": 140,
+            "x": 622,
+            "y": 90
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 139,
+            "w": 139,
+            "x": 1210,
+            "y": 119
+           },
+           {
+            "h": 204,
+            "w": 204,
+            "x": 904,
+            "y": 132
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 54,
+            "w": 54,
+            "x": 471,
+            "y": 46
+           },
+           {
+            "h": 79,
+            "w": 79,
+            "x": 352,
+            "y": 51
+           }
+          ]
+         }
+        },
+        "id_str": "2114153020636151808",
+        "indices": [
+         74,
+         97
+        ],
+        "media_key": "3_2114153020636151808",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114153020636151808"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVb6-JPWQAA1CgB.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 977,
+           "w": 1744,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1200,
+           "w": 1200,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1200,
+           "w": 1053,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1200,
+           "w": 600,
+           "x": 5,
+           "y": 0
+          },
+          {
+           "h": 1200,
+           "w": 1744,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1200,
+         "width": 1744
+        },
+        "sizes": {
+         "large": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 1744
+         },
+         "medium": {
+          "h": 826,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 468,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/dEdLX21p2p"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/dEdLX21p2p",
+        "expanded_url": "https://x.com/justinplaygame/status/2114153425227366576/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 139,
+            "w": 139,
+            "x": 1210,
+            "y": 119
+           },
+           {
+            "h": 204,
+            "w": 204,
+            "x": 904,
+            "y": 132
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 95,
+            "w": 95,
+            "x": 832,
+            "y": 81
+           },
+           {
+            "h": 140,
+            "w": 140,
+            "x": 622,
+            "y": 90
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 139,
+            "w": 139,
+            "x": 1210,
+            "y": 119
+           },
+           {
+            "h": 204,
+            "w": 204,
+            "x": 904,
+            "y": 132
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 54,
+            "w": 54,
+            "x": 471,
+            "y": 46
+           },
+           {
+            "h": 79,
+            "w": 79,
+            "x": 352,
+            "y": 51
+           }
+          ]
+         }
+        },
+        "id_str": "2114153020636151808",
+        "indices": [
+         74,
+         97
+        ],
+        "media_key": "3_2114153020636151808",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114153020636151808"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVb6-JPWQAA1CgB.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 977,
+           "w": 1744,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1200,
+           "w": 1200,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1200,
+           "w": 1053,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1200,
+           "w": 600,
+           "x": 5,
+           "y": 0
+          },
+          {
+           "h": 1200,
+           "w": 1744,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1200,
+         "width": 1744
+        },
+        "sizes": {
+         "large": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 1744
+         },
+         "medium": {
+          "h": 826,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 468,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/dEdLX21p2p"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "heypcb.ai/store/charizard",
+        "expanded_url": "https://heypcb.ai/store/charizard",
+        "indices": [
+         50,
+         73
+        ],
+        "url": "https://t.co/KVAKbkMrKC"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114619255618703387",
+    "url": "https://x.com/dr_sensor/status/2114619255618703387",
+    "twitterUrl": "https://twitter.com/dr_sensor/status/2114619255618703387",
+    "text": "https://t.co/zuAowF2cdL",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 19,
+    "createdAt": "Mon Oct 26 07:24:52 +0000 2026",
+    "lang": "zxx",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114618664007938360",
+    "conversationId": "2114618664007938360",
+    "inReplyToUserId": "1025331659363610624",
+    "inReplyToUsername": "dr_sensor",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "dr_sensor",
+     "url": "https://x.com/dr_sensor",
+     "twitterUrl": "https://twitter.com/dr_sensor",
+     "id": "1025331659363610624",
+     "name": "૮༼⚆︿⚆༽つ #janganprabowolagi #nottrumpagain",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1025332416213184512/IrqFl_ob_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1025331659363610624/1674025714",
+     "description": "former FW & SW Eng, now I&C Eng.\n#!/bin/sh ‹self delete account after follow›",
+     "location": "muterin Jateng",
+     "followers": 338,
+     "following": 2368,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Aug 03 10:44:52 +0000 2018",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fosstodon.org/@drsensor",
+         "expanded_url": "https://fosstodon.org/@drsensor",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/6s8eeB2ZIb"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 25320,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1002,
+     "statusesCount": 12402,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2113775233584988496"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/realwillreil/s…",
+       "expanded_url": "https://x.com/realwillreil/status/2114478267860484255",
+       "indices": [
+        0,
+        23
+       ],
+       "url": "https://t.co/zuAowF2cdL"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2114478267860484255",
+     "url": "https://x.com/realwillreil/status/2114478267860484255",
+     "twitterUrl": "https://twitter.com/realwillreil/status/2114478267860484255",
+     "text": "It’s actually impressive how unlikable this guy is, it has to be a bit at this point. https://t.co/f79M6GwAID",
+     "source": "",
+     "retweetCount": 7,
+     "replyCount": 24,
+     "likeCount": 677,
+     "quoteCount": 5,
+     "viewCount": 45174,
+     "createdAt": "Sun Oct 25 22:04:38 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 133,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2114478267860484255",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "realwillreil",
+      "url": "https://x.com/realwillreil",
+      "twitterUrl": "https://twitter.com/realwillreil",
+      "id": "1199754209148723201",
+      "name": "Will",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2119753469125074944/TGHD5jKP_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1199754209148723201/1792891016",
+      "description": "wannabe hardware guy assembling electronics in Canada | https://t.co/kFmnshhqk1",
+      "location": "Canada",
+      "followers": 14186,
+      "following": 892,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Wed Nov 27 18:17:59 +0000 2019",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "reilindustrial.com",
+          "expanded_url": "http://reilindustrial.com",
+          "indices": [
+           56,
+           79
+          ],
+          "url": "https://t.co/kFmnshhqk1"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 62536,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 3740,
+      "statusesCount": 22954,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1973835929446912379"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/f79M6GwAID",
+        "expanded_url": "https://x.com/realwillreil/status/2114478267860484255/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2114478262088773632",
+        "indices": [
+         86,
+         109
+        ],
+        "media_key": "3_2114478262088773632",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114478262088773632"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVgixsEWMAASV3k.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 1144,
+           "w": 2042,
+           "x": 0,
+           "y": 400
+          },
+          {
+           "h": 2042,
+           "w": 2042,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 2048,
+           "w": 1796,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 2048,
+           "w": 1024,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 2048,
+           "w": 2042,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 2048,
+         "width": 2042
+        },
+        "sizes": {
+         "large": {
+          "h": 2048,
+          "resize": "fit",
+          "w": 2042
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 1196
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 678
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/f79M6GwAID"
+       },
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/f79M6GwAID",
+        "expanded_url": "https://x.com/realwillreil/status/2114478267860484255/photo/2",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 188,
+            "w": 188,
+            "x": 316,
+            "y": 309
+           },
+           {
+            "h": 529,
+            "w": 529,
+            "x": 615,
+            "y": 386
+           },
+           {
+            "h": 588,
+            "w": 588,
+            "x": 578,
+            "y": 80
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 187,
+            "w": 187,
+            "x": 314,
+            "y": 307
+           },
+           {
+            "h": 526,
+            "w": 526,
+            "x": 611,
+            "y": 384
+           },
+           {
+            "h": 585,
+            "w": 585,
+            "x": 575,
+            "y": 79
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 188,
+            "w": 188,
+            "x": 316,
+            "y": 309
+           },
+           {
+            "h": 529,
+            "w": 529,
+            "x": 615,
+            "y": 386
+           },
+           {
+            "h": 588,
+            "w": 588,
+            "x": 578,
+            "y": 80
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 106,
+            "w": 106,
+            "x": 178,
+            "y": 174
+           },
+           {
+            "h": 298,
+            "w": 298,
+            "x": 346,
+            "y": 217
+           },
+           {
+            "h": 331,
+            "w": 331,
+            "x": 325,
+            "y": 45
+           }
+          ]
+         }
+        },
+        "id_str": "2114478262088769537",
+        "indices": [
+         86,
+         109
+        ],
+        "media_key": "3_2114478262088769537",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114478262088769537"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVgixsEWIAE5-K_.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 675,
+           "w": 1206,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1005,
+           "w": 1005,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1005,
+           "w": 882,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1005,
+           "w": 503,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1005,
+           "w": 1206,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1005,
+         "width": 1206
+        },
+        "sizes": {
+         "large": {
+          "h": 1005,
+          "resize": "fit",
+          "w": 1206
+         },
+         "medium": {
+          "h": 1000,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 567,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/f79M6GwAID"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/f79M6GwAID",
+        "expanded_url": "https://x.com/realwillreil/status/2114478267860484255/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2114478262088773632",
+        "indices": [
+         86,
+         109
+        ],
+        "media_key": "3_2114478262088773632",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114478262088773632"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVgixsEWMAASV3k.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 1144,
+           "w": 2042,
+           "x": 0,
+           "y": 400
+          },
+          {
+           "h": 2042,
+           "w": 2042,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 2048,
+           "w": 1796,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 2048,
+           "w": 1024,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 2048,
+           "w": 2042,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 2048,
+         "width": 2042
+        },
+        "sizes": {
+         "large": {
+          "h": 2048,
+          "resize": "fit",
+          "w": 2042
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 1196
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 678
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/f79M6GwAID"
+       },
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/f79M6GwAID",
+        "expanded_url": "https://x.com/realwillreil/status/2114478267860484255/photo/2",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 188,
+            "w": 188,
+            "x": 316,
+            "y": 309
+           },
+           {
+            "h": 529,
+            "w": 529,
+            "x": 615,
+            "y": 386
+           },
+           {
+            "h": 588,
+            "w": 588,
+            "x": 578,
+            "y": 80
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 187,
+            "w": 187,
+            "x": 314,
+            "y": 307
+           },
+           {
+            "h": 526,
+            "w": 526,
+            "x": 611,
+            "y": 384
+           },
+           {
+            "h": 585,
+            "w": 585,
+            "x": 575,
+            "y": 79
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 188,
+            "w": 188,
+            "x": 316,
+            "y": 309
+           },
+           {
+            "h": 529,
+            "w": 529,
+            "x": 615,
+            "y": 386
+           },
+           {
+            "h": 588,
+            "w": 588,
+            "x": 578,
+            "y": 80
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 106,
+            "w": 106,
+            "x": 178,
+            "y": 174
+           },
+           {
+            "h": 298,
+            "w": 298,
+            "x": 346,
+            "y": 217
+           },
+           {
+            "h": 331,
+            "w": 331,
+            "x": 325,
+            "y": 45
+           }
+          ]
+         }
+        },
+        "id_str": "2114478262088769537",
+        "indices": [
+         86,
+         109
+        ],
+        "media_key": "3_2114478262088769537",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114478262088769537"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVgixsEWIAE5-K_.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 675,
+           "w": 1206,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1005,
+           "w": 1005,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1005,
+           "w": 882,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1005,
+           "w": 503,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1005,
+           "w": 1206,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1005,
+         "width": 1206
+        },
+        "sizes": {
+         "large": {
+          "h": 1005,
+          "resize": "fit",
+          "w": 1206
+         },
+         "medium": {
+          "h": 1000,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 567,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/f79M6GwAID"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114619781764858101",
+    "url": "https://x.com/dr_sensor/status/2114619781764858101",
+    "twitterUrl": "https://twitter.com/dr_sensor/status/2114619781764858101",
+    "text": "the hilarious part 🤣",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 9,
+    "createdAt": "Mon Oct 26 07:26:58 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114619255618703387",
+    "conversationId": "2114618664007938360",
+    "inReplyToUserId": "1025331659363610624",
+    "inReplyToUsername": "dr_sensor",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "dr_sensor",
+     "url": "https://x.com/dr_sensor",
+     "twitterUrl": "https://twitter.com/dr_sensor",
+     "id": "1025331659363610624",
+     "name": "૮༼⚆︿⚆༽つ #janganprabowolagi #nottrumpagain",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1025332416213184512/IrqFl_ob_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1025331659363610624/1674025714",
+     "description": "former FW & SW Eng, now I&C Eng.\n#!/bin/sh ‹self delete account after follow›",
+     "location": "muterin Jateng",
+     "followers": 338,
+     "following": 2368,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Aug 03 10:44:52 +0000 2018",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fosstodon.org/@drsensor",
+         "expanded_url": "https://fosstodon.org/@drsensor",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/6s8eeB2ZIb"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 25320,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1002,
+     "statusesCount": 12402,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2113775233584988496"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2114485379306823781",
+     "url": "https://x.com/cursedconnector/status/2114485379306823781",
+     "twitterUrl": "https://twitter.com/cursedconnector/status/2114485379306823781",
+     "text": "@justinplaygame @CheeseXMR Come on bro, are we deadass here. \n\nCare to explain the inspiration you were working under when you decided to add in silk features for missing componenets?\n\nin the very same location that will initially placed his jumper? \n\nhttps://t.co/XwRXMYwe1T",
+     "source": "Twitter Web App",
+     "retweetCount": 1,
+     "replyCount": 2,
+     "likeCount": 83,
+     "quoteCount": 1,
+     "viewCount": 4922,
+     "createdAt": "Sun Oct 25 22:32:54 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 5,
+     "isReply": true,
+     "inReplyToId": "2114401080876667198",
+     "conversationId": "2114153425227366576",
+     "inReplyToUserId": "1780680319068508160",
+     "inReplyToUsername": "justinplaygame",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "cursedconnector",
+      "url": "https://x.com/cursedconnector",
+      "twitterUrl": "https://twitter.com/cursedconnector",
+      "id": "1428336264441380875",
+      "name": "cursed_connectors",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1837294147050340352/w6WGRjQy_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1428336264441380875/1697771146",
+      "description": "brothers of chaos with @cursedfootprint",
+      "location": "",
+      "followers": 16820,
+      "following": 1348,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Thu Aug 19 12:41:30 +0000 2021",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 19804,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1686,
+      "statusesCount": 7508,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1428345792419479557"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "x.com/cursedconnecto…",
+        "expanded_url": "https://x.com/cursedconnector/status/2110066654776267029?s=20",
+        "indices": [
+         252,
+         275
+        ],
+        "url": "https://t.co/XwRXMYwe1T"
+       }
+      ],
+      "user_mentions": [
+       {
+        "id_str": "1780680319068508160",
+        "indices": [
+         0,
+         15
+        ],
+        "name": "Justin Kim",
+        "screen_name": "justinplaygame"
+       },
+       {
+        "id_str": "765014816721342464",
+        "indices": [
+         16,
+         26
+        ],
+        "name": "Cheese",
+        "screen_name": "CheeseXMR"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAI1my___MLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFdLTUNYbHFRR3gxWW9uaWZtckU0SFZpamZOOGJ3UFU9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113889858016194862",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113889858016194862",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:12:49Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113889858016194862",
+    "url": "https://x.com/__r17x/status/2113889858016194862",
+    "twitterUrl": "https://twitter.com/__r17x/status/2113889858016194862",
+    "text": "andai saja dia menerapkan `git ignore inverse` \n\n😂",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 17,
+    "quoteCount": 0,
+    "viewCount": 1210,
+    "createdAt": "Sat Oct 24 07:06:30 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113889858016194862",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "__r17x",
+     "url": "https://x.com/__r17x",
+     "twitterUrl": "https://twitter.com/__r17x",
+     "id": "443851812",
+     "name": "r17𝕏",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1961319201928613894/Yhm6fuqP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/443851812/1735935238",
+     "description": "𝙋𝙚𝙠𝙚𝙧𝙟𝙖 𝙎𝙚𝙣𝙞 𝙆𝙤𝙢𝙥𝙪𝙩𝙚𝙧 - Pengedar Φnta🐫 ❄️⚛️◬  ǂ CEO of @htmx_org",
+     "location": "/nix/store/nvim",
+     "followers": 4103,
+     "following": 1057,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Thu Dec 22 16:21:53 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "rin.rocks",
+         "expanded_url": "http://rin.rocks",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Sf64Fw0rca"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 27422,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5673,
+     "statusesCount": 33456,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2054079018971103643"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113873856733872565",
+     "url": "https://x.com/syahrifalanwar/status/2113873856733872565",
+     "twitterUrl": "https://twitter.com/syahrifalanwar/status/2113873856733872565",
+     "text": "@raymondchins jangan gitu lah pak.. gak etis namanya https://t.co/o44sfjAYvP",
+     "source": "",
+     "retweetCount": 7,
+     "replyCount": 1,
+     "likeCount": 107,
+     "quoteCount": 3,
+     "viewCount": 32186,
+     "createdAt": "Sat Oct 24 06:02:55 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 10,
+     "isReply": true,
+     "inReplyToId": "2112734042231906525",
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "3021558506",
+     "inReplyToUsername": "raymondchins",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "syahrifalanwar",
+      "url": "https://x.com/syahrifalanwar",
+      "twitterUrl": "https://twitter.com/syahrifalanwar",
+      "id": "4761040284",
+      "name": "syahrifalanwar",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1995729069477142528/poiPT9Ln_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/4761040284/1720772200",
+      "description": "- Fullstack Developer\n- Tukang edit Gambar",
+      "location": "Indonesia",
+      "followers": 56,
+      "following": 154,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Fri Jan 15 03:50:32 +0000 2016",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "rifal-dev.com",
+          "expanded_url": "https://rifal-dev.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/92hDWVtns4"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 5734,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 464,
+      "statusesCount": 1629,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/o44sfjAYvP",
+        "expanded_url": "https://x.com/syahrifalanwar/status/2113873856733872565/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113873679683817472",
+        "indices": [
+         53,
+         76
+        ],
+        "media_key": "3_2113873679683817472",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113873679683817472"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVX86XGaEAA_utV.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 403,
+           "w": 720,
+           "x": 0,
+           "y": 157
+          },
+          {
+           "h": 560,
+           "w": 560,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 560,
+           "w": 491,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 560,
+           "w": 280,
+           "x": 21,
+           "y": 0
+          },
+          {
+           "h": 560,
+           "w": 720,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 560,
+         "width": 720
+        },
+        "sizes": {
+         "large": {
+          "h": 560,
+          "resize": "fit",
+          "w": 720
+         },
+         "medium": {
+          "h": 560,
+          "resize": "fit",
+          "w": 720
+         },
+         "small": {
+          "h": 529,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/o44sfjAYvP"
+       },
+       {
+        "display_url": "pic.x.com/o44sfjAYvP",
+        "expanded_url": "https://x.com/syahrifalanwar/status/2113873856733872565/photo/2",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113873758595481600",
+        "indices": [
+         53,
+         76
+        ],
+        "media_key": "3_2113873758595481600",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113873758595481600"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVX8-9EagAAkb3W.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 337,
+           "w": 601,
+           "x": 0,
+           "y": 57
+          },
+          {
+           "h": 599,
+           "w": 599,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 599,
+           "w": 525,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 599,
+           "w": 300,
+           "x": 75,
+           "y": 0
+          },
+          {
+           "h": 599,
+           "w": 601,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 599,
+         "width": 601
+        },
+        "sizes": {
+         "large": {
+          "h": 599,
+          "resize": "fit",
+          "w": 601
+         },
+         "medium": {
+          "h": 599,
+          "resize": "fit",
+          "w": 601
+         },
+         "small": {
+          "h": 599,
+          "resize": "fit",
+          "w": 601
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/o44sfjAYvP"
+       },
+       {
+        "display_url": "pic.x.com/o44sfjAYvP",
+        "expanded_url": "https://x.com/syahrifalanwar/status/2113873856733872565/photo/3",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113873844801015808",
+        "indices": [
+         53,
+         76
+        ],
+        "media_key": "3_2113873844801015808",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113873844801015808"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVX9D-NakAAcBJi.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 411,
+           "w": 734,
+           "x": 0,
+           "y": 42
+          },
+          {
+           "h": 734,
+           "w": 734,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 762,
+           "w": 668,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 762,
+           "w": 381,
+           "x": 19,
+           "y": 0
+          },
+          {
+           "h": 762,
+           "w": 734,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 762,
+         "width": 734
+        },
+        "sizes": {
+         "large": {
+          "h": 762,
+          "resize": "fit",
+          "w": 734
+         },
+         "medium": {
+          "h": 762,
+          "resize": "fit",
+          "w": 734
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 655
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/o44sfjAYvP"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/o44sfjAYvP",
+        "expanded_url": "https://x.com/syahrifalanwar/status/2113873856733872565/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113873679683817472",
+        "indices": [
+         53,
+         76
+        ],
+        "media_key": "3_2113873679683817472",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113873679683817472"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVX86XGaEAA_utV.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 403,
+           "w": 720,
+           "x": 0,
+           "y": 157
+          },
+          {
+           "h": 560,
+           "w": 560,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 560,
+           "w": 491,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 560,
+           "w": 280,
+           "x": 21,
+           "y": 0
+          },
+          {
+           "h": 560,
+           "w": 720,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 560,
+         "width": 720
+        },
+        "sizes": {
+         "large": {
+          "h": 560,
+          "resize": "fit",
+          "w": 720
+         },
+         "medium": {
+          "h": 560,
+          "resize": "fit",
+          "w": 720
+         },
+         "small": {
+          "h": 529,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/o44sfjAYvP"
+       },
+       {
+        "display_url": "pic.x.com/o44sfjAYvP",
+        "expanded_url": "https://x.com/syahrifalanwar/status/2113873856733872565/photo/2",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113873758595481600",
+        "indices": [
+         53,
+         76
+        ],
+        "media_key": "3_2113873758595481600",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113873758595481600"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVX8-9EagAAkb3W.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 337,
+           "w": 601,
+           "x": 0,
+           "y": 57
+          },
+          {
+           "h": 599,
+           "w": 599,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 599,
+           "w": 525,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 599,
+           "w": 300,
+           "x": 75,
+           "y": 0
+          },
+          {
+           "h": 599,
+           "w": 601,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 599,
+         "width": 601
+        },
+        "sizes": {
+         "large": {
+          "h": 599,
+          "resize": "fit",
+          "w": 601
+         },
+         "medium": {
+          "h": 599,
+          "resize": "fit",
+          "w": 601
+         },
+         "small": {
+          "h": 599,
+          "resize": "fit",
+          "w": 601
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/o44sfjAYvP"
+       },
+       {
+        "display_url": "pic.x.com/o44sfjAYvP",
+        "expanded_url": "https://x.com/syahrifalanwar/status/2113873856733872565/photo/3",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113873844801015808",
+        "indices": [
+         53,
+         76
+        ],
+        "media_key": "3_2113873844801015808",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113873844801015808"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVX9D-NakAAcBJi.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 411,
+           "w": 734,
+           "x": 0,
+           "y": 42
+          },
+          {
+           "h": 734,
+           "w": 734,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 762,
+           "w": 668,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 762,
+           "w": 381,
+           "x": 19,
+           "y": 0
+          },
+          {
+           "h": 762,
+           "w": 734,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 762,
+         "width": 734
+        },
+        "sizes": {
+         "large": {
+          "h": 762,
+          "resize": "fit",
+          "w": 734
+         },
+         "medium": {
+          "h": 762,
+          "resize": "fit",
+          "w": 734
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 655
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/o44sfjAYvP"
+       }
+      ],
+      "user_mentions": [
+       {
+        "id_str": "3021558506",
+        "indices": [
+         0,
+         13
+        ],
+        "name": "Raymond Chin",
+        "screen_name": "raymondchins"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113949663145640280",
+    "url": "https://x.com/kyassaba_mu/status/2113949663145640280",
+    "twitterUrl": "https://twitter.com/kyassaba_mu/status/2113949663145640280",
+    "text": "@__r17x Sekarang udah ada jasa timpa code ya?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 119,
+    "createdAt": "Sat Oct 24 11:04:09 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113889858016194862",
+    "conversationId": "2113889858016194862",
+    "inReplyToUserId": "443851812",
+    "inReplyToUsername": "__r17x",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kyassaba_mu",
+     "url": "https://x.com/kyassaba_mu",
+     "twitterUrl": "https://twitter.com/kyassaba_mu",
+     "id": "1496745881726382080",
+     "name": "Mu mun",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1496745960650657792/vh6VvPp6_normal.png",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 0,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Feb 24 07:16:59 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1418,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 19,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "443851812",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "r17𝕏",
+       "screen_name": "__r17x"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-xZvO___MLAAIAAAAwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFJZFZndWdRVnN4TGgxV1FnUzQya0ZZCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

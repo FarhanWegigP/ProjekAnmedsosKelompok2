@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "notproton_spasi_in_20261023T0000",
+  "label": "notproton_spasi_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((\"not proton\" OR \"bridge play\" OR notprotonnot) lang:in) since_time:1792688400 until_time:1792774800",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T09:41:13Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113646257310990462",
+    "url": "https://x.com/peteripung/status/2113646257310990462",
+    "twitterUrl": "https://twitter.com/peteripung/status/2113646257310990462",
+    "text": "@orpheuskaze Bener, cuma reverse engine tapi diclaim native. Ancrit bgt padahal masih pake layer not proton, ada² sj. Native mah bahasanya lgsg ke kernel, ngapain perlu diterjemahin njir",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 23,
+    "quoteCount": 0,
+    "viewCount": 9508,
+    "createdAt": "Fri Oct 23 14:58:32 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2113644940366655836",
+    "conversationId": "2113644940366655836",
+    "displayTextRange": [
+     13,
+     186
+    ],
+    "inReplyToUserId": "1915345296017727488",
+    "inReplyToUsername": "orpheuskaze",
+    "author": {
+     "type": "user",
+     "userName": "peteripung",
+     "url": "https://x.com/peteripung",
+     "twitterUrl": "https://twitter.com/peteripung",
+     "id": "1100457096103882752",
+     "name": "Peter Ipung",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108507547296804864/GvKlLWQn_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1100457096103882752/1791537380",
+     "description": "",
+     "location": "Astral Express",
+     "followers": 590,
+     "following": 290,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Feb 26 18:06:31 +0000 2019",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2556,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 285,
+     "statusesCount": 2881,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Hi there, want a cup of coffee?",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "peteripung.vercel.app",
+          "expanded_url": "https://peteripung.vercel.app/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/3Oo5AIy3iT"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVUuEovbAH4KAAIdVS4Si9sAfgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb-7WXQAnEAoABh1v7tZc_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRWUzRTaTlzQWZnPT0AAA"
+ }
+}

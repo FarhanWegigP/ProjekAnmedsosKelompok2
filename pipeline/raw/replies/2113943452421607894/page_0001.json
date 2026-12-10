@@ -1,0 +1,1092 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113943452421607894",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113943452421607894",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:33:24Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113820314681610304",
+    "url": "https://x.com/lowcigar/status/2113820314681610304",
+    "twitterUrl": "https://twitter.com/lowcigar/status/2113820314681610304",
+    "text": "be raymond chins:\n\n- vibecoded a fork without understanding the upstream project context\n- got called out by the maintainer\n- proceeded to reply with AI slop   \n\nyep raymond chins is just a meatproxy guy. https://t.co/3JCbhtBRS0",
+    "source": "",
+    "retweetCount": 26,
+    "replyCount": 7,
+    "likeCount": 135,
+    "quoteCount": 0,
+    "viewCount": 4758,
+    "createdAt": "Sat Oct 24 02:30:10 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 11,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113820314681610304",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lowcigar",
+     "url": "https://x.com/lowcigar",
+     "twitterUrl": "https://twitter.com/lowcigar",
+     "id": "2087971219329241088",
+     "name": "jace",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2107339227394674688/TbxEqiJ7_normal.jpg",
+     "coverPicture": "",
+     "description": "im 87% smarter than u",
+     "location": "",
+     "followers": 2,
+     "following": 1,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Aug 13 18:36:13 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 189,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 103,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/3JCbhtBRS0",
+       "expanded_url": "https://x.com/lowcigar/status/2113820314681610304/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 172,
+           "w": 172,
+           "x": 11,
+           "y": 1007
+          },
+          {
+           "h": 226,
+           "w": 226,
+           "x": 498,
+           "y": 1063
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 123,
+           "w": 123,
+           "x": 7,
+           "y": 720
+          },
+          {
+           "h": 161,
+           "w": 161,
+           "x": 356,
+           "y": 760
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 172,
+           "w": 172,
+           "x": 11,
+           "y": 1007
+          },
+          {
+           "h": 226,
+           "w": 226,
+           "x": 498,
+           "y": 1063
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 69,
+           "w": 69,
+           "x": 4,
+           "y": 408
+          },
+          {
+           "h": 91,
+           "w": 91,
+           "x": 201,
+           "y": 430
+          }
+         ]
+        }
+       },
+       "id_str": "2113819527515688965",
+       "indices": [
+        205,
+        228
+       ],
+       "media_key": "3_2113819527515688965",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113819527515688965"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXLqSjbUAUU8rZ.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 940,
+          "w": 1678,
+          "x": 0,
+          "y": 243
+         },
+         {
+          "h": 1380,
+          "w": 1380,
+          "x": 298,
+          "y": 0
+         },
+         {
+          "h": 1380,
+          "w": 1211,
+          "x": 467,
+          "y": 0
+         },
+         {
+          "h": 1380,
+          "w": 690,
+          "x": 988,
+          "y": 0
+         },
+         {
+          "h": 1380,
+          "w": 1678,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1380,
+        "width": 1678
+       },
+       "sizes": {
+        "large": {
+         "h": 1380,
+         "resize": "fit",
+         "w": 1678
+        },
+        "medium": {
+         "h": 987,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 559,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/3JCbhtBRS0"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/3JCbhtBRS0",
+       "expanded_url": "https://x.com/lowcigar/status/2113820314681610304/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 172,
+           "w": 172,
+           "x": 11,
+           "y": 1007
+          },
+          {
+           "h": 226,
+           "w": 226,
+           "x": 498,
+           "y": 1063
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 123,
+           "w": 123,
+           "x": 7,
+           "y": 720
+          },
+          {
+           "h": 161,
+           "w": 161,
+           "x": 356,
+           "y": 760
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 172,
+           "w": 172,
+           "x": 11,
+           "y": 1007
+          },
+          {
+           "h": 226,
+           "w": 226,
+           "x": 498,
+           "y": 1063
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 69,
+           "w": 69,
+           "x": 4,
+           "y": 408
+          },
+          {
+           "h": 91,
+           "w": 91,
+           "x": 201,
+           "y": 430
+          }
+         ]
+        }
+       },
+       "id_str": "2113819527515688965",
+       "indices": [
+        205,
+        228
+       ],
+       "media_key": "3_2113819527515688965",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113819527515688965"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXLqSjbUAUU8rZ.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 940,
+          "w": 1678,
+          "x": 0,
+          "y": 243
+         },
+         {
+          "h": 1380,
+          "w": 1380,
+          "x": 298,
+          "y": 0
+         },
+         {
+          "h": 1380,
+          "w": 1211,
+          "x": 467,
+          "y": 0
+         },
+         {
+          "h": 1380,
+          "w": 690,
+          "x": 988,
+          "y": 0
+         },
+         {
+          "h": 1380,
+          "w": 1678,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1380,
+        "width": 1678
+       },
+       "sizes": {
+        "large": {
+         "h": 1380,
+         "resize": "fit",
+         "w": 1678
+        },
+        "medium": {
+         "h": 987,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 559,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/3JCbhtBRS0"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113622052536229942",
+     "url": "https://x.com/depapp/status/2113622052536229942",
+     "twitterUrl": "https://twitter.com/depapp/status/2113622052536229942",
+     "text": "oh jadi ini tekbro yang lagi rame-rame itu?\nhttps://t.co/MabugjNEJ6 https://t.co/lABIavDXeB",
+     "source": "",
+     "retweetCount": 148,
+     "replyCount": 53,
+     "likeCount": 1824,
+     "quoteCount": 23,
+     "viewCount": 136032,
+     "createdAt": "Fri Oct 23 13:22:21 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 565,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113622052536229942",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "depapp",
+      "url": "https://x.com/depapp",
+      "twitterUrl": "https://twitter.com/depapp",
+      "id": "82809974",
+      "name": "depa |-/",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1583839848653156352/qXXxOn80_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/82809974/1786801317",
+      "description": "Up the Boro",
+      "location": "Cianjur, Indonesia",
+      "followers": 2550,
+      "following": 1310,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Fri Oct 16 05:47:47 +0000 2009",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "pamerin.id",
+          "expanded_url": "https://pamerin.id",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/QUgU4kfJvD"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 1291,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 615,
+      "statusesCount": 8708,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2091693510886072735"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/lABIavDXeB",
+        "expanded_url": "https://x.com/depapp/status/2113622052536229942/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 145,
+            "w": 145,
+            "x": 37,
+            "y": 78
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 90,
+            "w": 90,
+            "x": 23,
+            "y": 48
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 145,
+            "w": 145,
+            "x": 37,
+            "y": 78
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 51,
+            "w": 51,
+            "x": 13,
+            "y": 27
+           }
+          ]
+         }
+        },
+        "id_str": "2113621467770617856",
+        "indices": [
+         68,
+         91
+        ],
+        "media_key": "3_2113621467770617856",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113621467770617856"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVUXhsgbgAAORX0.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 334,
+           "w": 596,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 334,
+           "w": 334,
+           "x": 71,
+           "y": 0
+          },
+          {
+           "h": 334,
+           "w": 293,
+           "x": 92,
+           "y": 0
+          },
+          {
+           "h": 334,
+           "w": 167,
+           "x": 155,
+           "y": 0
+          },
+          {
+           "h": 334,
+           "w": 1914,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 334,
+         "width": 1914
+        },
+        "sizes": {
+         "large": {
+          "h": 334,
+          "resize": "fit",
+          "w": 1914
+         },
+         "medium": {
+          "h": 209,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 119,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/lABIavDXeB"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/lABIavDXeB",
+        "expanded_url": "https://x.com/depapp/status/2113622052536229942/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 145,
+            "w": 145,
+            "x": 37,
+            "y": 78
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 90,
+            "w": 90,
+            "x": 23,
+            "y": 48
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 145,
+            "w": 145,
+            "x": 37,
+            "y": 78
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 51,
+            "w": 51,
+            "x": 13,
+            "y": 27
+           }
+          ]
+         }
+        },
+        "id_str": "2113621467770617856",
+        "indices": [
+         68,
+         91
+        ],
+        "media_key": "3_2113621467770617856",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113621467770617856"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVUXhsgbgAAORX0.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 334,
+           "w": 596,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 334,
+           "w": 334,
+           "x": 71,
+           "y": 0
+          },
+          {
+           "h": 334,
+           "w": 293,
+           "x": 92,
+           "y": 0
+          },
+          {
+           "h": 334,
+           "w": 167,
+           "x": 155,
+           "y": 0
+          },
+          {
+           "h": 334,
+           "w": 1914,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 334,
+         "width": 1914
+        },
+        "sizes": {
+         "large": {
+          "h": 334,
+          "resize": "fit",
+          "w": 1914
+         },
+         "medium": {
+          "h": 209,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 119,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/lABIavDXeB"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "github.com/raymondchins/B…",
+        "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+        "indices": [
+         44,
+         67
+        ],
+        "url": "https://t.co/MabugjNEJ6"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113936623075541331",
+    "url": "https://x.com/lortlimbah/status/2113936623075541331",
+    "twitterUrl": "https://twitter.com/lortlimbah/status/2113936623075541331",
+    "text": "@lowcigar niatnya bagus. repo aslinya pengokop crossover yang bayar . bikin versi notproton yang bisa pake wine jadi gratis . lagian crossover itu wine versi bayar / komersialisasi kurang lebih . ini enaknya open source mesti. lu gak suka?. ya fork aja",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 261,
+    "createdAt": "Sat Oct 24 10:12:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113820314681610304",
+    "conversationId": "2113820314681610304",
+    "inReplyToUserId": "2087971219329241088",
+    "inReplyToUsername": "lowcigar",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lortlimbah",
+     "url": "https://x.com/lortlimbah",
+     "twitterUrl": "https://twitter.com/lortlimbah",
+     "id": "1704773600937644032",
+     "name": "muhammad cikadap",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2087725796475777024/MEYYLCV9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1704773600937644032/1786587723",
+     "description": "",
+     "location": "Cibaduyut",
+     "followers": 130,
+     "following": 19,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Sep 21 08:25:14 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@lortlimbah?si…",
+         "expanded_url": "https://youtube.com/@lortlimbah?si=QbRNLio75d0Kytzy",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ABBdNpEiMd"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 14,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 48,
+     "statusesCount": 508,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2087971219329241088",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "jace",
+       "screen_name": "lowcigar"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113940225793946099",
+    "url": "https://x.com/lowcigar/status/2113940225793946099",
+    "twitterUrl": "https://twitter.com/lowcigar/status/2113940225793946099",
+    "text": "@lortlimbah duh lu dongo",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 240,
+    "createdAt": "Sat Oct 24 10:26:39 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113936623075541331",
+    "conversationId": "2113820314681610304",
+    "inReplyToUserId": "1704773600937644032",
+    "inReplyToUsername": "lortlimbah",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lowcigar",
+     "url": "https://x.com/lowcigar",
+     "twitterUrl": "https://twitter.com/lowcigar",
+     "id": "2087971219329241088",
+     "name": "jace",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2107339227394674688/TbxEqiJ7_normal.jpg",
+     "coverPicture": "",
+     "description": "im 87% smarter than u",
+     "location": "",
+     "followers": 2,
+     "following": 1,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Aug 13 18:36:13 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 189,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 103,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1704773600937644032",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "muhammad cikadap",
+       "screen_name": "lortlimbah"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113943452421607894",
+    "url": "https://x.com/lortlimbah/status/2113943452421607894",
+    "twitterUrl": "https://twitter.com/lortlimbah/status/2113943452421607894",
+    "text": "@lowcigar itu lisensi GPL juga lagian. artinya bebas diubah selama perubahannya sama2 GPL juga",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 125,
+    "createdAt": "Sat Oct 24 10:39:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113940225793946099",
+    "conversationId": "2113820314681610304",
+    "inReplyToUserId": "2087971219329241088",
+    "inReplyToUsername": "lowcigar",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lortlimbah",
+     "url": "https://x.com/lortlimbah",
+     "twitterUrl": "https://twitter.com/lortlimbah",
+     "id": "1704773600937644032",
+     "name": "muhammad cikadap",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2087725796475777024/MEYYLCV9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1704773600937644032/1786587723",
+     "description": "",
+     "location": "Cibaduyut",
+     "followers": 130,
+     "following": 19,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Sep 21 08:25:14 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@lortlimbah?si…",
+         "expanded_url": "https://youtube.com/@lortlimbah?si=QbRNLio75d0Kytzy",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ABBdNpEiMd"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 14,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 48,
+     "statusesCount": 508,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2087971219329241088",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "jace",
+       "screen_name": "lowcigar"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114021151047602257",
+    "url": "https://x.com/__gimmelatte/status/2114021151047602257",
+    "twitterUrl": "https://twitter.com/__gimmelatte/status/2114021151047602257",
+    "text": "@lortlimbah @lowcigar duh lu dongo",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 16,
+    "createdAt": "Sat Oct 24 15:48:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113943452421607894",
+    "conversationId": "2113820314681610304",
+    "inReplyToUserId": "1704773600937644032",
+    "inReplyToUsername": "lortlimbah",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "__gimmelatte",
+     "url": "https://x.com/__gimmelatte",
+     "twitterUrl": "https://twitter.com/__gimmelatte",
+     "id": "2055663012376428544",
+     "name": "📚🎮🧑‍💻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101272929845882881/ih4ge26R_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "127.0.0.1",
+     "followers": 4,
+     "following": 16,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat May 16 14:54:14 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1665,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 30,
+     "statusesCount": 1013,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2107893624432414880"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1704773600937644032",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "muhammad cikadap",
+       "screen_name": "lortlimbah"
+      },
+      {
+       "id_str": "2087971219329241088",
+       "indices": [
+        12,
+        21
+       ],
+       "name": "jace",
+       "screen_name": "lowcigar"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_D2D9__9ULAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFZjeGdiNW9RUUIxV05paVlHMEZUSFZZNWIycmJjZk1kVm9NSlM5clFVUjFXUEY2czJsSFcIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

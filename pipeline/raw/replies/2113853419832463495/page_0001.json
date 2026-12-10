@@ -1,0 +1,545 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113853419832463495",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113853419832463495",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:32:13Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113853419832463495",
+    "url": "https://x.com/Nandapagi/status/2113853419832463495",
+    "twitterUrl": "https://twitter.com/Nandapagi/status/2113853419832463495",
+    "text": "Budaya \"kalo mau pake, tau diri\" itu juga reflected di open source\nTapi yg ngga tau diri juga banyak, itu startup2 middle, corporate yg \"kalo gratis ngapain bayar\", semuanya ngga tau diri",
+    "source": "Twitter Web App",
+    "retweetCount": 5,
+    "replyCount": 4,
+    "likeCount": 55,
+    "quoteCount": 1,
+    "viewCount": 2602,
+    "createdAt": "Sat Oct 24 04:41:43 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 9,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113853419832463495",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Nandapagi",
+     "url": "https://x.com/Nandapagi",
+     "twitterUrl": "https://twitter.com/Nandapagi",
+     "id": "313178249",
+     "name": "Nanda",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1848554988454481921/GX44YAyU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/313178249/1678796183",
+     "description": "+10Y software eng yapper, suka stress karena terlalu helpful dikantor, bikin silo yg ngga perlu, intinya saya skill issue",
+     "location": "Yogyakarta, Indonesia",
+     "followers": 2456,
+     "following": 384,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Jun 08 08:02:18 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "adplist.org/mentors/nanda-…",
+         "expanded_url": "https://adplist.org/mentors/nanda-nugraha",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fbgf3ej0Pu"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1052,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 889,
+     "statusesCount": 9417,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1034462052025155584"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113953453693346162",
+    "url": "https://x.com/dr_sensor/status/2113953453693346162",
+    "twitterUrl": "https://twitter.com/dr_sensor/status/2113953453693346162",
+    "text": "@Nandapagi ga ada inisiatif jadi kontributor atau minimal beli membership\n(maunya jadi partner buat sertifikasi 😓)",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 1,
+    "viewCount": 763,
+    "createdAt": "Sat Oct 24 11:19:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113853419832463495",
+    "conversationId": "2113853419832463495",
+    "inReplyToUserId": "313178249",
+    "inReplyToUsername": "Nandapagi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "dr_sensor",
+     "url": "https://x.com/dr_sensor",
+     "twitterUrl": "https://twitter.com/dr_sensor",
+     "id": "1025331659363610624",
+     "name": "૮༼⚆︿⚆༽つ #janganprabowolagi #nottrumpagain",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1025332416213184512/IrqFl_ob_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1025331659363610624/1674025714",
+     "description": "former FW & SW Eng, now I&C Eng.\n#!/bin/sh ‹self delete account after follow›",
+     "location": "muterin Jateng",
+     "followers": 338,
+     "following": 2368,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Aug 03 10:44:52 +0000 2018",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fosstodon.org/@drsensor",
+         "expanded_url": "https://fosstodon.org/@drsensor",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/6s8eeB2ZIb"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 25320,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1002,
+     "statusesCount": 12402,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2113775233584988496"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "313178249",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Nanda",
+       "screen_name": "Nandapagi"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113880811397423391",
+    "url": "https://x.com/ZacharyIndy/status/2113880811397423391",
+    "twitterUrl": "https://twitter.com/ZacharyIndy/status/2113880811397423391",
+    "text": "@Nandapagi https://t.co/4KkIyx0qAb",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 216,
+    "createdAt": "Sat Oct 24 06:30:34 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113853419832463495",
+    "conversationId": "2113853419832463495",
+    "inReplyToUserId": "313178249",
+    "inReplyToUsername": "Nandapagi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ZacharyIndy",
+     "url": "https://x.com/ZacharyIndy",
+     "twitterUrl": "https://twitter.com/ZacharyIndy",
+     "id": "852928428",
+     "name": "Zachary Indy",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1302589681867997184/Gac6f0j1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/852928428/1599396536",
+     "description": "Pro Bono Publicieo",
+     "location": "",
+     "followers": 121,
+     "following": 144,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Sep 29 14:02:09 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13926,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 793,
+     "statusesCount": 11872,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "instagram.com/reels/Dex8OmzT…",
+       "expanded_url": "https://www.instagram.com/reels/Dex8OmzT4yv/",
+       "indices": [
+        11,
+        34
+       ],
+       "url": "https://t.co/4KkIyx0qAb"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "313178249",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Nanda",
+       "screen_name": "Nandapagi"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113878166540542391",
+    "url": "https://x.com/sipalinggrowth/status/2113878166540542391",
+    "twitterUrl": "https://twitter.com/sipalinggrowth/status/2113878166540542391",
+    "text": "@Nandapagi Ada juga perusahaan yang umurnya udah 8-10 tahu yang masih begitu. Maunya gratis. Tapi kalau bosnya ngomongin koneksi, bacotnya udah kayak yang paling keren. Ngomongon HIPMI lah, ngomongin Funding-funding sulap lah. Tapi ya gitu, bayar tools buat dukung kerjaan ngarepin gratis wk",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 299,
+    "createdAt": "Sat Oct 24 06:20:03 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113853419832463495",
+    "conversationId": "2113853419832463495",
+    "inReplyToUserId": "313178249",
+    "inReplyToUsername": "Nandapagi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "sipalinggrowth",
+     "url": "https://x.com/sipalinggrowth",
+     "twitterUrl": "https://twitter.com/sipalinggrowth",
+     "id": "1965386765386289152",
+     "name": "hafiz usman",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1965387150578647041/1AUB8-zh_normal.png",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1965386765386289152/1786946693",
+     "description": "UI/UX - Man Utd Fans",
+     "location": "",
+     "followers": 10,
+     "following": 158,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Sep 09 12:09:46 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 594,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 34,
+     "statusesCount": 2993,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "313178249",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Nanda",
+       "screen_name": "Nandapagi"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113883698689130776",
+    "url": "https://x.com/Nandapagi/status/2113883698689130776",
+    "twitterUrl": "https://twitter.com/Nandapagi/status/2113883698689130776",
+    "text": "@sipalinggrowth well, pill pahitnya, justru itu yg ngasih kita uang / kerjaan\n\nwe live on top of other's thankless work",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 259,
+    "createdAt": "Sat Oct 24 06:42:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113878166540542391",
+    "conversationId": "2113853419832463495",
+    "inReplyToUserId": "1965386765386289152",
+    "inReplyToUsername": "sipalinggrowth",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Nandapagi",
+     "url": "https://x.com/Nandapagi",
+     "twitterUrl": "https://twitter.com/Nandapagi",
+     "id": "313178249",
+     "name": "Nanda",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1848554988454481921/GX44YAyU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/313178249/1678796183",
+     "description": "+10Y software eng yapper, suka stress karena terlalu helpful dikantor, bikin silo yg ngga perlu, intinya saya skill issue",
+     "location": "Yogyakarta, Indonesia",
+     "followers": 2456,
+     "following": 384,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Jun 08 08:02:18 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "adplist.org/mentors/nanda-…",
+         "expanded_url": "https://adplist.org/mentors/nanda-nugraha",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fbgf3ej0Pu"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1052,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 889,
+     "statusesCount": 9417,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1034462052025155584"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1965386765386289152",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "hafiz usman",
+       "screen_name": "sipalinggrowth"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113854545612923199",
+    "url": "https://x.com/Nandapagi/status/2113854545612923199",
+    "twitterUrl": "https://twitter.com/Nandapagi/status/2113854545612923199",
+    "text": "Raymod adalah refleksi kita 🤝",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 378,
+    "createdAt": "Sat Oct 24 04:46:11 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113853419832463495",
+    "conversationId": "2113853419832463495",
+    "inReplyToUserId": "313178249",
+    "inReplyToUsername": "Nandapagi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Nandapagi",
+     "url": "https://x.com/Nandapagi",
+     "twitterUrl": "https://twitter.com/Nandapagi",
+     "id": "313178249",
+     "name": "Nanda",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1848554988454481921/GX44YAyU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/313178249/1678796183",
+     "description": "+10Y software eng yapper, suka stress karena terlalu helpful dikantor, bikin silo yg ngga perlu, intinya saya skill issue",
+     "location": "Yogyakarta, Indonesia",
+     "followers": 2456,
+     "following": 384,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Jun 08 08:02:18 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "adplist.org/mentors/nanda-…",
+         "expanded_url": "https://adplist.org/mentors/nanda-nugraha",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fbgf3ej0Pu"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1052,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 889,
+     "statusesCount": 9417,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1034462052025155584"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAIPeq__9ULAAIAAABcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFZZFZnRCtIeHBodHgxV1JYZEhHaUZ5SFZZRFplemJvUjhkVmV1Q2NocGhQeDFWNm54VVc5Q0hIVllHQml6YXdSZz0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

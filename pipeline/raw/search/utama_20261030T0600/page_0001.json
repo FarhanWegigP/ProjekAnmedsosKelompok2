@@ -1,0 +1,626 @@
+{
+ "meta": {
+  "kind": "search",
+  "job_id": "utama_20261030T0600",
+  "label": "utama",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(bridgeplay OR notproton OR \"raymond chin\" OR raymondchins) since_time:1793314800 until_time:1793336400",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T01:52:25Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2116021022835216603",
+    "url": "https://x.com/RoundtableSpace/status/2116021022835216603",
+    "twitterUrl": "https://twitter.com/RoundtableSpace/status/2116021022835216603",
+    "text": "Your Mac can now play Windows-only Steam games, right inside the Steam you already use. Same library, same Play button, free.\n\nBridgeplay runs them on Wine and Apple's Game Porting Toolkit:\n→ DirectX 11 and 12 run on your Mac's GPU\n→ games see DLSS, and Apple's MetalFX handles it\n→ experimental frame generation, up to 3x the frames\n→ any controller works: DualSense, Xbox and more\n→ a guided setup, no bottles, no second launcher\n\nNeeds an Apple Silicon Mac.\nhttps://t.co/Mvp3NqFGSo",
+    "source": "",
+    "retweetCount": 3,
+    "replyCount": 5,
+    "likeCount": 72,
+    "quoteCount": 0,
+    "viewCount": 49890,
+    "createdAt": "Fri Oct 30 04:15:00 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 38,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2116021022835216603",
+    "displayTextRange": [
+     0,
+     277
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "RoundtableSpace",
+     "url": "https://x.com/RoundtableSpace",
+     "twitterUrl": "https://twitter.com/RoundtableSpace",
+     "id": "1536693901230321666",
+     "name": "0xMarioNawfal",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2012162102283407360/U-fPj6wg_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1536693901230321666/1706150593",
+     "description": "",
+     "location": "",
+     "followers": 274535,
+     "following": 6267,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Jun 14 12:56:16 +0000 2022",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 227417,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 35185,
+     "statusesCount": 46239,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "The Roundtable Show’s Official Account",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "roundtable.live",
+          "expanded_url": "http://roundtable.live",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/AdJg0sXD0n"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {
+     "binding_values": [
+      {
+       "key": "photo_image_full_size_large",
+       "value": {
+        "image_value": {
+         "height": 419,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=800x419",
+         "width": 800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image",
+       "value": {
+        "image_value": {
+         "height": 200,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=400x400",
+         "width": 400
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "description",
+       "value": {
+        "string_value": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit - raymondchins/Bridgeplay",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "domain",
+       "value": {
+        "string_value": "github.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_large",
+       "value": {
+        "image_value": {
+         "height": 300,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=600x600",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_small",
+       "value": {
+        "image_value": {
+         "height": 202,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=386x202",
+         "width": 386
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_original",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "site",
+       "value": {
+        "scribe_key": "publisher_id",
+        "type": "USER",
+        "user_value": {
+         "id_str": "13334762",
+         "path": []
+        }
+       }
+      },
+      {
+       "key": "photo_image_full_size_small",
+       "value": {
+        "image_value": {
+         "height": 202,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=386x202",
+         "width": 386
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_large",
+       "value": {
+        "image_value": {
+         "height": 419,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=800x419",
+         "width": 800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_small",
+       "value": {
+        "image_value": {
+         "height": 72,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=144x144",
+         "width": 144
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_x_large",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_original",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_alt_text",
+       "value": {
+        "string_value": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit - raymondchins/Bridgeplay",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "vanity_url",
+       "value": {
+        "scribe_key": "vanity_url",
+        "string_value": "github.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "photo_image_full_size",
+       "value": {
+        "image_value": {
+         "height": 314,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=600x314",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_alt_text",
+       "value": {
+        "string_value": "Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers' Wine and Apple's Game Porting Toolkit - raymondchins/Bridgeplay",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 91.7,
+           "rgb": {
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          },
+          {
+           "percentage": 1.93,
+           "rgb": {
+            "blue": 64,
+            "green": 45,
+            "red": 194
+           }
+          },
+          {
+           "percentage": 1.57,
+           "rgb": {
+            "blue": 68,
+            "green": 68,
+            "red": 68
+           }
+          },
+          {
+           "percentage": 1.07,
+           "rgb": {
+            "blue": 142,
+            "green": 131,
+            "red": 219
+           }
+          },
+          {
+           "percentage": 0.95,
+           "rgb": {
+            "blue": 190,
+            "green": 185,
+            "red": 122
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "title",
+       "value": {
+        "string_value": "GitHub - raymondchins/Bridgeplay: Free fork of NotProton: Windows Steam games in Mac Steam, on...",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "summary_photo_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 91.7,
+           "rgb": {
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          },
+          {
+           "percentage": 1.93,
+           "rgb": {
+            "blue": 64,
+            "green": 45,
+            "red": 194
+           }
+          },
+          {
+           "percentage": 1.57,
+           "rgb": {
+            "blue": 68,
+            "green": 68,
+            "red": 68
+           }
+          },
+          {
+           "percentage": 1.07,
+           "rgb": {
+            "blue": 142,
+            "green": 131,
+            "red": 219
+           }
+          },
+          {
+           "percentage": 0.95,
+           "rgb": {
+            "blue": 190,
+            "green": 185,
+            "red": 122
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "summary_photo_image_x_large",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image",
+       "value": {
+        "image_value": {
+         "height": 314,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=600x314",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 91.7,
+           "rgb": {
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          },
+          {
+           "percentage": 1.93,
+           "rgb": {
+            "blue": 64,
+            "green": 45,
+            "red": 194
+           }
+          },
+          {
+           "percentage": 1.57,
+           "rgb": {
+            "blue": 68,
+            "green": 68,
+            "red": 68
+           }
+          },
+          {
+           "percentage": 1.07,
+           "rgb": {
+            "blue": 142,
+            "green": 131,
+            "red": 219
+           }
+          },
+          {
+           "percentage": 0.95,
+           "rgb": {
+            "blue": 190,
+            "green": 185,
+            "red": 122
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "photo_image_full_size_x_large",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "card_url",
+       "value": {
+        "scribe_key": "card_url",
+        "string_value": "https://t.co/Mvp3NqFGSo",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "summary_photo_image_original",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120415082970562560/n0lYetL5?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      }
+     ],
+     "card_platform": {
+      "platform": {
+       "audience": {
+        "name": "production"
+       },
+       "device": {
+        "name": "Swift",
+        "version": "12"
+       }
+      }
+     },
+     "name": "summary_large_image",
+     "url": "https://t.co/Mvp3NqFGSo",
+     "user_refs_results": [
+      {
+       "result": {
+        "__typename": "User",
+        "action_counts": {
+         "favorites_count": 9113
+        },
+        "affiliates_highlighted_label": {},
+        "avatar": {
+         "image_url": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_normal.jpg"
+        },
+        "banner": {
+         "image_url": "https://pbs.twimg.com/profile_banners/13334762/1780668208"
+        },
+        "core": {
+         "created_at": "Mon Feb 11 04:41:50 +0000 2008",
+         "name": "GitHub",
+         "screen_name": "github"
+        },
+        "dm_permissions": {
+         "can_dm": true
+        },
+        "follow_request_sent": false,
+        "grok_translated_bio_with_availability": {
+         "is_available": false
+        },
+        "has_graduated_access": true,
+        "id": "VXNlcjoxMzMzNDc2Mg==",
+        "is_blue_verified": true,
+        "location": {
+         "location": "San Francisco, CA"
+        },
+        "media_permissions": {
+         "can_media_tag": true
+        },
+        "notifications_settings": {
+         "notifications_enabled": false
+        },
+        "parody_commentary_fan_label": "None",
+        "pinned_items": {
+         "tweet_ids_str": [
+          "2115480207469560109"
+         ]
+        },
+        "possibly_sensitive": false,
+        "privacy": {
+         "protected": false
+        },
+        "profile_bio": {
+         "description": "The AI-powered developer platform to build, scale, and deliver secure software.",
+         "entities": {
+          "description": {},
+          "url": {
+           "urls": [
+            {
+             "display_url": "github.com",
+             "expanded_url": "http://github.com",
+             "indices": [
+              0,
+              23
+             ],
+             "url": "https://t.co/bbJgfyzKzp"
+            }
+           ]
+          }
+         }
+        },
+        "profile_description_language": "en",
+        "profile_image_shape": "Square",
+        "profile_metadata": {
+         "profile_interstitial_type": ""
+        },
+        "profile_translation": {
+         "translator_type": "none"
+        },
+        "relationship_counts": {
+         "followers": 2738173,
+         "following": 335
+        },
+        "relationship_perspectives": {
+         "blocked_by": false,
+         "blocking": false,
+         "followed_by": false,
+         "following": false,
+         "live_following": false,
+         "muting": false
+        },
+        "rest_id": "13334762",
+        "super_follow_eligible": false,
+        "super_followed_by": false,
+        "super_following": false,
+        "tweet_counts": {
+         "media_tweets": 3191,
+         "tweets": 11071
+        },
+        "verification": {
+         "verified": false,
+         "verified_type": "Business"
+        },
+        "website": {
+         "url": "https://t.co/bbJgfyzKzp"
+        }
+       }
+      }
+     ]
+    },
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "http://github.com/raymondchins/Bridgeplay",
+       "indices": [
+        461,
+        484
+       ],
+       "url": "https://t.co/Mvp3NqFGSo"
+      }
+     ],
+     "user_mentions": []
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHV2d6LtaENsKAAIdXZ3ou1oQ2wAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb4OH5AAnEAoABh1vg4fj_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRYWjNvdTFvUTJ3PT0AAA"
+ }
+}

@@ -1,0 +1,791 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114224995547447528",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114224995547447528",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:07:14Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113946530847535549",
+    "url": "https://x.com/txtpersahaman/status/2113946530847535549",
+    "twitterUrl": "https://twitter.com/txtpersahaman/status/2113946530847535549",
+    "text": "raymond chin lagi panen hujatan dari komunitas techbro gara-gara proyek bridgeplay yang dia klaim sebagai ai os\n\nmasalah bermula pas anak-anak developer ngecek repo github miliknya dan nemu kodenya plek ketiplek sama proyek bikinan notprotonnot\n\nbukan cuma perkara forking biasa, dia dituding nge-clone proyek terus nyuruh ai nimpah semua branding pengembang aslinya tanpa atribusi awal\n\nklaim built by me langsung rontok pas issue nomor 79 meledak di github dan nunjukin jejak pergantian lisensi yang baru ditambahin belakangan\n\nsecara hukum lisensi open source emang abu-abu buat dipidana, tapi comot mentah karya orang terus digratisin tanpa kontribusi balik jelas bikin komunitas di internet geram\n\nnetizen manfaatin isu ini dengan ngaitin citra dia yang selama ini getol ngomongin soal integritas dan keadilan pemerintah indo",
+    "source": "",
+    "retweetCount": 65,
+    "replyCount": 40,
+    "likeCount": 658,
+    "quoteCount": 11,
+    "viewCount": 207967,
+    "createdAt": "Sat Oct 24 10:51:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 157,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113946530847535549",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "txtpersahaman",
+     "url": "https://x.com/txtpersahaman",
+     "twitterUrl": "https://twitter.com/txtpersahaman",
+     "id": "1132503272072212480",
+     "name": "Txt dari Saham",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2039334948008845312/85aJXMJO_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1132503272072212480/1775050628",
+     "description": "mau kaya dari saham",
+     "location": "",
+     "followers": 10798,
+     "following": 4625,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun May 26 04:26:35 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 71477,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1884,
+     "statusesCount": 14494,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/PYO15yuNFT",
+       "expanded_url": "https://x.com/txtpersahaman/status/2113946530847535549/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 111,
+           "w": 111,
+           "x": 83,
+           "y": 27
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 65,
+           "w": 65,
+           "x": 49,
+           "y": 15
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 123,
+           "w": 123,
+           "x": 92,
+           "y": 30
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 37,
+           "w": 37,
+           "x": 27,
+           "y": 9
+          }
+         ]
+        }
+       },
+       "id_str": "2113946509805064192",
+       "indices": [
+        280,
+        303
+       ],
+       "media_key": "3_2113946509805064192",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113946509805064192"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVY_JocbkAAc3W7.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1032,
+          "w": 1843,
+          "x": 0,
+          "y": 215
+         },
+         {
+          "h": 1843,
+          "w": 1843,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2101,
+          "w": 1843,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 2251,
+          "w": 1126,
+          "x": 56,
+          "y": 0
+         },
+         {
+          "h": 2251,
+          "w": 1843,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2251,
+        "width": 1843
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1677
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 982
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 557
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/PYO15yuNFT"
+      },
+      {
+       "display_url": "pic.x.com/PYO15yuNFT",
+       "expanded_url": "https://x.com/txtpersahaman/status/2113946530847535549/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 188,
+           "w": 188,
+           "x": 348,
+           "y": 70
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 188,
+           "w": 188,
+           "x": 348,
+           "y": 70
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 188,
+           "w": 188,
+           "x": 348,
+           "y": 70
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 183,
+           "w": 183,
+           "x": 339,
+           "y": 68
+          }
+         ]
+        }
+       },
+       "id_str": "2113946524241821696",
+       "indices": [
+        280,
+        303
+       ],
+       "media_key": "3_2113946524241821696",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113946524241821696"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVY_KeObAAAbRe4.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 390,
+          "w": 697,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 440,
+          "w": 440,
+          "x": 215,
+          "y": 0
+         },
+         {
+          "h": 440,
+          "w": 386,
+          "x": 242,
+          "y": 0
+         },
+         {
+          "h": 440,
+          "w": 220,
+          "x": 325,
+          "y": 0
+         },
+         {
+          "h": 440,
+          "w": 697,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 440,
+        "width": 697
+       },
+       "sizes": {
+        "large": {
+         "h": 440,
+         "resize": "fit",
+         "w": 697
+        },
+        "medium": {
+         "h": 440,
+         "resize": "fit",
+         "w": 697
+        },
+        "small": {
+         "h": 429,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/PYO15yuNFT"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114224995547447528",
+    "url": "https://x.com/Lawinvesting/status/2114224995547447528",
+    "twitterUrl": "https://twitter.com/Lawinvesting/status/2114224995547447528",
+    "text": "@txtpersahaman dari dulu tuh aku bingung si Raymon ini bisa dibilang apa sih, investor? ahli IT ? kayaknya semua di omongin sama dia",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 4,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 1854,
+    "createdAt": "Sun Oct 25 05:18:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113946530847535549",
+    "conversationId": "2113946530847535549",
+    "inReplyToUserId": "1132503272072212480",
+    "inReplyToUsername": "txtpersahaman",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Lawinvesting",
+     "url": "https://x.com/Lawinvesting",
+     "twitterUrl": "https://twitter.com/Lawinvesting",
+     "id": "2089686140014198785",
+     "name": "Lawinvesting",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2089688012708003840/-E1DdEFf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2089686140014198785/1787055527",
+     "description": "Hukum dan Investasi",
+     "location": "DKI Jakarta ",
+     "followers": 3027,
+     "following": 2897,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Aug 18 12:10:25 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6919,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 250,
+     "statusesCount": 2029,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2115633711559692438"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1132503272072212480",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Txt dari Saham",
+       "screen_name": "txtpersahaman"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114353106989506790",
+    "url": "https://x.com/RivanimeC/status/2114353106989506790",
+    "twitterUrl": "https://twitter.com/RivanimeC/status/2114353106989506790",
+    "text": "@Lawinvesting @txtpersahaman Netijing pada umumnya: ahli segalanya",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 244,
+    "createdAt": "Sun Oct 25 13:47:18 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114224995547447528",
+    "conversationId": "2113946530847535549",
+    "inReplyToUserId": "2089686140014198785",
+    "inReplyToUsername": "Lawinvesting",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "RivanimeC",
+     "url": "https://x.com/RivanimeC",
+     "twitterUrl": "https://twitter.com/RivanimeC",
+     "id": "1536918975720062977",
+     "name": "Rivanime Crack",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1536919116443172864/HEFrLRGH_normal.jpg",
+     "coverPicture": "",
+     "description": "Tidak ada",
+     "location": "",
+     "followers": 5,
+     "following": 14,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Jun 15 03:50:46 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1797,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 128,
+     "statusesCount": 1926,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2089686140014198785",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Lawinvesting",
+       "screen_name": "Lawinvesting"
+      },
+      {
+       "id_str": "1132503272072212480",
+       "indices": [
+        14,
+        28
+       ],
+       "name": "Txt dari Saham",
+       "screen_name": "txtpersahaman"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114321441747542097",
+    "url": "https://x.com/alpharexza/status/2114321441747542097",
+    "twitterUrl": "https://twitter.com/alpharexza/status/2114321441747542097",
+    "text": "@Lawinvesting @txtpersahaman Orang sotoy emang",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 259,
+    "createdAt": "Sun Oct 25 11:41:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114224995547447528",
+    "conversationId": "2113946530847535549",
+    "inReplyToUserId": "2089686140014198785",
+    "inReplyToUsername": "Lawinvesting",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "alpharexza",
+     "url": "https://x.com/alpharexza",
+     "twitterUrl": "https://twitter.com/alpharexza",
+     "id": "1621966346",
+     "name": "Alpha Rex",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2111304703485284352/-btN1TA9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1621966346/1772959443",
+     "description": "Creativity helps businesses grow.\nFounder Zyphora Creative",
+     "location": "Kota Bandung, Jawa Barat",
+     "followers": 1213,
+     "following": 2978,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Jul 26 03:59:24 +0000 2013",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "lynk.id/alpharexza",
+         "expanded_url": "http://lynk.id/alpharexza",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/llSPTjl1zt"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23928,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 880,
+     "statusesCount": 12735,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2038933211989102894"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2089686140014198785",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Lawinvesting",
+       "screen_name": "Lawinvesting"
+      },
+      {
+       "id_str": "1132503272072212480",
+       "indices": [
+        14,
+        28
+       ],
+       "name": "Txt dari Saham",
+       "screen_name": "txtpersahaman"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114278801786245282",
+    "url": "https://x.com/KimuraHideyoshi/status/2114278801786245282",
+    "twitterUrl": "https://twitter.com/KimuraHideyoshi/status/2114278801786245282",
+    "text": "@Lawinvesting @txtpersahaman Ahli agama juga",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 308,
+    "createdAt": "Sun Oct 25 08:52:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114224995547447528",
+    "conversationId": "2113946530847535549",
+    "inReplyToUserId": "2089686140014198785",
+    "inReplyToUsername": "Lawinvesting",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "KimuraHideyoshi",
+     "url": "https://x.com/KimuraHideyoshi",
+     "twitterUrl": "https://twitter.com/KimuraHideyoshi",
+     "id": "874298512925523968",
+     "name": "Rukawa Kaede",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1561224852455190528/X1H0jNrN_normal.jpg",
+     "coverPicture": "",
+     "description": "Lone Ranger",
+     "location": "",
+     "followers": 72,
+     "following": 358,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Jun 12 16:13:04 +0000 2017",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1488,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 200,
+     "statusesCount": 6827,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2089686140014198785",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Lawinvesting",
+       "screen_name": "Lawinvesting"
+      },
+      {
+       "id_str": "1132503272072212480",
+       "indices": [
+        14,
+        28
+       ],
+       "name": "Txt dari Saham",
+       "screen_name": "txtpersahaman"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114290917243080946",
+    "url": "https://x.com/Lawinvesting/status/2114290917243080946",
+    "twitterUrl": "https://twitter.com/Lawinvesting/status/2114290917243080946",
+    "text": "@KimuraHideyoshi @txtpersahaman 🫣",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 312,
+    "createdAt": "Sun Oct 25 09:40:10 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114278801786245282",
+    "conversationId": "2113946530847535549",
+    "inReplyToUserId": "874298512925523968",
+    "inReplyToUsername": "KimuraHideyoshi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Lawinvesting",
+     "url": "https://x.com/Lawinvesting",
+     "twitterUrl": "https://twitter.com/Lawinvesting",
+     "id": "2089686140014198785",
+     "name": "Lawinvesting",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2089688012708003840/-E1DdEFf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2089686140014198785/1787055527",
+     "description": "Hukum dan Investasi",
+     "location": "DKI Jakarta ",
+     "followers": 3027,
+     "following": 2897,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Aug 18 12:10:25 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6919,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 250,
+     "statusesCount": 2029,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2115633711559692438"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "874298512925523968",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Rukawa Kaede",
+       "screen_name": "KimuraHideyoshi"
+      },
+      {
+       "id_str": "1132503272072212480",
+       "indices": [
+        17,
+        31
+       ],
+       "name": "Txt dari Saham",
+       "screen_name": "txtpersahaman"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-wH8w__9ULAAIAAABcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFZZFYyMWVTSnVRb2gxWGVHTWlHOUR5SFZldzhzL2FZT1lkVmo4cmJWWXh2UjFYbENZc1dxQlJIVmM4Ym9yYmdPZz0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

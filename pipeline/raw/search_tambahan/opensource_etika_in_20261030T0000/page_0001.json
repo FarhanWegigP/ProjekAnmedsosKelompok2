@@ -1,0 +1,598 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "opensource_etika_in_20261030T0000",
+  "label": "opensource_etika_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(\"open source\" (fork OR lisensi OR etika OR etis OR timpa OR nimpa) lang:in) since_time:1793293200 until_time:1793379600",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:04:08Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2115921952842104934",
+    "url": "https://x.com/onnowpurbo/status/2115921952842104934",
+    "twitterUrl": "https://twitter.com/onnowpurbo/status/2115921952842104934",
+    "text": "Supaya Wazuh SIEM dapat mendeteksi serangan PHP2Shell, Pak Nurbawono Auliajati dari DINAS KOMINFO Tangerang mengembangkan tool deteksinya\n\nTools   : Wazuh rules for php2shell exploit detection\nURL     : https://t.co/8nq8Vcw7Zt\nLisensi : Open Source / Public Repository",
+    "source": "",
+    "retweetCount": 59,
+    "replyCount": 4,
+    "likeCount": 271,
+    "quoteCount": 1,
+    "viewCount": 14750,
+    "createdAt": "Thu Oct 29 21:41:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 135,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2115921952842104934",
+    "displayTextRange": [
+     0,
+     268
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "onnowpurbo",
+     "url": "https://x.com/onnowpurbo",
+     "twitterUrl": "https://twitter.com/onnowpurbo",
+     "id": "90134078",
+     "name": "Onno W. Purbo",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1963010193303994372/hxLty4Be_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/90134078/1533174776",
+     "description": "",
+     "location": "Jakarta",
+     "followers": 316946,
+     "following": 1,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Nov 15 09:48:50 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 152,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 7547,
+     "statusesCount": 84626,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "An Ordinary Indonesian.\nRakyat Indonesia biasa saja. Bukan Pengguna Windows.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "facebook.com/onno.w.purbo",
+          "expanded_url": "http://www.facebook.com/onno.w.purbo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/Wy9ztUEbpo"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {
+     "binding_values": [
+      {
+       "key": "photo_image_full_size_large",
+       "value": {
+        "image_value": {
+         "height": 419,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=800x419",
+         "width": 800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image",
+       "value": {
+        "image_value": {
+         "height": 200,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=400x400",
+         "width": 400
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "description",
+       "value": {
+        "string_value": "Wazuh rules for php2shell exploit detection. Contribute to INFOKOM-KI/php2shell-wazuh-rules development by creating an account on GitHub.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "domain",
+       "value": {
+        "string_value": "github.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_large",
+       "value": {
+        "image_value": {
+         "height": 300,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=600x600",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_small",
+       "value": {
+        "image_value": {
+         "height": 202,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=386x202",
+         "width": 386
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_original",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "site",
+       "value": {
+        "scribe_key": "publisher_id",
+        "type": "USER",
+        "user_value": {
+         "id_str": "13334762",
+         "path": []
+        }
+       }
+      },
+      {
+       "key": "photo_image_full_size_small",
+       "value": {
+        "image_value": {
+         "height": 202,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=386x202",
+         "width": 386
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_large",
+       "value": {
+        "image_value": {
+         "height": 419,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=800x419",
+         "width": 800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_small",
+       "value": {
+        "image_value": {
+         "height": 72,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=144x144",
+         "width": 144
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_x_large",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_original",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_alt_text",
+       "value": {
+        "string_value": "Wazuh rules for php2shell exploit detection. Contribute to INFOKOM-KI/php2shell-wazuh-rules development by creating an account on GitHub.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "vanity_url",
+       "value": {
+        "scribe_key": "vanity_url",
+        "string_value": "github.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "photo_image_full_size",
+       "value": {
+        "image_value": {
+         "height": 314,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=600x314",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_alt_text",
+       "value": {
+        "string_value": "Wazuh rules for php2shell exploit detection. Contribute to INFOKOM-KI/php2shell-wazuh-rules development by creating an account on GitHub.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 94.43,
+           "rgb": {
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          },
+          {
+           "percentage": 3.26,
+           "rgb": {
+            "blue": 166,
+            "green": 115,
+            "red": 53
+           }
+          },
+          {
+           "percentage": 1.75,
+           "rgb": {
+            "blue": 129,
+            "green": 124,
+            "red": 120
+           }
+          },
+          {
+           "percentage": 0.45,
+           "rgb": {
+            "blue": 215,
+            "green": 245,
+            "red": 250
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "title",
+       "value": {
+        "string_value": "GitHub - INFOKOM-KI/php2shell-wazuh-rules: Wazuh rules for php2shell exploit detection",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "summary_photo_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 94.43,
+           "rgb": {
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          },
+          {
+           "percentage": 3.26,
+           "rgb": {
+            "blue": 166,
+            "green": 115,
+            "red": 53
+           }
+          },
+          {
+           "percentage": 1.75,
+           "rgb": {
+            "blue": 129,
+            "green": 124,
+            "red": 120
+           }
+          },
+          {
+           "percentage": 0.45,
+           "rgb": {
+            "blue": 215,
+            "green": 245,
+            "red": 250
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "summary_photo_image_x_large",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image",
+       "value": {
+        "image_value": {
+         "height": 314,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=600x314",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 94.43,
+           "rgb": {
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          },
+          {
+           "percentage": 3.26,
+           "rgb": {
+            "blue": 166,
+            "green": 115,
+            "red": 53
+           }
+          },
+          {
+           "percentage": 1.75,
+           "rgb": {
+            "blue": 129,
+            "green": 124,
+            "red": 120
+           }
+          },
+          {
+           "percentage": 0.45,
+           "rgb": {
+            "blue": 215,
+            "green": 245,
+            "red": 250
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "photo_image_full_size_x_large",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "card_url",
+       "value": {
+        "scribe_key": "card_url",
+        "string_value": "https://t.co/8nq8Vcw7Zt",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "summary_photo_image_original",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120998229093543936/s35DEF9H?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      }
+     ],
+     "card_platform": {
+      "platform": {
+       "audience": {
+        "name": "production"
+       },
+       "device": {
+        "name": "Swift",
+        "version": "12"
+       }
+      }
+     },
+     "name": "summary_large_image",
+     "url": "https://t.co/8nq8Vcw7Zt",
+     "user_refs_results": [
+      {
+       "result": {
+        "__typename": "User",
+        "action_counts": {
+         "favorites_count": 9113
+        },
+        "affiliates_highlighted_label": {},
+        "avatar": {
+         "image_url": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_normal.jpg"
+        },
+        "banner": {
+         "image_url": "https://pbs.twimg.com/profile_banners/13334762/1780668208"
+        },
+        "core": {
+         "created_at": "Mon Feb 11 04:41:50 +0000 2008",
+         "name": "GitHub",
+         "screen_name": "github"
+        },
+        "dm_permissions": {
+         "can_dm": true
+        },
+        "follow_request_sent": false,
+        "grok_translated_bio_with_availability": {
+         "is_available": false
+        },
+        "has_graduated_access": true,
+        "id": "VXNlcjoxMzMzNDc2Mg==",
+        "is_blue_verified": true,
+        "location": {
+         "location": "San Francisco, CA"
+        },
+        "media_permissions": {
+         "can_media_tag": true
+        },
+        "notifications_settings": {
+         "notifications_enabled": false
+        },
+        "parody_commentary_fan_label": "None",
+        "pinned_items": {
+         "tweet_ids_str": [
+          "2115480207469560109"
+         ]
+        },
+        "possibly_sensitive": false,
+        "privacy": {
+         "protected": false
+        },
+        "profile_bio": {
+         "description": "The AI-powered developer platform to build, scale, and deliver secure software.",
+         "entities": {
+          "description": {},
+          "url": {
+           "urls": [
+            {
+             "display_url": "github.com",
+             "expanded_url": "http://github.com",
+             "indices": [
+              0,
+              23
+             ],
+             "url": "https://t.co/bbJgfyzKzp"
+            }
+           ]
+          }
+         }
+        },
+        "profile_description_language": "en",
+        "profile_image_shape": "Square",
+        "profile_metadata": {
+         "profile_interstitial_type": ""
+        },
+        "profile_translation": {
+         "translator_type": "none"
+        },
+        "relationship_counts": {
+         "followers": 2738342,
+         "following": 335
+        },
+        "relationship_perspectives": {
+         "blocked_by": false,
+         "blocking": false,
+         "followed_by": false,
+         "following": false,
+         "live_following": false,
+         "muting": false
+        },
+        "rest_id": "13334762",
+        "super_follow_eligible": false,
+        "super_followed_by": false,
+        "super_following": false,
+        "tweet_counts": {
+         "media_tweets": 3191,
+         "tweets": 11071
+        },
+        "verification": {
+         "verified": false,
+         "verified_type": "Business"
+        },
+        "website": {
+         "url": "https://t.co/bbJgfyzKzp"
+        }
+       }
+      }
+     ]
+    },
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "github.com/INFOKOM-KI/php…",
+       "expanded_url": "https://github.com/INFOKOM-KI/php2shell-wazuh-rules",
+       "indices": [
+        203,
+        226
+       ],
+       "url": "https://t.co/8nq8Vcw7Zt"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHV1DzjOawGYKAAIdXUPOM5rAZgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_QUxcAnEAoABh1v9BTFv9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRYVVBPTTVyQVpnPT0AAA"
+ }
+}

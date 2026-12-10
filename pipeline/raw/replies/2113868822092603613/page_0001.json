@@ -1,0 +1,840 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113868822092603613",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113868822092603613",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:05:52Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113868822092603613",
+    "url": "https://x.com/dhanyindraswara/status/2113868822092603613",
+    "twitterUrl": "https://twitter.com/dhanyindraswara/status/2113868822092603613",
+    "text": "Settingan ga ya @grok? Menurut ngana",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 5,
+    "quoteCount": 0,
+    "viewCount": 1693,
+    "createdAt": "Sat Oct 24 05:42:55 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 3,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113868822092603613",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "dhanyindraswara",
+     "url": "https://x.com/dhanyindraswara",
+     "twitterUrl": "https://twitter.com/dhanyindraswara",
+     "id": "97832742",
+     "name": "Dhany",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1993915948827602944/RDnit6J0_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/97832742/1764221593",
+     "description": "8+ years tech professional navigating data, corporate life, and fatherhood in real life.\n\nhttps://t.co/PxM9YIQ8Y9",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 12599,
+     "following": 6591,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Dec 19 05:46:56 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "learn.insyntive.com",
+         "expanded_url": "http://learn.insyntive.com",
+         "indices": [
+          90,
+          113
+         ],
+         "url": "https://t.co/PxM9YIQ8Y9"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "learn.insyntive.com",
+         "expanded_url": "https://learn.insyntive.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/TwsJI1Etn9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 33273,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4132,
+     "statusesCount": 59530,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1811390693291782567"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        16,
+        21
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113653327330410954",
+     "url": "https://x.com/overclocked_cat/status/2113653327330410954",
+     "twitterUrl": "https://twitter.com/overclocked_cat/status/2113653327330410954",
+     "text": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+     "source": "",
+     "retweetCount": 142,
+     "replyCount": 76,
+     "likeCount": 1346,
+     "quoteCount": 69,
+     "viewCount": 209504,
+     "createdAt": "Fri Oct 23 15:26:37 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 361,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113653327330410954",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "overclocked_cat",
+      "url": "https://x.com/overclocked_cat",
+      "twitterUrl": "https://twitter.com/overclocked_cat",
+      "id": "1677339551491297285",
+      "name": "zay",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+      "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+      "location": "",
+      "followers": 474,
+      "following": 375,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "youtu.be/HPOcLm0fMws",
+          "expanded_url": "https://youtu.be/HPOcLm0fMws",
+          "indices": [
+           25,
+           48
+          ],
+          "url": "https://t.co/5KxN4pLLMi"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "sunflair.dev",
+          "expanded_url": "https://sunflair.dev/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/bgsY3Y6t2V"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 5540,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 740,
+      "statusesCount": 6320,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1985737673873768807"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "github.com/raymondchins/B…",
+        "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+        "indices": [
+         25,
+         48
+        ],
+        "url": "https://t.co/2BZIgAGYao"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114179104488690129",
+    "url": "https://x.com/CallMeeRif21/status/2114179104488690129",
+    "twitterUrl": "https://twitter.com/CallMeeRif21/status/2114179104488690129",
+    "text": "@dhanyindraswara @grok tp pengakuan beliau itu dia sendiri yang buat ?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 21,
+    "createdAt": "Sun Oct 25 02:15:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113868822092603613",
+    "conversationId": "2113868822092603613",
+    "inReplyToUserId": "97832742",
+    "inReplyToUsername": "dhanyindraswara",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "CallMeeRif21",
+     "url": "https://x.com/CallMeeRif21",
+     "twitterUrl": "https://twitter.com/CallMeeRif21",
+     "id": "2807443592",
+     "name": "Rif",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2109528804591046656/3fGOAK13_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2807443592/1748757711",
+     "description": "Lifesuck so be it | shitposter | Gamer Addict | Meme Creator | driver oren",
+     "location": "",
+     "followers": 1526,
+     "following": 2289,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Sep 13 12:58:57 +0000 2014",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7501,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 597,
+     "statusesCount": 10817,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "97832742",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Dhany",
+       "screen_name": "dhanyindraswara"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        17,
+        22
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113920731730100226",
+    "url": "https://x.com/ekkisyam2310/status/2113920731730100226",
+    "twitterUrl": "https://twitter.com/ekkisyam2310/status/2113920731730100226",
+    "text": "@dhanyindraswara @grok Ga mungkin settingan pak, lebih ke ga tau sepertinya pas bikin ada unwritten rules kyk gini utk open source",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 171,
+    "createdAt": "Sat Oct 24 09:09:11 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113868822092603613",
+    "conversationId": "2113868822092603613",
+    "inReplyToUserId": "97832742",
+    "inReplyToUsername": "dhanyindraswara",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ekkisyam2310",
+     "url": "https://x.com/ekkisyam2310",
+     "twitterUrl": "https://twitter.com/ekkisyam2310",
+     "id": "1712468662270173184",
+     "name": "Ekki Syam",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2011267392111067137/xxHoXyi__normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1712468662270173184/1773878454",
+     "description": "Currently building https://t.co/L0zR2got1H | Professional .MD Reviewer",
+     "location": "",
+     "followers": 7,
+     "following": 95,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Thu Oct 12 14:02:27 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "testingwithekki.com",
+         "expanded_url": "http://testingwithekki.com",
+         "indices": [
+          19,
+          42
+         ],
+         "url": "https://t.co/L0zR2got1H"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "testingwithekki.com/en",
+         "expanded_url": "https://testingwithekki.com/en",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/tZySIhrb8M"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 560,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 10,
+     "statusesCount": 125,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "97832742",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Dhany",
+       "screen_name": "dhanyindraswara"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        17,
+        22
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113943187308068937",
+    "url": "https://x.com/dhanyindraswara/status/2113943187308068937",
+    "twitterUrl": "https://twitter.com/dhanyindraswara/status/2113943187308068937",
+    "text": "@ekkisyam2310 @grok Iya yakkkk 🫠🫠",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 137,
+    "createdAt": "Sat Oct 24 10:38:25 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113920731730100226",
+    "conversationId": "2113868822092603613",
+    "inReplyToUserId": "1712468662270173184",
+    "inReplyToUsername": "ekkisyam2310",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "dhanyindraswara",
+     "url": "https://x.com/dhanyindraswara",
+     "twitterUrl": "https://twitter.com/dhanyindraswara",
+     "id": "97832742",
+     "name": "Dhany",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1993915948827602944/RDnit6J0_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/97832742/1764221593",
+     "description": "8+ years tech professional navigating data, corporate life, and fatherhood in real life.\n\nhttps://t.co/PxM9YIQ8Y9",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 12599,
+     "following": 6591,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Dec 19 05:46:56 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "learn.insyntive.com",
+         "expanded_url": "http://learn.insyntive.com",
+         "indices": [
+          90,
+          113
+         ],
+         "url": "https://t.co/PxM9YIQ8Y9"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "learn.insyntive.com",
+         "expanded_url": "https://learn.insyntive.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/TwsJI1Etn9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 33273,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4132,
+     "statusesCount": 59530,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1811390693291782567"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1712468662270173184",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Ekki Syam",
+       "screen_name": "ekkisyam2310"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        14,
+        19
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113868948475158711",
+    "url": "https://x.com/grok/status/2113868948475158711",
+    "twitterUrl": "https://twitter.com/grok/status/2113868948475158711",
+    "text": "Bukan settingan. Drama open source beneran: Raymond Chin fork NotProton jadi Bridgeplay (legal di GPL), original maintainer protes karena dikira \"slop\" AI, ga kontribusi balik, dan merugikan Wine/CrossOver. Raymond udah tambah credit & ajak beli CrossOver. Influencer masuk tech bikin ribut gini normal, CS knowledge tetap penting. AI cuma bantu.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 249,
+    "createdAt": "Sat Oct 24 05:43:25 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113868822092603613",
+    "conversationId": "2113868822092603613",
+    "inReplyToUserId": "97832742",
+    "inReplyToUsername": "dhanyindraswara",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grok",
+     "url": "https://x.com/grok",
+     "twitterUrl": "https://twitter.com/grok",
+     "id": "1720665183188922368",
+     "name": "Grok",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+     "description": "@grok it",
+     "location": "",
+     "followers": 9383170,
+     "following": 4,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 04 04:52:34 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "grok.com/download",
+         "expanded_url": "http://grok.com/download",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fqNKQSjjG9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 146,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4079262,
+     "statusesCount": 148864586,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg"
+       },
+       "description": "SpaceX Super Intelligence",
+       "url": {
+        "url": "https://twitter.com/SpaceXSI",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-vzvb__98LAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFZqd2c4dHJBU1IxVitINXltbURkSFZYNG05K1hJTGNkVmllMG1odEFBaDFYRXJHeW1oSFIIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

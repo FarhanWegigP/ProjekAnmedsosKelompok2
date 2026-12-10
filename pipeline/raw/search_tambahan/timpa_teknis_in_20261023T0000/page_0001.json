@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "timpa_teknis_in_20261023T0000",
+  "label": "timpa_teknis_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((nimpa OR timpa OR ditimpa OR penimpa) (github OR repo OR fork OR commit OR kode OR code OR coding OR koding OR project OR projek OR proyek) lang:in) since_time:1792688400 until_time:1792774800",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:45:01Z",
+  "n_items": 0
+ },
+ "response": {
+  "tweets": [],
+  "has_next_page": false,
+  "next_cursor": null
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "kind": "search",
+  "job_id": "utama_20261027T0600",
+  "label": "utama",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(bridgeplay OR notproton OR \"raymond chin\" OR raymondchins) since_time:1793055600 until_time:1793077200",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T01:51:07Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114893871121666463",
+    "url": "https://x.com/GAR_Aditya/status/2114893871121666463",
+    "twitterUrl": "https://twitter.com/GAR_Aditya/status/2114893871121666463",
+    "text": "@naufaldi @fifiyuu @raymondchins Ketiduran pas pak eko ngomong wkwk",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 657,
+    "createdAt": "Tue Oct 27 01:36:06 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "displayTextRange": [
+     33,
+     67
+    ],
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "author": {
+     "type": "user",
+     "userName": "GAR_Aditya",
+     "url": "https://x.com/GAR_Aditya",
+     "twitterUrl": "https://twitter.com/GAR_Aditya",
+     "id": "443593876",
+     "name": "Gilang Aditya Rahman",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1347134829586829315/cNmIHXag_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/443593876/1420910646",
+     "description": "",
+     "location": "Bekasi, Indonesia",
+     "followers": 8207,
+     "following": 379,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Dec 22 10:10:47 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1271,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 160,
+     "statusesCount": 39354,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1757124369044910081"
+     ],
+     "profile_bio": {
+      "description": "Et lux in tenebris lucet.",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVmcxUXbkZ8KAAIdWZzFRduRnwAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb4M8eAAnEAoABh1vgzx3_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRXWnpGUmR1Um53PT0AAA"
+ }
+}

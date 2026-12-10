@@ -1,0 +1,1363 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113779844609966258",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113779844609966258",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T02:10:49Z",
+  "n_items": 11
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113769218017792106",
+    "url": "https://x.com/junwatu/status/2113769218017792106",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113769218017792106",
+    "text": "Ini pada aware gak sih kenapa NotProton jd angry?\n\nMasalahnya gak seremeh nyantumin tribute to atau sejenisnya ketika forking tapi ini lebih ke terancamnya fondasional ekosistem perkembangan Wine itu sendiri.\n\n\"Without CodeWeavers, we would not have Wine on macOS, it's as simple as that.\"\n\nBagi yg belum tahu:\n\nKontributor korporat terbesar Wine adalah CodeWeavers. Sehingga pengembangan Wine guaranteed akan selalu berjalan karena ada support finansial yg besar.\n\nYang selama ini dilakukan oleh NotProton:\n\nSteam → NotProton → CrossOver (paid) → Wine\n\nNah, project porkingan baru itu memotong komponen paid CrossOver di flow:\n\nSteam → Bridgeplay (fork of NotProton) → Free Wine-based engine\n\nApa efek kedepannya?\n\nKeberadaan bridgeplay itu sangat berpotensi untuk mematikan finansial support dari Wine development, karena ya pake akal sehat aja ya, common people pasti mikir:\n\n\"kalau ada yg free ngapain harus bayar CrossOver di Mac?\"\n\nJaman AI itu memang mudah untuk melakukan hal baru tapi tolonglah dilihat juga kenapa projek tersebut ada, apa dampaknya kalau begini begitu, jangan terlalu ignorance.",
+    "source": "",
+    "retweetCount": 131,
+    "replyCount": 52,
+    "likeCount": 1066,
+    "quoteCount": 8,
+    "viewCount": 47297,
+    "createdAt": "Fri Oct 23 23:07:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 237,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113653327330410954",
+     "url": "https://x.com/overclocked_cat/status/2113653327330410954",
+     "twitterUrl": "https://twitter.com/overclocked_cat/status/2113653327330410954",
+     "text": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+     "source": "",
+     "retweetCount": 142,
+     "replyCount": 76,
+     "likeCount": 1346,
+     "quoteCount": 69,
+     "viewCount": 209497,
+     "createdAt": "Fri Oct 23 15:26:37 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 361,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113653327330410954",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "overclocked_cat",
+      "url": "https://x.com/overclocked_cat",
+      "twitterUrl": "https://twitter.com/overclocked_cat",
+      "id": "1677339551491297285",
+      "name": "zay",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+      "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+      "location": "",
+      "followers": 474,
+      "following": 375,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "youtu.be/HPOcLm0fMws",
+          "expanded_url": "https://youtu.be/HPOcLm0fMws",
+          "indices": [
+           25,
+           48
+          ],
+          "url": "https://t.co/5KxN4pLLMi"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "sunflair.dev",
+          "expanded_url": "https://sunflair.dev/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/bgsY3Y6t2V"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 5539,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 739,
+      "statusesCount": 6317,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1985737673873768807"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/DHb75K7Jb1",
+        "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113652989508591616",
+        "indices": [
+         245,
+         268
+        ],
+        "media_key": "3_2113652989508591616",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113652989508591616"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 166,
+           "w": 296,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 166,
+           "x": 27,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 146,
+           "x": 37,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 83,
+           "x": 69,
+           "y": 0
+          },
+          {
+           "h": 166,
+           "w": 883,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 166,
+         "width": 883
+        },
+        "sizes": {
+         "large": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "medium": {
+          "h": 166,
+          "resize": "fit",
+          "w": 883
+         },
+         "small": {
+          "h": 128,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/DHb75K7Jb1"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "github.com/raymondchins/B…",
+        "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+        "indices": [
+         25,
+         48
+        ],
+        "url": "https://t.co/2BZIgAGYao"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113779844609966258",
+    "url": "https://x.com/pak_erte92/status/2113779844609966258",
+    "twitterUrl": "https://twitter.com/pak_erte92/status/2113779844609966258",
+    "text": "@junwatu Sekelas Raymond Chin loh 😅",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 5,
+    "likeCount": 8,
+    "quoteCount": 0,
+    "viewCount": 4183,
+    "createdAt": "Fri Oct 23 23:49:21 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113769218017792106",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pak_erte92",
+     "url": "https://x.com/pak_erte92",
+     "twitterUrl": "https://twitter.com/pak_erte92",
+     "id": "195743412",
+     "name": "Eka Wicaksana Putra 📊",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1924671299131211776/49k7N87W_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/195743412/1370361549",
+     "description": "Junior Fullstack | Intermediate Data | Junior Fatherhood | Junior Entrepreneur | Fulltime Pak RT\n\nThe key of sukses is ngopi dulu ☕️",
+     "location": "Indonesia",
+     "followers": 15020,
+     "following": 8058,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Sep 27 13:39:25 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "eka-wicaksana.myr.id/lp/landing-pag…",
+         "expanded_url": "https://eka-wicaksana.myr.id/lp/landing-pages",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/g5j0MaOpBP"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 22151,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1851,
+     "statusesCount": 52578,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2018934506150093303"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113914784412467217",
+    "url": "https://x.com/saefulisme/status/2113914784412467217",
+    "twitterUrl": "https://twitter.com/saefulisme/status/2113914784412467217",
+    "text": "@pak_erte92 @junwatu apa dia orang yg suka podkes sama ustadz felix itu bukan ngab",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 52,
+    "createdAt": "Sat Oct 24 08:45:33 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113779844609966258",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "195743412",
+    "inReplyToUsername": "pak_erte92",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "saefulisme",
+     "url": "https://x.com/saefulisme",
+     "twitterUrl": "https://twitter.com/saefulisme",
+     "id": "2086925244590350336",
+     "name": "sar0n",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 1,
+     "following": 24,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 10 21:19:46 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 0,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 0,
+     "statusesCount": 37,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "195743412",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Eka Wicaksana Putra 📊",
+       "screen_name": "pak_erte92"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        12,
+        20
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113873344374387052",
+    "url": "https://x.com/__gimmelatte/status/2113873344374387052",
+    "twitterUrl": "https://twitter.com/__gimmelatte/status/2113873344374387052",
+    "text": "@pak_erte92 @junwatu sekelas? emang dia kelasnya apa?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 74,
+    "createdAt": "Sat Oct 24 06:00:53 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113779844609966258",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "195743412",
+    "inReplyToUsername": "pak_erte92",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "__gimmelatte",
+     "url": "https://x.com/__gimmelatte",
+     "twitterUrl": "https://twitter.com/__gimmelatte",
+     "id": "2055663012376428544",
+     "name": "📚🎮🧑‍💻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101272929845882881/ih4ge26R_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "127.0.0.1",
+     "followers": 4,
+     "following": 16,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat May 16 14:54:14 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1665,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 30,
+     "statusesCount": 1012,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2107893624432414880"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "195743412",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Eka Wicaksana Putra 📊",
+       "screen_name": "pak_erte92"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        12,
+        20
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113873988330066332",
+    "url": "https://x.com/pak_erte92/status/2113873988330066332",
+    "twitterUrl": "https://twitter.com/pak_erte92/status/2113873988330066332",
+    "text": "@__gimmelatte @junwatu Kelasnya? Intermediate 1 kalo gak salah",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 73,
+    "createdAt": "Sat Oct 24 06:03:27 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113873344374387052",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "2055663012376428544",
+    "inReplyToUsername": "__gimmelatte",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pak_erte92",
+     "url": "https://x.com/pak_erte92",
+     "twitterUrl": "https://twitter.com/pak_erte92",
+     "id": "195743412",
+     "name": "Eka Wicaksana Putra 📊",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1924671299131211776/49k7N87W_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/195743412/1370361549",
+     "description": "Junior Fullstack | Intermediate Data | Junior Fatherhood | Junior Entrepreneur | Fulltime Pak RT\n\nThe key of sukses is ngopi dulu ☕️",
+     "location": "Indonesia",
+     "followers": 15020,
+     "following": 8058,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Sep 27 13:39:25 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "eka-wicaksana.myr.id/lp/landing-pag…",
+         "expanded_url": "https://eka-wicaksana.myr.id/lp/landing-pages",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/g5j0MaOpBP"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 22151,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1851,
+     "statusesCount": 52578,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2018934506150093303"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2055663012376428544",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "📚🎮🧑‍💻",
+       "screen_name": "__gimmelatte"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        14,
+        22
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113799860659044566",
+    "url": "https://x.com/fyrniel/status/2113799860659044566",
+    "twitterUrl": "https://twitter.com/fyrniel/status/2113799860659044566",
+    "text": "@pak_erte92 @junwatu Dungu mah dungu aja, bang, gak usah jual nama.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 169,
+    "createdAt": "Sat Oct 24 01:08:53 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113779844609966258",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "195743412",
+    "inReplyToUsername": "pak_erte92",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "fyrniel",
+     "url": "https://x.com/fyrniel",
+     "twitterUrl": "https://twitter.com/fyrniel",
+     "id": "1784878652238209025",
+     "name": "Fyrniel Savella",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2113848693745176576/-9Usoz_a_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1784878652238209025/1792676776",
+     "description": "math is cool, wish i could do math.\ndo sleep sometimes.\ni know nothing—i try to know.",
+     "location": "",
+     "followers": 10,
+     "following": 67,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Apr 29 09:33:48 +0000 2024",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "x.com/fyrniel",
+         "expanded_url": "https://x.com/fyrniel",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/w3bKP5rSCg"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5937,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 80,
+     "statusesCount": 794,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118265804768813309"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "195743412",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Eka Wicaksana Putra 📊",
+       "screen_name": "pak_erte92"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        12,
+        20
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113801590008414647",
+    "url": "https://x.com/pak_erte92/status/2113801590008414647",
+    "twitterUrl": "https://twitter.com/pak_erte92/status/2113801590008414647",
+    "text": "@fyrniel @junwatu Wkwkwkwkwk 😂😂😂",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 158,
+    "createdAt": "Sat Oct 24 01:15:46 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113799860659044566",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "1784878652238209025",
+    "inReplyToUsername": "fyrniel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pak_erte92",
+     "url": "https://x.com/pak_erte92",
+     "twitterUrl": "https://twitter.com/pak_erte92",
+     "id": "195743412",
+     "name": "Eka Wicaksana Putra 📊",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1924671299131211776/49k7N87W_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/195743412/1370361549",
+     "description": "Junior Fullstack | Intermediate Data | Junior Fatherhood | Junior Entrepreneur | Fulltime Pak RT\n\nThe key of sukses is ngopi dulu ☕️",
+     "location": "Indonesia",
+     "followers": 15020,
+     "following": 8058,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Sep 27 13:39:25 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "eka-wicaksana.myr.id/lp/landing-pag…",
+         "expanded_url": "https://eka-wicaksana.myr.id/lp/landing-pages",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/g5j0MaOpBP"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 22151,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1851,
+     "statusesCount": 52578,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2018934506150093303"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1784878652238209025",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Fyrniel Savella",
+       "screen_name": "fyrniel"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        9,
+        17
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113788709279875569",
+    "url": "https://x.com/junwatu/status/2113788709279875569",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113788709279875569",
+    "text": "@pak_erte92 hari ini brapa banyak, saya baca ini. ahaha",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 3403,
+    "createdAt": "Sat Oct 24 00:24:35 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113779844609966258",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "195743412",
+    "inReplyToUsername": "pak_erte92",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DΞV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+     "location": "Remote",
+     "followers": 5139,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "junwatu.com",
+         "expanded_url": "https://junwatu.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CtjzN6nBLa"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38132,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21930,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "195743412",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Eka Wicaksana Putra 📊",
+       "screen_name": "pak_erte92"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113801855751077972",
+    "url": "https://x.com/pak_erte92/status/2113801855751077972",
+    "twitterUrl": "https://twitter.com/pak_erte92/status/2113801855751077972",
+    "text": "@junwatu Wkwkwkwk ternyata pada gak expect juga kayak gua 🤣",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 826,
+    "createdAt": "Sat Oct 24 01:16:49 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113788709279875569",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "339874062",
+    "inReplyToUsername": "junwatu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pak_erte92",
+     "url": "https://x.com/pak_erte92",
+     "twitterUrl": "https://twitter.com/pak_erte92",
+     "id": "195743412",
+     "name": "Eka Wicaksana Putra 📊",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1924671299131211776/49k7N87W_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/195743412/1370361549",
+     "description": "Junior Fullstack | Intermediate Data | Junior Fatherhood | Junior Entrepreneur | Fulltime Pak RT\n\nThe key of sukses is ngopi dulu ☕️",
+     "location": "Indonesia",
+     "followers": 15020,
+     "following": 8058,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Sep 27 13:39:25 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "eka-wicaksana.myr.id/lp/landing-pag…",
+         "expanded_url": "https://eka-wicaksana.myr.id/lp/landing-pages",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/g5j0MaOpBP"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 22151,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1851,
+     "statusesCount": 52578,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2018934506150093303"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "339874062",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113786213610164731",
+    "url": "https://x.com/goenrar/status/2113786213610164731",
+    "twitterUrl": "https://twitter.com/goenrar/status/2113786213610164731",
+    "text": "@pak_erte92 @junwatu Tadi nemu komen mas, justru sekelas dia jadinya gak aneh wkwkwk",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 6,
+    "quoteCount": 0,
+    "viewCount": 233,
+    "createdAt": "Sat Oct 24 00:14:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113779844609966258",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "195743412",
+    "inReplyToUsername": "pak_erte92",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "goenrar",
+     "url": "https://x.com/goenrar",
+     "twitterUrl": "https://twitter.com/goenrar",
+     "id": "258266588",
+     "name": "GE",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2105212135727140864/84_AAd0J_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/258266588/1790756661",
+     "description": "",
+     "location": "",
+     "followers": 118,
+     "following": 973,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Feb 27 09:39:16 +0000 2011",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 30610,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 616,
+     "statusesCount": 45489,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "195743412",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Eka Wicaksana Putra 📊",
+       "screen_name": "pak_erte92"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        12,
+        20
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113801716714049744",
+    "url": "https://x.com/pak_erte92/status/2113801716714049744",
+    "twitterUrl": "https://twitter.com/pak_erte92/status/2113801716714049744",
+    "text": "@goenrar @junwatu Hah? Wkwkwkwkwk 🤣🤣🤣🤣",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 183,
+    "createdAt": "Sat Oct 24 01:16:16 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113786213610164731",
+    "conversationId": "2113769218017792106",
+    "inReplyToUserId": "258266588",
+    "inReplyToUsername": "goenrar",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pak_erte92",
+     "url": "https://x.com/pak_erte92",
+     "twitterUrl": "https://twitter.com/pak_erte92",
+     "id": "195743412",
+     "name": "Eka Wicaksana Putra 📊",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1924671299131211776/49k7N87W_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/195743412/1370361549",
+     "description": "Junior Fullstack | Intermediate Data | Junior Fatherhood | Junior Entrepreneur | Fulltime Pak RT\n\nThe key of sukses is ngopi dulu ☕️",
+     "location": "Indonesia",
+     "followers": 15020,
+     "following": 8058,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Sep 27 13:39:25 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "eka-wicaksana.myr.id/lp/landing-pag…",
+         "expanded_url": "https://eka-wicaksana.myr.id/lp/landing-pages",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/g5j0MaOpBP"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 22151,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1851,
+     "statusesCount": 52578,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2018934506150093303"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "258266588",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "GE",
+       "screen_name": "goenrar"
+      },
+      {
+       "id_str": "339874062",
+       "indices": [
+        9,
+        17
+       ],
+       "name": "DΞV",
+       "screen_name": "junwatu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-Hvmd__8ELAAIAAACQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFzZFZmeWJYNW94YkIxVnJWeXBXaEg3SFZXN1dNSWJnYmNkVmJ1V29ackFWQjFWdTNaQ1doRFFIVlc1eGh6YVFOWWRWZjB4VGxvUm5CMVZyNkc2MjhIeEhWWWlTK0phQUJFZFZhZVJ3MXVBc2gxVm5lZVJHeEJxCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

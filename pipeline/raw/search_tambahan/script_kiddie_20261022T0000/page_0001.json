@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "script_kiddie_20261022T0000",
+  "label": "script_kiddie",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((\"script kiddie\" OR \"script kiddies\" OR \"skrip kiddie\") lang:in) since_time:1792602000 until_time:1793206800",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T15:46:46Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113810437070618968",
+    "url": "https://x.com/junwatu/status/2113810437070618968",
+    "twitterUrl": "https://twitter.com/junwatu/status/2113810437070618968",
+    "text": "@widuriltd Eh, \"script kiddies\". kata ini lama bgt gk muncul.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 3311,
+    "createdAt": "Sat Oct 24 01:50:55 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113808667112083490",
+    "conversationId": "2113769218017792106",
+    "displayTextRange": [
+     11,
+     61
+    ],
+    "inReplyToUserId": "2076362002231107584",
+    "inReplyToUsername": "widuriltd",
+    "author": {
+     "type": "user",
+     "userName": "junwatu",
+     "url": "https://x.com/junwatu",
+     "twitterUrl": "https://twitter.com/junwatu",
+     "id": "339874062",
+     "name": "DÎžV",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110183348144644096/dx7G9v9x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/339874062/1791941890",
+     "description": "",
+     "location": "Remote",
+     "followers": 5153,
+     "following": 2757,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jul 21 20:05:31 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 38166,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4523,
+     "statusesCount": 21936,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2121037388562801133"
+     ],
+     "profile_bio": {
+      "description": "Founder of Junwatu. Sharing AI engineering and creative experiments.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "junwatu.com",
+          "expanded_url": "https://junwatu.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/CtjzN6nBLa"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null,
+     "protected": false
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2076362002231107584",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Widuri",
+       "screen_name": "widuriltd"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "isLimitedReply": false,
+    "communityInfo": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVXDZKAbgVgKAAIdVcNkoBuBWAAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcEKBqUAnEAoABh1wQoGpP9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRWY05rb0J1QldBPT0AAA"
+ }
+}

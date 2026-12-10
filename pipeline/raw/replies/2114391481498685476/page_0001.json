@@ -1,0 +1,463 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114391481498685476",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114391481498685476",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:47:15Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114231970867929376",
+    "url": "https://x.com/didepancangkir/status/2114231970867929376",
+    "twitterUrl": "https://twitter.com/didepancangkir/status/2114231970867929376",
+    "text": "Cakep juga dynamic island di windows, ada fitur ngingetin minum juga buat selama kerja. https://t.co/C89p0s9Obn",
+    "source": "",
+    "retweetCount": 624,
+    "replyCount": 95,
+    "likeCount": 10501,
+    "quoteCount": 39,
+    "viewCount": 629404,
+    "createdAt": "Sun Oct 25 05:45:57 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 6728,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "didepancangkir",
+     "url": "https://x.com/didepancangkir",
+     "twitterUrl": "https://twitter.com/didepancangkir",
+     "id": "376902166",
+     "name": "sedang",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081586424806338560/B8VZSx6t_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/376902166/1785252674",
+     "description": "Mikul Dhuwur Mendem Jeru | Stay Hungry Stay Foolish | Detail stock unit & price with Naya⬇️  | @MasMasBiassaa | ig : dcomptech",
+     "location": "",
+     "followers": 24186,
+     "following": 573,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Sep 20 17:51:11 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "lynk.id/dcomp",
+         "expanded_url": "https://lynk.id/dcomp",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Ut2H5JtMGX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19453,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4191,
+     "statusesCount": 40458,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1748211830315679845"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/C89p0s9Obn",
+       "expanded_url": "https://x.com/didepancangkir/status/2114231970867929376/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114231633671004160",
+       "indices": [
+        88,
+        111
+       ],
+       "media_key": "13_2114231633671004160",
+       "media_results": {
+        "result": {
+         "media_key": "13_2114231633671004160"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114231633671004160/img/E4-ERPrMmnDcmqZH.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 3840,
+        "width": 2160
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/C89p0s9Obn",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 27315,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/pl/SBg2SFYljLlwoafz.m3u8?tag=29&v=626"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/320x568/h0miOnQLgjvdF7I8.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/480x852/zhLGDm1Z3Y9dWb6W.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/720x1280/zH83vqj_2YxZa_4R.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/1080x1920/ibPENUir2cEzXicV.mp4?tag=29"
+         },
+         {
+          "bitrate": 25128000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/2160x3840/RHDa08oDobURt1Fd.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/C89p0s9Obn",
+       "expanded_url": "https://x.com/didepancangkir/status/2114231970867929376/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114231633671004160",
+       "indices": [
+        88,
+        111
+       ],
+       "media_key": "13_2114231633671004160",
+       "media_results": {
+        "result": {
+         "media_key": "13_2114231633671004160"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114231633671004160/img/E4-ERPrMmnDcmqZH.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 3840,
+        "width": 2160
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/C89p0s9Obn",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 27315,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/pl/SBg2SFYljLlwoafz.m3u8?tag=29&v=626"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/320x568/h0miOnQLgjvdF7I8.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/480x852/zhLGDm1Z3Y9dWb6W.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/720x1280/zH83vqj_2YxZa_4R.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/1080x1920/ibPENUir2cEzXicV.mp4?tag=29"
+         },
+         {
+          "bitrate": 25128000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/2160x3840/RHDa08oDobURt1Fd.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114391481498685476",
+    "url": "https://x.com/yozo0m/status/2114391481498685476",
+    "twitterUrl": "https://twitter.com/yozo0m/status/2114391481498685476",
+    "text": "@didepancangkir How much cpu and ram ?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 982,
+    "createdAt": "Sun Oct 25 16:19:47 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114231970867929376",
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "376902166",
+    "inReplyToUsername": "didepancangkir",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "yozo0m",
+     "url": "https://x.com/yozo0m",
+     "twitterUrl": "https://twitter.com/yozo0m",
+     "id": "1183544442478837760",
+     "name": "Zoom",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2100926420918665216/C4q6wB9G_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1183544442478837760/1783078999",
+     "description": "",
+     "location": "",
+     "followers": 19,
+     "following": 309,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Oct 14 00:46:08 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 778,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 21,
+     "statusesCount": 914,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "376902166",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "sedang",
+       "screen_name": "didepancangkir"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114464557557031166",
+    "url": "https://x.com/wearejuwewwclb/status/2114464557557031166",
+    "twitterUrl": "https://twitter.com/wearejuwewwclb/status/2114464557557031166",
+    "text": "@yozo0m @didepancangkir round 14 mb",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 11,
+    "createdAt": "Sun Oct 25 21:10:10 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114391481498685476",
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "1183544442478837760",
+    "inReplyToUsername": "yozo0m",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wearejuwewwclb",
+     "url": "https://x.com/wearejuwewwclb",
+     "twitterUrl": "https://twitter.com/wearejuwewwclb",
+     "id": "1739702196587909120",
+     "name": "koci.",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2109914319185932289/GUfZcne5_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1739702196587909120/1794278655",
+     "description": "code 66",
+     "location": "",
+     "followers": 19,
+     "following": 28,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Dec 26 17:38:31 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3479,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 66,
+     "statusesCount": 1598,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1183544442478837760",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "Zoom",
+       "screen_name": "yozo0m"
+      },
+      {
+       "id_str": "376902166",
+       "indices": [
+        8,
+        23
+       ],
+       "name": "sedang",
+       "screen_name": "didepancangkir"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXALrua__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFdCWlA2MWNnL2gxWDA5bVMxMUFrSFZkQ3hweGJZU0E9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

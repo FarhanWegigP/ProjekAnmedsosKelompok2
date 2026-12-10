@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113798955578581258",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113798955578581258",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T14:37:28Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113798955578581258",
+    "url": "https://x.com/wewegomb/status/2113798955578581258",
+    "twitterUrl": "https://twitter.com/wewegomb/status/2113798955578581258",
+    "text": "AI udah bisa coding malah dipakai nge-fork project orang, bikin yang ori lah wkwkwk.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 70,
+    "createdAt": "Sat Oct 24 01:05:18 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113798955578581258",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wewegomb",
+     "url": "https://x.com/wewegomb",
+     "twitterUrl": "https://twitter.com/wewegomb",
+     "id": "1247107238373642241",
+     "name": "Now_or_never",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1638777574196416514/jiX-xjTg_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Mexico",
+     "followers": 339,
+     "following": 217,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Apr 06 10:21:59 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 40865,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 61,
+     "statusesCount": 23387,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1370348971885928449"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113949546971795680",
+    "url": "https://x.com/capede177822/status/2113949546971795680",
+    "twitterUrl": "https://twitter.com/capede177822/status/2113949546971795680",
+    "text": "@wewegomb karena kagak ngarti:\n1. harus mulai dari mana\n2. arsitektur maunya seperti apa\n3. cara verify gimana\n4. maintain\n5. etc etc etc\nvibe coding to the moon tapi moonnya hayalan belaka",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 9,
+    "createdAt": "Sat Oct 24 11:03:41 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113798955578581258",
+    "conversationId": "2113798955578581258",
+    "inReplyToUserId": "1247107238373642241",
+    "inReplyToUsername": "wewegomb",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "capede177822",
+     "url": "https://x.com/capede177822",
+     "twitterUrl": "https://twitter.com/capede177822",
+     "id": "2050292425676185600",
+     "name": "capedeh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2050294650335092736/0-BHqDXY_normal.jpg",
+     "coverPicture": "",
+     "description": "udah cape bgt\nyour idiocy blown me away\npembela koruptor kagak usah kepo cek2 profil, malu atuh",
+     "location": "Bekasi",
+     "followers": 5,
+     "following": 9,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri May 01 19:15:49 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4376,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 40,
+     "statusesCount": 1090,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1247107238373642241",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Now_or_never",
+       "screen_name": "wewegomb"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAypNP___MLAAIAAAAwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFJZFZrSHByRm9RNEIxVnVQTmgybUVLCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

@@ -1,0 +1,488 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114002326520582219",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114002326520582219",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T14:37:07Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114002326520582219",
+    "url": "https://x.com/lortlimbah/status/2114002326520582219",
+    "twitterUrl": "https://twitter.com/lortlimbah/status/2114002326520582219",
+    "text": "kalau masalah \"ngerugiin income\" saya juga bikin proyek https://t.co/CWJqDBlwES\n\ntapi. ini bukan \"replacement\" full versi bayarnya (masih ada kekurangannya) . ini cuma sebagai alternatif. dan kalau mau support dev vtube studio nya. credit juga ada dan ini bukan buatan sendiri",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 171,
+    "createdAt": "Sat Oct 24 14:33:25 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114002326520582219",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lortlimbah",
+     "url": "https://x.com/lortlimbah",
+     "twitterUrl": "https://twitter.com/lortlimbah",
+     "id": "1704773600937644032",
+     "name": "muhammad cikadap",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2087725796475777024/MEYYLCV9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1704773600937644032/1786587723",
+     "description": "",
+     "location": "Cibaduyut",
+     "followers": 133,
+     "following": 19,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Sep 21 08:25:14 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@lortlimbah?si…",
+         "expanded_url": "https://youtube.com/@lortlimbah?si=QbRNLio75d0Kytzy",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ABBdNpEiMd"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 14,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 48,
+     "statusesCount": 510,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "github.com/lortlimbah/kal…",
+       "expanded_url": "https://github.com/lortlimbah/kalauiwribilangboss",
+       "indices": [
+        56,
+        79
+       ],
+       "url": "https://t.co/CWJqDBlwES"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114003176475271286",
+    "url": "https://x.com/YamadaKernel/status/2114003176475271286",
+    "twitterUrl": "https://twitter.com/YamadaKernel/status/2114003176475271286",
+    "text": "@lortlimbah Gokil 😹😹😹",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 10,
+    "createdAt": "Sat Oct 24 14:36:48 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114002326520582219",
+    "conversationId": "2114002326520582219",
+    "inReplyToUserId": "1704773600937644032",
+    "inReplyToUsername": "lortlimbah",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "YamadaKernel",
+     "url": "https://x.com/YamadaKernel",
+     "twitterUrl": "https://twitter.com/YamadaKernel",
+     "id": "2095322301449572352",
+     "name": "Kana Wesley Yamada",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115717586981941248/piOd6qe-_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2095322301449572352/1793261357",
+     "description": "VTuber & VTeacher from Indonesia\nSoftware Engineer \nLow-Level Developer\nLearn with AI - Pro AI\nMath Enjoyer",
+     "location": "Indonesia",
+     "followers": 57,
+     "following": 128,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Sep 03 01:26:52 +0000 2026",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/LoggingNewMemo…",
+         "expanded_url": "https://github.com/LoggingNewMemory",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/tBEx5fCzR6"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8044,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 261,
+     "statusesCount": 1519,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120877639875588121"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1704773600937644032",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "muhammad cikadap",
+       "screen_name": "lortlimbah"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114002872107237545",
+    "url": "https://x.com/lortlimbah/status/2114002872107237545",
+    "twitterUrl": "https://twitter.com/lortlimbah/status/2114002872107237545",
+    "text": "saya masih kepikiran buat nambahin ini https://t.co/aI50RbI8Kx",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 87,
+    "createdAt": "Sat Oct 24 14:35:35 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114002326520582219",
+    "conversationId": "2114002326520582219",
+    "inReplyToUserId": "1704773600937644032",
+    "inReplyToUsername": "lortlimbah",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lortlimbah",
+     "url": "https://x.com/lortlimbah",
+     "twitterUrl": "https://twitter.com/lortlimbah",
+     "id": "1704773600937644032",
+     "name": "muhammad cikadap",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2087725796475777024/MEYYLCV9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1704773600937644032/1786587723",
+     "description": "",
+     "location": "Cibaduyut",
+     "followers": 133,
+     "following": 19,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Sep 21 08:25:14 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/@lortlimbah?si…",
+         "expanded_url": "https://youtube.com/@lortlimbah?si=QbRNLio75d0Kytzy",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ABBdNpEiMd"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 14,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 48,
+     "statusesCount": 510,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/aI50RbI8Kx",
+       "expanded_url": "https://x.com/lortlimbah/status/2114002872107237545/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114002535241662464",
+       "indices": [
+        39,
+        62
+       ],
+       "media_key": "3_2114002535241662464",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114002535241662464"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZyGvdawAAQ1Pr.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 228,
+          "w": 407,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 228,
+          "w": 228,
+          "x": 30,
+          "y": 0
+         },
+         {
+          "h": 228,
+          "w": 200,
+          "x": 44,
+          "y": 0
+         },
+         {
+          "h": 228,
+          "w": 114,
+          "x": 87,
+          "y": 0
+         },
+         {
+          "h": 228,
+          "w": 1163,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 228,
+        "width": 1163
+       },
+       "sizes": {
+        "large": {
+         "h": 228,
+         "resize": "fit",
+         "w": 1163
+        },
+        "medium": {
+         "h": 228,
+         "resize": "fit",
+         "w": 1163
+        },
+        "small": {
+         "h": 133,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/aI50RbI8Kx"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/aI50RbI8Kx",
+       "expanded_url": "https://x.com/lortlimbah/status/2114002872107237545/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114002535241662464",
+       "indices": [
+        39,
+        62
+       ],
+       "media_key": "3_2114002535241662464",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114002535241662464"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZyGvdawAAQ1Pr.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 228,
+          "w": 407,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 228,
+          "w": 228,
+          "x": 30,
+          "y": 0
+         },
+         {
+          "h": 228,
+          "w": 200,
+          "x": 44,
+          "y": 0
+         },
+         {
+          "h": 228,
+          "w": 114,
+          "x": 87,
+          "y": 0
+         },
+         {
+          "h": 228,
+          "w": 1163,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 228,
+        "width": 1163
+       },
+       "sizes": {
+        "large": {
+         "h": 228,
+         "resize": "fit",
+         "w": 1163
+        },
+        "medium": {
+         "h": 228,
+         "resize": "fit",
+         "w": 1163
+        },
+        "small": {
+         "h": 133,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/aI50RbI8Kx"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAykJX__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZuSHFYcHZRU3gxV2NtbG1HNENwSFZaeXNFUGJJSFk9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

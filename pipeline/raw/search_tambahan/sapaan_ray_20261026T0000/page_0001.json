@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "sapaan_ray_20261026T0000",
+  "label": "sapaan_ray",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((\"ko ray\" OR \"koh ray\" OR \"ko raymond\" OR \"koh raymond\" OR \"bang raymond\" OR \"mas raymond\" OR \"pak raymond\") lang:in) since_time:1792947600 until_time:1793034000",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T13:54:28Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114732652637073843",
+    "url": "https://x.com/zikrulIhsan_/status/2114732652637073843",
+    "twitterUrl": "https://twitter.com/zikrulIhsan_/status/2114732652637073843",
+    "text": "Teruntuk teman - teman non tech yang mau masuk ke dunia tech:\n\"Kita harus aware juga bahwa sensitifnya temen2 tech ini memang karena ada kesan \"ah ini nih gua bisa\" dari orang non tech\n\nYang jadinya kayak kurang menghargai apa yang oran tech udah kerjakan\n\nCase nya mas Raymond ini mewakili segala aspek dari sensitifitas itu.\n\nJangan sampai karena hujatan2 yang kurang baik dari orang tech, kita fokusnya ke hujatannya, tapi lupa bahwa memang ada sesuatu yang harus di pahami orang non tech, bahwa memang ada tendensi2 kayak gitu dari orang non tech yang mulai vibe coding\"",
+    "source": "Twitter Web App",
+    "retweetCount": 2,
+    "replyCount": 5,
+    "likeCount": 33,
+    "quoteCount": 1,
+    "viewCount": 3111,
+    "createdAt": "Mon Oct 26 14:55:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 12,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114732652637073843",
+    "displayTextRange": [
+     0,
+     277
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "zikrulIhsan_",
+     "url": "https://x.com/zikrulIhsan_",
+     "twitterUrl": "https://twitter.com/zikrulIhsan_",
+     "id": "1631666758066266112",
+     "name": "Zikrul Ihsan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091473630580613120/lnNxWkXH_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 397,
+     "following": 261,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Mar 03 14:44:20 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 192,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 109,
+     "statusesCount": 1049,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1747125796031099179"
+     ],
+     "profile_bio": {
+      "description": "Fullstack Engineer - AI Platform Team https://t.co/WTeIFMxfm1 \nFounder of @swegrowth.id\nSumbawa, Indonesia 🇮🇩",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "hukumonline.com",
+          "expanded_url": "http://hukumonline.com",
+          "indices": [
+           38,
+           61
+          ],
+          "url": "https://t.co/WTeIFMxfm1"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVkKJKtaMbMKAAIdWQokq1oxswAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcCjNMQAnEAoABh1wKM0w_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRXUW9rcTFveHN3PT0AAA"
+ }
+}

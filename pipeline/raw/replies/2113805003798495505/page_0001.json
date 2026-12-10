@@ -1,0 +1,692 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113805003798495505",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113805003798495505",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:35:31Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113805001474887794",
+    "url": "https://x.com/hanipcode/status/2113805001474887794",
+    "twitterUrl": "https://twitter.com/hanipcode/status/2113805001474887794",
+    "text": "Supernala itu the first time aku tanpa ragu milih buat closed source.\n\nkarena ya setelah ada AI ini kasus kayak Raymond ini memang to be expected\n\nini chat ku di salah satu grup wa sebelum bikin Supernala. https://t.co/mBfPWe4cf3",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 53,
+    "createdAt": "Sat Oct 24 01:29:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113805001474887794",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hanipcode",
+     "url": "https://x.com/hanipcode",
+     "twitterUrl": "https://twitter.com/hanipcode",
+     "id": "1667895663336767488",
+     "name": "hanip",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090956977065332736/yhnlqGfz_normal.jpg",
+     "coverPicture": "",
+     "description": "Lead Frontend Engineer | Building Supernala https://t.co/Gs9gguxEfz\n\nOpinions are my own",
+     "location": "Indonesia",
+     "followers": 87,
+     "following": 138,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 11 14:05:05 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "supernala.com",
+         "expanded_url": "https://supernala.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/Gs9gguxEfz"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "hanip.dev",
+         "expanded_url": "https://hanip.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ryp8PoB2BD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 208,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 193,
+     "statusesCount": 864,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2112565999736410364"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/mBfPWe4cf3",
+       "expanded_url": "https://x.com/hanipcode/status/2113805001474887794/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113803310079905792",
+       "indices": [
+        206,
+        229
+       ],
+       "media_key": "3_2113803310079905792",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113803310079905792"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVW86T5bkAAMteu.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 310,
+          "w": 554,
+          "x": 426,
+          "y": 0
+         },
+         {
+          "h": 310,
+          "w": 310,
+          "x": 548,
+          "y": 0
+         },
+         {
+          "h": 310,
+          "w": 272,
+          "x": 567,
+          "y": 0
+         },
+         {
+          "h": 310,
+          "w": 155,
+          "x": 626,
+          "y": 0
+         },
+         {
+          "h": 310,
+          "w": 1406,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 310,
+        "width": 1406
+       },
+       "sizes": {
+        "large": {
+         "h": 310,
+         "resize": "fit",
+         "w": 1406
+        },
+        "medium": {
+         "h": 265,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 150,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/mBfPWe4cf3"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/mBfPWe4cf3",
+       "expanded_url": "https://x.com/hanipcode/status/2113805001474887794/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113803310079905792",
+       "indices": [
+        206,
+        229
+       ],
+       "media_key": "3_2113803310079905792",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113803310079905792"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVW86T5bkAAMteu.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 310,
+          "w": 554,
+          "x": 426,
+          "y": 0
+         },
+         {
+          "h": 310,
+          "w": 310,
+          "x": 548,
+          "y": 0
+         },
+         {
+          "h": 310,
+          "w": 272,
+          "x": 567,
+          "y": 0
+         },
+         {
+          "h": 310,
+          "w": 155,
+          "x": 626,
+          "y": 0
+         },
+         {
+          "h": 310,
+          "w": 1406,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 310,
+        "width": 1406
+       },
+       "sizes": {
+        "large": {
+         "h": 310,
+         "resize": "fit",
+         "w": 1406
+        },
+        "medium": {
+         "h": 265,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 150,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/mBfPWe4cf3"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113805003798495505",
+    "url": "https://x.com/hanipcode/status/2113805003798495505",
+    "twitterUrl": "https://twitter.com/hanipcode/status/2113805003798495505",
+    "text": "what I mean kasus kayak Raymond adalah, influencer gede nge fork kerjaan orang yang audience nya lebih kecil atau bahkan kecil banget dan akhirnya nge claim projectnya.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 32,
+    "createdAt": "Sat Oct 24 01:29:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113805001474887794",
+    "conversationId": "2113805001474887794",
+    "inReplyToUserId": "1667895663336767488",
+    "inReplyToUsername": "hanipcode",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hanipcode",
+     "url": "https://x.com/hanipcode",
+     "twitterUrl": "https://twitter.com/hanipcode",
+     "id": "1667895663336767488",
+     "name": "hanip",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090956977065332736/yhnlqGfz_normal.jpg",
+     "coverPicture": "",
+     "description": "Lead Frontend Engineer | Building Supernala https://t.co/Gs9gguxEfz\n\nOpinions are my own",
+     "location": "Indonesia",
+     "followers": 87,
+     "following": 138,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 11 14:05:05 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "supernala.com",
+         "expanded_url": "https://supernala.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/Gs9gguxEfz"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "hanip.dev",
+         "expanded_url": "https://hanip.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ryp8PoB2BD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 208,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 193,
+     "statusesCount": 864,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2112565999736410364"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113805007095304575",
+    "url": "https://x.com/hanipcode/status/2113805007095304575",
+    "twitterUrl": "https://twitter.com/hanipcode/status/2113805007095304575",
+    "text": "Imagine how someone with 25 follower (follower sebelum bikin supernala) would be able to fight back 👀",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 20,
+    "createdAt": "Sat Oct 24 01:29:20 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113805003798495505",
+    "conversationId": "2113805001474887794",
+    "inReplyToUserId": "1667895663336767488",
+    "inReplyToUsername": "hanipcode",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hanipcode",
+     "url": "https://x.com/hanipcode",
+     "twitterUrl": "https://twitter.com/hanipcode",
+     "id": "1667895663336767488",
+     "name": "hanip",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090956977065332736/yhnlqGfz_normal.jpg",
+     "coverPicture": "",
+     "description": "Lead Frontend Engineer | Building Supernala https://t.co/Gs9gguxEfz\n\nOpinions are my own",
+     "location": "Indonesia",
+     "followers": 87,
+     "following": 138,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 11 14:05:05 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "supernala.com",
+         "expanded_url": "https://supernala.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/Gs9gguxEfz"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "hanip.dev",
+         "expanded_url": "https://hanip.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ryp8PoB2BD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 208,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 193,
+     "statusesCount": 864,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2112565999736410364"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113805009754444089",
+    "url": "https://x.com/hanipcode/status/2113805009754444089",
+    "twitterUrl": "https://twitter.com/hanipcode/status/2113805009754444089",
+    "text": "mungkin bisa berargumen \"lah siapa juga yang mau ambil project orang audience kecil yang gak ada traction juga\"\n\ntapi kalau di liat dari kasus Raymon ini, ada chance loh kalau dia  sebelum rame juga gak tau kalau itu fork dari NotProton.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 19,
+    "createdAt": "Sat Oct 24 01:29:21 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113805007095304575",
+    "conversationId": "2113805001474887794",
+    "inReplyToUserId": "1667895663336767488",
+    "inReplyToUsername": "hanipcode",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hanipcode",
+     "url": "https://x.com/hanipcode",
+     "twitterUrl": "https://twitter.com/hanipcode",
+     "id": "1667895663336767488",
+     "name": "hanip",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090956977065332736/yhnlqGfz_normal.jpg",
+     "coverPicture": "",
+     "description": "Lead Frontend Engineer | Building Supernala https://t.co/Gs9gguxEfz\n\nOpinions are my own",
+     "location": "Indonesia",
+     "followers": 87,
+     "following": 138,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 11 14:05:05 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "supernala.com",
+         "expanded_url": "https://supernala.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/Gs9gguxEfz"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "hanip.dev",
+         "expanded_url": "https://hanip.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ryp8PoB2BD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 208,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 193,
+     "statusesCount": 864,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2112565999736410364"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113805017568432424",
+    "url": "https://x.com/hanipcode/status/2113805017568432424",
+    "twitterUrl": "https://twitter.com/hanipcode/status/2113805017568432424",
+    "text": "tapi ya memang proof juga, harus lebih kencengin distribusi dan build audience",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 9,
+    "createdAt": "Sat Oct 24 01:29:23 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113805009754444089",
+    "conversationId": "2113805001474887794",
+    "inReplyToUserId": "1667895663336767488",
+    "inReplyToUsername": "hanipcode",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hanipcode",
+     "url": "https://x.com/hanipcode",
+     "twitterUrl": "https://twitter.com/hanipcode",
+     "id": "1667895663336767488",
+     "name": "hanip",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090956977065332736/yhnlqGfz_normal.jpg",
+     "coverPicture": "",
+     "description": "Lead Frontend Engineer | Building Supernala https://t.co/Gs9gguxEfz\n\nOpinions are my own",
+     "location": "Indonesia",
+     "followers": 87,
+     "following": 138,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 11 14:05:05 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "supernala.com",
+         "expanded_url": "https://supernala.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/Gs9gguxEfz"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "hanip.dev",
+         "expanded_url": "https://hanip.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ryp8PoB2BD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 208,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 193,
+     "statusesCount": 864,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2112565999736410364"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAI_xW__-kLAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFZiNTBYRnVSZngxVnZuTU5XdEJ5SFZXK2RQcmEwVGtkVmI1MnpKclJLQjFWdm5PWDJrRVIIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

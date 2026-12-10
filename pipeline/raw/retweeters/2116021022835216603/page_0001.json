@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2116021022835216603",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2116021022835216603",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:22:49Z",
+  "n_items": 2
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1687747011720998913",
+    "name": "lil",
+    "userName": "lil20070829",
+    "location": "hardシューター",
+    "url": "https://t.co/qgwsuXOLAr",
+    "description": "@tox20070829 ←極めて悪質ななりすまし",
+    "protected": false,
+    "verified": false,
+    "followers": 251,
+    "following": 468,
+    "favouritesCount": 22861,
+    "statusesCount": 7818,
+    "mediaCount": 281,
+    "createdAt": "2023-08-05T08:47:08.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1687747011720998913/1774094542",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2063054868433260544/wwOLeqtg_normal.jpg",
+    "canDm": true
+   },
+   {
+    "id": "2016847268012240897",
+    "name": "Diamondice",
+    "userName": "Theicemane1ij",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 406,
+    "following": 140,
+    "favouritesCount": 22768,
+    "statusesCount": 10423,
+    "mediaCount": 640,
+    "createdAt": "2026-01-29T12:13:54.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/2016847268012240897/1772659908",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2115752249053827072/HvthUsoO_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiV2g4KzVwNC9lbURRQUFBPT0="
+ }
+}

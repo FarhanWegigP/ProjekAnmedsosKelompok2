@@ -1,0 +1,287 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "gen_ai_labs_20261026T0000",
+  "label": "gen_ai_labs",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(\"gen ai labs\" OR genailabs) since_time:1792947600 until_time:1793034000",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:53:32Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114544230404342160",
+    "url": "https://x.com/AAidityas/status/2114544230404342160",
+    "twitterUrl": "https://twitter.com/AAidityas/status/2114544230404342160",
+    "text": "Rujak Raymond Chin malam ini jam 7 btw: https://t.co/fJ7aJNwvB0",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 928,
+    "createdAt": "Mon Oct 26 02:26:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2114544226281386298",
+    "conversationId": "2114544226281386298",
+    "displayTextRange": [
+     0,
+     63
+    ],
+    "inReplyToUserId": "1635111694686101505",
+    "inReplyToUsername": "AAidityas",
+    "author": {
+     "type": "user",
+     "userName": "AAidityas",
+     "url": "https://x.com/AAidityas",
+     "twitterUrl": "https://twitter.com/AAidityas",
+     "id": "1635111694686101505",
+     "name": "Aidityas Adhakim",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1871121388779737088/gl6IyNyc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1635111694686101505/1718726277",
+     "description": "",
+     "location": "",
+     "followers": 1275,
+     "following": 339,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 13 02:53:09 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1165,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 124,
+     "statusesCount": 1033,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "ab esse ad posse.",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {
+     "binding_values": [
+      {
+       "key": "description",
+       "value": {
+        "string_value": "Buat siapa aja yang mau belajar bareng soal AI, vibe coding, & bikin sesuatu yang nyata | 22725 members",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "domain",
+       "value": {
+        "string_value": "discord.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "site",
+       "value": {
+        "scribe_key": "publisher_id",
+        "type": "USER",
+        "user_value": {
+         "id_str": "3065618342",
+         "path": []
+        }
+       }
+      },
+      {
+       "key": "vanity_url",
+       "value": {
+        "scribe_key": "vanity_url",
+        "string_value": "discord.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "title",
+       "value": {
+        "string_value": "Join the Gen AI Labs Discord Server!",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "card_url",
+       "value": {
+        "scribe_key": "card_url",
+        "string_value": "https://t.co/fJ7aJNwvB0",
+        "type": "STRING"
+       }
+      }
+     ],
+     "card_platform": {
+      "platform": {
+       "audience": {
+        "name": "production"
+       },
+       "device": {
+        "name": "Swift",
+        "version": "12"
+       }
+      }
+     },
+     "name": "summary_large_image",
+     "url": "https://t.co/fJ7aJNwvB0",
+     "user_refs_results": [
+      {
+       "result": {
+        "__typename": "User",
+        "action_counts": {
+         "favorites_count": 26444
+        },
+        "affiliates_highlighted_label": {},
+        "avatar": {
+         "image_url": "https://pbs.twimg.com/profile_images/2117327659562831872/n_NqI7Ao_normal.jpg"
+        },
+        "banner": {
+         "image_url": "https://pbs.twimg.com/profile_banners/3065618342/1793645228"
+        },
+        "core": {
+         "created_at": "Sat Mar 07 01:00:18 +0000 2015",
+         "name": "Discord",
+         "screen_name": "discord"
+        },
+        "dm_permissions": {
+         "can_dm": true
+        },
+        "follow_request_sent": false,
+        "grok_translated_bio_with_availability": {
+         "is_available": false
+        },
+        "has_graduated_access": true,
+        "id": "VXNlcjozMDY1NjE4MzQy",
+        "is_blue_verified": true,
+        "location": {
+         "location": "San Francisco, CA"
+        },
+        "media_permissions": {
+         "can_media_tag": true
+        },
+        "notifications_settings": {
+         "notifications_enabled": false
+        },
+        "parody_commentary_fan_label": "None",
+        "pinned_items": {},
+        "possibly_sensitive": false,
+        "privacy": {
+         "protected": false
+        },
+        "professional": {
+         "category": [
+          {
+           "icon_name": "IconBriefcaseStroke",
+           "id": 15,
+           "name": "Entertainment & Recreation"
+          }
+         ],
+         "professional_type": "Business",
+         "rest_id": "1465752537890361347"
+        },
+        "profile_bio": {
+         "description": "Where group chat is all fun & games. Need support? Reach us @discord_support",
+         "entities": {
+          "description": {},
+          "url": {
+           "urls": [
+            {
+             "display_url": "discord.com",
+             "expanded_url": "https://discord.com/",
+             "indices": [
+              0,
+              23
+             ],
+             "url": "https://t.co/EWXh7hERbq"
+            }
+           ]
+          }
+         }
+        },
+        "profile_description_language": "en",
+        "profile_image_shape": "Square",
+        "profile_metadata": {
+         "profile_interstitial_type": ""
+        },
+        "profile_translation": {
+         "translator_type": "none"
+        },
+        "relationship_counts": {
+         "followers": 4741098,
+         "following": 999
+        },
+        "relationship_perspectives": {
+         "blocked_by": false,
+         "blocking": false,
+         "followed_by": false,
+         "following": false,
+         "live_following": false,
+         "muting": false
+        },
+        "rest_id": "3065618342",
+        "super_follow_eligible": false,
+        "super_followed_by": false,
+        "super_following": false,
+        "tweet_counts": {
+         "media_tweets": 27205,
+         "tweets": 496898
+        },
+        "verification": {
+         "verified": false,
+         "verified_type": "Business"
+        },
+        "website": {
+         "url": "https://t.co/EWXh7hERbq"
+        }
+       }
+      }
+     ]
+    },
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "discord.gg/genailabs",
+       "expanded_url": "https://discord.gg/genailabs",
+       "indices": [
+        40,
+        63
+       ],
+       "url": "https://t.co/fJ7aJNwvB0"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVhexjMaQZAKAAIdWF7GMxpBkAAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb9YvpwAnEAoABh1v1i-m_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRXRjdHTXhwQmtBPT0AAA"
+ }
+}

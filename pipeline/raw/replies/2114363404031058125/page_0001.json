@@ -1,0 +1,798 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114363404031058125",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114363404031058125",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:41:51Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114231970867929376",
+    "url": "https://x.com/didepancangkir/status/2114231970867929376",
+    "twitterUrl": "https://twitter.com/didepancangkir/status/2114231970867929376",
+    "text": "Cakep juga dynamic island di windows, ada fitur ngingetin minum juga buat selama kerja. https://t.co/C89p0s9Obn",
+    "source": "",
+    "retweetCount": 624,
+    "replyCount": 95,
+    "likeCount": 10501,
+    "quoteCount": 39,
+    "viewCount": 629401,
+    "createdAt": "Sun Oct 25 05:45:57 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 6754,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "didepancangkir",
+     "url": "https://x.com/didepancangkir",
+     "twitterUrl": "https://twitter.com/didepancangkir",
+     "id": "376902166",
+     "name": "sedang",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081586424806338560/B8VZSx6t_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/376902166/1785252674",
+     "description": "Mikul Dhuwur Mendem Jeru | Stay Hungry Stay Foolish | Detail stock unit & price with Naya⬇️  | @MasMasBiassaa | ig : dcomptech",
+     "location": "",
+     "followers": 24185,
+     "following": 573,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Sep 20 17:51:11 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "lynk.id/dcomp",
+         "expanded_url": "https://lynk.id/dcomp",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Ut2H5JtMGX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19453,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4191,
+     "statusesCount": 40458,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1748211830315679845"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/C89p0s9Obn",
+       "expanded_url": "https://x.com/didepancangkir/status/2114231970867929376/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114231633671004160",
+       "indices": [
+        88,
+        111
+       ],
+       "media_key": "13_2114231633671004160",
+       "media_results": {
+        "result": {
+         "media_key": "13_2114231633671004160"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114231633671004160/img/E4-ERPrMmnDcmqZH.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 3840,
+        "width": 2160
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/C89p0s9Obn",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 27315,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/pl/SBg2SFYljLlwoafz.m3u8?tag=29&v=626"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/320x568/h0miOnQLgjvdF7I8.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/480x852/zhLGDm1Z3Y9dWb6W.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/720x1280/zH83vqj_2YxZa_4R.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/1080x1920/ibPENUir2cEzXicV.mp4?tag=29"
+         },
+         {
+          "bitrate": 25128000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/2160x3840/RHDa08oDobURt1Fd.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/C89p0s9Obn",
+       "expanded_url": "https://x.com/didepancangkir/status/2114231970867929376/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114231633671004160",
+       "indices": [
+        88,
+        111
+       ],
+       "media_key": "13_2114231633671004160",
+       "media_results": {
+        "result": {
+         "media_key": "13_2114231633671004160"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114231633671004160/img/E4-ERPrMmnDcmqZH.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 3840,
+        "width": 2160
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/C89p0s9Obn",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 27315,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/pl/SBg2SFYljLlwoafz.m3u8?tag=29&v=626"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/320x568/h0miOnQLgjvdF7I8.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/480x852/zhLGDm1Z3Y9dWb6W.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/720x1280/zH83vqj_2YxZa_4R.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/1080x1920/ibPENUir2cEzXicV.mp4?tag=29"
+         },
+         {
+          "bitrate": 25128000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/2160x3840/RHDa08oDobURt1Fd.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114363404031058125",
+    "url": "https://x.com/StalinxHittler/status/2114363404031058125",
+    "twitterUrl": "https://twitter.com/StalinxHittler/status/2114363404031058125",
+    "text": "@didepancangkir Apakah ini akan menutupi tampilan software yang dibuka?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1041,
+    "createdAt": "Sun Oct 25 14:28:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114231970867929376",
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "376902166",
+    "inReplyToUsername": "didepancangkir",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "StalinxHittler",
+     "url": "https://x.com/StalinxHittler",
+     "twitterUrl": "https://twitter.com/StalinxHittler",
+     "id": "974484569498951681",
+     "name": "Stalin x Hittler",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2090405779291697152/NPbFS8_t_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 0,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Mar 16 03:16:41 +0000 2018",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 3,
+     "statusesCount": 13,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "376902166",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "sedang",
+       "screen_name": "didepancangkir"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114486596212826339",
+    "url": "https://x.com/JonathanJ35492/status/2114486596212826339",
+    "twitterUrl": "https://twitter.com/JonathanJ35492/status/2114486596212826339",
+    "text": "@StalinxHittler @didepancangkir Es esto https://t.co/WPUz4Dyd3J",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 24,
+    "createdAt": "Sun Oct 25 22:37:44 +0000 2026",
+    "lang": "es",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114363404031058125",
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "974484569498951681",
+    "inReplyToUsername": "StalinxHittler",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "JonathanJ35492",
+     "url": "https://x.com/JonathanJ35492",
+     "twitterUrl": "https://twitter.com/JonathanJ35492",
+     "id": "1703421209541595136",
+     "name": "Jonathan Caamal jimenez",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1793119924228935680/qCWNzFWW_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1703421209541595136/1764531998",
+     "description": "uso está cuenta más que nada para ojear",
+     "location": "",
+     "followers": 19,
+     "following": 1841,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Sep 17 14:50:53 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 112664,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 36,
+     "statusesCount": 188,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/WPUz4Dyd3J",
+       "expanded_url": "https://x.com/JonathanJ35492/status/2114486596212826339/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 62,
+           "w": 62,
+           "x": 142,
+           "y": 265
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 42,
+           "w": 42,
+           "x": 97,
+           "y": 182
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 62,
+           "w": 62,
+           "x": 142,
+           "y": 265
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 24,
+           "w": 24,
+           "x": 55,
+           "y": 103
+          }
+         ]
+        }
+       },
+       "id_str": "2114486589560655872",
+       "indices": [
+        40,
+        63
+       ],
+       "media_key": "3_2114486589560655872",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114486589560655872"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVgqWaUXEAAiQuP.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 974,
+          "w": 1740,
+          "x": 0,
+          "y": 251
+         },
+         {
+          "h": 1516,
+          "w": 1516,
+          "x": 112,
+          "y": 0
+         },
+         {
+          "h": 1516,
+          "w": 1330,
+          "x": 205,
+          "y": 0
+         },
+         {
+          "h": 1516,
+          "w": 758,
+          "x": 491,
+          "y": 0
+         },
+         {
+          "h": 1516,
+          "w": 1740,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1516,
+        "width": 1740
+       },
+       "sizes": {
+        "large": {
+         "h": 1516,
+         "resize": "fit",
+         "w": 1740
+        },
+        "medium": {
+         "h": 1046,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 592,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/WPUz4Dyd3J"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/WPUz4Dyd3J",
+       "expanded_url": "https://x.com/JonathanJ35492/status/2114486596212826339/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 62,
+           "w": 62,
+           "x": 142,
+           "y": 265
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 42,
+           "w": 42,
+           "x": 97,
+           "y": 182
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 62,
+           "w": 62,
+           "x": 142,
+           "y": 265
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 24,
+           "w": 24,
+           "x": 55,
+           "y": 103
+          }
+         ]
+        }
+       },
+       "id_str": "2114486589560655872",
+       "indices": [
+        40,
+        63
+       ],
+       "media_key": "3_2114486589560655872",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114486589560655872"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVgqWaUXEAAiQuP.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 974,
+          "w": 1740,
+          "x": 0,
+          "y": 251
+         },
+         {
+          "h": 1516,
+          "w": 1516,
+          "x": 112,
+          "y": 0
+         },
+         {
+          "h": 1516,
+          "w": 1330,
+          "x": 205,
+          "y": 0
+         },
+         {
+          "h": 1516,
+          "w": 758,
+          "x": 491,
+          "y": 0
+         },
+         {
+          "h": 1516,
+          "w": 1740,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1516,
+        "width": 1740
+       },
+       "sizes": {
+        "large": {
+         "h": 1516,
+         "resize": "fit",
+         "w": 1740
+        },
+        "medium": {
+         "h": 1046,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 592,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/WPUz4Dyd3J"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "974484569498951681",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "Stalin x Hittler",
+       "screen_name": "StalinxHittler"
+      },
+      {
+       "id_str": "376902166",
+       "indices": [
+        16,
+        31
+       ],
+       "name": "sedang",
+       "screen_name": "didepancangkir"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114486358416961563",
+    "url": "https://x.com/JonathanJ35492/status/2114486358416961563",
+    "twitterUrl": "https://twitter.com/JonathanJ35492/status/2114486358416961563",
+    "text": "@StalinxHittler @didepancangkir No, es bastante estético",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 22,
+    "createdAt": "Sun Oct 25 22:36:47 +0000 2026",
+    "lang": "es",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114363404031058125",
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "974484569498951681",
+    "inReplyToUsername": "StalinxHittler",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "JonathanJ35492",
+     "url": "https://x.com/JonathanJ35492",
+     "twitterUrl": "https://twitter.com/JonathanJ35492",
+     "id": "1703421209541595136",
+     "name": "Jonathan Caamal jimenez",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1793119924228935680/qCWNzFWW_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1703421209541595136/1764531998",
+     "description": "uso está cuenta más que nada para ojear",
+     "location": "",
+     "followers": 19,
+     "following": 1841,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Sep 17 14:50:53 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 112664,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 36,
+     "statusesCount": 188,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "974484569498951681",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "Stalin x Hittler",
+       "screen_name": "StalinxHittler"
+      },
+      {
+       "id_str": "376902166",
+       "indices": [
+        16,
+        31
+       ],
+       "name": "sedang",
+       "screen_name": "didepancangkir"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAKcij__98LAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFdDb2owOW93R3gxWUtsc3hseURqSFZlNlVFZGJZTTBkVjBMR25GdGhJQT09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

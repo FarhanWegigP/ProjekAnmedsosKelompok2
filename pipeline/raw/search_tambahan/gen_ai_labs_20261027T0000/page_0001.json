@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "gen_ai_labs_20261027T0000",
+  "label": "gen_ai_labs",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(\"gen ai labs\" OR genailabs) since_time:1793034000 until_time:1793120400",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:53:43Z",
+  "n_items": 0
+ },
+ "response": {
+  "tweets": [],
+  "has_next_page": false,
+  "next_cursor": null
+ }
+}

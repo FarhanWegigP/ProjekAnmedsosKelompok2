@@ -1,0 +1,565 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113708179435425939",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113708179435425939",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T04:55:06Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113708179435425939",
+    "url": "https://x.com/adylanroaffa/status/2113708179435425939",
+    "twitterUrl": "https://twitter.com/adylanroaffa/status/2113708179435425939",
+    "text": "respect OSS maintainer pls thanks",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 7,
+    "quoteCount": 0,
+    "viewCount": 506,
+    "createdAt": "Fri Oct 23 19:04:35 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113708179435425939",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "adylanroaffa",
+     "url": "https://x.com/adylanroaffa",
+     "twitterUrl": "https://twitter.com/adylanroaffa",
+     "id": "1005385915873746944",
+     "name": "Adylan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2053915224042778624/S2V_Tt5z_normal.jpg",
+     "coverPicture": "",
+     "description": "Git gud, there is no shortcut.\n\nSWE, games, movies, Germany, Indonesia",
+     "location": "Hamburg, Germany",
+     "followers": 655,
+     "following": 705,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 09 09:47:36 +0000 2018",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "adylanroaffa.com",
+         "expanded_url": "https://adylanroaffa.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/hNUNfqRxBE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3306,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 299,
+     "statusesCount": 5512,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322221,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+      "location": "",
+      "followers": 75017,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "genesis.ceo",
+          "expanded_url": "http://genesis.ceo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/WodhkSPBdY"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113882294427758676",
+    "url": "https://x.com/ZacharyIndy/status/2113882294427758676",
+    "twitterUrl": "https://twitter.com/ZacharyIndy/status/2113882294427758676",
+    "text": "@adylanroaffa https://t.co/6sREqQVYc9",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 24,
+    "createdAt": "Sat Oct 24 06:36:27 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113708179435425939",
+    "conversationId": "2113708179435425939",
+    "inReplyToUserId": "1005385915873746944",
+    "inReplyToUsername": "adylanroaffa",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ZacharyIndy",
+     "url": "https://x.com/ZacharyIndy",
+     "twitterUrl": "https://twitter.com/ZacharyIndy",
+     "id": "852928428",
+     "name": "Zachary Indy",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1302589681867997184/Gac6f0j1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/852928428/1599396536",
+     "description": "Pro Bono Publicieo",
+     "location": "",
+     "followers": 120,
+     "following": 144,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Sep 29 14:02:09 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13924,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 793,
+     "statusesCount": 11857,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "x.com/ZacharyIndy/st…",
+       "expanded_url": "https://x.com/ZacharyIndy/status/2113864855056679382",
+       "indices": [
+        14,
+        37
+       ],
+       "url": "https://t.co/6sREqQVYc9"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1005385915873746944",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Adylan",
+       "screen_name": "adylanroaffa"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113864855056679382",
+     "url": "https://x.com/ZacharyIndy/status/2113864855056679382",
+     "twitterUrl": "https://twitter.com/ZacharyIndy/status/2113864855056679382",
+     "text": "@junwatu please everyone REPORT the repo \nhttps://t.co/Le2FaYFdrP https://t.co/tV6Ko86a73",
+     "source": "",
+     "retweetCount": 1,
+     "replyCount": 5,
+     "likeCount": 20,
+     "quoteCount": 1,
+     "viewCount": 9104,
+     "createdAt": "Sat Oct 24 05:27:09 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 5,
+     "isReply": true,
+     "inReplyToId": "2113769218017792106",
+     "conversationId": "2113769218017792106",
+     "inReplyToUserId": "339874062",
+     "inReplyToUsername": "junwatu",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "ZacharyIndy",
+      "url": "https://x.com/ZacharyIndy",
+      "twitterUrl": "https://twitter.com/ZacharyIndy",
+      "id": "852928428",
+      "name": "Zachary Indy",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1302589681867997184/Gac6f0j1_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/852928428/1599396536",
+      "description": "Pro Bono Publicieo",
+      "location": "",
+      "followers": 120,
+      "following": 144,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Sat Sep 29 14:02:09 +0000 2012",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 13924,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 793,
+      "statusesCount": 11857,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/tV6Ko86a73",
+        "expanded_url": "https://x.com/ZacharyIndy/status/2113864855056679382/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113864846127063040",
+        "indices": [
+         66,
+         89
+        ],
+        "media_key": "3_2113864846127063040",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113864846127063040"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVX04LiW4AAhuXI.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 176,
+           "w": 314,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 314,
+           "w": 314,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 358,
+           "w": 314,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 430,
+           "w": 215,
+           "x": 50,
+           "y": 0
+          },
+          {
+           "h": 430,
+           "w": 314,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 430,
+         "width": 314
+        },
+        "sizes": {
+         "large": {
+          "h": 430,
+          "resize": "fit",
+          "w": 314
+         },
+         "medium": {
+          "h": 430,
+          "resize": "fit",
+          "w": 314
+         },
+         "small": {
+          "h": 430,
+          "resize": "fit",
+          "w": 314
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/tV6Ko86a73"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/tV6Ko86a73",
+        "expanded_url": "https://x.com/ZacharyIndy/status/2113864855056679382/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113864846127063040",
+        "indices": [
+         66,
+         89
+        ],
+        "media_key": "3_2113864846127063040",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113864846127063040"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVX04LiW4AAhuXI.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 176,
+           "w": 314,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 314,
+           "w": 314,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 358,
+           "w": 314,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 430,
+           "w": 215,
+           "x": 50,
+           "y": 0
+          },
+          {
+           "h": 430,
+           "w": 314,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 430,
+         "width": 314
+        },
+        "sizes": {
+         "large": {
+          "h": 430,
+          "resize": "fit",
+          "w": 314
+         },
+         "medium": {
+          "h": 430,
+          "resize": "fit",
+          "w": 314
+         },
+         "small": {
+          "h": 430,
+          "resize": "fit",
+          "w": 314
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/tV6Ko86a73"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "github.com/raymondchins/B…",
+        "expanded_url": "https://github.com/raymondchins/Bridgeplay",
+        "indices": [
+         42,
+         65
+        ],
+        "url": "https://t.co/Le2FaYFdrP"
+       }
+      ],
+      "user_mentions": [
+       {
+        "id_str": "339874062",
+        "indices": [
+         0,
+         8
+        ],
+        "name": "DΞV",
+        "screen_name": "junwatu"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-tWSR___MLAAIAAAAwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFJZFZXWmo2aFlRa3gxV0JMODRXckJVCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

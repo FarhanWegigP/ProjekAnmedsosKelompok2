@@ -1,0 +1,777 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113837361004159100",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113837361004159100",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:30:59Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113793159012733078",
+    "url": "https://x.com/adith_wp/status/2113793159012733078",
+    "twitterUrl": "https://twitter.com/adith_wp/status/2113793159012733078",
+    "text": "Kita ini emang pusatnya hal memalukan di seluruh dunia. https://t.co/LvH2gwbpuz",
+    "source": "",
+    "retweetCount": 61,
+    "replyCount": 11,
+    "likeCount": 646,
+    "quoteCount": 3,
+    "viewCount": 32659,
+    "createdAt": "Sat Oct 24 00:42:16 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 81,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113793159012733078",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "adith_wp",
+     "url": "https://x.com/adith_wp",
+     "twitterUrl": "https://twitter.com/adith_wp",
+     "id": "246398684",
+     "name": "AWP 🇵🇸",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1962799161704955904/AQDsh4kf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/246398684/1646050507",
+     "description": "This is a personal account, and all tweets are my own. Indonesian Javanese. #FreePalestine 🍉☪️",
+     "location": "Tokyo-to, Japan",
+     "followers": 6494,
+     "following": 1292,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Feb 02 18:30:19 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtu.be/dQw4w9WgXcQ?si…",
+         "expanded_url": "https://youtu.be/dQw4w9WgXcQ?si=hfwYXWlykXhq7nIz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/HXiATzIXOV"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 235811,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3123,
+     "statusesCount": 102087,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1937356923449565486"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/LvH2gwbpuz",
+       "expanded_url": "https://x.com/adith_wp/status/2113793159012733078/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113793154889744385",
+       "indices": [
+        56,
+        79
+       ],
+       "media_key": "3_2113793154889744385",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113793154889744385"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVWzrM3bAAEH7Qt.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 420,
+          "w": 750,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 750,
+          "w": 750,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 855,
+          "w": 750,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1334,
+          "w": 667,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1334,
+          "w": 750,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1334,
+        "width": 750
+       },
+       "sizes": {
+        "large": {
+         "h": 1334,
+         "resize": "fit",
+         "w": 750
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 382
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/LvH2gwbpuz"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/LvH2gwbpuz",
+       "expanded_url": "https://x.com/adith_wp/status/2113793159012733078/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113793154889744385",
+       "indices": [
+        56,
+        79
+       ],
+       "media_key": "3_2113793154889744385",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113793154889744385"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVWzrM3bAAEH7Qt.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 420,
+          "w": 750,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 750,
+          "w": 750,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 855,
+          "w": 750,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1334,
+          "w": 667,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1334,
+          "w": 750,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1334,
+        "width": 750
+       },
+       "sizes": {
+        "large": {
+         "h": 1334,
+         "resize": "fit",
+         "w": 750
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 382
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/LvH2gwbpuz"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113647737187229903",
+     "url": "https://x.com/orpheuskaze/status/2113647737187229903",
+     "twitterUrl": "https://twitter.com/orpheuskaze/status/2113647737187229903",
+     "text": "@peteripung https://t.co/DoN1YSmjtc dirujak developer luar sana dia",
+     "source": "",
+     "retweetCount": 9,
+     "replyCount": 5,
+     "likeCount": 80,
+     "quoteCount": 4,
+     "viewCount": 45475,
+     "createdAt": "Fri Oct 23 15:04:24 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 19,
+     "isReply": true,
+     "inReplyToId": "2113646257310990462",
+     "conversationId": "2113644940366655836",
+     "inReplyToUserId": "1100457096103882752",
+     "inReplyToUsername": "peteripung",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "orpheuskaze",
+      "url": "https://x.com/orpheuskaze",
+      "twitterUrl": "https://twitter.com/orpheuskaze",
+      "id": "1915345296017727488",
+      "name": "orpheuzkaze | Crypto & AI",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2081239137693396992/WvRAAZ-d_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1915345296017727488/1758366201",
+      "description": "CRYPTO & AI enthusiast. Admin : @StressCapitals !\n\nTeam : @lilstarrrs @ChogNFT BD : @4uaicrypto\n\nPrev : @KHUGAverse, @playSparkball @capricorn_tech",
+      "location": "",
+      "followers": 22286,
+      "following": 5676,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Thu Apr 24 10:01:30 +0000 2025",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "orpheuzkaze-portfolio.vercel.app",
+          "expanded_url": "https://orpheuzkaze-portfolio.vercel.app/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/vOYvaKURCw"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 26236,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 1955,
+      "statusesCount": 31661,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {
+       "label": {
+        "badge": {
+         "url": "https://pbs.twimg.com/profile_images/2079654135805153280/yNam7CTg_bigger.jpg"
+        },
+        "description": "Dirol",
+        "url": {
+         "url": "https://twitter.com/DirolLabsX",
+         "urlType": "DeepLink"
+        },
+        "userLabelDisplayType": "Badge",
+        "userLabelType": "BusinessLabel"
+       }
+      },
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2104756857831387288"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "github.com/raymondchins/B…",
+        "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+        "indices": [
+         12,
+         35
+        ],
+        "url": "https://t.co/DoN1YSmjtc"
+       }
+      ],
+      "user_mentions": [
+       {
+        "id_str": "1100457096103882752",
+        "indices": [
+         0,
+         11
+        ],
+        "name": "Peter Ipung",
+        "screen_name": "peteripung"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113837361004159100",
+    "url": "https://x.com/MRKsav3r/status/2113837361004159100",
+    "twitterUrl": "https://twitter.com/MRKsav3r/status/2113837361004159100",
+    "text": "@adith_wp Tapi ya bangga sih ... Dulu prindavan sering ngefork juga Rom orang sampe dihina, mungkin lupa izin dan taro original author",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 2535,
+    "createdAt": "Sat Oct 24 03:37:54 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113793159012733078",
+    "conversationId": "2113793159012733078",
+    "inReplyToUserId": "246398684",
+    "inReplyToUsername": "adith_wp",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MRKsav3r",
+     "url": "https://x.com/MRKsav3r",
+     "twitterUrl": "https://twitter.com/MRKsav3r",
+     "id": "1160811049613848577",
+     "name": "SJW Monarki Kegelapan☪️",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1906100460748214272/la6qEHAE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1160811049613848577/1747270434",
+     "description": "Serving BSD Underground Culture.",
+     "location": "",
+     "followers": 330,
+     "following": 750,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 12 07:11:35 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54451,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2755,
+     "statusesCount": 43168,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2070089667933077912"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "246398684",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "AWP 🇵🇸",
+       "screen_name": "adith_wp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113956878078349704",
+    "url": "https://x.com/pathipw6/status/2113956878078349704",
+    "twitterUrl": "https://twitter.com/pathipw6/status/2113956878078349704",
+    "text": "@MRKsav3r @adith_wp drama corvus itu bukan fork lol.\ntake over repo + pling(hosting dibayar) prindapan ngekick dev indo padahal aslinya hasil collab orang indo sama prindapan.\nbocil tau apa",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 129,
+    "createdAt": "Sat Oct 24 11:32:49 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113837361004159100",
+    "conversationId": "2113793159012733078",
+    "inReplyToUserId": "1160811049613848577",
+    "inReplyToUsername": "MRKsav3r",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pathipw6",
+     "url": "https://x.com/pathipw6",
+     "twitterUrl": "https://twitter.com/pathipw6",
+     "id": "2083044050111021056",
+     "name": "pathi",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108636759945043969/1wEg6bAm_normal.jpg",
+     "coverPicture": "",
+     "description": "me",
+     "location": "",
+     "followers": 0,
+     "following": 46,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Jul 31 04:16:34 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 6,
+     "statusesCount": 98,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1160811049613848577",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "SJW Monarki Kegelapan☪️",
+       "screen_name": "MRKsav3r"
+      },
+      {
+       "id_str": "246398684",
+       "indices": [
+        10,
+        19
+       ],
+       "name": "AWP 🇵🇸",
+       "screen_name": "adith_wp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113979702411149455",
+    "url": "https://x.com/MRKsav3r/status/2113979702411149455",
+    "twitterUrl": "https://twitter.com/MRKsav3r/status/2113979702411149455",
+    "text": "@pathipw6 @adith_wp Kang is fork with extra step btw, bukan takeover repo, corvus dikuasain sama Dev prindavan karna mereka bisa dan maintainer indo pada musuhin agung pas jaman xda ada fitur proprietary tweak yang mereka bikin digratisin wkwkw",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 116,
+    "createdAt": "Sat Oct 24 13:03:31 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113956878078349704",
+    "conversationId": "2113793159012733078",
+    "inReplyToUserId": "2083044050111021056",
+    "inReplyToUsername": "pathipw6",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MRKsav3r",
+     "url": "https://x.com/MRKsav3r",
+     "twitterUrl": "https://twitter.com/MRKsav3r",
+     "id": "1160811049613848577",
+     "name": "SJW Monarki Kegelapan☪️",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1906100460748214272/la6qEHAE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1160811049613848577/1747270434",
+     "description": "Serving BSD Underground Culture.",
+     "location": "",
+     "followers": 330,
+     "following": 750,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 12 07:11:35 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 54451,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2755,
+     "statusesCount": 43168,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2070089667933077912"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2083044050111021056",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "pathi",
+       "screen_name": "pathipw6"
+      },
+      {
+       "id_str": "246398684",
+       "indices": [
+        10,
+        19
+       ],
+       "name": "AWP 🇵🇸",
+       "screen_name": "adith_wp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113854559814894073",
+    "url": "https://x.com/turfaul/status/2113854559814894073",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113854559814894073",
+    "text": "@MRKsav3r @adith_wp - Gak perlu izin karena licensenya udah ngizinin\n- Original author juga tertera\n- Original author bitter karena fitur yang ditambah di bridgeplay berlawanan dengan keyakinan/value dia",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 521,
+    "createdAt": "Sat Oct 24 04:46:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113837361004159100",
+    "conversationId": "2113793159012733078",
+    "inReplyToUserId": "1160811049613848577",
+    "inReplyToUsername": "MRKsav3r",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1160811049613848577",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "SJW Monarki Kegelapan☪️",
+       "screen_name": "MRKsav3r"
+      },
+      {
+       "id_str": "246398684",
+       "indices": [
+        10,
+        19
+       ],
+       "name": "AWP 🇵🇸",
+       "screen_name": "adith_wp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_DSk2__98LAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFZsMVd5SnBBangxVnM2M0RtdENXSFZaSWxKUmFrWWdkVmV1RndKdEIrUjFWMitGWG1pQjgIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

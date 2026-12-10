@@ -1,0 +1,1218 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2120545591361171909",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2120545591361171909",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:58:50Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2120545591361171909",
+    "url": "https://x.com/ibamarief/status/2120545591361171909",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2120545591361171909",
+    "text": "Setelah 5 hari deep dive, jadi 5x lebih cepat: ~2 menit dengan kualitas jawaban tetap ⚡️\n\nTapi untuk deep research kaya gini, 4-5 menit masih acceptable, jadi kita perlu pandang sebagai opportunity \"wah, jadi ada 2-3 menit budget waktu tambahan buat perkaya jawaban\".\n\nAfter all, good engineering is always about trade offs. 🛠️",
+    "source": "",
+    "retweetCount": 4,
+    "replyCount": 1,
+    "likeCount": 84,
+    "quoteCount": 0,
+    "viewCount": 3680,
+    "createdAt": "Wed Nov 11 15:54:01 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 23,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2120545591361171909",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/uIryq3zuDw",
+       "expanded_url": "https://x.com/ibamarief/status/2120545591361171909/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 58,
+           "w": 58,
+           "x": 696,
+           "y": 293
+          },
+          {
+           "h": 187,
+           "w": 187,
+           "x": 42,
+           "y": 230
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 58,
+           "w": 58,
+           "x": 696,
+           "y": 293
+          },
+          {
+           "h": 187,
+           "w": 187,
+           "x": 42,
+           "y": 230
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 58,
+           "w": 58,
+           "x": 696,
+           "y": 293
+          },
+          {
+           "h": 187,
+           "w": 187,
+           "x": 42,
+           "y": 230
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 39,
+           "w": 39,
+           "x": 476,
+           "y": 200
+          },
+          {
+           "h": 128,
+           "w": 128,
+           "x": 28,
+           "y": 157
+          }
+         ]
+        }
+       },
+       "id_str": "2120540860588916736",
+       "indices": [
+        280,
+        303
+       ],
+       "media_key": "3_2120540860588916736",
+       "media_results": {
+        "result": {
+         "media_key": "3_2120540860588916736"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HW2srXcagAAedc5.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 555,
+          "w": 991,
+          "x": 0,
+          "y": 437
+         },
+         {
+          "h": 991,
+          "w": 991,
+          "x": 0,
+          "y": 1
+         },
+         {
+          "h": 992,
+          "w": 870,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 992,
+          "w": 496,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 992,
+          "w": 991,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 992,
+        "width": 991
+       },
+       "sizes": {
+        "large": {
+         "h": 992,
+         "resize": "fit",
+         "w": 991
+        },
+        "medium": {
+         "h": 992,
+         "resize": "fit",
+         "w": 991
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 679
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/uIryq3zuDw"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2118534284340568303",
+     "url": "https://x.com/ibamarief/status/2118534284340568303",
+     "twitterUrl": "https://twitter.com/ibamarief/status/2118534284340568303",
+     "text": "Butuh 10 menit 7 detik untuk jawab chat 🫠\n\nIni trade off supaya AI-nya super teliti agar minimalisir halusinasi dan materi yang kelewat.\n\nKalau kata author buku Extreme Programming: make it work, make it right, then make it fast.\n\nFirst two is done, let's work on the third one. https://t.co/4wDRzi45ZO",
+     "source": "",
+     "retweetCount": 39,
+     "replyCount": 7,
+     "likeCount": 384,
+     "quoteCount": 2,
+     "viewCount": 18973,
+     "createdAt": "Fri Nov 06 02:41:48 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 130,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2118534284340568303",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "ibamarief",
+      "url": "https://x.com/ibamarief",
+      "twitterUrl": "https://twitter.com/ibamarief",
+      "id": "143422219",
+      "name": "Ibrahim Arief",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+      "coverPicture": "",
+      "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+      "location": "Jakarta Capital Region",
+      "followers": 23084,
+      "following": 458,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Thu May 13 12:28:05 +0000 2010",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "kawalibam.org",
+          "expanded_url": "http://kawalibam.org",
+          "indices": [
+           98,
+           121
+          ],
+          "url": "https://t.co/G6KlP6Hk68"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "kawalibam.org",
+          "expanded_url": "http://kawalibam.org",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/G6KlP6Hk68"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 13290,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1640,
+      "statusesCount": 10842,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2114332828326580447"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/4wDRzi45ZO",
+        "expanded_url": "https://x.com/ibamarief/status/2118534284340568303/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 96,
+            "w": 96,
+            "x": 23,
+            "y": 401
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 96,
+            "w": 96,
+            "x": 23,
+            "y": 401
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 96,
+            "w": 96,
+            "x": 23,
+            "y": 401
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 68,
+            "w": 68,
+            "x": 16,
+            "y": 286
+           }
+          ]
+         }
+        },
+        "id_str": "2118519826767577088",
+        "indices": [
+         279,
+         302
+        ],
+        "media_key": "3_2118519826767577088",
+        "media_results": {
+         "result": {
+          "media_key": "3_2118519826767577088"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HWZ-jtwagAAJOXV.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 533,
+           "w": 952,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 778,
+           "w": 778,
+           "x": 157,
+           "y": 0
+          },
+          {
+           "h": 778,
+           "w": 682,
+           "x": 205,
+           "y": 0
+          },
+          {
+           "h": 778,
+           "w": 389,
+           "x": 352,
+           "y": 0
+          },
+          {
+           "h": 778,
+           "w": 952,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 778,
+         "width": 952
+        },
+        "sizes": {
+         "large": {
+          "h": 778,
+          "resize": "fit",
+          "w": 952
+         },
+         "medium": {
+          "h": 778,
+          "resize": "fit",
+          "w": 952
+         },
+         "small": {
+          "h": 556,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/4wDRzi45ZO"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/4wDRzi45ZO",
+        "expanded_url": "https://x.com/ibamarief/status/2118534284340568303/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 96,
+            "w": 96,
+            "x": 23,
+            "y": 401
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 96,
+            "w": 96,
+            "x": 23,
+            "y": 401
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 96,
+            "w": 96,
+            "x": 23,
+            "y": 401
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 68,
+            "w": 68,
+            "x": 16,
+            "y": 286
+           }
+          ]
+         }
+        },
+        "id_str": "2118519826767577088",
+        "indices": [
+         279,
+         302
+        ],
+        "media_key": "3_2118519826767577088",
+        "media_results": {
+         "result": {
+          "media_key": "3_2118519826767577088"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HWZ-jtwagAAJOXV.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 533,
+           "w": 952,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 778,
+           "w": 778,
+           "x": 157,
+           "y": 0
+          },
+          {
+           "h": 778,
+           "w": 682,
+           "x": 205,
+           "y": 0
+          },
+          {
+           "h": 778,
+           "w": 389,
+           "x": 352,
+           "y": 0
+          },
+          {
+           "h": 778,
+           "w": 952,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 778,
+         "width": 952
+        },
+        "sizes": {
+         "large": {
+          "h": 778,
+          "resize": "fit",
+          "w": 952
+         },
+         "medium": {
+          "h": 778,
+          "resize": "fit",
+          "w": 952
+         },
+         "small": {
+          "h": 556,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/4wDRzi45ZO"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2120551584316686403",
+    "url": "https://x.com/pebaryan/status/2120551584316686403",
+    "twitterUrl": "https://twitter.com/pebaryan/status/2120551584316686403",
+    "text": "@ibamarief minimum model yang diperlukan selevel apakah Bam? AI lokal model kecil, bisa?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 283,
+    "createdAt": "Wed Nov 11 16:17:50 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2120545591361171909",
+    "conversationId": "2120545591361171909",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pebaryan",
+     "url": "https://x.com/pebaryan",
+     "twitterUrl": "https://twitter.com/pebaryan",
+     "id": "147141559",
+     "name": "Peb Ruswono Aryan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1104062229232652289/q9eISILh_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/147141559/1552063925",
+     "description": "wd:Q57167805",
+     "location": "Vienna, Austria",
+     "followers": 5430,
+     "following": 5581,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun May 23 09:25:31 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "about.me/peb",
+         "expanded_url": "http://about.me/peb",
+         "indices": [
+          0,
+          22
+         ],
+         "url": "http://t.co/tLE740pppq"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4232,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 958,
+     "statusesCount": 14379,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1030794238261374977"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2120557295365243164",
+    "url": "https://x.com/ibamarief/status/2120557295365243164",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2120557295365243164",
+    "text": "@pebaryan Aku coba benchmark pakai Qwen3.8-27b, fp4 quantized, tapi quality gapnya masih terlalu besar euy.\n\nKalau Qwen4-27b keluar mungkin bisa lebih narrow gapnya. https://t.co/aLXqePCtDU",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 306,
+    "createdAt": "Wed Nov 11 16:40:31 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2120551584316686403",
+    "conversationId": "2120545591361171909",
+    "inReplyToUserId": "147141559",
+    "inReplyToUsername": "pebaryan",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/aLXqePCtDU",
+       "expanded_url": "https://x.com/ibamarief/status/2120557295365243164/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2120557043744751619",
+       "indices": [
+        166,
+        189
+       ],
+       "media_key": "3_2120557043744751619",
+       "media_results": {
+        "result": {
+         "media_key": "3_2120557043744751619"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HW27ZWZbwAMJi42.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 268,
+          "w": 478,
+          "x": 0,
+          "y": 140
+         },
+         {
+          "h": 408,
+          "w": 408,
+          "x": 70,
+          "y": 0
+         },
+         {
+          "h": 408,
+          "w": 358,
+          "x": 120,
+          "y": 0
+         },
+         {
+          "h": 408,
+          "w": 204,
+          "x": 244,
+          "y": 0
+         },
+         {
+          "h": 408,
+          "w": 478,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 408,
+        "width": 478
+       },
+       "sizes": {
+        "large": {
+         "h": 408,
+         "resize": "fit",
+         "w": 478
+        },
+        "medium": {
+         "h": 408,
+         "resize": "fit",
+         "w": 478
+        },
+        "small": {
+         "h": 408,
+         "resize": "fit",
+         "w": 478
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/aLXqePCtDU"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/aLXqePCtDU",
+       "expanded_url": "https://x.com/ibamarief/status/2120557295365243164/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2120557043744751619",
+       "indices": [
+        166,
+        189
+       ],
+       "media_key": "3_2120557043744751619",
+       "media_results": {
+        "result": {
+         "media_key": "3_2120557043744751619"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HW27ZWZbwAMJi42.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 268,
+          "w": 478,
+          "x": 0,
+          "y": 140
+         },
+         {
+          "h": 408,
+          "w": 408,
+          "x": 70,
+          "y": 0
+         },
+         {
+          "h": 408,
+          "w": 358,
+          "x": 120,
+          "y": 0
+         },
+         {
+          "h": 408,
+          "w": 204,
+          "x": 244,
+          "y": 0
+         },
+         {
+          "h": 408,
+          "w": 478,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 408,
+        "width": 478
+       },
+       "sizes": {
+        "large": {
+         "h": 408,
+         "resize": "fit",
+         "w": 478
+        },
+        "medium": {
+         "h": 408,
+         "resize": "fit",
+         "w": 478
+        },
+        "small": {
+         "h": 408,
+         "resize": "fit",
+         "w": 478
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/aLXqePCtDU"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "147141559",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Peb Ruswono Aryan",
+       "screen_name": "pebaryan"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2120569186711941380",
+    "url": "https://x.com/pebaryan/status/2120569186711941380",
+    "twitterUrl": "https://twitter.com/pebaryan/status/2120569186711941380",
+    "text": "@ibamarief kalo Qwen3.8 Flash Next gimana, Bam? kalau mau coba, nanti gw kasi tunnel address ke LLM servernya",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 108,
+    "createdAt": "Wed Nov 11 17:27:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2120557295365243164",
+    "conversationId": "2120545591361171909",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pebaryan",
+     "url": "https://x.com/pebaryan",
+     "twitterUrl": "https://twitter.com/pebaryan",
+     "id": "147141559",
+     "name": "Peb Ruswono Aryan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1104062229232652289/q9eISILh_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/147141559/1552063925",
+     "description": "wd:Q57167805",
+     "location": "Vienna, Austria",
+     "followers": 5430,
+     "following": 5581,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun May 23 09:25:31 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "about.me/peb",
+         "expanded_url": "http://about.me/peb",
+         "indices": [
+          0,
+          22
+         ],
+         "url": "http://t.co/tLE740pppq"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4232,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 958,
+     "statusesCount": 14379,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1030794238261374977"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2120643832589242480",
+    "url": "https://x.com/ibamarief/status/2120643832589242480",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2120643832589242480",
+    "text": "@pebaryan Oh thank you but I can't, it's a case file data jadinya perlu ke provider yang zero training. Nunggu Qwen rilis aja dulu, sepertinya minggu ini atau minggu depan.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 81,
+    "createdAt": "Wed Nov 11 22:24:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2120569186711941380",
+    "conversationId": "2120545591361171909",
+    "inReplyToUserId": "147141559",
+    "inReplyToUsername": "pebaryan",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "147141559",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Peb Ruswono Aryan",
+       "screen_name": "pebaryan"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAAmVB___MLAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZGJncFVnSnJRY0IxdHNQcnZHbkhGSFczR2NLZWFzUVFkYmJadVJ4YUFReDF0dTUvOEc4RWMIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

@@ -1,0 +1,752 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114398254469099895",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114398254469099895",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:46:27Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114231970867929376",
+    "url": "https://x.com/didepancangkir/status/2114231970867929376",
+    "twitterUrl": "https://twitter.com/didepancangkir/status/2114231970867929376",
+    "text": "Cakep juga dynamic island di windows, ada fitur ngingetin minum juga buat selama kerja. https://t.co/C89p0s9Obn",
+    "source": "",
+    "retweetCount": 624,
+    "replyCount": 95,
+    "likeCount": 10501,
+    "quoteCount": 39,
+    "viewCount": 629404,
+    "createdAt": "Sun Oct 25 05:45:57 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 6754,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "didepancangkir",
+     "url": "https://x.com/didepancangkir",
+     "twitterUrl": "https://twitter.com/didepancangkir",
+     "id": "376902166",
+     "name": "sedang",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081586424806338560/B8VZSx6t_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/376902166/1785252674",
+     "description": "Mikul Dhuwur Mendem Jeru | Stay Hungry Stay Foolish | Detail stock unit & price with Naya⬇️  | @MasMasBiassaa | ig : dcomptech",
+     "location": "",
+     "followers": 24185,
+     "following": 573,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Sep 20 17:51:11 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "lynk.id/dcomp",
+         "expanded_url": "https://lynk.id/dcomp",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Ut2H5JtMGX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19453,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4191,
+     "statusesCount": 40458,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1748211830315679845"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/C89p0s9Obn",
+       "expanded_url": "https://x.com/didepancangkir/status/2114231970867929376/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114231633671004160",
+       "indices": [
+        88,
+        111
+       ],
+       "media_key": "13_2114231633671004160",
+       "media_results": {
+        "result": {
+         "media_key": "13_2114231633671004160"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114231633671004160/img/E4-ERPrMmnDcmqZH.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 3840,
+        "width": 2160
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/C89p0s9Obn",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 27315,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/pl/SBg2SFYljLlwoafz.m3u8?tag=29&v=626"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/320x568/h0miOnQLgjvdF7I8.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/480x852/zhLGDm1Z3Y9dWb6W.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/720x1280/zH83vqj_2YxZa_4R.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/1080x1920/ibPENUir2cEzXicV.mp4?tag=29"
+         },
+         {
+          "bitrate": 25128000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/2160x3840/RHDa08oDobURt1Fd.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/C89p0s9Obn",
+       "expanded_url": "https://x.com/didepancangkir/status/2114231970867929376/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2114231633671004160",
+       "indices": [
+        88,
+        111
+       ],
+       "media_key": "13_2114231633671004160",
+       "media_results": {
+        "result": {
+         "media_key": "13_2114231633671004160"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114231633671004160/img/E4-ERPrMmnDcmqZH.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 3840,
+        "width": 2160
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/C89p0s9Obn",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 27315,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/pl/SBg2SFYljLlwoafz.m3u8?tag=29&v=626"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/320x568/h0miOnQLgjvdF7I8.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/480x852/zhLGDm1Z3Y9dWb6W.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/720x1280/zH83vqj_2YxZa_4R.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/1080x1920/ibPENUir2cEzXicV.mp4?tag=29"
+         },
+         {
+          "bitrate": 25128000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2114231633671004160/vid/avc1/2160x3840/RHDa08oDobURt1Fd.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114398254469099895",
+    "url": "https://x.com/9YR_R/status/2114398254469099895",
+    "twitterUrl": "https://twitter.com/9YR_R/status/2114398254469099895",
+    "text": "@didepancangkir https://t.co/3355iL7efS",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 312,
+    "createdAt": "Sun Oct 25 16:46:42 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114231970867929376",
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "376902166",
+    "inReplyToUsername": "didepancangkir",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "9YR_R",
+     "url": "https://x.com/9YR_R",
+     "twitterUrl": "https://twitter.com/9YR_R",
+     "id": "1719071565571129344",
+     "name": "9YR ℭℜ𝔉",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1995012762343280640/WxbRr00C_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1719071565571129344/1720976050",
+     "description": "",
+     "location": "casa do carai",
+     "followers": 16,
+     "following": 302,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Oct 30 19:20:08 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 41818,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 65,
+     "statusesCount": 1731,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1888710951450427616"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/3355iL7efS",
+       "expanded_url": "https://x.com/9YR_R/status/2114398254469099895/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114398248362205184",
+       "indices": [
+        16,
+        39
+       ],
+       "media_key": "3_2114398248362205184",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114398248362205184"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVfaARtWYAARSmo.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 472,
+          "w": 843,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 472,
+          "w": 472,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 472,
+          "w": 414,
+          "x": 23,
+          "y": 0
+         },
+         {
+          "h": 472,
+          "w": 236,
+          "x": 112,
+          "y": 0
+         },
+         {
+          "h": 472,
+          "w": 1849,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 472,
+        "width": 1849
+       },
+       "sizes": {
+        "large": {
+         "h": 472,
+         "resize": "fit",
+         "w": 1849
+        },
+        "medium": {
+         "h": 306,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 174,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/3355iL7efS"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/3355iL7efS",
+       "expanded_url": "https://x.com/9YR_R/status/2114398254469099895/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114398248362205184",
+       "indices": [
+        16,
+        39
+       ],
+       "media_key": "3_2114398248362205184",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114398248362205184"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVfaARtWYAARSmo.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 472,
+          "w": 843,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 472,
+          "w": 472,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 472,
+          "w": 414,
+          "x": 23,
+          "y": 0
+         },
+         {
+          "h": 472,
+          "w": 236,
+          "x": 112,
+          "y": 0
+         },
+         {
+          "h": 472,
+          "w": 1849,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 472,
+        "width": 1849
+       },
+       "sizes": {
+        "large": {
+         "h": 472,
+         "resize": "fit",
+         "w": 1849
+        },
+        "medium": {
+         "h": 306,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 174,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/3355iL7efS"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "376902166",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "sedang",
+       "screen_name": "didepancangkir"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114399950964420956",
+    "url": "https://x.com/KuretOff/status/2114399950964420956",
+    "twitterUrl": "https://twitter.com/KuretOff/status/2114399950964420956",
+    "text": "@9YR_R @didepancangkir yeah just saw that, what a shame",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 66,
+    "createdAt": "Sun Oct 25 16:53:26 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114398254469099895",
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "1719071565571129344",
+    "inReplyToUsername": "9YR_R",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "KuretOff",
+     "url": "https://x.com/KuretOff",
+     "twitterUrl": "https://twitter.com/KuretOff",
+     "id": "1643345195356790784",
+     "name": "Dani",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2106750713816612864/ktWHfHda_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1643345195356790784/1771319651",
+     "description": "building @madebyclick. Founder at heart.",
+     "location": "",
+     "followers": 18,
+     "following": 228,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Apr 04 20:10:13 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 10188,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 163,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1719071565571129344",
+       "indices": [
+        0,
+        6
+       ],
+       "name": "9YR ℭℜ𝔉",
+       "screen_name": "9YR_R"
+      },
+      {
+       "id_str": "376902166",
+       "indices": [
+        7,
+        22
+       ],
+       "name": "sedang",
+       "screen_name": "didepancangkir"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114407132409770305",
+    "url": "https://x.com/9YR_R/status/2114407132409770305",
+    "twitterUrl": "https://twitter.com/9YR_R/status/2114407132409770305",
+    "text": "@KuretOff @didepancangkir sim, muito triste",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 44,
+    "createdAt": "Sun Oct 25 17:21:58 +0000 2026",
+    "lang": "pt",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114399950964420956",
+    "conversationId": "2114231970867929376",
+    "inReplyToUserId": "1643345195356790784",
+    "inReplyToUsername": "KuretOff",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "9YR_R",
+     "url": "https://x.com/9YR_R",
+     "twitterUrl": "https://twitter.com/9YR_R",
+     "id": "1719071565571129344",
+     "name": "9YR ℭℜ𝔉",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1995012762343280640/WxbRr00C_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1719071565571129344/1720976050",
+     "description": "",
+     "location": "casa do carai",
+     "followers": 16,
+     "following": 302,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Oct 30 19:20:08 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 41818,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 65,
+     "statusesCount": 1731,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1888710951450427616"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1643345195356790784",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Dani",
+       "screen_name": "KuretOff"
+      },
+      {
+       "id_str": "376902166",
+       "indices": [
+        10,
+        25
+       ],
+       "name": "sedang",
+       "screen_name": "didepancangkir"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXALf_q__-kLAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFYrSVZsZFl4UVIxWDI0MkdWbkZjSFZmYUFvZFdNWGNkVjBMR25GdGhJQT09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

@@ -437,6 +437,6 @@ analysis:
   min_community_size: 10
 
 llm:
-  # Folder lembar Excel pelabelan LLM: <folder>/<claude|gpt|gemini>/lembar_anotasi_llm.xlsx (di luar repo),
-  # relatif terhadap folder data/.
-  folder_anotasi: "../../projekanmedsossem7_anotasi_llm"
+  # Folder lembar Excel pelabelan LLM: <folder>/<claude|gpt|gemini>/lembar_anotasi_llm.xlsx,
+  # relatif terhadap folder pipeline/.
+  folder_anotasi: "lembar_llm"

@@ -1,0 +1,1135 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114006878288232687",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114006878288232687",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:35:43Z",
+  "n_items": 10
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113853435615551894",
+    "url": "https://x.com/turfaul/status/2113853435615551894",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+    "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+    "source": "",
+    "retweetCount": 33,
+    "replyCount": 34,
+    "likeCount": 289,
+    "quoteCount": 19,
+    "viewCount": 92477,
+    "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 97,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322222,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+      "location": "",
+      "followers": 75020,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "genesis.ceo",
+          "expanded_url": "http://genesis.ceo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/WodhkSPBdY"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113894113208873361",
+    "url": "https://x.com/__gimmelatte/status/2113894113208873361",
+    "twitterUrl": "https://twitter.com/__gimmelatte/status/2113894113208873361",
+    "text": "@turfaul bukan karna dia raymond chins si, tapi itu ngebahayain Wine buat kehilangan contributors gedenya yaitu codeweavers. kalo codeweavers sampe bermasalah keuangannya itu berdampak ke project Wine nya sendiri",
+    "source": "",
+    "retweetCount": 3,
+    "replyCount": 2,
+    "likeCount": 96,
+    "quoteCount": 0,
+    "viewCount": 7770,
+    "createdAt": "Sat Oct 24 07:23:25 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 3,
+    "isReply": true,
+    "inReplyToId": "2113853435615551894",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "__gimmelatte",
+     "url": "https://x.com/__gimmelatte",
+     "twitterUrl": "https://twitter.com/__gimmelatte",
+     "id": "2055663012376428544",
+     "name": "📚🎮🧑‍💻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101272929845882881/ih4ge26R_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "127.0.0.1",
+     "followers": 4,
+     "following": 16,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat May 16 14:54:14 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1665,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 30,
+     "statusesCount": 1013,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2107893624432414880"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113895596977484062",
+    "url": "https://x.com/turfaul/status/2113895596977484062",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113895596977484062",
+    "text": "@__gimmelatte Itu alasan NotProton\n\nPasti orang Indo yang hujat banyak yang gak tau alasan itu dan ikut hujat gara-gara ikut-ikutan aja dan targetnya raymond chins\n\n---\n\nAlasan NotProton mungkin understandable tapi not sure beneran concerning karena berapa sih orang Indo yang beli crossover",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 6,
+    "likeCount": 33,
+    "quoteCount": 0,
+    "viewCount": 7377,
+    "createdAt": "Sat Oct 24 07:29:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 3,
+    "isReply": true,
+    "inReplyToId": "2113894113208873361",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "2055663012376428544",
+    "inReplyToUsername": "__gimmelatte",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2055663012376428544",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "📚🎮🧑‍💻",
+       "screen_name": "__gimmelatte"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113991544026042727",
+    "url": "https://x.com/nixell/status/2113991544026042727",
+    "twitterUrl": "https://twitter.com/nixell/status/2113991544026042727",
+    "text": "@turfaul @__gimmelatte Aneh tetap alasannya, siapapun bisa fork dan modif jalan dengan wine, walau dengan bantuan AI",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 625,
+    "createdAt": "Sat Oct 24 13:50:34 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113895596977484062",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "nixell",
+     "url": "https://x.com/nixell",
+     "twitterUrl": "https://twitter.com/nixell",
+     "id": "74685129",
+     "name": "Bitter Sweet",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1726517757779529728/FzOZ9Lk9_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/74685129/1577721261",
+     "description": "show me what you got.",
+     "location": "",
+     "followers": 557,
+     "following": 620,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Sep 16 08:35:43 +0000 2009",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 429,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 365,
+     "statusesCount": 4360,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "2055663012376428544",
+       "indices": [
+        9,
+        22
+       ],
+       "name": "📚🎮🧑‍💻",
+       "screen_name": "__gimmelatte"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114006878288232687",
+    "url": "https://x.com/rigaz29/status/2114006878288232687",
+    "twitterUrl": "https://twitter.com/rigaz29/status/2114006878288232687",
+    "text": "@nixell @turfaul @__gimmelatte winehq nya gak ngerasa dirugikan padahal. yang merasa dirugikan codeweavers karena dia jualan wkwk",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 533,
+    "createdAt": "Sat Oct 24 14:51:30 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113991544026042727",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "74685129",
+    "inReplyToUsername": "nixell",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rigaz29",
+     "url": "https://x.com/rigaz29",
+     "twitterUrl": "https://twitter.com/rigaz29",
+     "id": "244418758",
+     "name": "Ryan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1988939883092770816/Sik_vwkX_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/244418758/1568829948",
+     "description": "",
+     "location": "Semarang, Jawa Tengah",
+     "followers": 298,
+     "following": 3644,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Jan 29 07:50:17 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "x.com",
+         "expanded_url": "https://x.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/xj35y7yZbh"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 138197,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 209,
+     "statusesCount": 6653,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1112984032269131776"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "74685129",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "Bitter Sweet",
+       "screen_name": "nixell"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        8,
+        16
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "2055663012376428544",
+       "indices": [
+        17,
+        30
+       ],
+       "name": "📚🎮🧑‍💻",
+       "screen_name": "__gimmelatte"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114049987818778693",
+    "url": "https://x.com/turfaul/status/2114049987818778693",
+    "twitterUrl": "https://twitter.com/turfaul/status/2114049987818778693",
+    "text": "@rigaz29 @nixell @__gimmelatte Gak ada statement dari codeweavers juga kalau mereka merasa dirugikan",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 81,
+    "createdAt": "Sat Oct 24 17:42:48 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114006878288232687",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "244418758",
+    "inReplyToUsername": "rigaz29",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "244418758",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Ryan",
+       "screen_name": "rigaz29"
+      },
+      {
+       "id_str": "74685129",
+       "indices": [
+        9,
+        16
+       ],
+       "name": "Bitter Sweet",
+       "screen_name": "nixell"
+      },
+      {
+       "id_str": "2055663012376428544",
+       "indices": [
+        17,
+        30
+       ],
+       "name": "📚🎮🧑‍💻",
+       "screen_name": "__gimmelatte"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114127431649153458",
+    "url": "https://x.com/rigaz29/status/2114127431649153458",
+    "twitterUrl": "https://twitter.com/rigaz29/status/2114127431649153458",
+    "text": "@turfaul @nixell @__gimmelatte Masak sih? 🤣\nhttps://t.co/aBkDas31ag",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 83,
+    "createdAt": "Sat Oct 24 22:50:32 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114049987818778693",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rigaz29",
+     "url": "https://x.com/rigaz29",
+     "twitterUrl": "https://twitter.com/rigaz29",
+     "id": "244418758",
+     "name": "Ryan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1988939883092770816/Sik_vwkX_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/244418758/1568829948",
+     "description": "",
+     "location": "Semarang, Jawa Tengah",
+     "followers": 298,
+     "following": 3644,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Jan 29 07:50:17 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "x.com",
+         "expanded_url": "https://x.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/xj35y7yZbh"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 138197,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 209,
+     "statusesCount": 6653,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1112984032269131776"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "codeweavers.com/blog/jramey/20…",
+       "expanded_url": "https://www.codeweavers.com/blog/jramey/2025/04/18/whisky-s-legacy-and-the-spirit-it-leaves-behind",
+       "indices": [
+        44,
+        67
+       ],
+       "url": "https://t.co/aBkDas31ag"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "74685129",
+       "indices": [
+        9,
+        16
+       ],
+       "name": "Bitter Sweet",
+       "screen_name": "nixell"
+      },
+      {
+       "id_str": "2055663012376428544",
+       "indices": [
+        17,
+        30
+       ],
+       "name": "📚🎮🧑‍💻",
+       "screen_name": "__gimmelatte"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114131849530441758",
+    "url": "https://x.com/turfaul/status/2114131849530441758",
+    "twitterUrl": "https://twitter.com/turfaul/status/2114131849530441758",
+    "text": "@rigaz29 @nixell @__gimmelatte Di sana mereka malah respect sama whisky 🤷‍♀️",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 68,
+    "createdAt": "Sat Oct 24 23:08:06 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114127431649153458",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "244418758",
+    "inReplyToUsername": "rigaz29",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "244418758",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Ryan",
+       "screen_name": "rigaz29"
+      },
+      {
+       "id_str": "74685129",
+       "indices": [
+        9,
+        16
+       ],
+       "name": "Bitter Sweet",
+       "screen_name": "nixell"
+      },
+      {
+       "id_str": "2055663012376428544",
+       "indices": [
+        17,
+        30
+       ],
+       "name": "📚🎮🧑‍💻",
+       "screen_name": "__gimmelatte"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114149883687141795",
+    "url": "https://x.com/rigaz29/status/2114149883687141795",
+    "twitterUrl": "https://twitter.com/rigaz29/status/2114149883687141795",
+    "text": "@turfaul @nixell @__gimmelatte Pointnya bukan disitu",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 49,
+    "createdAt": "Sun Oct 25 00:19:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114131849530441758",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rigaz29",
+     "url": "https://x.com/rigaz29",
+     "twitterUrl": "https://twitter.com/rigaz29",
+     "id": "244418758",
+     "name": "Ryan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1988939883092770816/Sik_vwkX_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/244418758/1568829948",
+     "description": "",
+     "location": "Semarang, Jawa Tengah",
+     "followers": 298,
+     "following": 3644,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Jan 29 07:50:17 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "x.com",
+         "expanded_url": "https://x.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/xj35y7yZbh"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 138197,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 209,
+     "statusesCount": 6653,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1112984032269131776"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      },
+      {
+       "id_str": "74685129",
+       "indices": [
+        9,
+        16
+       ],
+       "name": "Bitter Sweet",
+       "screen_name": "nixell"
+      },
+      {
+       "id_str": "2055663012376428544",
+       "indices": [
+        17,
+        30
+       ],
+       "name": "📚🎮🧑‍💻",
+       "screen_name": "__gimmelatte"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114008436069499157",
+    "url": "https://x.com/__gimmelatte/status/2114008436069499157",
+    "twitterUrl": "https://twitter.com/__gimmelatte/status/2114008436069499157",
+    "text": "@rigaz29 @nixell @turfaul contributors Wine itu org org codeweavers, codeweavers bermasalah winehq juga kena dampaknya",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 5,
+    "quoteCount": 0,
+    "viewCount": 494,
+    "createdAt": "Sat Oct 24 14:57:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114006878288232687",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "244418758",
+    "inReplyToUsername": "rigaz29",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "__gimmelatte",
+     "url": "https://x.com/__gimmelatte",
+     "twitterUrl": "https://twitter.com/__gimmelatte",
+     "id": "2055663012376428544",
+     "name": "📚🎮🧑‍💻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101272929845882881/ih4ge26R_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "127.0.0.1",
+     "followers": 4,
+     "following": 16,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat May 16 14:54:14 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1665,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 30,
+     "statusesCount": 1013,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2107893624432414880"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "244418758",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "Ryan",
+       "screen_name": "rigaz29"
+      },
+      {
+       "id_str": "74685129",
+       "indices": [
+        9,
+        16
+       ],
+       "name": "Bitter Sweet",
+       "screen_name": "nixell"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        17,
+        25
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-2pIH__8ELAAIAAACIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFvZFZnOSsvcHF4a1IxVzQ3S3RXMUd5SFZaMkRpa2FRTzhkVmhEWWRocnhIaDFXblVOaFczQkZIVmI0SGpNYkFhTWRWZXFBQVJxaGxoMVc1N2RMbWdBZUhWWjNlTndhQVJVZFZtZ2IzOW9SWnc9PQgAAwAAAAILAAQAAAAGQm90dG9tAAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

@@ -1,0 +1,664 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113913968733597805",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113913968733597805",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:07:04Z",
+  "n_items": 7
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113849767998673110",
+    "url": "https://x.com/ezash/status/2113849767998673110",
+    "twitterUrl": "https://twitter.com/ezash/status/2113849767998673110",
+    "text": "Yg bingung sama case Raymond Chins, kurang lebih analoginya ini biar gampang dimengerti:\n\nNotProton: “Bro, gue bikin ini app buat main game di Mac. Bebas dipake, tapi support ya biar gue tetep bisa ngasih support tim yang bikin enginenya 😊\"\n\nRC: “Sip, etapi gue abis bikin versi modifnya pake AI, terus gue gratisin ke semua orang woohoo! 🗣️\"\n\nNP: “Sianj...... Udah ga ngasih kredit, terus pake AI bikin versi gratis pula. Ini duitnya juga buat support team yg bikin enginenya astagaaarrggghhh\"",
+    "source": "",
+    "retweetCount": 217,
+    "replyCount": 30,
+    "likeCount": 2138,
+    "quoteCount": 9,
+    "viewCount": 139661,
+    "createdAt": "Sat Oct 24 04:27:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 412,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ezash",
+     "url": "https://x.com/ezash",
+     "twitterUrl": "https://twitter.com/ezash",
+     "id": "105080250",
+     "name": "Eza Hazami - ハザミ。エザ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2114762353875263489/VQI9bUmq_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/105080250/1739521829",
+     "description": "🎮 Game Storyteller & Streamer\n👾 Monster Hunter, Persona, Marvel Rivals, etc\n🕹️ In collab with @sega.seasia & @playstationasia\n📩 ezahazami@gmail.com",
+     "location": "Indonesia 🇮🇩/🇯🇵",
+     "followers": 293211,
+     "following": 787,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Jan 15 08:53:08 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "linktr.ee/ezash",
+         "expanded_url": "http://linktr.ee/ezash",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Kz5nh8rfyR"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 76493,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 14164,
+     "statusesCount": 234141,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2062209447838249112"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113913968733597805",
+    "url": "https://x.com/0xAkbarXcode/status/2113913968733597805",
+    "twitterUrl": "https://twitter.com/0xAkbarXcode/status/2113913968733597805",
+    "text": "@ezash konflik klasik di dunia open-source: Eksploitasi karya orang lain demi popularitas instan berpakaian \"gratis untuk semua\", yang merugikan pengembang asli dan mengancam masa depan teknologi dasar yang menopangnya.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 9,
+    "quoteCount": 0,
+    "viewCount": 1553,
+    "createdAt": "Sat Oct 24 08:42:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113849767998673110",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "105080250",
+    "inReplyToUsername": "ezash",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0xAkbarXcode",
+     "url": "https://x.com/0xAkbarXcode",
+     "twitterUrl": "https://twitter.com/0xAkbarXcode",
+     "id": "1599428645310763008",
+     "name": "Akbar Tri Laksana",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108690295001088000/pm3eSfA1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1599428645310763008/1770212788",
+     "description": "Founder Athena© Organization Labs",
+     "location": "Kediri, Jawa Timur, Indonesia",
+     "followers": 33,
+     "following": 123,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Dec 04 15:42:33 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1022,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3,
+     "statusesCount": 1997,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1827824479617302663"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "105080250",
+       "indices": [
+        0,
+        6
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114483572300267861",
+    "url": "https://x.com/RayhanYovi/status/2114483572300267861",
+    "twitterUrl": "https://twitter.com/RayhanYovi/status/2114483572300267861",
+    "text": "@0xAkbarXcode @ezash Mo nanya bang.\n\nLicensenya kan ngebolehin ya. Ngerugiin darimananya ya? \n\nGPL3 means siapapun boleh ngubah repo, dan kalo karya turunan WAJIB open source codenya jg.\n\nYang nerapin licesenya GPL3 jg project aslinya, dan aturannya jg diikuti.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 16,
+    "createdAt": "Sun Oct 25 22:25:43 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113913968733597805",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "1599428645310763008",
+    "inReplyToUsername": "0xAkbarXcode",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "RayhanYovi",
+     "url": "https://x.com/RayhanYovi",
+     "twitterUrl": "https://twitter.com/RayhanYovi",
+     "id": "550068229",
+     "name": "Rayhan Yovi",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2099317630335332352/UM6IaP4T_normal.jpg",
+     "coverPicture": "",
+     "description": "A software engineer",
+     "location": "Jakarta",
+     "followers": 4,
+     "following": 73,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Apr 10 12:27:26 +0000 2012",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "rayhanyovi.my.id",
+         "expanded_url": "http://rayhanyovi.my.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/XbkM6NTieG"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 43,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1,
+     "statusesCount": 204,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1599428645310763008",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Akbar Tri Laksana",
+       "screen_name": "0xAkbarXcode"
+      },
+      {
+       "id_str": "105080250",
+       "indices": [
+        14,
+        20
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114665104289792213",
+    "url": "https://x.com/0xAkbarXcode/status/2114665104289792213",
+    "twitterUrl": "https://twitter.com/0xAkbarXcode/status/2114665104289792213",
+    "text": "@RayhanYovi @ezash Ini dari sudut pandang saya mas, disini saya gak untuk menjudge si bro Raymond.\nGak salah sebenarnya soal license tersebut, Melainkan pada aspek ekonomi, atribusi, dan maintainer burnout si Dev utama tersebut.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 13,
+    "createdAt": "Mon Oct 26 10:27:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114483572300267861",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "550068229",
+    "inReplyToUsername": "RayhanYovi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0xAkbarXcode",
+     "url": "https://x.com/0xAkbarXcode",
+     "twitterUrl": "https://twitter.com/0xAkbarXcode",
+     "id": "1599428645310763008",
+     "name": "Akbar Tri Laksana",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108690295001088000/pm3eSfA1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1599428645310763008/1770212788",
+     "description": "Founder Athena© Organization Labs",
+     "location": "Kediri, Jawa Timur, Indonesia",
+     "followers": 33,
+     "following": 123,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Dec 04 15:42:33 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1022,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3,
+     "statusesCount": 1997,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1827824479617302663"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "550068229",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Rayhan Yovi",
+       "screen_name": "RayhanYovi"
+      },
+      {
+       "id_str": "105080250",
+       "indices": [
+        12,
+        18
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114665594327085131",
+    "url": "https://x.com/0xAkbarXcode/status/2114665594327085131",
+    "twitterUrl": "https://twitter.com/0xAkbarXcode/status/2114665594327085131",
+    "text": "@RayhanYovi @ezash Ketika seseorang mengambil concept inti, structure architecture, atau basis kode tanpa fork resmi melainkan membangun ulang sembari menggeser narasi kepemilikan demi popularitas instan.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 10,
+    "createdAt": "Mon Oct 26 10:29:00 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114665104289792213",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "1599428645310763008",
+    "inReplyToUsername": "0xAkbarXcode",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0xAkbarXcode",
+     "url": "https://x.com/0xAkbarXcode",
+     "twitterUrl": "https://twitter.com/0xAkbarXcode",
+     "id": "1599428645310763008",
+     "name": "Akbar Tri Laksana",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108690295001088000/pm3eSfA1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1599428645310763008/1770212788",
+     "description": "Founder Athena© Organization Labs",
+     "location": "Kediri, Jawa Timur, Indonesia",
+     "followers": 33,
+     "following": 123,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Dec 04 15:42:33 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1022,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3,
+     "statusesCount": 1997,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1827824479617302663"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "550068229",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Rayhan Yovi",
+       "screen_name": "RayhanYovi"
+      },
+      {
+       "id_str": "105080250",
+       "indices": [
+        12,
+        18
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114751873249091602",
+    "url": "https://x.com/RayhanYovi/status/2114751873249091602",
+    "twitterUrl": "https://twitter.com/RayhanYovi/status/2114751873249091602",
+    "text": "@0xAkbarXcode @ezash Gaada ketentuan konsepnya “Harus Fork Resmi”.\n\nGPL3 says you can modify/redistribute it. You can even monetize it. Yg penting produk turunannya ttp open source dan ttp GPL3\n\nAda byk bgt jenis license yg bisa u pake. Milih GPL3 ya artinya u setuju org lain bisa modify kode lu",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 49,
+    "createdAt": "Mon Oct 26 16:11:51 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114665594327085131",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "1599428645310763008",
+    "inReplyToUsername": "0xAkbarXcode",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "RayhanYovi",
+     "url": "https://x.com/RayhanYovi",
+     "twitterUrl": "https://twitter.com/RayhanYovi",
+     "id": "550068229",
+     "name": "Rayhan Yovi",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2099317630335332352/UM6IaP4T_normal.jpg",
+     "coverPicture": "",
+     "description": "A software engineer",
+     "location": "Jakarta",
+     "followers": 4,
+     "following": 73,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Apr 10 12:27:26 +0000 2012",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "rayhanyovi.my.id",
+         "expanded_url": "http://rayhanyovi.my.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/XbkM6NTieG"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 43,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1,
+     "statusesCount": 204,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1599428645310763008",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Akbar Tri Laksana",
+       "screen_name": "0xAkbarXcode"
+      },
+      {
+       "id_str": "105080250",
+       "indices": [
+        14,
+        20
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114793249848320202",
+    "url": "https://x.com/0xAkbarXcode/status/2114793249848320202",
+    "twitterUrl": "https://twitter.com/0xAkbarXcode/status/2114793249848320202",
+    "text": "@RayhanYovi @ezash Ok mas thanks untuk penjelasan yang sangat detail ini. 🙏",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 7,
+    "createdAt": "Mon Oct 26 18:56:16 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114751873249091602",
+    "conversationId": "2113849767998673110",
+    "inReplyToUserId": "550068229",
+    "inReplyToUsername": "RayhanYovi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0xAkbarXcode",
+     "url": "https://x.com/0xAkbarXcode",
+     "twitterUrl": "https://twitter.com/0xAkbarXcode",
+     "id": "1599428645310763008",
+     "name": "Akbar Tri Laksana",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108690295001088000/pm3eSfA1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1599428645310763008/1770212788",
+     "description": "Founder Athena© Organization Labs",
+     "location": "Kediri, Jawa Timur, Indonesia",
+     "followers": 33,
+     "following": 123,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Dec 04 15:42:33 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1022,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3,
+     "statusesCount": 1997,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1827824479617302663"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "550068229",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Rayhan Yovi",
+       "screen_name": "RayhanYovi"
+      },
+      {
+       "id_str": "105080250",
+       "indices": [
+        12,
+        18
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-wFab__-kLAAIAAABoRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFjZFdDZWJJbHRCVlIxWlFVR09tbURLSFZrYm45RWFvQklkV015MVdCdUExUjFWNXlvU0dsRFdIVlloamZnYU1HMGRXTTBuY0pzd1N3PT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

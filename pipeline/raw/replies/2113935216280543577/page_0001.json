@@ -1,0 +1,654 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113935216280543577",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113935216280543577",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:21:10Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113897454211039405",
+    "url": "https://x.com/gibranfahrel/status/2113897454211039405",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113897454211039405",
+    "text": "Pertanyaan gue darj case ini, kalo emg gamau ada project yg on top of it kenapa mereka open source in the first place tuh yg bikin gue bingung. Terlepas masalah etis atau enggak, tp brrti NotProton ini pengennya org contribute tapi nggak ngefork atau gimana sih?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 44,
+    "likeCount": 75,
+    "quoteCount": 6,
+    "viewCount": 22007,
+    "createdAt": "Sat Oct 24 07:36:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 31,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113853435615551894",
+     "url": "https://x.com/turfaul/status/2113853435615551894",
+     "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+     "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+     "source": "",
+     "retweetCount": 33,
+     "replyCount": 34,
+     "likeCount": 289,
+     "quoteCount": 19,
+     "viewCount": 92476,
+     "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 97,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113853435615551894",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "turfaul",
+      "url": "https://x.com/turfaul",
+      "twitterUrl": "https://twitter.com/turfaul",
+      "id": "298805140",
+      "name": "dokter turfa",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+      "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+      "location": "Sumedang, Jawa Barat",
+      "followers": 1044,
+      "following": 648,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Sat May 14 23:57:44 +0000 2011",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "turfa.id",
+          "expanded_url": "https://turfa.id/",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/wPsM7iC5aX"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 505,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1261,
+      "statusesCount": 23010,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1812448132707270893"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": []
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113935216280543577",
+    "url": "https://x.com/denizakya/status/2113935216280543577",
+    "twitterUrl": "https://twitter.com/denizakya/status/2113935216280543577",
+    "text": "@gibranfahrel Bayangin banyak project open source kena timpa begini. Kedepan orang bakal mikir lagi buat open source code mereka.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 4,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1142,
+    "createdAt": "Sat Oct 24 10:06:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113897454211039405",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "denizakya",
+     "url": "https://x.com/denizakya",
+     "twitterUrl": "https://twitter.com/denizakya",
+     "id": "162614900",
+     "name": "deni 🏛",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1677621475577143296/kuJ77Yuw_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/162614900/1514905623",
+     "description": "@denizak@mastodon.online 💽 denizak.eth\nhttps://t.co/mUALgpDQqC",
+     "location": "Berlin, Germany",
+     "followers": 233,
+     "following": 1781,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Jul 04 05:31:37 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "tanyaaja.in/p/denizakya",
+         "expanded_url": "https://www.tanyaaja.in/p/denizakya",
+         "indices": [
+          39,
+          62
+         ],
+         "url": "https://t.co/mUALgpDQqC"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "linkedin.com/in/deni-zakya",
+         "expanded_url": "https://www.linkedin.com/in/deni-zakya",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/XLSrtaMaMq"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 29144,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 761,
+     "statusesCount": 8239,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114156558779375873",
+    "url": "https://x.com/kuroneko_laper/status/2114156558779375873",
+    "twitterUrl": "https://twitter.com/kuroneko_laper/status/2114156558779375873",
+    "text": "@denizakya @gibranfahrel Dr dulu emang banyak spt ini kali 🤣. Dan ini yg bikin banyak software open source yg sebenarnya dr source yg sama, linux, android, open office yg akhirnya kalau sama libre office dll",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 22,
+    "createdAt": "Sun Oct 25 00:46:17 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113935216280543577",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "162614900",
+    "inReplyToUsername": "denizakya",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kuroneko_laper",
+     "url": "https://x.com/kuroneko_laper",
+     "twitterUrl": "https://twitter.com/kuroneko_laper",
+     "id": "78196667",
+     "name": "kuroneko",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1375805984233287686/GyQSoxQ-_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 85,
+     "following": 551,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Sep 29 02:48:15 +0000 2009",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 34414,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 26800,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "162614900",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "deni 🏛",
+       "screen_name": "denizakya"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        11,
+        24
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113954814434718040",
+    "url": "https://x.com/Svistery/status/2113954814434718040",
+    "twitterUrl": "https://twitter.com/Svistery/status/2113954814434718040",
+    "text": "@denizakya @gibranfahrel Bukan maksud membela, aku juga punya project pribadi. Jujur aja era AI hal seperti ini susah dibendung menurutku. Orang pada reverse engineering bongkar project orang buat bikin free, jangankan project team kecil. Bahkan project gede kek Adobe, game PS, Nintendo, Xbox jd korban.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 1,
+    "viewCount": 92,
+    "createdAt": "Sat Oct 24 11:24:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113935216280543577",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "162614900",
+    "inReplyToUsername": "denizakya",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Svistery",
+     "url": "https://x.com/Svistery",
+     "twitterUrl": "https://twitter.com/Svistery",
+     "id": "1235170997994541056",
+     "name": "svis",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108685154743119872/gQMkbQh-_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 21,
+     "following": 10,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Mar 04 11:51:35 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 31,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 0,
+     "statusesCount": 48,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1280841882419859459"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "162614900",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "deni 🏛",
+       "screen_name": "denizakya"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        11,
+        24
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113946279856513115",
+    "url": "https://x.com/ftl_ftl/status/2113946279856513115",
+    "twitterUrl": "https://twitter.com/ftl_ftl/status/2113946279856513115",
+    "text": "@denizakya @gibranfahrel Dari dulu juga udah banyak bang, lha memang itulah open source, apalagi kalo MIT license",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 72,
+    "createdAt": "Sat Oct 24 10:50:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113935216280543577",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "162614900",
+    "inReplyToUsername": "denizakya",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ftl_ftl",
+     "url": "https://x.com/ftl_ftl",
+     "twitterUrl": "https://twitter.com/ftl_ftl",
+     "id": "942307770",
+     "name": "call me vin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1159347940923588610/Kdjk_vpx_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 154,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 11 21:56:29 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 844,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 828,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1563860866633592832"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "162614900",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "deni 🏛",
+       "screen_name": "denizakya"
+      },
+      {
+       "id_str": "1083647508604022784",
+       "indices": [
+        11,
+        24
+       ],
+       "name": "Fahrel Gibran",
+       "screen_name": "gibranfahrel"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113936975774544208",
+    "url": "https://x.com/gibranfahrel/status/2113936975774544208",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113936975774544208",
+    "text": "@denizakya Open source ditimpa setau gue common case bang, cmiiw. Gue liat problemnya bukan di-timpanya per se ini.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1040,
+    "createdAt": "Sat Oct 24 10:13:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113935216280543577",
+    "conversationId": "2113897454211039405",
+    "inReplyToUserId": "162614900",
+    "inReplyToUsername": "denizakya",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "A builder on a journey to make history.",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "fahrelgibran.com",
+         "expanded_url": "https://fahrelgibran.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/zEYPSecYrE"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19196,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1138,
+     "statusesCount": 7343,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "162614900",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "deni 🏛",
+       "screen_name": "denizakya"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-zUCS__8sLAAIAAABcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFZZFZqN3cvUnNnV3gxV0VvamgyZ0N0SFZaR3RCbWJzVmdkVnY0d1hadGhBUjFXTk9FTWx5RlpIVlkyZXJhYThWQT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

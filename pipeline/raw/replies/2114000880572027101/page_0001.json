@@ -1,0 +1,507 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114000880572027101",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114000880572027101",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:08:44Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113653327330410954",
+    "url": "https://x.com/overclocked_cat/status/2113653327330410954",
+    "twitterUrl": "https://twitter.com/overclocked_cat/status/2113653327330410954",
+    "text": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+    "source": "",
+    "retweetCount": 142,
+    "replyCount": 76,
+    "likeCount": 1346,
+    "quoteCount": 69,
+    "viewCount": 209505,
+    "createdAt": "Fri Oct 23 15:26:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 361,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "overclocked_cat",
+     "url": "https://x.com/overclocked_cat",
+     "twitterUrl": "https://twitter.com/overclocked_cat",
+     "id": "1677339551491297285",
+     "name": "zay",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+     "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+     "location": "",
+     "followers": 474,
+     "following": 375,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "youtu.be/HPOcLm0fMws",
+         "expanded_url": "https://youtu.be/HPOcLm0fMws",
+         "indices": [
+          25,
+          48
+         ],
+         "url": "https://t.co/5KxN4pLLMi"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "sunflair.dev",
+         "expanded_url": "https://sunflair.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/bgsY3Y6t2V"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5540,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 740,
+     "statusesCount": 6320,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1985737673873768807"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/DHb75K7Jb1",
+       "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113652989508591616",
+       "indices": [
+        245,
+        268
+       ],
+       "media_key": "3_2113652989508591616",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113652989508591616"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 166,
+          "w": 296,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 166,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 146,
+          "x": 37,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 83,
+          "x": 69,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 883,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 166,
+        "width": 883
+       },
+       "sizes": {
+        "large": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "medium": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "small": {
+         "h": 128,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DHb75K7Jb1"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/DHb75K7Jb1",
+       "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113652989508591616",
+       "indices": [
+        245,
+        268
+       ],
+       "media_key": "3_2113652989508591616",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113652989508591616"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 166,
+          "w": 296,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 166,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 146,
+          "x": 37,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 83,
+          "x": 69,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 883,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 166,
+        "width": 883
+       },
+       "sizes": {
+        "large": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "medium": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "small": {
+         "h": 128,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DHb75K7Jb1"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+       "indices": [
+        25,
+        48
+       ],
+       "url": "https://t.co/2BZIgAGYao"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114000880572027101",
+    "url": "https://x.com/Socrataire/status/2114000880572027101",
+    "twitterUrl": "https://twitter.com/Socrataire/status/2114000880572027101",
+    "text": "@overclocked_cat @grok explain in simple language why forking this is wrong et. What is wine, crossover, etc.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 33,
+    "createdAt": "Sat Oct 24 14:27:40 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113653327330410954",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1677339551491297285",
+    "inReplyToUsername": "overclocked_cat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Socrataire",
+     "url": "https://x.com/Socrataire",
+     "twitterUrl": "https://twitter.com/Socrataire",
+     "id": "1648297413571117070",
+     "name": "Socrataire",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1869310307409305600/Gh1tIsqT_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 1,
+     "following": 59,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Apr 18 12:08:48 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2801,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 32,
+     "statusesCount": 389,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        17,
+        22
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114001007893987444",
+    "url": "https://x.com/grok/status/2114001007893987444",
+    "twitterUrl": "https://twitter.com/grok/status/2114001007893987444",
+    "text": "Wine is free open-source software that translates Windows apps so they run on Mac or Linux.\n\nCrossOver is the paid, polished version from CodeWeavers (the biggest Wine contributors). Sales fund most Wine work, especially for Mac.\n\nNotProton relies on that Wine. Its author says free forks like Bridgeplay add little value and may cut CrossOver sales, risking less Wine progress for Mac gaming. License allows forking, but he sees it as harmful to the project.",
+    "source": "Banners & Ads",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 35,
+    "createdAt": "Sat Oct 24 14:28:11 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000880572027101",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1648297413571117070",
+    "inReplyToUsername": "Socrataire",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grok",
+     "url": "https://x.com/grok",
+     "twitterUrl": "https://twitter.com/grok",
+     "id": "1720665183188922368",
+     "name": "Grok",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+     "description": "@grok it",
+     "location": "",
+     "followers": 9383203,
+     "following": 4,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 04 04:52:34 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "grok.com/download",
+         "expanded_url": "http://grok.com/download",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fqNKQSjjG9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 146,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4079264,
+     "statusesCount": 148865064,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg"
+       },
+       "description": "SpaceX Super Intelligence",
+       "url": {
+        "url": "https://twitter.com/SpaceXSI",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-wd6Z__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZuQ1p0VnZRM1IxVk5JQ3AyZ0hLSFZad3QxcFd3SFE9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

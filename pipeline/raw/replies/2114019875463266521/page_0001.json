@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114019875463266521",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114019875463266521",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T04:36:51Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114019875463266521",
+    "url": "https://x.com/RedStone576/status/2114019875463266521",
+    "twitterUrl": "https://twitter.com/RedStone576/status/2114019875463266521",
+    "text": "Ini abis Zayyan ngomongin Raymond Chin, SCeLE jadi rusak. Kebetulan atau dirancang hmmm",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 13,
+    "quoteCount": 0,
+    "viewCount": 1015,
+    "createdAt": "Sat Oct 24 15:43:09 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114019875463266521",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "RedStone576",
+     "url": "https://x.com/RedStone576",
+     "twitterUrl": "https://twitter.com/RedStone576",
+     "id": "828553432189399041",
+     "name": "RedStone576 🩵🩷🤍🩷🩵",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1958211614748049411/Mxx5SD44_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/828553432189399041/1786062348",
+     "description": "((eccentric (internet subculture)) historian)",
+     "location": "Public Void",
+     "followers": 184,
+     "following": 165,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Feb 06 10:38:26 +0000 2017",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "cecilia.csui.me",
+         "expanded_url": "http://cecilia.csui.me",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/JJFLEuRBbb"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19941,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 139,
+     "statusesCount": 3682,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2049120928370737210"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-pK5T___0LAAIAAAAoRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFFZFZvSGdUUnFBMlE9PQgAAwAAAAILAAQAAAAGQm90dG9tAAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

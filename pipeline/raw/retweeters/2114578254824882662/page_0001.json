@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114578254824882662",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114578254824882662",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:55:20Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "97832742",
+    "name": "Dhany",
+    "userName": "dhanyindraswara",
+    "location": "Jakarta Selatan, DKI Jakarta",
+    "url": "https://t.co/TwsJI1Etn9",
+    "description": "8+ years tech professional navigating data, corporate life, and fatherhood in real life.\n\nhttps://t.co/PxM9YIQ8Y9",
+    "protected": false,
+    "verified": true,
+    "followers": 12599,
+    "following": 6591,
+    "favouritesCount": 33299,
+    "statusesCount": 59552,
+    "mediaCount": 4135,
+    "createdAt": "2009-12-19T05:46:56.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/97832742/1764221593",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1993915948827602944/RDnit6J0_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiYXBLSDc4YkswbHpRQUFBPT0="
+ }
+}

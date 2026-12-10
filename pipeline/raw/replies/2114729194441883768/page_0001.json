@@ -1,0 +1,2536 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114729194441883768",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114729194441883768",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T02:08:54Z",
+  "n_items": 21
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114729194441883768",
+    "url": "https://x.com/naufaldi/status/2114729194441883768",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2114729194441883768",
+    "text": "agenda bareng istri @fifiyuu sebelum bobo, dengerin kuliah umum Pak Eko di-rujakan @raymondchins https://t.co/owL7WGjfPh",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 11,
+    "likeCount": 89,
+    "quoteCount": 0,
+    "viewCount": 8610,
+    "createdAt": "Mon Oct 26 14:41:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 8,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19412,
+     "following": 3985,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113030,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6526,
+     "statusesCount": 91780,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/owL7WGjfPh",
+       "expanded_url": "https://x.com/F2aldi/status/2114729194441883768/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114728830162370560",
+       "indices": [
+        97,
+        120
+       ],
+       "media_key": "3_2114728830162370560",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114728830162370560"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVkGqq4bAAAZIyf.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1270,
+          "w": 2268,
+          "x": 0,
+          "y": 2086
+         },
+         {
+          "h": 2268,
+          "w": 2268,
+          "x": 0,
+          "y": 1587
+         },
+         {
+          "h": 2586,
+          "w": 2268,
+          "x": 0,
+          "y": 1428
+         },
+         {
+          "h": 4032,
+          "w": 2016,
+          "x": 252,
+          "y": 0
+         },
+         {
+          "h": 4032,
+          "w": 2268,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 4032,
+        "width": 2268
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/owL7WGjfPh"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/owL7WGjfPh",
+       "expanded_url": "https://x.com/F2aldi/status/2114729194441883768/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114728830162370560",
+       "indices": [
+        97,
+        120
+       ],
+       "media_key": "3_2114728830162370560",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114728830162370560"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVkGqq4bAAAZIyf.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1270,
+          "w": 2268,
+          "x": 0,
+          "y": 2086
+         },
+         {
+          "h": 2268,
+          "w": 2268,
+          "x": 0,
+          "y": 1587
+         },
+         {
+          "h": 2586,
+          "w": 2268,
+          "x": 0,
+          "y": 1428
+         },
+         {
+          "h": 4032,
+          "w": 2016,
+          "x": 252,
+          "y": 0
+         },
+         {
+          "h": 4032,
+          "w": 2268,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 4032,
+        "width": 2268
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/owL7WGjfPh"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "127092451",
+       "indices": [
+        20,
+        28
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        83,
+        96
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115023935674958168",
+    "url": "https://x.com/temanphp/status/2115023935674958168",
+    "twitterUrl": "https://twitter.com/temanphp/status/2115023935674958168",
+    "text": "@naufaldi @fifiyuu @raymondchins gak ada replay nya yah, penasaran mau denger juga hahaha",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 65,
+    "createdAt": "Tue Oct 27 10:12:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "temanphp",
+     "url": "https://x.com/temanphp",
+     "twitterUrl": "https://twitter.com/temanphp",
+     "id": "1002940476314382336",
+     "name": "62656e",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1831736874412732419/3v66wUYl_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1002940476314382336/1725555079",
+     "description": "Be nice, be forgiving, but don't be a pushover.",
+     "location": "Want to know more? →",
+     "followers": 666,
+     "following": 236,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 02 15:50:18 +0000 2018",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "beben.space",
+         "expanded_url": "http://beben.space",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/E8rgJ8gwoZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2884,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 426,
+     "statusesCount": 2751,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114947511416951210",
+    "url": "https://x.com/patchminormajor/status/2114947511416951210",
+    "twitterUrl": "https://twitter.com/patchminormajor/status/2114947511416951210",
+    "text": "@naufaldi @fifiyuu @raymondchins 1 orang berpetuah\n1 orang terujak\n616 audien tertidur pulas",
+    "source": "Twitter for Android",
+    "retweetCount": 1,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 335,
+    "createdAt": "Tue Oct 27 05:09:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "patchminormajor",
+     "url": "https://x.com/patchminormajor",
+     "twitterUrl": "https://twitter.com/patchminormajor",
+     "id": "1145106042482638848",
+     "name": "WASTED≠マスガ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094763061282586624/Sbzdfg4o_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1145106042482638848/1788265676",
+     "description": "jarakmu dengan tempat sampah hanya beberapa senti setiap hari.",
+     "location": "",
+     "followers": 32,
+     "following": 91,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 29 23:05:30 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6314,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 79,
+     "statusesCount": 2025,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2081491309895078162"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114967169889079697",
+    "url": "https://x.com/naufaldi/status/2114967169889079697",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2114967169889079697",
+    "text": "@patchminormajor @fifiyuu @raymondchins Wkwkw rangkuman paling akurat. Tapi yg ga tidur dapet ilmu gratis sih",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 268,
+    "createdAt": "Tue Oct 27 06:27:22 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114947511416951210",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "1145106042482638848",
+    "inReplyToUsername": "patchminormajor",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19412,
+     "following": 3985,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113030,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6526,
+     "statusesCount": 91780,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1145106042482638848",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "WASTED≠マスガ",
+       "screen_name": "patchminormajor"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        17,
+        25
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        26,
+        39
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114939169646784581",
+    "url": "https://x.com/AditGustiana/status/2114939169646784581",
+    "twitterUrl": "https://twitter.com/AditGustiana/status/2114939169646784581",
+    "text": "@naufaldi @fifiyuu @raymondchins Konon katanya pas pak Eko masuq beberapa penonton dinina bobokan wkwkw",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 332,
+    "createdAt": "Tue Oct 27 04:36:06 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AditGustiana",
+     "url": "https://x.com/AditGustiana",
+     "twitterUrl": "https://twitter.com/AditGustiana",
+     "id": "124136309",
+     "name": "#Chill",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1076671901366345728/Mp3TJk6J_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/124136309/1435439845",
+     "description": "Bukan Techbros",
+     "location": "Bandung",
+     "followers": 327,
+     "following": 252,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Mar 18 11:06:47 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 671,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 220,
+     "statusesCount": 6541,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114967195059134627",
+    "url": "https://x.com/naufaldi/status/2114967195059134627",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2114967195059134627",
+    "text": "@AditGustiana @fifiyuu @raymondchins wkwkw valid emang, namanya dosen, ceramahnya bener, bikin ngantuk",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 219,
+    "createdAt": "Tue Oct 27 06:27:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114939169646784581",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "124136309",
+    "inReplyToUsername": "AditGustiana",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19412,
+     "following": 3985,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113030,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6526,
+     "statusesCount": 91780,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "124136309",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "#Chill",
+       "screen_name": "AditGustiana"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        14,
+        22
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        23,
+        36
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114926365204152585",
+    "url": "https://x.com/aptabeenhere/status/2114926365204152585",
+    "twitterUrl": "https://twitter.com/aptabeenhere/status/2114926365204152585",
+    "text": "@naufaldi @fifiyuu @raymondchins intinya, dia dengerin ga petuah nya? percuma aja masuk telinga kanan, keluar telinga kiri wkwk",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 446,
+    "createdAt": "Tue Oct 27 03:45:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "aptabeenhere",
+     "url": "https://x.com/aptabeenhere",
+     "twitterUrl": "https://twitter.com/aptabeenhere",
+     "id": "1290115182287441920",
+     "name": "Magistra Apta",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1777021875962691584/WJnAC1aT_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1290115182287441920/1775275116",
+     "description": "Pemerhati Software",
+     "location": "",
+     "followers": 2006,
+     "following": 866,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 03 02:40:15 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11728,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 997,
+     "statusesCount": 10172,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2030245502227517553"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114967250340106381",
+    "url": "https://x.com/naufaldi/status/2114967250340106381",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2114967250340106381",
+    "text": "@aptabeenhere @fifiyuu @raymondchins Masuk kok wkwk. Yg paling masuk akal bagian jangan ngedrama, kerjain aja",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 258,
+    "createdAt": "Tue Oct 27 06:27:41 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114926365204152585",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "1290115182287441920",
+    "inReplyToUsername": "aptabeenhere",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19412,
+     "following": 3985,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113030,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6526,
+     "statusesCount": 91780,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1290115182287441920",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Magistra Apta",
+       "screen_name": "aptabeenhere"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        14,
+        22
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        23,
+        36
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114921027998503066",
+    "url": "https://x.com/widnyana_/status/2114921027998503066",
+    "twitterUrl": "https://twitter.com/widnyana_/status/2114921027998503066",
+    "text": "@naufaldi ada yg menarik ga mas di obrolan itu?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 468,
+    "createdAt": "Tue Oct 27 03:24:01 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "widnyana_",
+     "url": "https://x.com/widnyana_",
+     "twitterUrl": "https://twitter.com/widnyana_",
+     "id": "41252187",
+     "name": "Wid",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2100870322698563584/Mw-37NDl_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/41252187/1727361362",
+     "description": "Yesterday, I saw a lion kiss a deer",
+     "location": "Between Humans & Machines",
+     "followers": 1343,
+     "following": 1182,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed May 20 00:30:22 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "widnyana.web.id",
+         "expanded_url": "https://widnyana.web.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/knBzO3bsSI"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2193,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1180,
+     "statusesCount": 53095,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2092865604504227983"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114924643392065847",
+    "url": "https://x.com/naufaldi/status/2114924643392065847",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2114924643392065847",
+    "text": "@widnyana_ Petuah pak eko smua masuk, sisanya rant dari out of nowhere haha",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 435,
+    "createdAt": "Tue Oct 27 03:38:23 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114921027998503066",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "41252187",
+    "inReplyToUsername": "widnyana_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19412,
+     "following": 3985,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113030,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6526,
+     "statusesCount": 91780,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "41252187",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Wid",
+       "screen_name": "widnyana_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114905298507116641",
+    "url": "https://x.com/alfan_rahadian_/status/2114905298507116641",
+    "twitterUrl": "https://twitter.com/alfan_rahadian_/status/2114905298507116641",
+    "text": "@naufaldi @fifiyuu @raymondchins Dokumentasi berjalan kata orang2 wkwkw",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 400,
+    "createdAt": "Tue Oct 27 02:21:30 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "alfan_rahadian_",
+     "url": "https://x.com/alfan_rahadian_",
+     "twitterUrl": "https://twitter.com/alfan_rahadian_",
+     "id": "713173660173881345",
+     "name": "Alpan (Banana Arc)",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2067177320813940736/vIGnh6jy_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/713173660173881345/1781793804",
+     "description": "Web3, Ai, and other things that i like",
+     "location": "",
+     "followers": 1116,
+     "following": 1504,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Mar 25 01:20:25 +0000 2016",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19443,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1118,
+     "statusesCount": 17427,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114967220149490125",
+    "url": "https://x.com/naufaldi/status/2114967220149490125",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2114967220149490125",
+    "text": "@alfan_rahadian_ @fifiyuu @raymondchins Wkwk Pak Eko emang dokumentasi berjalan, nanya apa aja ada jawabannya",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 189,
+    "createdAt": "Tue Oct 27 06:27:34 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114905298507116641",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "713173660173881345",
+    "inReplyToUsername": "alfan_rahadian_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19412,
+     "following": 3985,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113030,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6526,
+     "statusesCount": 91780,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "713173660173881345",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Alpan (Banana Arc)",
+       "screen_name": "alfan_rahadian_"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        17,
+        25
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        26,
+        39
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114893871121666463",
+    "url": "https://x.com/GAR_Aditya/status/2114893871121666463",
+    "twitterUrl": "https://twitter.com/GAR_Aditya/status/2114893871121666463",
+    "text": "@naufaldi @fifiyuu @raymondchins Ketiduran pas pak eko ngomong wkwk",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 657,
+    "createdAt": "Tue Oct 27 01:36:06 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "GAR_Aditya",
+     "url": "https://x.com/GAR_Aditya",
+     "twitterUrl": "https://twitter.com/GAR_Aditya",
+     "id": "443593876",
+     "name": "Gilang Aditya Rahman",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1347134829586829315/cNmIHXag_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/443593876/1420910646",
+     "description": "Et lux in tenebris lucet.",
+     "location": "Bekasi, Indonesia",
+     "followers": 8207,
+     "following": 379,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Dec 22 10:10:47 +0000 2011",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1271,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 160,
+     "statusesCount": 39354,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1757124369044910081"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114965308029215147",
+    "url": "https://x.com/naufaldi/status/2114965308029215147",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2114965308029215147",
+    "text": "@GAR_Aditya @fifiyuu @raymondchins Wkwkwk sama, aku jg smalem tidur duluan 😂",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 258,
+    "createdAt": "Tue Oct 27 06:19:58 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114893871121666463",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "443593876",
+    "inReplyToUsername": "GAR_Aditya",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19412,
+     "following": 3985,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113030,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6526,
+     "statusesCount": 91780,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "443593876",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Gilang Aditya Rahman",
+       "screen_name": "GAR_Aditya"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        12,
+        20
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        21,
+        34
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114965527450058857",
+    "url": "https://x.com/GAR_Aditya/status/2114965527450058857",
+    "twitterUrl": "https://twitter.com/GAR_Aditya/status/2114965527450058857",
+    "text": "@naufaldi @fifiyuu @raymondchins Dari posisi duduk sampe ke posisi rebahan. Dan berakhir ketiduran wkwk",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 71,
+    "createdAt": "Tue Oct 27 06:20:50 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114965308029215147",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "GAR_Aditya",
+     "url": "https://x.com/GAR_Aditya",
+     "twitterUrl": "https://twitter.com/GAR_Aditya",
+     "id": "443593876",
+     "name": "Gilang Aditya Rahman",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1347134829586829315/cNmIHXag_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/443593876/1420910646",
+     "description": "Et lux in tenebris lucet.",
+     "location": "Bekasi, Indonesia",
+     "followers": 8207,
+     "following": 379,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Dec 22 10:10:47 +0000 2011",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1271,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 160,
+     "statusesCount": 39354,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1757124369044910081"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "λL-D1 | AI for Buzzer 🍉",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114751283014103413",
+    "url": "https://x.com/teddyswansons/status/2114751283014103413",
+    "twitterUrl": "https://twitter.com/teddyswansons/status/2114751283014103413",
+    "text": "@naufaldi @fifiyuu @raymondchins Aksesnya dmna ka? di youtubenya kah?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1006,
+    "createdAt": "Mon Oct 26 16:09:30 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "teddyswansons",
+     "url": "https://x.com/teddyswansons",
+     "twitterUrl": "https://twitter.com/teddyswansons",
+     "id": "2466138331",
+     "name": "You Know Who",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2058656513913487360/qqsPTby1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2466138331/1784017731",
+     "description": "Atasan President Republik Indonesia.\nPost randomly about football, movie, tv series, & tech | Ron Swansons is my father | Football Space every weekend 8 PM WIB",
+     "location": "In your deepest mind",
+     "followers": 11822,
+     "following": 6664,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 27 13:38:40 +0000 2014",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 29665,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 657,
+     "statusesCount": 42414,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117572307766112525"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114886667467362717",
+    "url": "https://x.com/naufaldi/status/2114886667467362717",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2114886667467362717",
+    "text": "@teddyswansons @fifiyuu @raymondchins enggak, didiscordnya doi wkwkw",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 548,
+    "createdAt": "Tue Oct 27 01:07:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114751283014103413",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "2466138331",
+    "inReplyToUsername": "teddyswansons",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19412,
+     "following": 3985,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113030,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6526,
+     "statusesCount": 91780,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2466138331",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "You Know Who",
+       "screen_name": "teddyswansons"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        15,
+        23
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        24,
+        37
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114745668564820139",
+    "url": "https://x.com/nusendra_/status/2114745668564820139",
+    "twitterUrl": "https://twitter.com/nusendra_/status/2114745668564820139",
+    "text": "@naufaldi @fifiyuu @raymondchins Ada recordnya ga ya?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1137,
+    "createdAt": "Mon Oct 26 15:47:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "nusendra_",
+     "url": "https://x.com/nusendra_",
+     "twitterUrl": "https://twitter.com/nusendra_",
+     "id": "89411159",
+     "name": "Nusendra",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1896459735844753408/B4ZRjR1N_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/89411159/1763964963",
+     "description": "Fullstack Dev, SurabayaJS Core Organizer, Non-Indonesia Software Engineer",
+     "location": "Gresik / Surabaya, Indonesia",
+     "followers": 738,
+     "following": 117,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Thu Nov 12 09:32:21 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "nusendra.com",
+         "expanded_url": "https://nusendra.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/2yC2QEzk50"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7473,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 309,
+     "statusesCount": 5571,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114886729081721014",
+    "url": "https://x.com/naufaldi/status/2114886729081721014",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2114886729081721014",
+    "text": "@nusendra_ @fifiyuu @raymondchins Adanya clipper2 wkwkw \nkmrin ak liat orang2 pada record mandiri",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 645,
+    "createdAt": "Tue Oct 27 01:07:43 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114745668564820139",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "89411159",
+    "inReplyToUsername": "nusendra_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19412,
+     "following": 3985,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113030,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6526,
+     "statusesCount": 91780,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "89411159",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Nusendra",
+       "screen_name": "nusendra_"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        11,
+        19
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        20,
+        33
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114735702357504395",
+    "url": "https://x.com/sudo000/status/2114735702357504395",
+    "twitterUrl": "https://twitter.com/sudo000/status/2114735702357504395",
+    "text": "@naufaldi @fifiyuu @raymondchins udah bubar kah bang?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1117,
+    "createdAt": "Mon Oct 26 15:07:35 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114729194441883768",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "448837297",
+    "inReplyToUsername": "naufaldi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "sudo000",
+     "url": "https://x.com/sudo000",
+     "twitterUrl": "https://twitter.com/sudo000",
+     "id": "1027698398",
+     "name": "судо",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2095718926831497216/9J4Hoeq5_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1027698398/1778833538",
+     "description": "🍉",
+     "location": "",
+     "followers": 148,
+     "following": 1090,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Dec 22 03:54:52 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 197655,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 153,
+     "statusesCount": 3658,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1997543431254708262"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "448837297",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "",
+       "screen_name": "naufaldi"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        19,
+        32
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114886778880758196",
+    "url": "https://x.com/naufaldi/status/2114886778880758196",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2114886778880758196",
+    "text": "@sudo000 @fifiyuu @raymondchins smalem udah tdur duluan wkwkwkw",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 596,
+    "createdAt": "Tue Oct 27 01:07:55 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114735702357504395",
+    "conversationId": "2114729194441883768",
+    "inReplyToUserId": "1027698398",
+    "inReplyToUsername": "sudo000",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19412,
+     "following": 3985,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113030,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6526,
+     "statusesCount": 91780,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1027698398",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "судо",
+       "screen_name": "sudo000"
+      },
+      {
+       "id_str": "127092451",
+       "indices": [
+        9,
+        17
+       ],
+       "name": "ƒitri 🌸",
+       "screen_name": "fifiyuu"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        18,
+        31
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-HTbB__5kLAAIAAAD8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJVZFdjWDRLRnN3UlIxWkZmc3RHaUNySFZuZmV5eWJFYzBkV2hNUVNWckJXQjFaRE9xODJ2R0xIVm1XUm1NYWtMWWRXWlpSKzF1UnRCMVp0WGc1MnRDYUhWbVdPQXFhRVowZFdhY3A2eHV3WVIxWjMyOTQyaEdSSFZuZmRWVWFvS01kV2QyOStWc2hxeDFabk1WRjI1R2ZIVmtHLzM3YlFIZ2RXYmpDQUJxUk54MVpHeFprVzNGMUhWbmQ4US9iZ0drZFdkK0NOQnRRalIxWnVsTGtHZ0VKSFZuTmptQ2FrYW89CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

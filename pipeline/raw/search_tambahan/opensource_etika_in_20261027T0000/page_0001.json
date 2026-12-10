@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "opensource_etika_in_20261027T0000",
+  "label": "opensource_etika_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(\"open source\" (fork OR lisensi OR etika OR etis OR timpa OR nimpa) lang:in) since_time:1793034000 until_time:1793120400",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:03:53Z",
+  "n_items": 0
+ },
+ "response": {
+  "tweets": [],
+  "has_next_page": false,
+  "next_cursor": null
+ }
+}

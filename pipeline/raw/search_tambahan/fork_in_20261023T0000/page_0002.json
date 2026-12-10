@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "fork_in_20261023T0000",
+  "label": "fork_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((fork OR ngefork OR forking OR difork OR forkan) lang:in) since_time:1792688400 until_time:1792774800",
+   "queryType": "Latest",
+   "cursor": "DAADDAABCgABHVU-tc3bsRoKAAIdVH56SRohBwAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_4okoAnEAoABh1v_iiSf9jwCwAHAAAAqEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBMGRWSUYvb3hwaHZSMVZPamtyMnJCZkhWUitla2thSVFjZFZJVmlXOXVBZFIxVXdTTzlHakdQSFZUSlUyUmJrUTBkVklRRklGcnhleDFWUHJYTjI3RWFIVlNVelJHYmdERWRWSXNwcXRvUVlSMVZCb0tMRnJIZkhWVFdkNmlhY2JBZFZTNW50aHV4K3c9PQAA"
+  },
+  "page": 2,
+  "fetched_at_utc": "2026-11-13T10:48:14Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113649158569832797",
+    "url": "https://x.com/baratheon13a/status/2113649158569832797",
+    "twitterUrl": "https://twitter.com/baratheon13a/status/2113649158569832797",
+    "text": "@depapp baru baca, dia ini ngefork apps yg cuma support crossover (berbayar) lalu modifikasi itu agar bisa support wine (free), wine dan crossover ini maintainernya sama.",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 0,
+    "likeCount": 34,
+    "quoteCount": 0,
+    "viewCount": 5498,
+    "createdAt": "Fri Oct 23 15:10:03 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 4,
+    "isReply": true,
+    "inReplyToId": "2113622052536229942",
+    "conversationId": "2113622052536229942",
+    "displayTextRange": [
+     8,
+     170
+    ],
+    "inReplyToUserId": "82809974",
+    "inReplyToUsername": "depapp",
+    "author": {
+     "type": "user",
+     "userName": "baratheon13a",
+     "url": "https://x.com/baratheon13a",
+     "twitterUrl": "https://twitter.com/baratheon13a",
+     "id": "2056395668822937600",
+     "name": "Bara",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2092993057226731520/a_Z9N2J3_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 2,
+     "following": 70,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon May 18 15:25:18 +0000 2026",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 90,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 174,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Ours is the furry",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "82809974",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "depa |-/",
+       "screen_name": "depapp"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVU-tc3bsRoKAAIdVH56SRohBwAIAAIAAAACCAADAAAAAAgABAAAAAEKAAUdb_4okoAnEAoABh1v_iiSf7HgCwAHAAAAsEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBNGRWSUYvb3hwaHZSMVZPamtyMnJCZkhWUitla2thSVFjZFZJVmlXOXVBZFIxVXdTTzlHakdQSFZUSlUyUmJrUTBkVklRRklGcnhleDFWUHJYTjI3RWFIVlNVelJHYmdERWRWSXNwcXRvUVlSMVZNTFlNVzdGZEhWVUdnb3NXc2Q4ZFZOWjNxSnB4c0IxVkxtZTJHN0g3AAA"
+ }
+}

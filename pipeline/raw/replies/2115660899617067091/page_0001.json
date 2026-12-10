@@ -1,0 +1,4892 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2115660899617067091",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2115660899617067091",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:48:14Z",
+  "n_items": 50
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2115660899617067091",
+    "url": "https://x.com/satyaXBT/status/2115660899617067091",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115660899617067091",
+    "text": "dunia tak lagi sama setelah ada ini https://t.co/hMTQ6DgG85",
+    "source": "",
+    "retweetCount": 138,
+    "replyCount": 36,
+    "likeCount": 1547,
+    "quoteCount": 9,
+    "viewCount": 52104,
+    "createdAt": "Thu Oct 29 04:24:00 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 734,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/hMTQ6DgG85",
+       "expanded_url": "https://x.com/satyaXBT/status/2115660899617067091/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2115645803582894080",
+       "indices": [
+        36,
+        59
+       ],
+       "media_key": "3_2115645803582894080",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115645803582894080"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVxIpjEasAAAnxP.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 506,
+          "w": 903,
+          "x": 0,
+          "y": 175
+         },
+         {
+          "h": 708,
+          "w": 708,
+          "x": 97,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 621,
+          "x": 141,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 354,
+          "x": 274,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 903,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 708,
+        "width": 903
+       },
+       "sizes": {
+        "large": {
+         "h": 708,
+         "resize": "fit",
+         "w": 903
+        },
+        "medium": {
+         "h": 708,
+         "resize": "fit",
+         "w": 903
+        },
+        "small": {
+         "h": 533,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/hMTQ6DgG85"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/hMTQ6DgG85",
+       "expanded_url": "https://x.com/satyaXBT/status/2115660899617067091/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2115645803582894080",
+       "indices": [
+        36,
+        59
+       ],
+       "media_key": "3_2115645803582894080",
+       "media_results": {
+        "result": {
+         "media_key": "3_2115645803582894080"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVxIpjEasAAAnxP.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 506,
+          "w": 903,
+          "x": 0,
+          "y": 175
+         },
+         {
+          "h": 708,
+          "w": 708,
+          "x": 97,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 621,
+          "x": 141,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 354,
+          "x": 274,
+          "y": 0
+         },
+         {
+          "h": 708,
+          "w": 903,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 708,
+        "width": 903
+       },
+       "sizes": {
+        "large": {
+         "h": 708,
+         "resize": "fit",
+         "w": 903
+        },
+        "medium": {
+         "h": 708,
+         "resize": "fit",
+         "w": 903
+        },
+        "small": {
+         "h": 533,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/hMTQ6DgG85"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116245482376962194",
+    "url": "https://x.com/TheStalker12829/status/2116245482376962194",
+    "twitterUrl": "https://twitter.com/TheStalker12829/status/2116245482376962194",
+    "text": "@satyaXBT rea + uncensored llm, gokil",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 32,
+    "createdAt": "Fri Oct 30 19:06:55 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "TheStalker12829",
+     "url": "https://x.com/TheStalker12829",
+     "twitterUrl": "https://twitter.com/TheStalker12829",
+     "id": "2007981375392223232",
+     "name": "The Stalker",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2114152376210964480/Hju6WViX_normal.jpg",
+     "coverPicture": "",
+     "description": "just a small trader",
+     "location": "",
+     "followers": 5,
+     "following": 31,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Jan 05 01:04:14 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1,
+     "statusesCount": 246,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116119598521348352",
+    "url": "https://x.com/CodeBlockLabs/status/2116119598521348352",
+    "twitterUrl": "https://twitter.com/CodeBlockLabs/status/2116119598521348352",
+    "text": "@satyaXBT MiRea~",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 36,
+    "createdAt": "Fri Oct 30 10:46:42 +0000 2026",
+    "lang": "es",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "CodeBlockLabs",
+     "url": "https://x.com/CodeBlockLabs",
+     "twitterUrl": "https://twitter.com/CodeBlockLabs",
+     "id": "1365256766728982536",
+     "name": "Pram | CodeBlockLabs",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110623410829316096/nZd7GlPE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1365256766728982536/1772094137",
+     "description": "Blockchain Nodes Operator (Validator), dApps Builder, Web & Mobile Coder.\n\nChannel: https://t.co/cj7uyz1ZyC\n🗣️📍MY, ID, JP",
+     "location": "RA 8° 25m 34\" | Dek +20° 46′ 5",
+     "followers": 3438,
+     "following": 3203,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Feb 26 11:06:00 +0000 2021",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "t.me/codeblocklabs",
+         "expanded_url": "http://t.me/codeblocklabs",
+         "indices": [
+          84,
+          107
+         ],
+         "url": "https://t.co/cj7uyz1ZyC"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "codeblocklabs.com",
+         "expanded_url": "https://codeblocklabs.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/iaAUSCEoAz"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 178,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 353,
+     "statusesCount": 3789,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2119305902780232044"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116014665994244588",
+    "url": "https://x.com/feranspy/status/2116014665994244588",
+    "twitterUrl": "https://twitter.com/feranspy/status/2116014665994244588",
+    "text": "@satyaXBT Pasti ga bisa RE cortex",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 115,
+    "createdAt": "Fri Oct 30 03:49:44 +0000 2026",
+    "lang": "tl",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "feranspy",
+     "url": "https://x.com/feranspy",
+     "twitterUrl": "https://twitter.com/feranspy",
+     "id": "1734062601339047936",
+     "name": "Feran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992466654606086144/4ECdKp4K_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "East Java, Indonesia",
+     "followers": 148,
+     "following": 209,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Dec 11 04:09:33 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1838,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 18,
+     "statusesCount": 1625,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115980220474032588",
+    "url": "https://x.com/kucingkecildesa/status/2115980220474032588",
+    "twitterUrl": "https://twitter.com/kucingkecildesa/status/2115980220474032588",
+    "text": "@satyaXBT gila sih yg munculin REA, next apa lagi yakkk...pasti boom lagi lebih dari REA",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 156,
+    "createdAt": "Fri Oct 30 01:32:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kucingkecildesa",
+     "url": "https://x.com/kucingkecildesa",
+     "twitterUrl": "https://twitter.com/kucingkecildesa",
+     "id": "2066733425852342272",
+     "name": "kucingkecil",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2078002166451875840/Vw41Nyhz_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2066733425852342272/1784996662",
+     "description": "lalalalalala....lalalalala",
+     "location": "dirumah",
+     "followers": 5,
+     "following": 126,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Jun 16 04:04:45 +0000 2026",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "sbnrnyaWebSecurityTapiAhhSudah.lol",
+         "expanded_url": "https://sbnrnyaWebSecurityTapiAhhSudah.lol",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ooJlxhjAB6"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 196,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 374,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115905314398818389",
+    "url": "https://x.com/bigasiansyah/status/2115905314398818389",
+    "twitterUrl": "https://twitter.com/bigasiansyah/status/2115905314398818389",
+    "text": "@satyaXBT Ini apa si maksudnya, ga paham konteks",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 86,
+    "createdAt": "Thu Oct 29 20:35:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bigasiansyah",
+     "url": "https://x.com/bigasiansyah",
+     "twitterUrl": "https://twitter.com/bigasiansyah",
+     "id": "1359517550904635397",
+     "name": "bigasiansyah",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2061325382952054784/2XbkK3E5_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1359517550904635397/1781361897",
+     "description": "Ex crypto degen yang sekarang lebih sabar 😅\nAnalisis market harian buat investor Indonesia 🇮🇩\nRupiah makin tipis, wajib cari jalan lain.",
+     "location": "",
+     "followers": 80,
+     "following": 77,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Feb 10 15:01:00 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 0,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 37,
+     "statusesCount": 801,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115903254962024500",
+    "url": "https://x.com/wilfried25_/status/2115903254962024500",
+    "twitterUrl": "https://twitter.com/wilfried25_/status/2115903254962024500",
+    "text": "@satyaXBT yang gaptek hati hati aja dah 🗿",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 99,
+    "createdAt": "Thu Oct 29 20:27:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wilfried25_",
+     "url": "https://x.com/wilfried25_",
+     "twitterUrl": "https://twitter.com/wilfried25_",
+     "id": "1704446075359338496",
+     "name": "william",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2116857326665961473/in5wrsxU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1704446075359338496/1793533090",
+     "description": "Common sense will not accomplish great things. Simply become insane and desperate\n\n@SeismicSys supporter #1 \n\nNot everything should be tracked",
+     "location": "Beginner web3 explorer",
+     "followers": 2670,
+     "following": 2698,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Sep 20 10:43:17 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "seismic.systems",
+         "expanded_url": "https://www.seismic.systems/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/km04DQro4g"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 22512,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1065,
+     "statusesCount": 15747,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115885278015750615",
+    "url": "https://x.com/0xrichboy/status/2115885278015750615",
+    "twitterUrl": "https://twitter.com/0xrichboy/status/2115885278015750615",
+    "text": "@satyaXBT tolong penimpa, timpain pemerintah dajjal ini",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 107,
+    "createdAt": "Thu Oct 29 19:15:36 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0xrichboy",
+     "url": "https://x.com/0xrichboy",
+     "twitterUrl": "https://twitter.com/0xrichboy",
+     "id": "1879873406910537728",
+     "name": "Sky",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2051168704231243777/eeP54H_Q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1879873406910537728/1791545774",
+     "description": "Building in Web3,\nSocial media is fake. Please enjoy your life.\nCM @Acepyr | Dux @DlicomApp",
+     "location": "",
+     "followers": 3766,
+     "following": 2307,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Jan 16 12:48:49 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "sky-eth.vercel.app",
+         "expanded_url": "https://sky-eth.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/HlsL9rlKD3"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 117553,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1093,
+     "statusesCount": 52314,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2112293525807419392/JK3_dkdJ_bigger.png"
+       },
+       "description": "Acepyr",
+       "url": {
+        "url": "https://twitter.com/acepyr",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120742554782286290"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115852779747164331",
+    "url": "https://x.com/LIPPPX0/status/2115852779747164331",
+    "twitterUrl": "https://twitter.com/LIPPPX0/status/2115852779747164331",
+    "text": "@satyaXBT domain &amp; web jadi laku sekarang, pada bikin web semua🫪",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 245,
+    "createdAt": "Thu Oct 29 17:06:27 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "LIPPPX0",
+     "url": "https://x.com/LIPPPX0",
+     "twitterUrl": "https://twitter.com/LIPPPX0",
+     "id": "1471348321",
+     "name": "Lippp | AI dev",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2109988041322606592/4yy8Vmhe_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1471348321/1791890346",
+     "description": "Hello everyone. Building an empire in silence. Trust the logic, ignore the noise.☕️",
+     "location": "Central Java, Indonesia",
+     "followers": 206,
+     "following": 59,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri May 31 04:37:55 +0000 2013",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "nbytes.id",
+         "expanded_url": "https://nbytes.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/h3x5XbnTMJ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 705,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 227,
+     "statusesCount": 2447,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2007406589448429653"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115822902578987234",
+    "url": "https://x.com/mr_akk1/status/2115822902578987234",
+    "twitterUrl": "https://twitter.com/mr_akk1/status/2115822902578987234",
+    "text": "@satyaXBT Tidak ada source code yang aman",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 258,
+    "createdAt": "Thu Oct 29 15:07:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "mr_akk1",
+     "url": "https://x.com/mr_akk1",
+     "twitterUrl": "https://twitter.com/mr_akk1",
+     "id": "1523888519311425536",
+     "name": "0x-akky",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2077786673199628288/1GjZsI53_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1523888519311425536/1779775333",
+     "description": "Just a web3 and tech enthusiast, who likes to share what i learn and also a few random memes🗿🤏",
+     "location": "",
+     "followers": 581,
+     "following": 761,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue May 10 04:52:05 +0000 2022",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "linktr.ee/akki_san",
+         "expanded_url": "https://linktr.ee/akki_san",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/oJqKjzmhS5"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4515,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 884,
+     "statusesCount": 9539,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2030090757290529048"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115811878983332331",
+    "url": "https://x.com/RishuaVR/status/2115811878983332331",
+    "twitterUrl": "https://twitter.com/RishuaVR/status/2115811878983332331",
+    "text": "@satyaXBT aman dipake di Codex/Claude kah?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 880,
+    "createdAt": "Thu Oct 29 14:23:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "RishuaVR",
+     "url": "https://x.com/RishuaVR",
+     "twitterUrl": "https://twitter.com/RishuaVR",
+     "id": "1834720322454798340",
+     "name": "Feliora",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2105880950790144000/gk10W4fh_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1834720322454798340/1789104794",
+     "description": "AI Enthusiast | CPP @itspolloai @PixVerse",
+     "location": "Indonesia",
+     "followers": 607,
+     "following": 824,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Sep 13 22:26:55 +0000 2024",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "rishua.id/en",
+         "expanded_url": "https://rishua.id/en",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/IjOKorBUsC"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 801,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 447,
+     "statusesCount": 1699,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115940938854093206",
+    "url": "https://x.com/satyaXBT/status/2115940938854093206",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115940938854093206",
+    "text": "@RishuaVR pake model lain bang",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 736,
+    "createdAt": "Thu Oct 29 22:56:46 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115811878983332331",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "1834720322454798340",
+    "inReplyToUsername": "RishuaVR",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1834720322454798340",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Feliora",
+       "screen_name": "RishuaVR"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116021544199835857",
+    "url": "https://x.com/RishuaVR/status/2116021544199835857",
+    "twitterUrl": "https://twitter.com/RishuaVR/status/2116021544199835857",
+    "text": "@satyaXBT bakal di-refuse ya di codex/claude?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 107,
+    "createdAt": "Fri Oct 30 04:17:04 +0000 2026",
+    "lang": "tl",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115940938854093206",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "RishuaVR",
+     "url": "https://x.com/RishuaVR",
+     "twitterUrl": "https://twitter.com/RishuaVR",
+     "id": "1834720322454798340",
+     "name": "Feliora",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2105880950790144000/gk10W4fh_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1834720322454798340/1789104794",
+     "description": "AI Enthusiast | CPP @itspolloai @PixVerse",
+     "location": "Indonesia",
+     "followers": 607,
+     "following": 824,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Sep 13 22:26:55 +0000 2024",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "rishua.id/en",
+         "expanded_url": "https://rishua.id/en",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/IjOKorBUsC"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 801,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 447,
+     "statusesCount": 1699,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115801011155820713",
+    "url": "https://x.com/choppanoaniki/status/2115801011155820713",
+    "twitterUrl": "https://twitter.com/choppanoaniki/status/2115801011155820713",
+    "text": "@satyaXBT Yaudah reverse SAP 🤣\nPuyeng ngetesnya",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 185,
+    "createdAt": "Thu Oct 29 13:40:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "choppanoaniki",
+     "url": "https://x.com/choppanoaniki",
+     "twitterUrl": "https://twitter.com/choppanoaniki",
+     "id": "1780889943394648064",
+     "name": "Dragon",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1963138130518896640/ONlO5SUg_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1780889943394648064/1730119402",
+     "description": "programmer, trader, spritualism",
+     "location": "Yogyakarta, Indonesia",
+     "followers": 64,
+     "following": 441,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu Apr 18 09:23:57 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 163179,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 234,
+     "statusesCount": 6846,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115779040670015561",
+    "url": "https://x.com/zaxkson_Z/status/2115779040670015561",
+    "twitterUrl": "https://twitter.com/zaxkson_Z/status/2115779040670015561",
+    "text": "@satyaXBT Softenginer killer kah wkwk",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 250,
+    "createdAt": "Thu Oct 29 12:13:27 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "zaxkson_Z",
+     "url": "https://x.com/zaxkson_Z",
+     "twitterUrl": "https://twitter.com/zaxkson_Z",
+     "id": "1861188931745914880",
+     "name": "Zacx",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1861189021231390721/g4B3YoWZ_normal.png",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 27,
+     "following": 148,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Nov 25 23:23:36 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3051,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4,
+     "statusesCount": 787,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115753723607781665",
+    "url": "https://x.com/rigaz29/status/2115753723607781665",
+    "twitterUrl": "https://twitter.com/rigaz29/status/2115753723607781665",
+    "text": "@satyaXBT Aplikasi kantor gw modif biar bisa akses ruangan yg dibatasi 🤣",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 419,
+    "createdAt": "Thu Oct 29 10:32:51 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rigaz29",
+     "url": "https://x.com/rigaz29",
+     "twitterUrl": "https://twitter.com/rigaz29",
+     "id": "244418758",
+     "name": "Ryan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1988939883092770816/Sik_vwkX_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/244418758/1568829948",
+     "description": "",
+     "location": "Semarang, Jawa Tengah",
+     "followers": 298,
+     "following": 3645,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Jan 29 07:50:17 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "x.com",
+         "expanded_url": "https://x.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/xj35y7yZbh"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 138223,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 209,
+     "statusesCount": 6653,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1112984032269131776"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115748256479330615",
+    "url": "https://x.com/ibnsumarwan/status/2115748256479330615",
+    "twitterUrl": "https://twitter.com/ibnsumarwan/status/2115748256479330615",
+    "text": "@satyaXBT Artinya apa ini bang?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 415,
+    "createdAt": "Thu Oct 29 10:11:07 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibnsumarwan",
+     "url": "https://x.com/ibnsumarwan",
+     "twitterUrl": "https://twitter.com/ibnsumarwan",
+     "id": "869689371414249472",
+     "name": "ibnsumarwan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692177520769277952/qNCMMS3I_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/869689371414249472/1770213164",
+     "description": "marbot masjid, crypto enthusiast.",
+     "location": "Indonesia",
+     "followers": 2351,
+     "following": 3405,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue May 30 22:57:58 +0000 2017",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "youtube.com/CryptoNormally",
+         "expanded_url": "https://www.youtube.com/CryptoNormally",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CqJmyKriXJ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 14500,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1025,
+     "statusesCount": 12206,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115741780339798215",
+    "url": "https://x.com/HalleneEmpire/status/2115741780339798215",
+    "twitterUrl": "https://twitter.com/HalleneEmpire/status/2115741780339798215",
+    "text": "@satyaXBT Sampe liat di Medsos sebelah ada yang Reverse Bloomberg, uh ngerinyo",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 598,
+    "createdAt": "Thu Oct 29 09:45:23 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "HalleneEmpire",
+     "url": "https://x.com/HalleneEmpire",
+     "twitterUrl": "https://twitter.com/HalleneEmpire",
+     "id": "1868002480002641921",
+     "name": "hallene",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2059651329203838976/MX1owWiv_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1868002480002641921/1789129665",
+     "description": "Cryptography Student",
+     "location": "",
+     "followers": 43,
+     "following": 22,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Dec 14 18:38:02 +0000 2024",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/HalleneE/",
+         "expanded_url": "https://github.com/HalleneE/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/3kGKHPEZ0l"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 237,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 122,
+     "statusesCount": 594,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2043367513552220366"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115741406761464147",
+    "url": "https://x.com/Dino_Wishperer3/status/2115741406761464147",
+    "twitterUrl": "https://twitter.com/Dino_Wishperer3/status/2115741406761464147",
+    "text": "@satyaXBT Apa ini bang?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 275,
+    "createdAt": "Thu Oct 29 09:43:54 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Dino_Wishperer3",
+     "url": "https://x.com/Dino_Wishperer3",
+     "twitterUrl": "https://twitter.com/Dino_Wishperer3",
+     "id": "1512027413907374082",
+     "name": "Dino Wishper Web3",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2029358738940018690/CjlxyOSz_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1512027413907374082/1752821688",
+     "description": "@xyberinc",
+     "location": "Bogor Barat, Indonesia",
+     "followers": 74,
+     "following": 712,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Apr 07 11:20:20 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1820,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 118,
+     "statusesCount": 2156,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115722608138387935",
+    "url": "https://x.com/bram0511/status/2115722608138387935",
+    "twitterUrl": "https://twitter.com/bram0511/status/2115722608138387935",
+    "text": "@satyaXBT Hahaha i know it",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 328,
+    "createdAt": "Thu Oct 29 08:29:12 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bram0511",
+     "url": "https://x.com/bram0511",
+     "twitterUrl": "https://twitter.com/bram0511",
+     "id": "1199587028158967808",
+     "name": "Abraham Yusuf",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2019055032398917633/za05YNwb_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1199587028158967808/1701018699",
+     "description": "Blockchain Enthusiast since the block https://t.co/ILUnuLzGYP",
+     "location": "Web3",
+     "followers": 1094,
+     "following": 5348,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Nov 27 07:13:48 +0000 2019",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "etherscan.io/block/560353",
+         "expanded_url": "http://etherscan.io/block/560353",
+         "indices": [
+          38,
+          61
+         ],
+         "url": "https://t.co/ILUnuLzGYP"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/abraham-yusuf",
+         "expanded_url": "https://github.com/abraham-yusuf",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/igkwCbYxXA"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6347,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 232,
+     "statusesCount": 1938,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1648659303912595456"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115706766503956936",
+    "url": "https://x.com/rexdweezil/status/2115706766503956936",
+    "twitterUrl": "https://twitter.com/rexdweezil/status/2115706766503956936",
+    "text": "@satyaXBT Sama aja, tetap gitu gitu aja 😅",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 647,
+    "createdAt": "Thu Oct 29 07:26:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rexdweezil",
+     "url": "https://x.com/rexdweezil",
+     "twitterUrl": "https://twitter.com/rexdweezil",
+     "id": "1815945438731943936",
+     "name": "Ryan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2104024403009056768/rzjD0BXW_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1815945438731943936/1790473483",
+     "description": "Most people don’t lack freedom.\nThey lack awareness of what shapes them.\n\nDEEP",
+     "location": "",
+     "followers": 479,
+     "following": 570,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Jul 24 03:02:00 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 10540,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 364,
+     "statusesCount": 5445,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115701786472526307",
+    "url": "https://x.com/easyxb/status/2115701786472526307",
+    "twitterUrl": "https://twitter.com/easyxb/status/2115701786472526307",
+    "text": "@satyaXBT Reverse WA, biar chat gak rata kanan.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 657,
+    "createdAt": "Thu Oct 29 07:06:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "easyxb",
+     "url": "https://x.com/easyxb",
+     "twitterUrl": "https://twitter.com/easyxb",
+     "id": "2787255180",
+     "name": "santai",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2110393316714168320/-Vxoxd8U_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2787255180/1753596818",
+     "description": "active on laptop n phone",
+     "location": "Depok, Indonesia",
+     "followers": 32,
+     "following": 1906,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 03 04:54:46 +0000 2014",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8944,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 997,
+     "statusesCount": 5928,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2071919567904100471"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115701530821320789",
+    "url": "https://x.com/0x_PingPing/status/2115701530821320789",
+    "twitterUrl": "https://twitter.com/0x_PingPing/status/2115701530821320789",
+    "text": "@satyaXBT hebat ya, sekelas adobe aja bisa di reverse\ngila",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 729,
+    "createdAt": "Thu Oct 29 07:05:27 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0x_PingPing",
+     "url": "https://x.com/0x_PingPing",
+     "twitterUrl": "https://twitter.com/0x_PingPing",
+     "id": "58491427",
+     "name": "PingPing",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2072717169709002755/qYf3CDaw_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/58491427/1755974646",
+     "description": "Big supporter @chognft Mascot of @monad",
+     "location": "CHOG WORLD ORDER",
+     "followers": 3174,
+     "following": 1932,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Jul 20 14:49:21 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "discord.gg/chog",
+         "expanded_url": "http://discord.gg/chog",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/kF4k3kHtwU"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 21929,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5090,
+     "statusesCount": 36184,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2109631982384881969"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115693650135192057",
+    "url": "https://x.com/naufaldi/status/2115693650135192057",
+    "twitterUrl": "https://twitter.com/naufaldi/status/2115693650135192057",
+    "text": "@satyaXBT ga semua models bisa digunakan dan mau wkwkwk",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 1032,
+    "createdAt": "Thu Oct 29 06:34:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "naufaldi",
+     "url": "https://x.com/naufaldi",
+     "twitterUrl": "https://twitter.com/naufaldi",
+     "id": "448837297",
+     "name": "λL-D1 | AI for Buzzer 🍉",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096620354483748864/tZ7-Dmj2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/448837297/1776936816",
+     "description": "Share Tips AI, SWE and Work Culture  | Business Inq on naufaldi.rafif@gmail.com | @Bot Ambassador | @openai Codex Ambassador | Build https://t.co/J62lghozl7",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 19415,
+     "following": 3989,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Dec 28 12:35:00 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "rakit-labs.com",
+         "expanded_url": "http://rakit-labs.com",
+         "indices": [
+          133,
+          156
+         ],
+         "url": "https://t.co/J62lghozl7"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "naufaldi.com",
+         "expanded_url": "https://naufaldi.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cyAqKKQxID"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 113182,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6530,
+     "statusesCount": 91813,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116059001565978854"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115693296815341830",
+    "url": "https://x.com/iyanzhao86/status/2115693296815341830",
+    "twitterUrl": "https://twitter.com/iyanzhao86/status/2115693296815341830",
+    "text": "@satyaXBT tolong itu yang mau jadi natoshi sakamoto, kalo mau nge-rea bingkoin kabarin. aku siap beli satujuta bingkoin",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 561,
+    "createdAt": "Thu Oct 29 06:32:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "iyanzhao86",
+     "url": "https://x.com/iyanzhao86",
+     "twitterUrl": "https://twitter.com/iyanzhao86",
+     "id": "1454786396871348226",
+     "name": "O Wie | Pengembara",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2113035536873267200/bp7i_sky_normal.jpg",
+     "coverPicture": "",
+     "description": "Just a layman who wants to know the outside world.",
+     "location": "",
+     "followers": 2,
+     "following": 20,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Oct 31 12:24:53 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 88,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 6,
+     "statusesCount": 31,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115689633258610848",
+    "url": "https://x.com/Malvinsiboz/status/2115689633258610848",
+    "twitterUrl": "https://twitter.com/Malvinsiboz/status/2115689633258610848",
+    "text": "@satyaXBT coba kloning gta 6 bang",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 613,
+    "createdAt": "Thu Oct 29 06:18:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Malvinsiboz",
+     "url": "https://x.com/Malvinsiboz",
+     "twitterUrl": "https://twitter.com/Malvinsiboz",
+     "id": "1832745097827627008",
+     "name": "Malvin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2114433945358274560/I11prND4_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1832745097827627008/1785991523",
+     "description": "choose ur pain 🤝\n@hoojafun",
+     "location": "earth ",
+     "followers": 133,
+     "following": 599,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Sep 08 11:37:43 +0000 2024",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "web-porto-red.vercel.app",
+         "expanded_url": "https://web-porto-red.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/8z0bjPnr4P"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9186,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 3922,
+     "statusesCount": 7274,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2064938067346244042"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115684651490742619",
+    "url": "https://x.com/lailynelfuadi/status/2115684651490742619",
+    "twitterUrl": "https://twitter.com/lailynelfuadi/status/2115684651490742619",
+    "text": "@satyaXBT Apakah bisa works utk software sekelas adobe dan microsoft ya?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 4,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 3387,
+    "createdAt": "Thu Oct 29 05:58:23 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lailynelfuadi",
+     "url": "https://x.com/lailynelfuadi",
+     "twitterUrl": "https://twitter.com/lailynelfuadi",
+     "id": "2517226363",
+     "name": "zed.n 🍁",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1899019981737828352/gYds2jnX_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2517226363/1792936492",
+     "description": "you only die once, live many times!",
+     "location": "My Location Unknown",
+     "followers": 1065,
+     "following": 3029,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri May 23 07:48:40 +0000 2014",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "exmud.my.id",
+         "expanded_url": "http://www.exmud.my.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/6hPvYvzdxN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3360,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 868,
+     "statusesCount": 13607,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116196163531727122"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685123492577298",
+    "url": "https://x.com/satyaXBT/status/2115685123492577298",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115685123492577298",
+    "text": "@lailynelfuadi Bisaa mas 😅",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 3246,
+    "createdAt": "Thu Oct 29 06:00:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2115684651490742619",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "2517226363",
+    "inReplyToUsername": "lailynelfuadi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2517226363",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "zed.n 🍁",
+       "screen_name": "lailynelfuadi"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115683694535172351",
+    "url": "https://x.com/rizzy_sol/status/2115683694535172351",
+    "twitterUrl": "https://twitter.com/rizzy_sol/status/2115683694535172351",
+    "text": "@satyaXBT saat nya REA kan Ethereum trus beli di 1 cent (bismillah)",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 2847,
+    "createdAt": "Thu Oct 29 05:54:34 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rizzy_sol",
+     "url": "https://x.com/rizzy_sol",
+     "twitterUrl": "https://twitter.com/rizzy_sol",
+     "id": "792219032313143296",
+     "name": "rizzy",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2102638581907066880/4_bQLQWx_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/792219032313143296/1788521554",
+     "description": "forever permanent underclass | I read the hard stuff so you don't have to",
+     "location": "Indonesia",
+     "followers": 4101,
+     "following": 3578,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Oct 29 04:18:30 +0000 2016",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "rizzys.substack.com",
+         "expanded_url": "https://rizzys.substack.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/GTd8yVscDF"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 51311,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5667,
+     "statusesCount": 44890,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2054602821350432881"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685344980914436",
+    "url": "https://x.com/satyaXBT/status/2115685344980914436",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115685344980914436",
+    "text": "@rizzy_sol Mau rea bulk boleh ga mas hehe",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 2688,
+    "createdAt": "Thu Oct 29 06:01:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115683694535172351",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "792219032313143296",
+    "inReplyToUsername": "rizzy_sol",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "792219032313143296",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "rizzy",
+       "screen_name": "rizzy_sol"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115696551637238149",
+    "url": "https://x.com/rizzy_sol/status/2115696551637238149",
+    "twitterUrl": "https://twitter.com/rizzy_sol/status/2115696551637238149",
+    "text": "@satyaXBT rea solana dulu gas",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 317,
+    "createdAt": "Thu Oct 29 06:45:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115685344980914436",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rizzy_sol",
+     "url": "https://x.com/rizzy_sol",
+     "twitterUrl": "https://twitter.com/rizzy_sol",
+     "id": "792219032313143296",
+     "name": "rizzy",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2102638581907066880/4_bQLQWx_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/792219032313143296/1788521554",
+     "description": "forever permanent underclass | I read the hard stuff so you don't have to",
+     "location": "Indonesia",
+     "followers": 4101,
+     "following": 3578,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Oct 29 04:18:30 +0000 2016",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "rizzys.substack.com",
+         "expanded_url": "https://rizzys.substack.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/GTd8yVscDF"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 51311,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5667,
+     "statusesCount": 44890,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2054602821350432881"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115682275304304982",
+    "url": "https://x.com/setyamickala/status/2115682275304304982",
+    "twitterUrl": "https://twitter.com/setyamickala/status/2115682275304304982",
+    "text": "@satyaXBT knp",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 3371,
+    "createdAt": "Thu Oct 29 05:48:56 +0000 2026",
+    "lang": "und",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "setyamickala",
+     "url": "https://x.com/setyamickala",
+     "twitterUrl": "https://twitter.com/setyamickala",
+     "id": "459155643",
+     "name": "Setya Mickala",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2043512760819187712/iwHlYvS__normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/459155643/1691508514",
+     "description": "Javanese People | Build @airdropfinds",
+     "location": "Solo Jawa Tengah",
+     "followers": 52549,
+     "following": 2163,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Jan 09 10:26:30 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1518,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 684,
+     "statusesCount": 8235,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2106106225662279681/3ux_xOUH_bigger.jpg"
+       },
+       "description": "dawn",
+       "url": {
+        "url": "https://twitter.com/dawndottrade",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685812251816212",
+    "url": "https://x.com/satyaXBT/status/2115685812251816212",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115685812251816212",
+    "text": "@setyamickala Mau rea bitcoin bang",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 2969,
+    "createdAt": "Thu Oct 29 06:02:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2115682275304304982",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "459155643",
+    "inReplyToUsername": "setyamickala",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "459155643",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Setya Mickala",
+       "screen_name": "setyamickala"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115678031683702950",
+    "url": "https://x.com/tirtaVEX/status/2115678031683702950",
+    "twitterUrl": "https://twitter.com/tirtaVEX/status/2115678031683702950",
+    "text": "@satyaXBT jadi banyak kloning wkwk sampe sekelas adobe juga ada",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 2732,
+    "createdAt": "Thu Oct 29 05:32:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "tirtaVEX",
+     "url": "https://x.com/tirtaVEX",
+     "twitterUrl": "https://twitter.com/tirtaVEX",
+     "id": "1856725885682085888",
+     "name": "𝗧𝗶𝗿𝘁𝗮",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2097516813005606912/YoygabvI_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1856725885682085888/1788921954",
+     "description": "Researching Ideas • Exploring Insights • Writing Stories\nAI • Web3 • Technology\n\nCPP: AZ8 | https://t.co/nBsXx9QyC5 | Wizstar AI | Video Rebirth",
+     "location": "",
+     "followers": 1107,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Nov 13 15:48:49 +0000 2024",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "Cuddler.ai",
+         "expanded_url": "http://Cuddler.ai",
+         "indices": [
+          92,
+          115
+         ],
+         "url": "https://t.co/nBsXx9QyC5"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "tirtavex.tech",
+         "expanded_url": "http://tirtavex.tech",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/Aw8RomB8cu"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 6169,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 505,
+     "statusesCount": 3218,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120847154579472713"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685305240232023",
+    "url": "https://x.com/satyaXBT/status/2115685305240232023",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115685305240232023",
+    "text": "@tirtaVEX Ril, pumpfun pun ada",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 2364,
+    "createdAt": "Thu Oct 29 06:00:58 +0000 2026",
+    "lang": "tl",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115678031683702950",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "1856725885682085888",
+    "inReplyToUsername": "tirtaVEX",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1856725885682085888",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "𝗧𝗶𝗿𝘁𝗮",
+       "screen_name": "tirtaVEX"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115677982417428760",
+    "url": "https://x.com/isbeehunter/status/2115677982417428760",
+    "twitterUrl": "https://twitter.com/isbeehunter/status/2115677982417428760",
+    "text": "@satyaXBT everything replaceable 🥲",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 3275,
+    "createdAt": "Thu Oct 29 05:31:53 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "isbeehunter",
+     "url": "https://x.com/isbeehunter",
+     "twitterUrl": "https://twitter.com/isbeehunter",
+     "id": "2091119626302480384",
+     "name": "Bee",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2109983010594623488/s-eR1b8A_normal.jpg",
+     "coverPicture": "",
+     "description": "be ur self ~",
+     "location": "",
+     "followers": 42,
+     "following": 157,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Aug 22 11:06:54 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1669,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 16,
+     "statusesCount": 505,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115688262987853831",
+    "url": "https://x.com/satyaXBT/status/2115688262987853831",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115688262987853831",
+    "text": "@isbeehunter Ril, bsa ada versi lainnya",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 2912,
+    "createdAt": "Thu Oct 29 06:12:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115677982417428760",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "2091119626302480384",
+    "inReplyToUsername": "isbeehunter",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2091119626302480384",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Bee",
+       "screen_name": "isbeehunter"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115675882249765089",
+    "url": "https://x.com/holgan_reborn/status/2115675882249765089",
+    "twitterUrl": "https://twitter.com/holgan_reborn/status/2115675882249765089",
+    "text": "@satyaXBT Apa ini sat?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 2454,
+    "createdAt": "Thu Oct 29 05:23:32 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "holgan_reborn",
+     "url": "https://x.com/holgan_reborn",
+     "twitterUrl": "https://twitter.com/holgan_reborn",
+     "id": "1705256072465006592",
+     "name": "holgan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1814637150157352960/SOhZK1zI_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1705256072465006592/1721478205",
+     "description": "Wibu",
+     "location": "Balikpapan Selatan, Indonesia",
+     "followers": 51,
+     "following": 1070,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Sep 22 16:21:55 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 105,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 19,
+     "statusesCount": 546,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685596635210163",
+    "url": "https://x.com/satyaXBT/status/2115685596635210163",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115685596635210163",
+    "text": "@holgan_reborn Sesuai namanya bang",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 2141,
+    "createdAt": "Thu Oct 29 06:02:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115675882249765089",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "1705256072465006592",
+    "inReplyToUsername": "holgan_reborn",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1705256072465006592",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "holgan",
+       "screen_name": "holgan_reborn"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115674185997717963",
+    "url": "https://x.com/aufar27108/status/2115674185997717963",
+    "twitterUrl": "https://twitter.com/aufar27108/status/2115674185997717963",
+    "text": "@satyaXBT agii ngacengg bg",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 108,
+    "createdAt": "Thu Oct 29 05:16:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "aufar27108",
+     "url": "https://x.com/aufar27108",
+     "twitterUrl": "https://twitter.com/aufar27108",
+     "id": "1709747107622744064",
+     "name": "bolehboleh aja",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1709747245363716096/6FiNu4Hw_normal.png",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 26,
+     "following": 61,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Oct 05 01:48:03 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 251,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1,
+     "statusesCount": 73,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118763885624975578"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115673908019966328",
+    "url": "https://x.com/peteripung/status/2115673908019966328",
+    "twitterUrl": "https://twitter.com/peteripung/status/2115673908019966328",
+    "text": "@satyaXBT Terakhir pake itu hasilnya ditimpa dan dirujak netijen",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 4426,
+    "createdAt": "Thu Oct 29 05:15:41 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "peteripung",
+     "url": "https://x.com/peteripung",
+     "twitterUrl": "https://twitter.com/peteripung",
+     "id": "1100457096103882752",
+     "name": "Peter Ipung",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108507547296804864/GvKlLWQn_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1100457096103882752/1791537380",
+     "description": "Hi there, want a cup of coffee?",
+     "location": "Astral Express",
+     "followers": 592,
+     "following": 290,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Feb 26 18:06:31 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "peteripung.vercel.app",
+         "expanded_url": "https://peteripung.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/3Oo5AIy3iT"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2556,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 285,
+     "statusesCount": 2883,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685502863187998",
+    "url": "https://x.com/satyaXBT/status/2115685502863187998",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115685502863187998",
+    "text": "@peteripung Mas raymon kalo mau nimpa dipikir dulu loh mas",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 12,
+    "quoteCount": 0,
+    "viewCount": 3940,
+    "createdAt": "Thu Oct 29 06:01:46 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2115673908019966328",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "1100457096103882752",
+    "inReplyToUsername": "peteripung",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1100457096103882752",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Peter Ipung",
+       "screen_name": "peteripung"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685895974088910",
+    "url": "https://x.com/peteripung/status/2115685895974088910",
+    "twitterUrl": "https://twitter.com/peteripung/status/2115685895974088910",
+    "text": "@satyaXBT Lawan menghilang dari lane, dan suren setelah sepuh turun gunung.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 905,
+    "createdAt": "Thu Oct 29 06:03:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115685502863187998",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "peteripung",
+     "url": "https://x.com/peteripung",
+     "twitterUrl": "https://twitter.com/peteripung",
+     "id": "1100457096103882752",
+     "name": "Peter Ipung",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108507547296804864/GvKlLWQn_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1100457096103882752/1791537380",
+     "description": "Hi there, want a cup of coffee?",
+     "location": "Astral Express",
+     "followers": 592,
+     "following": 290,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Feb 26 18:06:31 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "peteripung.vercel.app",
+         "expanded_url": "https://peteripung.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/3Oo5AIy3iT"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2556,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 285,
+     "statusesCount": 2883,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115670125789827569",
+    "url": "https://x.com/riddddd111/status/2115670125789827569",
+    "twitterUrl": "https://twitter.com/riddddd111/status/2115670125789827569",
+    "text": "@satyaXBT dunia sudah berbeda sejak ada AI  bang,,",
+    "source": "Twitter for iPhone",
+    "retweetCount": 1,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 3760,
+    "createdAt": "Thu Oct 29 05:00:39 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "riddddd111",
+     "url": "https://x.com/riddddd111",
+     "twitterUrl": "https://twitter.com/riddddd111",
+     "id": "3826594993",
+     "name": "R",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101205059602448384/h3RM_0Ah_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3826594993/1784079399",
+     "description": "Hari esok akan menjadi hari yang lebih indah dari hari ini. Tidak ada satu pun di dunia ini yang bisa terwujud dalam sekejap mata",
+     "location": "Ponorogo, Indonesia",
+     "followers": 496,
+     "following": 623,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu Oct 08 15:17:16 +0000 2015",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2569,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 112,
+     "statusesCount": 1710,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685572383805908",
+    "url": "https://x.com/satyaXBT/status/2115685572383805908",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115685572383805908",
+    "text": "@riddddd111 Semenjak postnya sam altman",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 3245,
+    "createdAt": "Thu Oct 29 06:02:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115670125789827569",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3826594993",
+    "inReplyToUsername": "riddddd111",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3826594993",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "R",
+       "screen_name": "riddddd111"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115665994031280306",
+    "url": "https://x.com/yudisxtira/status/2115665994031280306",
+    "twitterUrl": "https://twitter.com/yudisxtira/status/2115665994031280306",
+    "text": "@satyaXBT link nya bang",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 2834,
+    "createdAt": "Thu Oct 29 04:44:14 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "yudisxtira",
+     "url": "https://x.com/yudisxtira",
+     "twitterUrl": "https://twitter.com/yudisxtira",
+     "id": "772629402",
+     "name": "yudistira",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2073767729811898368/evJ8x0RH_normal.png",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/772629402/1784362910",
+     "description": "Researcher | Equities | DeFi | LLMs | Fintech \nJust a guy who likes money & machines",
+     "location": "",
+     "followers": 248,
+     "following": 663,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Aug 22 01:26:38 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 10199,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 31,
+     "statusesCount": 680,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1938081270468382760"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115673738280865959",
+    "url": "https://x.com/satyaXBT/status/2115673738280865959",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115673738280865959",
+    "text": "@yudisxtira Langsung saja ketik REA bang",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 2633,
+    "createdAt": "Thu Oct 29 05:15:01 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115665994031280306",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "772629402",
+    "inReplyToUsername": "yudisxtira",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "772629402",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "yudistira",
+       "screen_name": "yudisxtira"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115662747543478732",
+    "url": "https://x.com/WirKripto/status/2115662747543478732",
+    "twitterUrl": "https://twitter.com/WirKripto/status/2115662747543478732",
+    "text": "@satyaXBT puja open source",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1076,
+    "createdAt": "Thu Oct 29 04:31:20 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "WirKripto",
+     "url": "https://x.com/WirKripto",
+     "twitterUrl": "https://twitter.com/WirKripto",
+     "id": "1756029329161719808",
+     "name": "Wir Kripto",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1899507897006243840/uVCClItC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1756029329161719808/1711650545",
+     "description": "Trader. Airdrop Hunter. Web3",
+     "location": "Jakarta",
+     "followers": 55,
+     "following": 1178,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Feb 09 18:56:48 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1763,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 272,
+     "statusesCount": 2945,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1773417472533884987"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115661445237256590",
+    "url": "https://x.com/annabellex_web3/status/2115661445237256590",
+    "twitterUrl": "https://twitter.com/annabellex_web3/status/2115661445237256590",
+    "text": "@satyaXBT Makin canggih aja ya",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 2372,
+    "createdAt": "Thu Oct 29 04:26:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115660899617067091",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "3169172777",
+    "inReplyToUsername": "satyaXBT",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "annabellex_web3",
+     "url": "https://x.com/annabellex_web3",
+     "twitterUrl": "https://twitter.com/annabellex_web3",
+     "id": "1379377545720651782",
+     "name": "annabellex",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2096655118422978560/BxSN1fae_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1379377545720651782/1793193029",
+     "description": "This character is purely fictional | OG @happycuans | CM |",
+     "location": "Wonderland",
+     "followers": 1584,
+     "following": 1100,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Apr 06 10:17:00 +0000 2021",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "linktr.ee/annabellex_web3",
+         "expanded_url": "https://linktr.ee/annabellex_web3",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/2RTtEeqUYy"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23297,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1212,
+     "statusesCount": 29076,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3169172777",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "satyaxbt",
+       "screen_name": "satyaXBT"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115685528666542244",
+    "url": "https://x.com/satyaXBT/status/2115685528666542244",
+    "twitterUrl": "https://twitter.com/satyaXBT/status/2115685528666542244",
+    "text": "@annabellex_web3 Makin serem wkw",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1915,
+    "createdAt": "Thu Oct 29 06:01:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115661445237256590",
+    "conversationId": "2115660899617067091",
+    "inReplyToUserId": "1379377545720651782",
+    "inReplyToUsername": "annabellex_web3",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "satyaXBT",
+     "url": "https://x.com/satyaXBT",
+     "twitterUrl": "https://twitter.com/satyaXBT",
+     "id": "3169172777",
+     "name": "satyaxbt",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2032633040061739012/DnWw6KLC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3169172777/1773452458",
+     "description": "Writing about AI, tech & Web3 • Sharing personal insight and professionally shitposting",
+     "location": "",
+     "followers": 36075,
+     "following": 2984,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Apr 15 08:27:11 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "satyaxbt.xyz",
+         "expanded_url": "https://satyaxbt.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/84E8P645fx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 68893,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 5035,
+     "statusesCount": 61980,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2036226975090569216/UZjNdIYa_bigger.jpg"
+       },
+       "description": "Tori Finance",
+       "url": {
+        "url": "https://twitter.com/tori_finance",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120155241576595732"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1379377545720651782",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "annabellex",
+       "screen_name": "annabellex_web3"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAL55D__p8LAAIAAAIwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQURJZFhOK3hvbHB4NngxY1luWjgyNUhMSFY1cURjcWFvSklkWEZzREpadXdzaDFjd2RQZVdtQkpIVnlBR0RwYjBjZ2RYSHRWTTFyZ1ZSMWNkQ3BWMjVINUhWMllJS29ha2V3ZFhGN0ZKWnZSOFIxY1lnNCsycENuSFYxVkVyb2EwWllkWEhiTjVOdEJoUjFjYlFsdm1uRVVIVjBFNUpYYVFLc2RYR3Y3TE5vUld4MWNheHhkMnVEL0hWeFlEMFBiSWN3ZFhHblI3UnB4VmgxY2JHa1NXb0FTSFYzM2tDd2JjUUFkWFhqTXNSdUJ6QjFjWmVwcEd5RVlIVnhzeDJpYWtLUWRYWjVpSHhyUTBSMWNjSU1WV3lDZ0hWeHN3V2Fhb0I0ZFhUTE13eHF3TkIxY1Z1QU1XekdPSFZ4c2syTmJvRmNkWEhQWUVscUJCaDFjbi9DRm16REhIVnhzMXp2YUliTWRYVFNzUXhwUVZSMWMxYzlGV3VDcEhWeHMwWlpiRWRRZFhHOUVDdHF3QngxY3FzMUgyaEVoSFZ5T2dLVmFBZDhkWEorWmlwb3hVeDFjVm1FQzI5QlRIVnhsOWVHYTBLWWRYR3ljcEJaUkJCMWNlNUM1V3JIakhWeGtBVzFid09FZFhLWFVYWnBCTngxY1lqWEVGN0Y0SFZ4dEhPM1c4TTRkWE9tNFE5dEE0aDFkSW5NdG00SFgIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

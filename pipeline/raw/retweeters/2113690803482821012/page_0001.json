@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2113690803482821012",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2113690803482821012",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:33:24Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1515664796645208070",
+    "name": "gar",
+    "userName": "tjgeni",
+    "location": "",
+    "url": "",
+    "description": "anak beruntung.",
+    "protected": false,
+    "verified": false,
+    "followers": 116,
+    "following": 3159,
+    "favouritesCount": 9441,
+    "statusesCount": 5341,
+    "mediaCount": 16,
+    "createdAt": "2022-04-17T12:14:39.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1515664796645208070/1787418988",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2091215735515402240/B5MzM1in_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiU3QvamF6ZkRSbGpRQUFBPT0="
+ }
+}

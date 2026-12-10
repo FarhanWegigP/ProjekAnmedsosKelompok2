@@ -1,0 +1,776 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114732652637073843",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114732652637073843",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:36:07Z",
+  "n_items": 9
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114732652637073843",
+    "url": "https://x.com/zikrulIhsan_/status/2114732652637073843",
+    "twitterUrl": "https://twitter.com/zikrulIhsan_/status/2114732652637073843",
+    "text": "Teruntuk teman - teman non tech yang mau masuk ke dunia tech:\n\"Kita harus aware juga bahwa sensitifnya temen2 tech ini memang karena ada kesan \"ah ini nih gua bisa\" dari orang non tech\n\nYang jadinya kayak kurang menghargai apa yang oran tech udah kerjakan\n\nCase nya mas Raymond ini mewakili segala aspek dari sensitifitas itu.\n\nJangan sampai karena hujatan2 yang kurang baik dari orang tech, kita fokusnya ke hujatannya, tapi lupa bahwa memang ada sesuatu yang harus di pahami orang non tech, bahwa memang ada tendensi2 kayak gitu dari orang non tech yang mulai vibe coding\"",
+    "source": "",
+    "retweetCount": 2,
+    "replyCount": 5,
+    "likeCount": 33,
+    "quoteCount": 1,
+    "viewCount": 3111,
+    "createdAt": "Mon Oct 26 14:55:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 12,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114732652637073843",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "zikrulIhsan_",
+     "url": "https://x.com/zikrulIhsan_",
+     "twitterUrl": "https://twitter.com/zikrulIhsan_",
+     "id": "1631666758066266112",
+     "name": "Zikrul Ihsan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091473630580613120/lnNxWkXH_normal.jpg",
+     "coverPicture": "",
+     "description": "Fullstack Engineer - AI Platform Team https://t.co/WTeIFMxfm1 \nFounder of @swegrowth.id\nSumbawa, Indonesia 🇮🇩",
+     "location": "",
+     "followers": 397,
+     "following": 261,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Mar 03 14:44:20 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "hukumonline.com",
+         "expanded_url": "http://hukumonline.com",
+         "indices": [
+          38,
+          61
+         ],
+         "url": "https://t.co/WTeIFMxfm1"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 192,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 109,
+     "statusesCount": 1049,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1747125796031099179"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115050264340394420",
+    "url": "https://x.com/MysterXd39656/status/2115050264340394420",
+    "twitterUrl": "https://twitter.com/MysterXd39656/status/2115050264340394420",
+    "text": "@zikrulIhsan_ Blundernya raymond aga parah sih menurut gw. Dia sepenuhnya bypass CodeWeaver yg mana pihak paling penting buat WineCX development.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 295,
+    "createdAt": "Tue Oct 27 11:57:33 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114732652637073843",
+    "conversationId": "2114732652637073843",
+    "inReplyToUserId": "1631666758066266112",
+    "inReplyToUsername": "zikrulIhsan_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "MysterXd39656",
+     "url": "https://x.com/MysterXd39656",
+     "twitterUrl": "https://twitter.com/MysterXd39656",
+     "id": "2014010540159578112",
+     "name": "Myster xD",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2014010592181542912/7uUZ-Ypx_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 3,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Jan 21 16:21:58 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 0,
+     "statusesCount": 26,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1631666758066266112",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Zikrul Ihsan",
+       "screen_name": "zikrulIhsan_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115053843109314592",
+    "url": "https://x.com/zikrulIhsan_/status/2115053843109314592",
+    "twitterUrl": "https://twitter.com/zikrulIhsan_/status/2115053843109314592",
+    "text": "@MysterXd39656 Post ini konteksnya ga ngebahas blundernya.\n\nTapi tentang kenapa blundernya jadi di rujak banyak orang, dan apa yang bisa kita pelajari dari situ juga.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 269,
+    "createdAt": "Tue Oct 27 12:11:46 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115050264340394420",
+    "conversationId": "2114732652637073843",
+    "inReplyToUserId": "2014010540159578112",
+    "inReplyToUsername": "MysterXd39656",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "zikrulIhsan_",
+     "url": "https://x.com/zikrulIhsan_",
+     "twitterUrl": "https://twitter.com/zikrulIhsan_",
+     "id": "1631666758066266112",
+     "name": "Zikrul Ihsan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091473630580613120/lnNxWkXH_normal.jpg",
+     "coverPicture": "",
+     "description": "Fullstack Engineer - AI Platform Team https://t.co/WTeIFMxfm1 \nFounder of @swegrowth.id\nSumbawa, Indonesia 🇮🇩",
+     "location": "",
+     "followers": 397,
+     "following": 261,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Mar 03 14:44:20 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "hukumonline.com",
+         "expanded_url": "http://hukumonline.com",
+         "indices": [
+          38,
+          61
+         ],
+         "url": "https://t.co/WTeIFMxfm1"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 192,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 109,
+     "statusesCount": 1049,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1747125796031099179"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2014010540159578112",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Myster xD",
+       "screen_name": "MysterXd39656"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114988471383363803",
+    "url": "https://x.com/baratheon13a/status/2114988471383363803",
+    "twitterUrl": "https://twitter.com/baratheon13a/status/2114988471383363803",
+    "text": "@zikrulIhsan_ jadiin refleksi, dulu nggak sedikit tekbro yang mocking artbro sewaktu artbro mempertanyakan etik dari seni hasil generate AI",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 120,
+    "createdAt": "Tue Oct 27 07:52:00 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114732652637073843",
+    "conversationId": "2114732652637073843",
+    "inReplyToUserId": "1631666758066266112",
+    "inReplyToUsername": "zikrulIhsan_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "baratheon13a",
+     "url": "https://x.com/baratheon13a",
+     "twitterUrl": "https://twitter.com/baratheon13a",
+     "id": "2056395668822937600",
+     "name": "Bara",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2092993057226731520/a_Z9N2J3_normal.jpg",
+     "coverPicture": "",
+     "description": "Ours is the furry",
+     "location": "",
+     "followers": 2,
+     "following": 70,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon May 18 15:25:18 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 90,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 174,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1631666758066266112",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Zikrul Ihsan",
+       "screen_name": "zikrulIhsan_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114993516481048856",
+    "url": "https://x.com/zikrulIhsan_/status/2114993516481048856",
+    "twitterUrl": "https://twitter.com/zikrulIhsan_/status/2114993516481048856",
+    "text": "@lukisanksatriya Yap, intinya memang harus saling respect.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 109,
+    "createdAt": "Tue Oct 27 08:12:03 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114988471383363803",
+    "conversationId": "2114732652637073843",
+    "inReplyToUserId": "2056395668822937600",
+    "inReplyToUsername": "baratheon13a",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "zikrulIhsan_",
+     "url": "https://x.com/zikrulIhsan_",
+     "twitterUrl": "https://twitter.com/zikrulIhsan_",
+     "id": "1631666758066266112",
+     "name": "Zikrul Ihsan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091473630580613120/lnNxWkXH_normal.jpg",
+     "coverPicture": "",
+     "description": "Fullstack Engineer - AI Platform Team https://t.co/WTeIFMxfm1 \nFounder of @swegrowth.id\nSumbawa, Indonesia 🇮🇩",
+     "location": "",
+     "followers": 397,
+     "following": 261,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Mar 03 14:44:20 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "hukumonline.com",
+         "expanded_url": "http://hukumonline.com",
+         "indices": [
+          38,
+          61
+         ],
+         "url": "https://t.co/WTeIFMxfm1"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 192,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 109,
+     "statusesCount": 1049,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1747125796031099179"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114957257494405345",
+    "url": "https://x.com/tonnw75/status/2114957257494405345",
+    "twitterUrl": "https://twitter.com/tonnw75/status/2114957257494405345",
+    "text": "@zikrulIhsan_ Sedih sih case ini bs ngerembet kemana2 apa lg build makin gampang, kalo projek open source github banyak yg di copy terus terusan tanpa contribute nanti lama2 ga akan ada open source lg padahal nyari ini itu ngebantu bgt 🥲🥲",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 157,
+    "createdAt": "Tue Oct 27 05:47:58 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114732652637073843",
+    "conversationId": "2114732652637073843",
+    "inReplyToUserId": "1631666758066266112",
+    "inReplyToUsername": "zikrulIhsan_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "tonnw75",
+     "url": "https://x.com/tonnw75",
+     "twitterUrl": "https://twitter.com/tonnw75",
+     "id": "2067520759174778880",
+     "name": "Tonny",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115760612924071936/Kh44SIuS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2067520759174778880/1792771249",
+     "description": "Corporate slave Product & Tech | Payment & Capital Markets | Mandarin Speaker | Random yapping with insight",
+     "location": "",
+     "followers": 300,
+     "following": 274,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Thu Jun 18 08:13:27 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 162,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 51,
+     "statusesCount": 249,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2115802471184613843"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1631666758066266112",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Zikrul Ihsan",
+       "screen_name": "zikrulIhsan_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114751900289757457",
+    "url": "https://x.com/AAidityas/status/2114751900289757457",
+    "twitterUrl": "https://twitter.com/AAidityas/status/2114751900289757457",
+    "text": "@zikrulIhsan_ Sorry pak tadi ga sempat naikin ke stage, karena mas zikrul join pas udh 2.5 jam berjalan, takut makin malam mas 😭",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 281,
+    "createdAt": "Mon Oct 26 16:11:57 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114732652637073843",
+    "conversationId": "2114732652637073843",
+    "inReplyToUserId": "1631666758066266112",
+    "inReplyToUsername": "zikrulIhsan_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AAidityas",
+     "url": "https://x.com/AAidityas",
+     "twitterUrl": "https://twitter.com/AAidityas",
+     "id": "1635111694686101505",
+     "name": "Aidityas Adhakim",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1871121388779737088/gl6IyNyc_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1635111694686101505/1718726277",
+     "description": "ab esse ad posse.",
+     "location": "",
+     "followers": 1275,
+     "following": 339,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 13 02:53:09 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1165,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 124,
+     "statusesCount": 1033,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1631666758066266112",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Zikrul Ihsan",
+       "screen_name": "zikrulIhsan_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114752741323194728",
+    "url": "https://x.com/zikrulIhsan_/status/2114752741323194728",
+    "twitterUrl": "https://twitter.com/zikrulIhsan_/status/2114752741323194728",
+    "text": "@AAidityas Salaaahku tadi paak\n\nLupaa banget ada sesinya padahal sudah mau bantu bawa bahan2 buat rujakan🥭🌶️🍍🍏🥒",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 247,
+    "createdAt": "Mon Oct 26 16:15:18 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114751900289757457",
+    "conversationId": "2114732652637073843",
+    "inReplyToUserId": "1635111694686101505",
+    "inReplyToUsername": "AAidityas",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "zikrulIhsan_",
+     "url": "https://x.com/zikrulIhsan_",
+     "twitterUrl": "https://twitter.com/zikrulIhsan_",
+     "id": "1631666758066266112",
+     "name": "Zikrul Ihsan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091473630580613120/lnNxWkXH_normal.jpg",
+     "coverPicture": "",
+     "description": "Fullstack Engineer - AI Platform Team https://t.co/WTeIFMxfm1 \nFounder of @swegrowth.id\nSumbawa, Indonesia 🇮🇩",
+     "location": "",
+     "followers": 397,
+     "following": 261,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Mar 03 14:44:20 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "hukumonline.com",
+         "expanded_url": "http://hukumonline.com",
+         "indices": [
+          38,
+          61
+         ],
+         "url": "https://t.co/WTeIFMxfm1"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 192,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 109,
+     "statusesCount": 1049,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1747125796031099179"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1635111694686101505",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Aidityas Adhakim",
+       "screen_name": "AAidityas"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114732654780428589",
+    "url": "https://x.com/zikrulIhsan_/status/2114732654780428589",
+    "twitterUrl": "https://twitter.com/zikrulIhsan_/status/2114732654780428589",
+    "text": "Kata kuncinya satu aja: respect  \n\ndari tech dan non tech  \n\nSatu aja yang \"terlihat\" ga respect ke yang lainnya, mungkin2 aja ini kejadian lagi",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 301,
+    "createdAt": "Mon Oct 26 14:55:29 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114732652637073843",
+    "conversationId": "2114732652637073843",
+    "inReplyToUserId": "1631666758066266112",
+    "inReplyToUsername": "zikrulIhsan_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "zikrulIhsan_",
+     "url": "https://x.com/zikrulIhsan_",
+     "twitterUrl": "https://twitter.com/zikrulIhsan_",
+     "id": "1631666758066266112",
+     "name": "Zikrul Ihsan",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091473630580613120/lnNxWkXH_normal.jpg",
+     "coverPicture": "",
+     "description": "Fullstack Engineer - AI Platform Team https://t.co/WTeIFMxfm1 \nFounder of @swegrowth.id\nSumbawa, Indonesia 🇮🇩",
+     "location": "",
+     "followers": 397,
+     "following": 261,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Mar 03 14:44:20 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "hukumonline.com",
+         "expanded_url": "http://hukumonline.com",
+         "indices": [
+          38,
+          61
+         ],
+         "url": "https://t.co/WTeIFMxfm1"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 192,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 109,
+     "statusesCount": 1049,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1747125796031099179"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_7ZpH__8sLAAIAAAB8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFrZFdSdW1ITnB4RVIxWjFtdVFGcURoSFZrS0pLdGFNYk1kV2ZMUEhOb1EyeDFaSEdudVdrRm9IVm91UTZkYkFDQWRXUW9sS3hzeExSMWFLd0pvR3ZHMEhWbjNaY1FiY1JnPQgAAwAAAAILAAQAAAAGQm90dG9tAAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

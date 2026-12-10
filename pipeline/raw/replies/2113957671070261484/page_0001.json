@@ -1,0 +1,482 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113957671070261484",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113957671070261484",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T04:35:07Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113840486138188004",
+    "url": "https://x.com/aptabeenhere/status/2113840486138188004",
+    "twitterUrl": "https://twitter.com/aptabeenhere/status/2113840486138188004",
+    "text": "ini namanya bukan contribute ke open-source community mas, ini sih lu fork repository orang terus lu ganti namanya dengan nama produk lu sendiri.\n\nkalo nimpa dipikir mas @raymondchins https://t.co/QwWbZcJ7ww",
+    "source": "",
+    "retweetCount": 157,
+    "replyCount": 42,
+    "likeCount": 1019,
+    "quoteCount": 23,
+    "viewCount": 39965,
+    "createdAt": "Sat Oct 24 03:50:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 108,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "aptabeenhere",
+     "url": "https://x.com/aptabeenhere",
+     "twitterUrl": "https://twitter.com/aptabeenhere",
+     "id": "1290115182287441920",
+     "name": "Magistra Apta",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1777021875962691584/WJnAC1aT_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1290115182287441920/1775275116",
+     "description": "Pemerhati Software",
+     "location": "",
+     "followers": 2006,
+     "following": 866,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 03 02:40:15 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11732,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 997,
+     "statusesCount": 10173,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2030245502227517553"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/QwWbZcJ7ww",
+       "expanded_url": "https://x.com/aptabeenhere/status/2113840486138188004/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113840479569858560",
+       "indices": [
+        184,
+        207
+       ],
+       "media_key": "3_2113840479569858560",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113840479569858560"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXet3CaUAA5saG.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 672,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 685,
+          "x": 47,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 601,
+          "x": 89,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 343,
+          "x": 218,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 685,
+        "width": 1200
+       },
+       "sizes": {
+        "large": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "medium": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 388,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/QwWbZcJ7ww"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/QwWbZcJ7ww",
+       "expanded_url": "https://x.com/aptabeenhere/status/2113840486138188004/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113840479569858560",
+       "indices": [
+        184,
+        207
+       ],
+       "media_key": "3_2113840479569858560",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113840479569858560"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXet3CaUAA5saG.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 672,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 685,
+          "x": 47,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 601,
+          "x": 89,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 343,
+          "x": 218,
+          "y": 0
+         },
+         {
+          "h": 685,
+          "w": 1200,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 685,
+        "width": 1200
+       },
+       "sizes": {
+        "large": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "medium": {
+         "h": 685,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 388,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/QwWbZcJ7ww"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "3021558506",
+       "indices": [
+        170,
+        183
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113957671070261484",
+    "url": "https://x.com/0dicta/status/2113957671070261484",
+    "twitterUrl": "https://twitter.com/0dicta/status/2113957671070261484",
+    "text": "@aptabeenhere @raymondchins Dia mencoba peruntungan di bidang lain. Sayangnya gagal di percobaan pertama.😅",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 1451,
+    "createdAt": "Sat Oct 24 11:35:58 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113840486138188004",
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "1290115182287441920",
+    "inReplyToUsername": "aptabeenhere",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0dicta",
+     "url": "https://x.com/0dicta",
+     "twitterUrl": "https://twitter.com/0dicta",
+     "id": "1246652025200234496",
+     "name": "Dicta",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1710857837180801024/0bmF6Y_x_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1246652025200234496/1704803974",
+     "description": "Journey Tode Spiritual Freedom. \nI'm not a financial advisor.",
+     "location": "Moon",
+     "followers": 191,
+     "following": 144,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 05 04:13:15 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 12494,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 529,
+     "statusesCount": 4637,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2043672323707043844"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1290115182287441920",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Magistra Apta",
+       "screen_name": "aptabeenhere"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        14,
+        27
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113968252426842516",
+    "url": "https://x.com/aptabeenhere/status/2113968252426842516",
+    "twitterUrl": "https://twitter.com/aptabeenhere/status/2113968252426842516",
+    "text": "@0dicta @raymondchins there's no limit to larping",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1336,
+    "createdAt": "Sat Oct 24 12:18:01 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113957671070261484",
+    "conversationId": "2113840486138188004",
+    "inReplyToUserId": "1246652025200234496",
+    "inReplyToUsername": "0dicta",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "aptabeenhere",
+     "url": "https://x.com/aptabeenhere",
+     "twitterUrl": "https://twitter.com/aptabeenhere",
+     "id": "1290115182287441920",
+     "name": "Magistra Apta",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1777021875962691584/WJnAC1aT_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1290115182287441920/1775275116",
+     "description": "Pemerhati Software",
+     "location": "",
+     "followers": 2006,
+     "following": 866,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Mon Aug 03 02:40:15 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 11732,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 997,
+     "statusesCount": 10173,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2030245502227517553"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1246652025200234496",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "Dicta",
+       "screen_name": "0dicta"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        8,
+        21
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-oxhz__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZsTHM0RnJ4bEIxVjNyajRHeERrSFZaSlRUWmE0T3c9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114332803542532228",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114332803542532228",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:45:42Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1260680869359968256",
+    "name": "Uzumaki09",
+    "userName": "Putra080498",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 153,
+    "following": 1287,
+    "favouritesCount": 30787,
+    "statusesCount": 4412,
+    "mediaCount": 171,
+    "createdAt": "2020-05-13T21:18:48.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1260680869359968256/1787046095",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2089648188039069696/5QjDcDXa_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhVThhakJxK1N2bHpRQUFBPT0="
+ }
+}

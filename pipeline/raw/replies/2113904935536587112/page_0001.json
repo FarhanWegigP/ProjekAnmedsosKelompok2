@@ -1,0 +1,700 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113904935536587112",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113904935536587112",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:59:15Z",
+  "n_items": 7
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113904935536587112",
+    "url": "https://x.com/affanzbasalamah/status/2113904935536587112",
+    "twitterUrl": "https://twitter.com/affanzbasalamah/status/2113904935536587112",
+    "text": "Adik kelasku beda 3 tahun, kerja di perusahaan HPE (dulunya Juniper Networks) di New Jersey. Dia kerjaannya develop software produk Juniper yg cloud-based itu.\n\nYang dia pusingkan cuma satu: SBOM (software bill of materials) nya semua software yg dia pakai itu harus dicek satu-satu code nya ini lisensinya apa. Kalau lisensinya MIT/Apache/BSD license, oke aman, tapi kalau turunan GPL dan sejenisnya, aduh pusing dia, sebab kalau dia bikin software dari turunan si opensource GPL itu, dia musti commit ke upstream, jadinya ketahuan dong resep rahasia inovasinya dia.\n\nBelum perlu sih jadi opensource license expert, tapi ya utk orang yg masuk ke dunia opensource ini, minimal tahulah apa sih konsekuensi pakai source code dari barang-barang opensource itu kalau mau dijadikan produk yg kita jual:\n\n- GPL license & sejenisnya: silakan pakai aja, eh tapi kalau kau buat macam-macam, ubah-ubah, kau tambahi begini begitu, kirim juga perubahannya ke kami, jangan kau simpan sendiri, biar kita bisa sama-sama pakai.\n\n- MIT/Apache/BSD license: silakan pakai aja, kamu ubah-ubah jadi lebih paten gitu suka-suka kau lah, kau sembunyikan, kau tutupi terserah kau lah, eh tapi ada syaratnya: kau jangan ngaku-ngaku kalau base software itu kau yg bikin. \n\nKalau tukang timpa kode orang, saya kurang tahu license nya itu apa.\n\nOh iya, teman saya itu juga setup hermes agent, dipakai buat kasih daily summary CVE yg muncul di internet.",
+    "source": "",
+    "retweetCount": 45,
+    "replyCount": 3,
+    "likeCount": 273,
+    "quoteCount": 2,
+    "viewCount": 10722,
+    "createdAt": "Sat Oct 24 08:06:25 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 105,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113904935536587112",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "affanzbasalamah",
+     "url": "https://x.com/affanzbasalamah",
+     "twitterUrl": "https://twitter.com/affanzbasalamah",
+     "id": "57572052",
+     "name": "Affan Basalamah",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1839935149469057024/ADHYkT9Z_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/57572052/1590929104",
+     "description": "🛠️ Homelab & Self-hosting • 🤖 AI Infra • 🔎 DNS • 🔀 BGP • 🌐 Networking • 🛡️ Cybersecurity • ☕ Coffee • 🍎 Apple • 🧬 Semiconductor • 🌍 Geopolitics",
+     "location": "Indonesia",
+     "followers": 3652,
+     "following": 3643,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jul 17 06:28:10 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "affan.salamahsystems.com",
+         "expanded_url": "https://affan.salamahsystems.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/p2CPFXPCFM"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 441,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2002,
+     "statusesCount": 25444,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "727103395098664961"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113680717729403368",
+     "url": "https://x.com/lynxluna/status/2113680717729403368",
+     "twitterUrl": "https://twitter.com/lynxluna/status/2113680717729403368",
+     "text": "Kenapa heran? Kita kan emang ga pernah upstreaming apapun. Maunya ambil terus pasang nama dan credit sendiri.\n\nDari dulu udah kaya gitu.\n\nGue udah menyaksikan apa-apa yang diklaim \"engine\" sendiri rata-rata adalah kerjaan orang lain yang disabet terus diklaim.",
+     "source": "",
+     "retweetCount": 63,
+     "replyCount": 17,
+     "likeCount": 464,
+     "quoteCount": 3,
+     "viewCount": 32981,
+     "createdAt": "Fri Oct 23 17:15:28 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 76,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113680717729403368",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "lynxluna",
+      "url": "https://x.com/lynxluna",
+      "twitterUrl": "https://twitter.com/lynxluna",
+      "id": "69194832",
+      "name": "Clair 光",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1918207936607993858/qqnyKM9z_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/69194832/1745469783",
+      "description": "Old 20+ YoE Coder @suariseID @clair_labs . Pemecut Clanker & Old Console Gamer. ClairEmu & BSW Author. Antek Aseng. Tweet ga bole di Screenshot. 印尼萬歲！🫵🏼",
+      "location": "Secang",
+      "followers": 19720,
+      "following": 2235,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Thu Aug 27 03:59:35 +0000 2009",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "emu.kadcom.dev",
+          "expanded_url": "https://emu.kadcom.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/UfHrpElKWp"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 54159,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 7642,
+      "statusesCount": 81862,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2121133257572171917"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {},
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114225570242560100",
+    "url": "https://x.com/kuroneko_laper/status/2114225570242560100",
+    "twitterUrl": "https://twitter.com/kuroneko_laper/status/2114225570242560100",
+    "text": "@affanzbasalamah Sebenarnya g semua gpl, liat versi brapa dulu sih. Dan sebenarnya g perlu share ke upstream, apalagi kalau internal. Kalau d jual ke org tertentu, y cukup share source code ke org yg beli software itu, bukan ke upstream. Tp emang lebih aman semacem MIT, agpl atau apache license",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 77,
+    "createdAt": "Sun Oct 25 05:20:31 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904935536587112",
+    "conversationId": "2113904935536587112",
+    "inReplyToUserId": "57572052",
+    "inReplyToUsername": "affanzbasalamah",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kuroneko_laper",
+     "url": "https://x.com/kuroneko_laper",
+     "twitterUrl": "https://twitter.com/kuroneko_laper",
+     "id": "78196667",
+     "name": "kuroneko",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1375805984233287686/GyQSoxQ-_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 85,
+     "following": 551,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Sep 29 02:48:15 +0000 2009",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 34414,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 28,
+     "statusesCount": 26800,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "57572052",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Affan Basalamah",
+       "screen_name": "affanzbasalamah"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114197671497883974",
+    "url": "https://x.com/rhgps/status/2114197671497883974",
+    "twitterUrl": "https://twitter.com/rhgps/status/2114197671497883974",
+    "text": "@affanzbasalamah Hermes agent daily summary cave-nya itu publik kah?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 219,
+    "createdAt": "Sun Oct 25 03:29:39 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904935536587112",
+    "conversationId": "2113904935536587112",
+    "inReplyToUserId": "57572052",
+    "inReplyToUsername": "affanzbasalamah",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rhgps",
+     "url": "https://x.com/rhgps",
+     "twitterUrl": "https://twitter.com/rhgps",
+     "id": "1508865958395486208",
+     "name": "harapan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1637907782421688320/BDZuPlN0_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1508865958395486208/1653304534",
+     "description": "Investment and Stocks # ML Engineer. Hiking, Mountaineering and Photography. {Tweets are my own} 🇬🇧",
+     "location": "London, England",
+     "followers": 585,
+     "following": 526,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Mar 29 17:58:25 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23468,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 309,
+     "statusesCount": 6239,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "57572052",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Affan Basalamah",
+       "screen_name": "affanzbasalamah"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114198606098182155",
+    "url": "https://x.com/affanzbasalamah/status/2114198606098182155",
+    "twitterUrl": "https://twitter.com/affanzbasalamah/status/2114198606098182155",
+    "text": "@rhgps hmm kurang tahu persis.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 165,
+    "createdAt": "Sun Oct 25 03:33:22 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114197671497883974",
+    "conversationId": "2113904935536587112",
+    "inReplyToUserId": "1508865958395486208",
+    "inReplyToUsername": "rhgps",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "affanzbasalamah",
+     "url": "https://x.com/affanzbasalamah",
+     "twitterUrl": "https://twitter.com/affanzbasalamah",
+     "id": "57572052",
+     "name": "Affan Basalamah",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1839935149469057024/ADHYkT9Z_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/57572052/1590929104",
+     "description": "🛠️ Homelab & Self-hosting • 🤖 AI Infra • 🔎 DNS • 🔀 BGP • 🌐 Networking • 🛡️ Cybersecurity • ☕ Coffee • 🍎 Apple • 🧬 Semiconductor • 🌍 Geopolitics",
+     "location": "Indonesia",
+     "followers": 3652,
+     "following": 3643,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jul 17 06:28:10 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "affan.salamahsystems.com",
+         "expanded_url": "https://affan.salamahsystems.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/p2CPFXPCFM"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 441,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2002,
+     "statusesCount": 25444,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "727103395098664961"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1508865958395486208",
+       "indices": [
+        0,
+        6
+       ],
+       "name": "harapan",
+       "screen_name": "rhgps"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113990260988510476",
+    "url": "https://x.com/bgpnexthop/status/2113990260988510476",
+    "twitterUrl": "https://twitter.com/bgpnexthop/status/2113990260988510476",
+    "text": "@affanzbasalamah Juniper MistAI atau Apstra?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 326,
+    "createdAt": "Sat Oct 24 13:45:28 +0000 2026",
+    "lang": "lt",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113904935536587112",
+    "conversationId": "2113904935536587112",
+    "inReplyToUserId": "57572052",
+    "inReplyToUsername": "affanzbasalamah",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bgpnexthop",
+     "url": "https://x.com/bgpnexthop",
+     "twitterUrl": "https://twitter.com/bgpnexthop",
+     "id": "2173006710",
+     "name": "himawan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2075386681172348928/ElEEiUHS_normal.jpg",
+     "coverPicture": "",
+     "description": "living in a harmony",
+     "location": "",
+     "followers": 302,
+     "following": 110,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 03 23:57:48 +0000 2013",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 820,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 38,
+     "statusesCount": 2441,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1950864414682272042"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "57572052",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Affan Basalamah",
+       "screen_name": "affanzbasalamah"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114166090742005795",
+    "url": "https://x.com/affanzbasalamah/status/2114166090742005795",
+    "twitterUrl": "https://twitter.com/affanzbasalamah/status/2114166090742005795",
+    "text": "@bgpnexthop Kayaknya turunan Apstra deh, sebab dulunya dia tim yg kerja bikin NorthStar hasil Juniper akuisisi perusahaan WanDL.",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 185,
+    "createdAt": "Sun Oct 25 01:24:09 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113990260988510476",
+    "conversationId": "2113904935536587112",
+    "inReplyToUserId": "2173006710",
+    "inReplyToUsername": "bgpnexthop",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "affanzbasalamah",
+     "url": "https://x.com/affanzbasalamah",
+     "twitterUrl": "https://twitter.com/affanzbasalamah",
+     "id": "57572052",
+     "name": "Affan Basalamah",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1839935149469057024/ADHYkT9Z_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/57572052/1590929104",
+     "description": "🛠️ Homelab & Self-hosting • 🤖 AI Infra • 🔎 DNS • 🔀 BGP • 🌐 Networking • 🛡️ Cybersecurity • ☕ Coffee • 🍎 Apple • 🧬 Semiconductor • 🌍 Geopolitics",
+     "location": "Indonesia",
+     "followers": 3652,
+     "following": 3643,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jul 17 06:28:10 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "affan.salamahsystems.com",
+         "expanded_url": "https://affan.salamahsystems.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/p2CPFXPCFM"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 441,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 2002,
+     "statusesCount": 25444,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "727103395098664961"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2173006710",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "himawan",
+       "screen_name": "bgpnexthop"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114175358752985107",
+    "url": "https://x.com/bgpnexthop/status/2114175358752985107",
+    "twitterUrl": "https://twitter.com/bgpnexthop/status/2114175358752985107",
+    "text": "@affanzbasalamah I see, WanDL dulu cukup powerful planning toolsnya.\nBisa untuk node/link multiple failures analysis, sayang banget udah discontinue.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 54,
+    "createdAt": "Sun Oct 25 02:00:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114166090742005795",
+    "conversationId": "2113904935536587112",
+    "inReplyToUserId": "57572052",
+    "inReplyToUsername": "affanzbasalamah",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bgpnexthop",
+     "url": "https://x.com/bgpnexthop",
+     "twitterUrl": "https://twitter.com/bgpnexthop",
+     "id": "2173006710",
+     "name": "himawan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2075386681172348928/ElEEiUHS_normal.jpg",
+     "coverPicture": "",
+     "description": "living in a harmony",
+     "location": "",
+     "followers": 302,
+     "following": 110,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun Nov 03 23:57:48 +0000 2013",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 820,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 38,
+     "statusesCount": 2441,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1950864414682272042"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "57572052",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Affan Basalamah",
+       "screen_name": "affanzbasalamah"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_Jw2K__98LAAIAAABoRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFjZFZ6ejBXVnNBWkIxWEpHNUZHN0FMSFZZWlZzT2FjV2dkVm1ieEpOc0JEQjFYSTVTcWx1RkdIVmNQU1pOYkVCTWRWd2Jic3RxQUl3PT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

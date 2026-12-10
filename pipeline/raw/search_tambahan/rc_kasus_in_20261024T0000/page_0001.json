@@ -1,0 +1,600 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "rc_kasus_in_20261024T0000",
+  "label": "rc_kasus_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((rc OR \"si rc\" OR \"ko rc\") (timpa OR nimpa OR fork OR github OR overclaim OR rujak OR claude OR vibe OR vibecoding OR repo OR etika OR etis OR maling OR klaim OR notproton OR open) lang:in) since_time:1792774800 until_time:1792861200",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T15:30:39Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113971907158782433",
+    "url": "https://x.com/gibranfahrel/status/2113971907158782433",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113971907158782433",
+    "text": "@ZacharyIndy @orcaphoe bukan karena rebranding per se bang, biggest point bukan itu, biggest pointnya karena forknya RC bisa ngerusak ekosistemnya codeweaver dan wine, but again, kenapa di open source dgn gpl-3?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 8,
+    "quoteCount": 0,
+    "viewCount": 1370,
+    "createdAt": "Sat Oct 24 12:32:33 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113970652067840014",
+    "conversationId": "2113897454211039405",
+    "displayTextRange": [
+     23,
+     211
+    ],
+    "inReplyToUserId": "852928428",
+    "inReplyToUsername": "ZacharyIndy",
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19197,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1139,
+     "statusesCount": 7346,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "A builder on a journey to make history.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "fahrelgibran.com",
+          "expanded_url": "https://fahrelgibran.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/zEYPSecYrE"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "852928428",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Zachary Indy",
+       "screen_name": "ZacharyIndy"
+      },
+      {
+       "id_str": "2104479739033579520",
+       "indices": [
+        13,
+        22
+       ],
+       "name": "Orcaphoe",
+       "screen_name": "orcaphoe"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113963804598182166",
+    "url": "https://x.com/AhmadShiddiqN/status/2113963804598182166",
+    "twitterUrl": "https://twitter.com/AhmadShiddiqN/status/2113963804598182166",
+    "text": "@gibranfahrel notproton tuh marah karena yg dilakuin rc itu bukan kontribusi ke ekosistem, malah merusak ekosistem. \n\nBridgeplay require Wine, maintainer/developer Wine itu salah satu sumber revenuenya ya dari CrossOver. Sekarang lo bikin alternatif sehingga orang2 ga usah bayar CrossOver. Apa kabarnya nanti Wine kalau tiba2 developernya gak lagi ngembangin Wine? \n\nBridgeplay sendiri juga bakal kena getahnya.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 369,
+    "createdAt": "Sat Oct 24 12:00:21 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113897454211039405",
+    "conversationId": "2113897454211039405",
+    "displayTextRange": [
+     14,
+     294
+    ],
+    "inReplyToUserId": "1083647508604022784",
+    "inReplyToUsername": "gibranfahrel",
+    "author": {
+     "type": "user",
+     "userName": "AhmadShiddiqN",
+     "url": "https://x.com/AhmadShiddiqN",
+     "twitterUrl": "https://twitter.com/AhmadShiddiqN",
+     "id": "2002041156881059840",
+     "name": "mad",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2002044303724724224/HenJKjmm_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 238,
+     "following": 299,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 19 15:39:55 +0000 2025",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 12940,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 211,
+     "statusesCount": 3205,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2029425295770411503"
+     ],
+     "profile_bio": {
+      "description": "ngobrolin semua hal, especially AI, UAV, and tech in general 🤖 | opinions are my own",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113954575652991220",
+    "url": "https://x.com/gibranfahrel/status/2113954575652991220",
+    "twitterUrl": "https://twitter.com/gibranfahrel/status/2113954575652991220",
+    "text": "@bingchillin489 masalahnya ini kan resiko dari open source bang? kalo gamau ada kaya gini ya jangan di open source.\n\nagain, gue ga bilang apakah yang dilakuin RC itu etis atau nggak ya, gue mempertanyakan decision dari NotProton-nya",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 753,
+    "createdAt": "Sat Oct 24 11:23:40 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113953253457072398",
+    "conversationId": "2113897454211039405",
+    "displayTextRange": [
+     16,
+     232
+    ],
+    "inReplyToUserId": "1135253538299207680",
+    "inReplyToUsername": "bingchillin489",
+    "author": {
+     "type": "user",
+     "userName": "gibranfahrel",
+     "url": "https://x.com/gibranfahrel",
+     "twitterUrl": "https://twitter.com/gibranfahrel",
+     "id": "1083647508604022784",
+     "name": "Fahrel Gibran",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1992118228022362112/H9w8bY-m_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1083647508604022784/1755004262",
+     "description": "",
+     "location": "",
+     "followers": 661,
+     "following": 1106,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 11 08:51:14 +0000 2019",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19197,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1139,
+     "statusesCount": 7346,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "A builder on a journey to make history.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "fahrelgibran.com",
+          "expanded_url": "https://fahrelgibran.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/zEYPSecYrE"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1135253538299207680",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "BingBong",
+       "screen_name": "bingchillin489"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113896670144745955",
+    "url": "https://x.com/shrotavre/status/2113896670144745955",
+    "twitterUrl": "https://twitter.com/shrotavre/status/2113896670144745955",
+    "text": "@ezash imo RC gada kesalahan legal/ethical cmiw. yang direbrand semacam sedotannya. jus &amp; es batunya udah tersedia bebas. RC berusaha branding sedotan lain pake racikan itu.\n\nisunya sepertinya lebih notproton fearing the balance getting tipped.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 1451,
+    "createdAt": "Sat Oct 24 07:33:35 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113849767998673110",
+    "conversationId": "2113849767998673110",
+    "displayTextRange": [
+     7,
+     248
+    ],
+    "inReplyToUserId": "105080250",
+    "inReplyToUsername": "ezash",
+    "author": {
+     "type": "user",
+     "userName": "shrotavre",
+     "url": "https://x.com/shrotavre",
+     "twitterUrl": "https://twitter.com/shrotavre",
+     "id": "513275899",
+     "name": "shrot",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1743073499223314432/RI0KJhF2_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/513275899/1711194774",
+     "description": "",
+     "location": "Indonesia",
+     "followers": 172,
+     "following": 422,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Mar 03 15:19:52 +0000 2012",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 12550,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 225,
+     "statusesCount": 10943,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1927162376345759957"
+     ],
+     "profile_bio": {
+      "description": "Akun dikelola rakun.",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "105080250",
+       "indices": [
+        0,
+        6
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113881320623591924",
+    "url": "https://x.com/_hendrasusanto/status/2113881320623591924",
+    "twitterUrl": "https://twitter.com/_hendrasusanto/status/2113881320623591924",
+    "text": "@ezash Dan juga, karena track record RC, kalau ntar projeknya rame, yakin gak akan diduitin?\n\nAlso kenapa NotProton nge-open source-in bukan supaya \"semua orang bebas ambil dan ngapain aja\", tapi bisa jadi supaya transapran juga kalau codenya gak ada yang aneh2 (crypto mine dll)",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 1760,
+    "createdAt": "Sat Oct 24 06:32:35 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113849767998673110",
+    "conversationId": "2113849767998673110",
+    "displayTextRange": [
+     7,
+     279
+    ],
+    "inReplyToUserId": "105080250",
+    "inReplyToUsername": "ezash",
+    "author": {
+     "type": "user",
+     "userName": "_hendrasusanto",
+     "url": "https://x.com/_hendrasusanto",
+     "twitterUrl": "https://twitter.com/_hendrasusanto",
+     "id": "25480266",
+     "name": "Hendra Susanto",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/965601450398162945/zfzT18Gi_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/25480266/1398677916",
+     "description": "",
+     "location": "Jakarta, Indonesia",
+     "followers": 282,
+     "following": 590,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Mar 20 08:51:11 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5235,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 480,
+     "statusesCount": 6687,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1704136259625468410"
+     ],
+     "profile_bio": {
+      "description": "Life is a comedian and we're the audience",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "105080250",
+       "indices": [
+        0,
+        6
+       ],
+       "name": "Eza Hazami - ハザミ。エザ",
+       "screen_name": "ezash"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113849767998673110",
+    "url": "https://x.com/ezash/status/2113849767998673110",
+    "twitterUrl": "https://twitter.com/ezash/status/2113849767998673110",
+    "text": "Yg bingung sama case Raymond Chins, kurang lebih analoginya ini biar gampang dimengerti:\n\nNotProton: “Bro, gue bikin ini app buat main game di Mac. Bebas dipake, tapi support ya biar gue tetep bisa ngasih support tim yang bikin enginenya 😊\"\n\nRC: “Sip, etapi gue abis bikin versi modifnya pake AI, terus gue gratisin ke semua orang woohoo! 🗣️\"\n\nNP: “Sianj...... Udah ga ngasih kredit, terus pake AI bikin versi gratis pula. Ini duitnya juga buat support team yg bikin enginenya astagaaarrggghhh\"",
+    "source": "",
+    "retweetCount": 217,
+    "replyCount": 30,
+    "likeCount": 2138,
+    "quoteCount": 9,
+    "viewCount": 139669,
+    "createdAt": "Sat Oct 24 04:27:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 412,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113849767998673110",
+    "displayTextRange": [
+     0,
+     278
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "ezash",
+     "url": "https://x.com/ezash",
+     "twitterUrl": "https://twitter.com/ezash",
+     "id": "105080250",
+     "name": "Eza Hazami - ハザミ。エザ",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2121133825745174528/dCCnmdS__normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/105080250/1794557418",
+     "description": "",
+     "location": "Indonesia 🇮🇩/🇯🇵",
+     "followers": 293197,
+     "following": 787,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Jan 15 08:53:08 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 76585,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 14169,
+     "statusesCount": 234169,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2062209447838249112"
+     ],
+     "profile_bio": {
+      "description": "🎮 Game Storyteller & Streamer\n👾 Monster Hunter, Persona, Marvel Rivals, etc\n🕹️ In collab with @sega.seasia & @playstationasia\n📩 ezahazami@gmail.com",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "linktr.ee/ezash",
+          "expanded_url": "http://linktr.ee/ezash",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/Kz5nh8rfyR"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVZWP89aseEKAAIdVecqEhpQ1gAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcD7RdgAnEAoABh1wPtF1_9jwCwAHAAAAXEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBWWRWazdoU1J1aEZoMVdFZEpUMjlIakhWWG5LaElhVU5ZZFZrWjhnUnV3OUIxV1ZqL1BXckhoSFZZRDNIMGFVZlE9AAA"
+ }
+}

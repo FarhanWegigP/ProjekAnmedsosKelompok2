@@ -1,0 +1,420 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113688006142124081",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113688006142124081",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:32:55Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113688006142124081",
+    "url": "https://x.com/SukisnoCabean/status/2113688006142124081",
+    "twitterUrl": "https://twitter.com/SukisnoCabean/status/2113688006142124081",
+    "text": "@masabersiapp bukannya kalau ini kasusnya nge fork aja ya min? jadi source code project orang dipakai aja tapi nggak ngasi kredit ke author aslinya? cmiiw",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 3,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 479,
+    "createdAt": "Fri Oct 23 17:44:25 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113650898232803596",
+    "conversationId": "2113650898232803596",
+    "inReplyToUserId": "1188648460666322945",
+    "inReplyToUsername": "masabersiapp",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "SukisnoCabean",
+     "url": "https://x.com/SukisnoCabean",
+     "twitterUrl": "https://twitter.com/SukisnoCabean",
+     "id": "1181500221441728512",
+     "name": "lhut",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1898508067756810240/tm9FNZm0_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1181500221441728512/1672929560",
+     "description": "prr",
+     "location": "",
+     "followers": 86,
+     "following": 437,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Oct 08 09:23:11 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "hi-peng.github.io/personal_web/",
+         "expanded_url": "https://hi-peng.github.io/personal_web/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/JGuzroR8y5"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7242,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 153,
+     "statusesCount": 1784,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1898509149744607454"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1188648460666322945",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "f | 晨曦",
+       "screen_name": "masabersiapp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113755844232036775",
+    "url": "https://x.com/hi_bagus/status/2113755844232036775",
+    "twitterUrl": "https://twitter.com/hi_bagus/status/2113755844232036775",
+    "text": "@SukisnoCabean @masabersiapp Well ga properly credit forknya ini least of the problem sih, yang parah itu dia ngganti crossover ke wine padahal original projectnya sengaja pake crossover biar company yang bikin crossover tetep hidup, karena company itu contributenya gede ke wine.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 74,
+    "createdAt": "Fri Oct 23 22:13:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113688006142124081",
+    "conversationId": "2113650898232803596",
+    "inReplyToUserId": "1181500221441728512",
+    "inReplyToUsername": "SukisnoCabean",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hi_bagus",
+     "url": "https://x.com/hi_bagus",
+     "twitterUrl": "https://twitter.com/hi_bagus",
+     "id": "82270508",
+     "name": "PrimordialSoup",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1986454332397756416/CdKFfxAE_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/82270508/1792250845",
+     "description": "Technical Artist & Programmer\nPlay Undying Flower now :\nhttps://t.co/2bWeJ8JChU",
+     "location": "Indonesia",
+     "followers": 238,
+     "following": 438,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Oct 14 03:55:21 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "store.steampowered.com/app/3180670/Un…",
+         "expanded_url": "https://store.steampowered.com/app/3180670/Undying_Flower/",
+         "indices": [
+          56,
+          79
+         ],
+         "url": "https://t.co/2bWeJ8JChU"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "fiverr.com/s/KemE0k2",
+         "expanded_url": "https://www.fiverr.com/s/KemE0k2",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/DywlO2M2G6"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1863,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 405,
+     "statusesCount": 6214,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1811601890414854438"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1181500221441728512",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "lhut",
+       "screen_name": "SukisnoCabean"
+      },
+      {
+       "id_str": "1188648460666322945",
+       "indices": [
+        15,
+        28
+       ],
+       "name": "f | 晨曦",
+       "screen_name": "masabersiapp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113729983525118190",
+    "url": "https://x.com/Christyandi_K/status/2113729983525118190",
+    "twitterUrl": "https://twitter.com/Christyandi_K/status/2113729983525118190",
+    "text": "@SukisnoCabean @masabersiapp rebrand + sok \"menggratiskan\"",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 85,
+    "createdAt": "Fri Oct 23 20:31:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113688006142124081",
+    "conversationId": "2113650898232803596",
+    "inReplyToUserId": "1181500221441728512",
+    "inReplyToUsername": "SukisnoCabean",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Christyandi_K",
+     "url": "https://x.com/Christyandi_K",
+     "twitterUrl": "https://twitter.com/Christyandi_K",
+     "id": "1224722012871876608",
+     "name": "Erji K.",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1392389171990319105/qGu6ZscC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1224722012871876608/1616112293",
+     "description": "Harbinger of Virtue, too resilient to have Trauma",
+     "location": "",
+     "followers": 62,
+     "following": 88,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Feb 04 15:51:06 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18590,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 561,
+     "statusesCount": 5421,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1913754636802199939"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1181500221441728512",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "lhut",
+       "screen_name": "SukisnoCabean"
+      },
+      {
+       "id_str": "1188648460666322945",
+       "indices": [
+        15,
+        28
+       ],
+       "name": "f | 晨曦",
+       "screen_name": "masabersiapp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113714570342855121",
+    "url": "https://x.com/WisnuSteph4577/status/2113714570342855121",
+    "twitterUrl": "https://twitter.com/WisnuSteph4577/status/2113714570342855121",
+    "text": "@SukisnoCabean @masabersiapp Kalau secara aturan apakah fork wajib ksh kredit ke source asli @grok ?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 167,
+    "createdAt": "Fri Oct 23 19:29:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113688006142124081",
+    "conversationId": "2113650898232803596",
+    "inReplyToUserId": "1181500221441728512",
+    "inReplyToUsername": "SukisnoCabean",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "WisnuSteph4577",
+     "url": "https://x.com/WisnuSteph4577",
+     "twitterUrl": "https://twitter.com/WisnuSteph4577",
+     "id": "1900762197640581120",
+     "name": "wsnu",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1900762392805732354/bD0IsF8l_normal.png",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 26,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Mar 15 04:14:03 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 705,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 5,
+     "statusesCount": 384,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1181500221441728512",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "lhut",
+       "screen_name": "SukisnoCabean"
+      },
+      {
+       "id_str": "1188648460666322945",
+       "indices": [
+        15,
+        28
+       ],
+       "name": "f | 晨曦",
+       "screen_name": "masabersiapp"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        93,
+        98
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAIZmI__9ULAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFZYbzRreHRnN2gxVlZBcjBHdUF4SFZXUnZiMWJRYWNkVlRKTEdGb0JEQjFWYkRQcDJuSFIIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

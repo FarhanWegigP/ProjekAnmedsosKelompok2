@@ -1,0 +1,1241 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114256478219714583",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114256478219714583",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:00:58Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114256478219714583",
+    "url": "https://x.com/lucaxyzz/status/2114256478219714583",
+    "twitterUrl": "https://twitter.com/lucaxyzz/status/2114256478219714583",
+    "text": "Bye msi afterburner https://t.co/gfZeEB1eKp",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 4,
+    "likeCount": 36,
+    "quoteCount": 0,
+    "viewCount": 2776,
+    "createdAt": "Sun Oct 25 07:23:20 +0000 2026",
+    "lang": "da",
+    "bookmarkCount": 8,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114256478219714583",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lucaxyzz",
+     "url": "https://x.com/lucaxyzz",
+     "twitterUrl": "https://twitter.com/lucaxyzz",
+     "id": "255809652",
+     "name": "Luca",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2095989368045596672/XkbAWxwF_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/255809652/1740746726",
+     "description": "Talk about inference. @vantis_ai @jatevoid | cooking consumer apps https://t.co/ycURzXzOoq",
+     "location": "Asia Pacific",
+     "followers": 21753,
+     "following": 10107,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Feb 22 02:50:21 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "oyenza.com",
+         "expanded_url": "http://oyenza.com",
+         "indices": [
+          67,
+          90
+         ],
+         "url": "https://t.co/ycURzXzOoq"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "vantis.sh",
+         "expanded_url": "https://vantis.sh",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/dBqoOqRJ9f"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 27421,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 14994,
+     "statusesCount": 94317,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2115734968722932006"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/gfZeEB1eKp",
+       "expanded_url": "https://x.com/lucaxyzz/status/2114256478219714583/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114256429737713664",
+       "indices": [
+        20,
+        43
+       ],
+       "media_key": "3_2114256429737713664",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114256429737713664"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVdZBWKaIAApC-u.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1132,
+          "w": 2022,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1828,
+          "w": 1828,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1828,
+          "w": 1604,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1828,
+          "w": 914,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1828,
+          "w": 2022,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1828,
+        "width": 2022
+       },
+       "sizes": {
+        "large": {
+         "h": 1828,
+         "resize": "fit",
+         "w": 2022
+        },
+        "medium": {
+         "h": 1085,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 615,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/gfZeEB1eKp"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/gfZeEB1eKp",
+       "expanded_url": "https://x.com/lucaxyzz/status/2114256478219714583/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114256429737713664",
+       "indices": [
+        20,
+        43
+       ],
+       "media_key": "3_2114256429737713664",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114256429737713664"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVdZBWKaIAApC-u.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1132,
+          "w": 2022,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1828,
+          "w": 1828,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1828,
+          "w": 1604,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1828,
+          "w": 914,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1828,
+          "w": 2022,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1828,
+        "width": 2022
+       },
+       "sizes": {
+        "large": {
+         "h": 1828,
+         "resize": "fit",
+         "w": 2022
+        },
+        "medium": {
+         "h": 1085,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 615,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/gfZeEB1eKp"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2114062946301272306",
+     "url": "https://x.com/lucaxyzz/status/2114062946301272306",
+     "twitterUrl": "https://twitter.com/lucaxyzz/status/2114062946301272306",
+     "text": "Silakan diupdate ke versi 0.1.17\n\nAda reminder waktu sholat jadi kalau lu lagi main game, keluar adzan dah tuh\n\nSama ada system monitoring nge REA mac stats.\n\nhttps://t.co/R36ADeMR5d https://t.co/waZKVpoVe9",
+     "source": "",
+     "retweetCount": 18,
+     "replyCount": 10,
+     "likeCount": 166,
+     "quoteCount": 3,
+     "viewCount": 64882,
+     "createdAt": "Sat Oct 24 18:34:18 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 169,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2114062946301272306",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "lucaxyzz",
+      "url": "https://x.com/lucaxyzz",
+      "twitterUrl": "https://twitter.com/lucaxyzz",
+      "id": "255809652",
+      "name": "Luca",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2095989368045596672/XkbAWxwF_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/255809652/1740746726",
+      "description": "Talk about inference. @vantis_ai @jatevoid | cooking consumer apps https://t.co/ycURzXzOoq",
+      "location": "Asia Pacific",
+      "followers": 21753,
+      "following": 10107,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Tue Feb 22 02:50:21 +0000 2011",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "oyenza.com",
+          "expanded_url": "http://oyenza.com",
+          "indices": [
+           67,
+           90
+          ],
+          "url": "https://t.co/ycURzXzOoq"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "vantis.sh",
+          "expanded_url": "https://vantis.sh",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/dBqoOqRJ9f"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 27421,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 14994,
+      "statusesCount": 94317,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2115734968722932006"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/waZKVpoVe9",
+        "expanded_url": "https://x.com/lucaxyzz/status/2114062946301272306/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2114062667052908544",
+        "indices": [
+         183,
+         206
+        ],
+        "media_key": "3_2114062667052908544",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114062667052908544"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVaoy36agAA9v8_.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 522,
+           "w": 932,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 522,
+           "w": 522,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 522,
+           "w": 458,
+           "x": 7,
+           "y": 0
+          },
+          {
+           "h": 522,
+           "w": 261,
+           "x": 106,
+           "y": 0
+          },
+          {
+           "h": 522,
+           "w": 1050,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 522,
+         "width": 1050
+        },
+        "sizes": {
+         "large": {
+          "h": 522,
+          "resize": "fit",
+          "w": 1050
+         },
+         "medium": {
+          "h": 522,
+          "resize": "fit",
+          "w": 1050
+         },
+         "small": {
+          "h": 338,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/waZKVpoVe9"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/waZKVpoVe9",
+        "expanded_url": "https://x.com/lucaxyzz/status/2114062946301272306/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2114062667052908544",
+        "indices": [
+         183,
+         206
+        ],
+        "media_key": "3_2114062667052908544",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114062667052908544"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVaoy36agAA9v8_.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 522,
+           "w": 932,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 522,
+           "w": 522,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 522,
+           "w": 458,
+           "x": 7,
+           "y": 0
+          },
+          {
+           "h": 522,
+           "w": 261,
+           "x": 106,
+           "y": 0
+          },
+          {
+           "h": 522,
+           "w": 1050,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 522,
+         "width": 1050
+        },
+        "sizes": {
+         "large": {
+          "h": 522,
+          "resize": "fit",
+          "w": 1050
+         },
+         "medium": {
+          "h": 522,
+          "resize": "fit",
+          "w": 1050
+         },
+         "small": {
+          "h": 338,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/waZKVpoVe9"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "github.com/lucacadalora/p…",
+        "expanded_url": "https://github.com/lucacadalora/poni/releases/tag/v0.1.17",
+        "indices": [
+         159,
+         182
+        ],
+        "url": "https://t.co/R36ADeMR5d"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114430074552463861",
+    "url": "https://x.com/kindablooming/status/2114430074552463861",
+    "twitterUrl": "https://twitter.com/kindablooming/status/2114430074552463861",
+    "text": "@lucaxyzz rispekk bgt bang ada pengingat sholat nya",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 54,
+    "createdAt": "Sun Oct 25 18:53:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114256478219714583",
+    "conversationId": "2114256478219714583",
+    "inReplyToUserId": "255809652",
+    "inReplyToUsername": "lucaxyzz",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kindablooming",
+     "url": "https://x.com/kindablooming",
+     "twitterUrl": "https://twitter.com/kindablooming",
+     "id": "1947111186635673600",
+     "name": "matthias",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2118372677098614786/M05OFZ8f_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1947111186635673600/1783426546",
+     "description": "how to sleep and never wake up again",
+     "location": "",
+     "followers": 37,
+     "following": 67,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Jul 21 01:47:47 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7988,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 27,
+     "statusesCount": 956,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1950272659767644411"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "255809652",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Luca",
+       "screen_name": "lucaxyzz"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114423580612346366",
+    "url": "https://x.com/kindablooming/status/2114423580612346366",
+    "twitterUrl": "https://twitter.com/kindablooming/status/2114423580612346366",
+    "text": "@lucaxyzz keceee bgt bang gw follow request fitur indikator capslock dong bang hehe",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 47,
+    "createdAt": "Sun Oct 25 18:27:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114256478219714583",
+    "conversationId": "2114256478219714583",
+    "inReplyToUserId": "255809652",
+    "inReplyToUsername": "lucaxyzz",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "kindablooming",
+     "url": "https://x.com/kindablooming",
+     "twitterUrl": "https://twitter.com/kindablooming",
+     "id": "1947111186635673600",
+     "name": "matthias",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2118372677098614786/M05OFZ8f_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1947111186635673600/1783426546",
+     "description": "how to sleep and never wake up again",
+     "location": "",
+     "followers": 37,
+     "following": 67,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Jul 21 01:47:47 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7988,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 27,
+     "statusesCount": 956,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1950272659767644411"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "255809652",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Luca",
+       "screen_name": "lucaxyzz"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114270523882602995",
+    "url": "https://x.com/itsnotme1ky/status/2114270523882602995",
+    "twitterUrl": "https://twitter.com/itsnotme1ky/status/2114270523882602995",
+    "text": "@lucaxyzz Kalo lagi play music dan idle kaya gini, saran adain pengaturan buat jamnya bisa tetap muncul bang https://t.co/MfiPse9Tty",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 114,
+    "createdAt": "Sun Oct 25 08:19:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114256478219714583",
+    "conversationId": "2114256478219714583",
+    "inReplyToUserId": "255809652",
+    "inReplyToUsername": "lucaxyzz",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "itsnotme1ky",
+     "url": "https://x.com/itsnotme1ky",
+     "twitterUrl": "https://twitter.com/itsnotme1ky",
+     "id": "1107521222470860800",
+     "name": "ky.",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1962774286198022147/6vzwg2EK_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1107521222470860800/1752383630",
+     "description": "The other side.",
+     "location": "Indonesia",
+     "followers": 80,
+     "following": 664,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Mar 18 05:56:50 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 63974,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 12,
+     "statusesCount": 1656,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/MfiPse9Tty",
+       "expanded_url": "https://x.com/itsnotme1ky/status/2114270523882602995/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114269353235648512",
+       "indices": [
+        109,
+        132
+       ],
+       "media_key": "3_2114269353235648512",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114269353235648512"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVdkxl8bEAA623e.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1075,
+          "w": 1920,
+          "x": 0,
+          "y": 5
+         },
+         {
+          "h": 1080,
+          "w": 1080,
+          "x": 276,
+          "y": 0
+         },
+         {
+          "h": 1080,
+          "w": 947,
+          "x": 343,
+          "y": 0
+         },
+         {
+          "h": 1080,
+          "w": 540,
+          "x": 546,
+          "y": 0
+         },
+         {
+          "h": 1080,
+          "w": 1920,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1080,
+        "width": 1920
+       },
+       "sizes": {
+        "large": {
+         "h": 1080,
+         "resize": "fit",
+         "w": 1920
+        },
+        "medium": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/MfiPse9Tty"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/MfiPse9Tty",
+       "expanded_url": "https://x.com/itsnotme1ky/status/2114270523882602995/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114269353235648512",
+       "indices": [
+        109,
+        132
+       ],
+       "media_key": "3_2114269353235648512",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114269353235648512"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVdkxl8bEAA623e.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1075,
+          "w": 1920,
+          "x": 0,
+          "y": 5
+         },
+         {
+          "h": 1080,
+          "w": 1080,
+          "x": 276,
+          "y": 0
+         },
+         {
+          "h": 1080,
+          "w": 947,
+          "x": 343,
+          "y": 0
+         },
+         {
+          "h": 1080,
+          "w": 540,
+          "x": 546,
+          "y": 0
+         },
+         {
+          "h": 1080,
+          "w": 1920,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1080,
+        "width": 1920
+       },
+       "sizes": {
+        "large": {
+         "h": 1080,
+         "resize": "fit",
+         "w": 1920
+        },
+        "medium": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/MfiPse9Tty"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "255809652",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Luca",
+       "screen_name": "lucaxyzz"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114262325683515570",
+    "url": "https://x.com/alfan_rahadian_/status/2114262325683515570",
+    "twitterUrl": "https://twitter.com/alfan_rahadian_/status/2114262325683515570",
+    "text": "@lucaxyzz Itu ga bikin ngelag kah bang? Sama geforce experience ringan mana?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 144,
+    "createdAt": "Sun Oct 25 07:46:34 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114256478219714583",
+    "conversationId": "2114256478219714583",
+    "inReplyToUserId": "255809652",
+    "inReplyToUsername": "lucaxyzz",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "alfan_rahadian_",
+     "url": "https://x.com/alfan_rahadian_",
+     "twitterUrl": "https://twitter.com/alfan_rahadian_",
+     "id": "713173660173881345",
+     "name": "Alpan (Banana Arc)",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2067177320813940736/vIGnh6jy_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/713173660173881345/1781793804",
+     "description": "Web3, Ai, and other things that i like",
+     "location": "",
+     "followers": 1115,
+     "following": 1503,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Mar 25 01:20:25 +0000 2016",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 19445,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1118,
+     "statusesCount": 17427,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "255809652",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Luca",
+       "screen_name": "lucaxyzz"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114373213329535071",
+    "url": "https://x.com/lucaxyzz/status/2114373213329535071",
+    "twitterUrl": "https://twitter.com/lucaxyzz/status/2114373213329535071",
+    "text": "@alfan_rahadian_ Coba aja",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 141,
+    "createdAt": "Sun Oct 25 15:07:11 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114262325683515570",
+    "conversationId": "2114256478219714583",
+    "inReplyToUserId": "713173660173881345",
+    "inReplyToUsername": "alfan_rahadian_",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lucaxyzz",
+     "url": "https://x.com/lucaxyzz",
+     "twitterUrl": "https://twitter.com/lucaxyzz",
+     "id": "255809652",
+     "name": "Luca",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2095989368045596672/XkbAWxwF_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/255809652/1740746726",
+     "description": "Talk about inference. @vantis_ai @jatevoid | cooking consumer apps https://t.co/ycURzXzOoq",
+     "location": "Asia Pacific",
+     "followers": 21753,
+     "following": 10107,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Feb 22 02:50:21 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "oyenza.com",
+         "expanded_url": "http://oyenza.com",
+         "indices": [
+          67,
+          90
+         ],
+         "url": "https://t.co/ycURzXzOoq"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "vantis.sh",
+         "expanded_url": "https://vantis.sh",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/dBqoOqRJ9f"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 27421,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 14994,
+     "statusesCount": 94317,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2115734968722932006"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "713173660173881345",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Alpan (Banana Arc)",
+       "screen_name": "alfan_rahadian_"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXABFv7__9ULAAIAAABcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFZZFYyWFc3eG9COHgxWDhRczdHOEgrSFZmMjh6Z2FNZlVkVjhNOEx4dXdYeDFYWG1Ja1czQ3lIVmRaRUt4YXdCYz0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

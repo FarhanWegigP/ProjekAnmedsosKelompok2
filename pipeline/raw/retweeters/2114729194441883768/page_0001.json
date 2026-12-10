@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114729194441883768",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114729194441883768",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:21:57Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "99261390",
+    "name": "Yusuf",
+    "userName": "Auzty",
+    "location": "Surabaya",
+    "url": "https://t.co/hUN9ijEIru",
+    "description": "Just A \"Kadang-Kadang\" Person, kadang\" mantening terminal linux, kadang\" ngoding, kadang\" benerin instalasi air, kadang\" cosplay harvestmoon",
+    "protected": false,
+    "verified": false,
+    "followers": 1203,
+    "following": 1282,
+    "favouritesCount": 3628,
+    "statusesCount": 111084,
+    "mediaCount": 4059,
+    "createdAt": "2009-12-25T10:26:35.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/99261390/1656700112",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1542936331377975296/CSyle0DY_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiUTROWEczWTN0bHpRQUFBPT0="
+ }
+}

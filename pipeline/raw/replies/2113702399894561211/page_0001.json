@@ -1,0 +1,1121 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113702399894561211",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113702399894561211",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:11:24Z",
+  "n_items": 10
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113653327330410954",
+    "url": "https://x.com/overclocked_cat/status/2113653327330410954",
+    "twitterUrl": "https://twitter.com/overclocked_cat/status/2113653327330410954",
+    "text": "Sekelas Raymond Chin loh\nhttps://t.co/2BZIgAGYao\n\nIstg orang2 eventually bakal ngeremehin compsci major karena disetir influencer besar, nganggep \"ngapain ngehargain fresh grad compsci kalau semua orang bisa ngoding hal-hal rumit dengan mudah?\" https://t.co/DHb75K7Jb1",
+    "source": "",
+    "retweetCount": 142,
+    "replyCount": 76,
+    "likeCount": 1346,
+    "quoteCount": 69,
+    "viewCount": 209505,
+    "createdAt": "Fri Oct 23 15:26:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 361,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "overclocked_cat",
+     "url": "https://x.com/overclocked_cat",
+     "twitterUrl": "https://twitter.com/overclocked_cat",
+     "id": "1677339551491297285",
+     "name": "zay",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2091161636291969024/uKYTPPWU_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1677339551491297285/1787406484",
+     "description": "i made lua scripts 4 fun\nhttps://t.co/5KxN4pLLMi",
+     "location": "",
+     "followers": 474,
+     "following": 375,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Jul 07 15:33:31 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "youtu.be/HPOcLm0fMws",
+         "expanded_url": "https://youtu.be/HPOcLm0fMws",
+         "indices": [
+          25,
+          48
+         ],
+         "url": "https://t.co/5KxN4pLLMi"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "sunflair.dev",
+         "expanded_url": "https://sunflair.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/bgsY3Y6t2V"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5540,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 740,
+     "statusesCount": 6320,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1985737673873768807"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/DHb75K7Jb1",
+       "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113652989508591616",
+       "indices": [
+        245,
+        268
+       ],
+       "media_key": "3_2113652989508591616",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113652989508591616"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 166,
+          "w": 296,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 166,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 146,
+          "x": 37,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 83,
+          "x": 69,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 883,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 166,
+        "width": 883
+       },
+       "sizes": {
+        "large": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "medium": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "small": {
+         "h": 128,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DHb75K7Jb1"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/DHb75K7Jb1",
+       "expanded_url": "https://x.com/overclocked_cat/status/2113653327330410954/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113652989508591616",
+       "indices": [
+        245,
+        268
+       ],
+       "media_key": "3_2113652989508591616",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113652989508591616"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVU0MgIaIAAlYiN.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 166,
+          "w": 296,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 166,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 146,
+          "x": 37,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 83,
+          "x": 69,
+          "y": 0
+         },
+         {
+          "h": 166,
+          "w": 883,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 166,
+        "width": 883
+       },
+       "sizes": {
+        "large": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "medium": {
+         "h": 166,
+         "resize": "fit",
+         "w": 883
+        },
+        "small": {
+         "h": 128,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DHb75K7Jb1"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "github.com/raymondchins/B…",
+       "expanded_url": "https://github.com/raymondchins/Bridgeplay/issues/79",
+       "indices": [
+        25,
+        48
+       ],
+       "url": "https://t.co/2BZIgAGYao"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113702399894561211",
+    "url": "https://x.com/ThatMoni/status/2113702399894561211",
+    "twitterUrl": "https://twitter.com/ThatMoni/status/2113702399894561211",
+    "text": "@overclocked_cat Influencer itu tidak perlu mahir dan beneran expert, yang mereka butuh itu keahlian menjual persona dan adang facade. Liat Abil S, kalo mau dikuliti dia itu di AI bukan apa-apanya, tapi somehow kaya jadi wajah AI Indonesia di sosmed. Again, it's about how you brand yourself.",
+    "source": "Twitter Web App",
+    "retweetCount": 1,
+    "replyCount": 5,
+    "likeCount": 31,
+    "quoteCount": 0,
+    "viewCount": 5298,
+    "createdAt": "Fri Oct 23 18:41:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 4,
+    "isReply": true,
+    "inReplyToId": "2113653327330410954",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1677339551491297285",
+    "inReplyToUsername": "overclocked_cat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ThatMoni",
+     "url": "https://x.com/ThatMoni",
+     "twitterUrl": "https://twitter.com/ThatMoni",
+     "id": "1282345633047654401",
+     "name": "Ruben",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1662484520845836291/bSNE7s_M_normal.jpg",
+     "coverPicture": "",
+     "description": "...........",
+     "location": "",
+     "followers": 68,
+     "following": 668,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Jul 12 16:06:46 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2451,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 36,
+     "statusesCount": 9410,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113906289994760460",
+    "url": "https://x.com/capede177822/status/2113906289994760460",
+    "twitterUrl": "https://twitter.com/capede177822/status/2113906289994760460",
+    "text": "@ThatMoni @overclocked_cat nah ntu satu orang jauh lebih cringe, denger2 pernah keekspos? ada yg bisa bantu jelasin casenya?",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 82,
+    "createdAt": "Sat Oct 24 08:11:48 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113702399894561211",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1282345633047654401",
+    "inReplyToUsername": "ThatMoni",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "capede177822",
+     "url": "https://x.com/capede177822",
+     "twitterUrl": "https://twitter.com/capede177822",
+     "id": "2050292425676185600",
+     "name": "capedeh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2050294650335092736/0-BHqDXY_normal.jpg",
+     "coverPicture": "",
+     "description": "udah cape bgt\nyour idiocy blown me away\npembela koruptor kagak usah kepo cek2 profil, malu atuh",
+     "location": "Bekasi",
+     "followers": 5,
+     "following": 9,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri May 01 19:15:49 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4377,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 40,
+     "statusesCount": 1090,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1282345633047654401",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Ruben",
+       "screen_name": "ThatMoni"
+      },
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        10,
+        26
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113831697049633103",
+    "url": "https://x.com/karambia007/status/2113831697049633103",
+    "twitterUrl": "https://twitter.com/karambia007/status/2113831697049633103",
+    "text": "@ThatMoni @overclocked_cat THIS, NIGGAZ EXACTLY COME OUT OF NOWHERE AND PEOPLE START PRAISING HIM, IM CRINE 😭😭😭",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 154,
+    "createdAt": "Sat Oct 24 03:15:24 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113702399894561211",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1282345633047654401",
+    "inReplyToUsername": "ThatMoni",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "karambia007",
+     "url": "https://x.com/karambia007",
+     "twitterUrl": "https://twitter.com/karambia007",
+     "id": "1241265400924364800",
+     "name": "pspspspsss",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1943395442231754752/n3485l7r_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1241265400924364800/1680631771",
+     "description": "",
+     "location": "inside ur walls",
+     "followers": 84,
+     "following": 2708,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Mar 21 07:28:39 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 59644,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 221,
+     "statusesCount": 4815,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1369704665323958276"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1282345633047654401",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Ruben",
+       "screen_name": "ThatMoni"
+      },
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        10,
+        26
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113839772427010534",
+    "url": "https://x.com/ThatMoni/status/2113839772427010534",
+    "twitterUrl": "https://twitter.com/ThatMoni/status/2113839772427010534",
+    "text": "@karambia007 @overclocked_cat Pernah ada yang \"nge-expose\" dia dan akhirnya dia hapus semua info di Linkedin dan jadi kosongan.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 151,
+    "createdAt": "Sat Oct 24 03:47:29 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113831697049633103",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1241265400924364800",
+    "inReplyToUsername": "karambia007",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ThatMoni",
+     "url": "https://x.com/ThatMoni",
+     "twitterUrl": "https://twitter.com/ThatMoni",
+     "id": "1282345633047654401",
+     "name": "Ruben",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1662484520845836291/bSNE7s_M_normal.jpg",
+     "coverPicture": "",
+     "description": "...........",
+     "location": "",
+     "followers": 68,
+     "following": 668,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Jul 12 16:06:46 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2451,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 36,
+     "statusesCount": 9410,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1241265400924364800",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "pspspspsss",
+       "screen_name": "karambia007"
+      },
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        13,
+        29
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113766599689957847",
+    "url": "https://x.com/pelajarin_ai/status/2113766599689957847",
+    "twitterUrl": "https://twitter.com/pelajarin_ai/status/2113766599689957847",
+    "text": "@ThatMoni @overclocked_cat Abil S kenapa emang bang? Kadang liat di linkedin juga soalnya",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 286,
+    "createdAt": "Fri Oct 23 22:56:43 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113702399894561211",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1282345633047654401",
+    "inReplyToUsername": "ThatMoni",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "pelajarin_ai",
+     "url": "https://x.com/pelajarin_ai",
+     "twitterUrl": "https://twitter.com/pelajarin_ai",
+     "id": "2019766692772298752",
+     "name": "Gengar",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2069273270478852096/h5oNNnlN_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2019766692772298752/1782188167",
+     "description": "AI Engineer | Discipline is all you need",
+     "location": "",
+     "followers": 2,
+     "following": 22,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Feb 06 13:37:46 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 0,
+     "statusesCount": 44,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1282345633047654401",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Ruben",
+       "screen_name": "ThatMoni"
+      },
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        10,
+        26
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113839851451843031",
+    "url": "https://x.com/ThatMoni/status/2113839851451843031",
+    "twitterUrl": "https://twitter.com/ThatMoni/status/2113839851451843031",
+    "text": "@pelajarin_ai @overclocked_cat Ya gitu. \"Expert\" AI, brandingannya.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 142,
+    "createdAt": "Sat Oct 24 03:47:48 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113766599689957847",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "2019766692772298752",
+    "inReplyToUsername": "pelajarin_ai",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ThatMoni",
+     "url": "https://x.com/ThatMoni",
+     "twitterUrl": "https://twitter.com/ThatMoni",
+     "id": "1282345633047654401",
+     "name": "Ruben",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1662484520845836291/bSNE7s_M_normal.jpg",
+     "coverPicture": "",
+     "description": "...........",
+     "location": "",
+     "followers": 68,
+     "following": 668,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Jul 12 16:06:46 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2451,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 36,
+     "statusesCount": 9410,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2019766692772298752",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Gengar",
+       "screen_name": "pelajarin_ai"
+      },
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        14,
+        30
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113732758837313900",
+    "url": "https://x.com/ifeigen_/status/2113732758837313900",
+    "twitterUrl": "https://twitter.com/ifeigen_/status/2113732758837313900",
+    "text": "@ThatMoni @overclocked_cat never heard of him before.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 306,
+    "createdAt": "Fri Oct 23 20:42:15 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113702399894561211",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1282345633047654401",
+    "inReplyToUsername": "ThatMoni",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ifeigen_",
+     "url": "https://x.com/ifeigen_",
+     "twitterUrl": "https://twitter.com/ifeigen_",
+     "id": "1960405868056637440",
+     "name": "ifeigen【YT】",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108889212087074816/rm4Lmo2H_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1960405868056637440/1793651567",
+     "description": "Orchestral media composer based in Jakarta. For work inquiries, please contact: music@ifeigen.com (◜ᴗ◝)",
+     "location": "",
+     "followers": 50,
+     "following": 69,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Aug 26 18:16:12 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ifeigen.com",
+         "expanded_url": "https://ifeigen.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/2Icl0EDimV"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 9712,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 78,
+     "statusesCount": 1134,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2109336594629197827"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1282345633047654401",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Ruben",
+       "screen_name": "ThatMoni"
+      },
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        10,
+        26
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113707322350657962",
+    "url": "https://x.com/darkagent69/status/2113707322350657962",
+    "twitterUrl": "https://twitter.com/darkagent69/status/2113707322350657962",
+    "text": "@ThatMoni @overclocked_cat Sama kayak Roy Suryo ya bang? Orang orang non IT di sekitar gw nganggapnya dia pakar IT/Telematika paling jago. Mau gw debatin juga percuma, iyain aja 😭",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 385,
+    "createdAt": "Fri Oct 23 19:01:11 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113702399894561211",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1282345633047654401",
+    "inReplyToUsername": "ThatMoni",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "darkagent69",
+     "url": "https://x.com/darkagent69",
+     "twitterUrl": "https://twitter.com/darkagent69",
+     "id": "1901672643310530562",
+     "name": "Kim Chul",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1917432857590652928/LvIYurH6_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1901672643310530562/1745986650",
+     "description": "MILF HUNTER",
+     "location": "",
+     "followers": 16,
+     "following": 238,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 17 16:32:00 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 435,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 36,
+     "statusesCount": 845,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1282345633047654401",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Ruben",
+       "screen_name": "ThatMoni"
+      },
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        10,
+        26
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113708848725041157",
+    "url": "https://x.com/ThatMoni/status/2113708848725041157",
+    "twitterUrl": "https://twitter.com/ThatMoni/status/2113708848725041157",
+    "text": "@darkagent69 @overclocked_cat Padahal cuma ahli bokep",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 380,
+    "createdAt": "Fri Oct 23 19:07:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113707322350657962",
+    "conversationId": "2113653327330410954",
+    "inReplyToUserId": "1901672643310530562",
+    "inReplyToUsername": "darkagent69",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ThatMoni",
+     "url": "https://x.com/ThatMoni",
+     "twitterUrl": "https://twitter.com/ThatMoni",
+     "id": "1282345633047654401",
+     "name": "Ruben",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1662484520845836291/bSNE7s_M_normal.jpg",
+     "coverPicture": "",
+     "description": "...........",
+     "location": "",
+     "followers": 68,
+     "following": 668,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Jul 12 16:06:46 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2451,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 36,
+     "statusesCount": 9410,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1901672643310530562",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Kim Chul",
+       "screen_name": "darkagent69"
+      },
+      {
+       "id_str": "1677339551491297285",
+       "indices": [
+        13,
+        29
+       ],
+       "name": "zay",
+       "screen_name": "overclocked_cat"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-xE50__8ELAAIAAACIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFvZFZYeSt3SnJCYkIxVjNoTExtc0htSFZWaElrS2JJYnNkVldiL3Z0c2dCUjFWbTRYd212SFhIVllha2grYUFRd2RWVFNBcWRvQnloMVZaWnhiMm1HcUhWWGVKVEhhQWRjZFZkYTZtWnJCVHc9PQgAAwAAAAILAAQAAAAGQm90dG9tAAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

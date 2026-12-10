@@ -1,0 +1,1633 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "codeweavers_20261021T0000",
+  "label": "codeweavers",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(codeweavers OR (crossover wine)) since_time:1792515600 until_time:1792602000",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:00:48Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2112944980842946816",
+    "url": "https://x.com/levelsio/status/2112944980842946816",
+    "twitterUrl": "https://twitter.com/levelsio/status/2112944980842946816",
+    "text": "Here is the prompt to make your own GTA San Andreas mission on MacOS, just paste it in your clanker, you can change the mission of course to your own story:\n\nYou are helping me build a custom story mission for GTA San Andreas (classic PC version) running on macOS through CrossOver. Work step by step, check each step works before moving on, and back up everything before changing files.\n\nGOAL\nA playable mission called \"Vibe Coded\". CJ walks into a marker in San Fierro, drives to a diner, sits at a desk with his co-founder and \"vibe codes\" a startup called Vibes AI in a minigame. Then he drives to an investor office and pitches. The investors invest $10,000,000 and the mission passes. All dialogue is voiced and subtitled.\n\nPART 1: PREPARE THE GAME\n\n1. Back up the full game folder and the save folder (\"Documents/GTA San Andreas User Files\") before touching anything.\n2. Downgrade the game to v1.0 US. The modding tool CLEO only works on v1.0, and the Steam and Rockstar Launcher versions are newer. Use Jetpack Downgrader (open source, on GitHub), which supports the Rockstar Launcher version. You don't need its Windows GUI. Its package contains the full v1.0 exe (game.jpp is a zip holding it) plus JojoDiff binary patches for 15 data files. Apply each patch with its bundled patcher.exe, run through CrossOver's wine command line. Syntax: patcher.exe original patch output. The files are anim.img, gta_int.img, gta3.img, TrakLkup.dat, nine audio streams, script.img and main.scm. Verify: gta3.img should be 940,064,768 bytes with CRC32 c8ccf06f, and main.scm should be 3,079,599 bytes.\n3. Install CLEO 5 (the version bundled with Silent's ASI Loader) and SilentPatch. SilentPatch is required, because without it v1.0 refuses to start on a Mac with \"Cannot find 800x600x32 video mode\".\n4. Make the save compatible. v1.0 uses v1 scripts, so a save from the newer versions won't load. Use https://t.co/R4yTH4wx5g to download a save from the right point in the story (we used one right after \"Are You Going To San Fierro?\"), converted to v1. Put it in a free slot without overwriting existing saves.\n5. Launch gta_sa.exe directly, not through the Rockstar Launcher, which may undo the downgrade. Create a CrossOver shortcut for it inside the bottle. Don't put shortcut files on the Mac desktop.\n\nPART 2: MAC/CROSSOVER GOTCHAS (IMPORTANT)\n\n- The game crashes on launch if a settings file (gta_sa.set) saved by a previous session exists. Delete it before every launch. We made the shortcut run a small .bat that deletes it and then starts the game. The downside is that in-game settings reset each launch.\n- The game stops loading whenever its window isn't the active window. After launching, keep the window focused (Cmd+Tab to it) even if it looks black or invisible.\n- Force-quitting leaves orphaned Windows processes in the bottle, which silently block future launches. If the game won't start, kill every process in the bottle (or use CrossOver's Force Quit / Restart Bottle), then launch again.\n- If the camera spins with mouse and keyboard, set the Wine registry value HKCU\\Software\\Wine\\DirectInput MouseWarpOverride = force. Don't enable Retina mode, because it broke launching.\n- Windowed mode through dxwrapper produced an invisible window on the Mac, so we removed it. Film the full-screen game with Cmd+Shift+5 instead.\n\nPART 3: WRITE THE MISSION\n\n1. Write the mission in Sanny Builder 4 syntax, in GTA SA v1.0 SBL mode, as a CLEO script (.cs). Compile it with Sanny Builder's command-line option (sanny.exe --no-splash --mode sa_sbl --compile input.txt output.cs), run through wine. Compile in a different CrossOver bottle from the game's, so compiling never disturbs a running game. Put the .cs file in the game's cleo folder. It loads whenever a save is loaded.\n2. Use real data from the game files, never guesses:\n- Get interior coordinates and interior IDs from the \"enex\" sections of the game's .ipl map files. We used the SF diner (DINER2, interior 5) and the Planning Department office (PAPER, interior 3).\n- Get object model IDs from the .ide files: office chair kb_swivelchair1 (1714), office desk officedesk1 (2008, has a computer on it, top at 0.8 m), computer PC_1 (2190). There is no laptop model in the game.\n- Measure object sizes by reading vertex bounds from the .dff models inside gta3.img and gta_int.img.\n- Verify animation names by parsing the .ifp files. We used OFF_Sit_Type_Loop from INT_OFFICE, the prtial_gngtlk talking animations and the business handshake from GANGS, and shout_01 from ON_LOOKERS.\n\n3. Placement rules that took several tries to get right:\n- The enex coordinates are not floor height. Find the real floor with get_ground_z_for_3d_coord once collision has loaded (after load_scene and about a 1 second wait).\n- set_char_coordinates already adds the ped's standing height (about 1 m). Pass the floor height itself, not floor + 1, or characters float in mid-air.\n- A frozen character in mid-air plays a falling pose instead of its animation. Freeze characters only once they're on the floor.\n- The sitting animation lowers the body by 0.403 m (read from the .ifp file), which lands the hips on a 0.49 m chair seat.\n\n4. Mission flow:\n- Trigger: a $ blip and marker outside the Doherty garage. Start only when not already on a mission, then set $ONMISSION = 1.\n- Diner: fade out, teleport inside, place the desk, chairs, computer and co-founder, play the typing animation, set a fixed camera, fade in.\n- Minigame: draw a fake laptop screen with draw_rect and display_text_formatted. Tap SPACE to prompt the AI and raise a progress bar. A scrolling agent log appears with jokes (spawning subagents, context compaction, auto-approved rm -rf, deleting the tests). Random red bugs appear, and you have 4 seconds to press Y to accept the AI fix. Each bug has its own funny fix reply. Failing costs 12% progress.\n- At 100%: \"SHIPPED!\", teleport outside, and a blip marks the investor office downtown.\n- Office pitch: teleport in, spawn three investors, then three questions with Y or N answers. After each choice, show what CJ said (\"CJ: ...\") before the investor reacts. Then the $10M offer. Answering N triggers a counter-offer gag where the investors panic and cave.\n- End: handshake, fade out, teleport outside, add $10,000,000, play the mission-passed tune, show MISSION PASSED.\n- Fail: if the player dies or gets busted, clean up all spawned objects and characters and show MISSION FAILED.\n\n5. Sanny Builder pitfalls: some variable names clash with built-in names (for example \"blip\" and \"fx\"), so rename them. There is a limit on local variables, so reuse them. Check the compiler log after every build.\n\nPART 4: VOICE ACTING\n\n1. Write a list of every spoken line, one file per line, with clear filenames (for example vc_02_q1, cj_01_q1_yes, cofounder_01). Spell out numbers for text-to-speech.\n2. Generate the voices with text-to-speech, using original or designed voices\n3. Process the clips with ffmpeg: trim leading and trailing silence, cut any extra takes, normalize loudness so all characters play at the same volume, and convert to mono mp3.\n4. Transcribe the final clips (we used Whisper locally) and adjust the subtitles to match exactly what was said.\n5. Play the clips with CLEO 5's audio plugin (https://t.co/5S72Zv8zaS.cleo): load_audio_stream with \"cleo:\\vibes\\filename.mp3\", play it, show the subtitle for exactly the clip's length, then remove the stream. If a clip fails to load, show the subtitle without sound instead of crashing.\n6. Optional: real character lines can be pulled from the game's own audio. The file audio/SFX/SCRIPT holds 218 banks of raw 16-bit PCM speech (find them via PakFiles.dat and BankLkup.dat), about 6,800 clips. Extract them to WAV and transcribe them to search for specific lines.\n\nPART 5: TESTING\nAfter every change, reload the save and play through the changed part. Ask for screenshots when something looks wrong, especially positions and sitting. Change one thing at a time.",
+    "source": "",
+    "retweetCount": 54,
+    "replyCount": 25,
+    "likeCount": 841,
+    "quoteCount": 12,
+    "viewCount": 84746,
+    "createdAt": "Wed Oct 21 16:31:54 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 990,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2112944980842946816",
+    "displayTextRange": [
+     0,
+     271
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "levelsio",
+     "url": "https://x.com/levelsio",
+     "twitterUrl": "https://twitter.com/levelsio",
+     "id": "1577241403",
+     "name": "@levelsio",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2077111020305162240/PwddgOau_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1577241403/1665964220",
+     "description": "",
+     "location": "📕My book $4K/m 👉",
+     "followers": 991666,
+     "following": 3275,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Jul 08 09:31:59 +0000 2013",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 188462,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 20012,
+     "statusesCount": 182797,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116843791214629021"
+     ],
+     "profile_bio": {
+      "description": "💸https://t.co/sQ0aiU7v02\n📸https://t.co/lAyoqmSBRX $68K/m\n🎮https://t.co/tF49atJ396 $44K/m\n🏡https://t.co/1oqUgfD6CZ $23K/m\n👙@X $20K/m\n🌍https://t.co/UXK5AFqCaQ $7K/m\n🏩https://t.co/4p4dzTDVN6 $3K/m\n💾@pieter\n📝https://t.co/8VnHmB3uah",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "levels.vc",
+          "expanded_url": "http://levels.vc",
+          "indices": [
+           1,
+           24
+          ],
+          "url": "https://t.co/sQ0aiU7v02"
+         },
+         {
+          "display_url": "PhotoAI.com",
+          "expanded_url": "http://PhotoAI.com",
+          "indices": [
+           26,
+           49
+          ],
+          "url": "https://t.co/lAyoqmSBRX"
+         },
+         {
+          "display_url": "VibeJam.com",
+          "expanded_url": "http://VibeJam.com",
+          "indices": [
+           58,
+           81
+          ],
+          "url": "https://t.co/tF49atJ396"
+         },
+         {
+          "display_url": "InteriorAI.com",
+          "expanded_url": "http://InteriorAI.com",
+          "indices": [
+           90,
+           113
+          ],
+          "url": "https://t.co/1oqUgfD6CZ"
+         },
+         {
+          "display_url": "Nomads.com",
+          "expanded_url": "http://Nomads.com",
+          "indices": [
+           133,
+           156
+          ],
+          "url": "https://t.co/UXK5AFqCaQ"
+         },
+         {
+          "display_url": "Hotelist.com",
+          "expanded_url": "http://Hotelist.com",
+          "indices": [
+           164,
+           187
+          ],
+          "url": "https://t.co/4p4dzTDVN6"
+         },
+         {
+          "display_url": "levels.io",
+          "expanded_url": "http://levels.io",
+          "indices": [
+           204,
+           227
+          ],
+          "url": "https://t.co/8VnHmB3uah"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "readMAKE.com",
+          "expanded_url": "https://readMAKE.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/6RM0RsUXfe"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {
+     "binding_values": [
+      {
+       "key": "thumbnail_image",
+       "value": {
+        "image_value": {
+         "height": 144,
+         "url": "https://pbs.twimg.com/card_img/2120720576423620608/rIUUs2Nj?format=png&name=144x144_2",
+         "width": 144
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "description",
+       "value": {
+        "string_value": "Easy GTA Save File Sharing",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "domain",
+       "value": {
+        "string_value": "gtasnp.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_large",
+       "value": {
+        "image_value": {
+         "height": 192,
+         "url": "https://pbs.twimg.com/card_img/2120720576423620608/rIUUs2Nj?format=png&name=280x280_2",
+         "width": 192
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_original",
+       "value": {
+        "image_value": {
+         "height": 192,
+         "url": "https://pbs.twimg.com/card_img/2120720576423620608/rIUUs2Nj?format=png&name=orig",
+         "width": 192
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_small",
+       "value": {
+        "image_value": {
+         "height": 100,
+         "url": "https://pbs.twimg.com/card_img/2120720576423620608/rIUUs2Nj?format=png&name=100x100_2",
+         "width": 100
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_x_large",
+       "value": {
+        "image_value": {
+         "height": 192,
+         "url": "https://pbs.twimg.com/card_img/2120720576423620608/rIUUs2Nj?format=png&name=2048x2048_2_exp",
+         "width": 192
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "vanity_url",
+       "value": {
+        "scribe_key": "vanity_url",
+        "string_value": "gtasnp.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 43.06,
+           "rgb": {
+            "blue": 13,
+            "green": 71,
+            "red": 222
+           }
+          },
+          {
+           "percentage": 26.43,
+           "rgb": {
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          },
+          {
+           "percentage": 3.85,
+           "rgb": {
+            "blue": 15,
+            "green": 15,
+            "red": 15
+           }
+          },
+          {
+           "percentage": 0.82,
+           "rgb": {
+            "blue": 137,
+            "green": 162,
+            "red": 229
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "title",
+       "value": {
+        "string_value": "Upload · GTASnP.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "card_url",
+       "value": {
+        "scribe_key": "card_url",
+        "string_value": "https://t.co/R4yTH4wx5g",
+        "type": "STRING"
+       }
+      }
+     ],
+     "card_platform": {
+      "platform": {
+       "audience": {
+        "name": "production"
+       },
+       "device": {
+        "name": "Swift",
+        "version": "12"
+       }
+      }
+     },
+     "name": "summary",
+     "url": "https://t.co/R4yTH4wx5g",
+     "user_refs_results": []
+    },
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [
+      {
+       "indices": [
+        5303,
+        5313
+       ],
+       "tag": {
+        "info": {}
+       },
+       "text": "ONMISSION"
+      }
+     ],
+     "urls": [
+      {
+       "display_url": "GTASnP.com",
+       "expanded_url": "http://GTASnP.com",
+       "indices": [
+        1897,
+        1920
+       ],
+       "url": "https://t.co/R4yTH4wx5g"
+      },
+      {
+       "display_url": "SA.Audio",
+       "expanded_url": "http://SA.Audio",
+       "indices": [
+        7268,
+        7291
+       ],
+       "url": "https://t.co/5S72Zv8zaS"
+      }
+     ],
+     "user_mentions": []
+    },
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112686345617547538",
+     "url": "https://x.com/levelsio/status/2112686345617547538",
+     "twitterUrl": "https://twitter.com/levelsio/status/2112686345617547538",
+     "text": "I asked Claude Code to make a new GTA: San Andreas mission where CJ has to vibe code a startup and then raise money from investors in SF https://t.co/tuUAsBew1D",
+     "source": "",
+     "retweetCount": 1305,
+     "replyCount": 264,
+     "likeCount": 22411,
+     "quoteCount": 311,
+     "viewCount": 1253957,
+     "createdAt": "Tue Oct 20 23:24:11 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 4835,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112686345617547538",
+     "displayTextRange": [
+      0,
+      136
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "levelsio",
+      "url": "https://x.com/levelsio",
+      "twitterUrl": "https://twitter.com/levelsio",
+      "id": "1577241403",
+      "name": "@levelsio",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2077111020305162240/PwddgOau_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1577241403/1665964220",
+      "description": "",
+      "location": "📕My book $4K/m 👉",
+      "followers": 991666,
+      "following": 3275,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Mon Jul 08 09:31:59 +0000 2013",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 188462,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 20012,
+      "statusesCount": 182797,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2116843791214629021"
+      ],
+      "profile_bio": {
+       "description": "💸https://t.co/sQ0aiU7v02\n📸https://t.co/lAyoqmSBRX $68K/m\n🎮https://t.co/tF49atJ396 $44K/m\n🏡https://t.co/1oqUgfD6CZ $23K/m\n👙@X $20K/m\n🌍https://t.co/UXK5AFqCaQ $7K/m\n🏩https://t.co/4p4dzTDVN6 $3K/m\n💾@pieter\n📝https://t.co/8VnHmB3uah",
+       "entities": {
+        "description": {
+         "urls": [
+          {
+           "display_url": "levels.vc",
+           "expanded_url": "http://levels.vc",
+           "indices": [
+            1,
+            24
+           ],
+           "url": "https://t.co/sQ0aiU7v02"
+          },
+          {
+           "display_url": "PhotoAI.com",
+           "expanded_url": "http://PhotoAI.com",
+           "indices": [
+            26,
+            49
+           ],
+           "url": "https://t.co/lAyoqmSBRX"
+          },
+          {
+           "display_url": "VibeJam.com",
+           "expanded_url": "http://VibeJam.com",
+           "indices": [
+            58,
+            81
+           ],
+           "url": "https://t.co/tF49atJ396"
+          },
+          {
+           "display_url": "InteriorAI.com",
+           "expanded_url": "http://InteriorAI.com",
+           "indices": [
+            90,
+            113
+           ],
+           "url": "https://t.co/1oqUgfD6CZ"
+          },
+          {
+           "display_url": "Nomads.com",
+           "expanded_url": "http://Nomads.com",
+           "indices": [
+            133,
+            156
+           ],
+           "url": "https://t.co/UXK5AFqCaQ"
+          },
+          {
+           "display_url": "Hotelist.com",
+           "expanded_url": "http://Hotelist.com",
+           "indices": [
+            164,
+            187
+           ],
+           "url": "https://t.co/4p4dzTDVN6"
+          },
+          {
+           "display_url": "levels.io",
+           "expanded_url": "http://levels.io",
+           "indices": [
+            204,
+            227
+           ],
+           "url": "https://t.co/8VnHmB3uah"
+          }
+         ]
+        },
+        "url": {
+         "urls": [
+          {
+           "display_url": "readMAKE.com",
+           "expanded_url": "https://readMAKE.com",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/6RM0RsUXfe"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "additional_media_info": {
+         "monetizable": false
+        },
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/tuUAsBew1D",
+        "expanded_url": "https://x.com/levelsio/status/2112686345617547538/video/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "id_str": "2112685106867453952",
+        "indices": [
+         137,
+         160
+        ],
+        "media_key": "13_2112685106867453952",
+        "media_results": {
+         "result": {
+          "media_key": "13_2112685106867453952"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2112685106867453952/img/9MTjI5d5Ntcyr9Vv.jpg",
+        "original_info": {
+         "focus_rects": [],
+         "height": 1080,
+         "width": 1670
+        },
+        "sizes": {
+         "large": {
+          "h": 1080,
+          "resize": "fit",
+          "w": 1670
+         },
+         "medium": {
+          "h": 776,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 440,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "video",
+        "url": "https://t.co/tuUAsBew1D",
+        "video_info": {
+         "aspect_ratio": [
+          167,
+          108
+         ],
+         "duration_millis": 281216,
+         "variants": [
+          {
+           "content_type": "application/x-mpegURL",
+           "url": "https://video.twimg.com/amplify_video/2112685106867453952/pl/rG7HCMsmOhtsWQiB.m3u8?tag=29"
+          },
+          {
+           "bitrate": 256000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112685106867453952/vid/avc1/416x270/FvAdvePdrKFZSmgJ.mp4?tag=29"
+          },
+          {
+           "bitrate": 832000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112685106867453952/vid/avc1/556x360/5A34krtCiYGGnFsf.mp4?tag=29"
+          },
+          {
+           "bitrate": 2176000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112685106867453952/vid/avc1/1112x720/-MvpU6JGhGD_R1U2.mp4?tag=29"
+          },
+          {
+           "bitrate": 10368000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112685106867453952/vid/avc1/1670x1080/zU5R-4m4c8JqNkKN.mp4?tag=29"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "card": null,
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "additional_media_info": {
+         "monetizable": false
+        },
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/tuUAsBew1D",
+        "expanded_url": "https://x.com/levelsio/status/2112686345617547538/video/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "id_str": "2112685106867453952",
+        "indices": [
+         137,
+         160
+        ],
+        "media_key": "13_2112685106867453952",
+        "media_results": {
+         "result": {
+          "media_key": "13_2112685106867453952"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2112685106867453952/img/9MTjI5d5Ntcyr9Vv.jpg",
+        "original_info": {
+         "focus_rects": [],
+         "height": 1080,
+         "width": 1670
+        },
+        "sizes": {
+         "large": {
+          "h": 1080,
+          "resize": "fit",
+          "w": 1670
+         },
+         "medium": {
+          "h": 776,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 440,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "video",
+        "url": "https://t.co/tuUAsBew1D",
+        "video_info": {
+         "aspect_ratio": [
+          167,
+          108
+         ],
+         "duration_millis": 281216,
+         "variants": [
+          {
+           "content_type": "application/x-mpegURL",
+           "url": "https://video.twimg.com/amplify_video/2112685106867453952/pl/rG7HCMsmOhtsWQiB.m3u8?tag=29"
+          },
+          {
+           "bitrate": 256000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112685106867453952/vid/avc1/416x270/FvAdvePdrKFZSmgJ.mp4?tag=29"
+          },
+          {
+           "bitrate": 832000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112685106867453952/vid/avc1/556x360/5A34krtCiYGGnFsf.mp4?tag=29"
+          },
+          {
+           "bitrate": 2176000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112685106867453952/vid/avc1/1112x720/-MvpU6JGhGD_R1U2.mp4?tag=29"
+          },
+          {
+           "bitrate": 10368000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2112685106867453952/vid/avc1/1670x1080/zU5R-4m4c8JqNkKN.mp4?tag=29"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2112942107933507911",
+    "url": "https://x.com/1man_de/status/2112942107933507911",
+    "twitterUrl": "https://twitter.com/1man_de/status/2112942107933507911",
+    "text": "جالب شد، انگار سایت codeweavers رو همینجوری هک کردن تو لایبرری سایت کد مخرب تزریق کردن وقتی اپ crossover موقع لانچ لایبرری رو دریافت میکنه کرش میکنه.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 11,
+    "quoteCount": 0,
+    "viewCount": 390,
+    "createdAt": "Wed Oct 21 16:20:29 +0000 2026",
+    "lang": "fa",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2112942107933507911",
+    "displayTextRange": [
+     0,
+     149
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "1man_de",
+     "url": "https://x.com/1man_de",
+     "twitterUrl": "https://twitter.com/1man_de",
+     "id": "1848038871269044224",
+     "name": "iman 🇮🇷",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2118007524834050048/JsC0bSL__normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1848038871269044224/1789344261",
+     "description": "",
+     "location": "Deutschland",
+     "followers": 826,
+     "following": 907,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Oct 20 16:30:00 +0000 2024",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 59014,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 383,
+     "statusesCount": 7575,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Software Engineer",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "github.com/ImanMontajabi",
+          "expanded_url": "http://github.com/ImanMontajabi",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/XYbv4KxFHa"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112885357347786903",
+     "url": "https://x.com/sefiddev/status/2112885357347786903",
+     "twitterUrl": "https://twitter.com/sefiddev/status/2112885357347786903",
+     "text": "۲ تا باگ خطرناک روی PHP پیدا شده، تقریبا همه نسخه‌هارو شامل میشه , ۷۰ درصد کل سایت‌های دنیا که بیشترشون وردپرسی هست الان آسیب‌پذیرن.\nکلودفلر اومده فایروال پولیش رو برای جلوگیری موقت از این آسیب‌پذیری روی پلن‌های رایگان هم فعال کرده، اگه سایت وردپرسی یا PHP دارید برید پشت کلادفلر. https://t.co/bS8LgS98Ac",
+     "source": "",
+     "retweetCount": 5,
+     "replyCount": 2,
+     "likeCount": 194,
+     "quoteCount": 2,
+     "viewCount": 9790,
+     "createdAt": "Wed Oct 21 12:34:59 +0000 2026",
+     "lang": "fa",
+     "bookmarkCount": 42,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112885357347786903",
+     "displayTextRange": [
+      0,
+      280
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "sefiddev",
+      "url": "https://x.com/sefiddev",
+      "twitterUrl": "https://twitter.com/sefiddev",
+      "id": "1684909824469864448",
+      "name": "Sefid",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2083097238557917184/ZYrM6pb9_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1684909824469864448/1785484085",
+      "description": "",
+      "location": "",
+      "followers": 8606,
+      "following": 0,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Fri Jul 28 12:53:11 +0000 2023",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 412,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 86,
+      "statusesCount": 322,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {
+       "description": "سفید، ایجنت‌ساز هوش‌مصنوعی",
+       "entities": {
+        "description": {},
+        "url": {
+         "urls": [
+          {
+           "display_url": "sefid.dev",
+           "expanded_url": "https://sefid.dev",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/2RW4oVmRaD"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/bS8LgS98Ac",
+        "expanded_url": "https://x.com/sefiddev/status/2112885357347786903/photo/1",
+        "ext_alt_text": "https://x.com/dok2001/status/2112811965735202970",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2112884064952721408",
+        "indices": [
+         281,
+         304
+        ],
+        "media_key": "3_2112884064952721408",
+        "media_results": {
+         "result": {
+          "media_key": "3_2112884064952721408"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVJ43M8XIAAbUAF.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 896,
+           "w": 1600,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 900,
+           "w": 900,
+           "x": 230,
+           "y": 0
+          },
+          {
+           "h": 900,
+           "w": 789,
+           "x": 286,
+           "y": 0
+          },
+          {
+           "h": 900,
+           "w": 450,
+           "x": 455,
+           "y": 0
+          },
+          {
+           "h": 900,
+           "w": 1600,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 900,
+         "width": 1600
+        },
+        "sizes": {
+         "large": {
+          "h": 900,
+          "resize": "fit",
+          "w": 1600
+         },
+         "medium": {
+          "h": 675,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 383,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/bS8LgS98Ac"
+       }
+      ]
+     },
+     "card": null,
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/bS8LgS98Ac",
+        "expanded_url": "https://x.com/sefiddev/status/2112885357347786903/photo/1",
+        "ext_alt_text": "https://x.com/dok2001/status/2112811965735202970",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2112884064952721408",
+        "indices": [
+         281,
+         304
+        ],
+        "media_key": "3_2112884064952721408",
+        "media_results": {
+         "result": {
+          "media_key": "3_2112884064952721408"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVJ43M8XIAAbUAF.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 896,
+           "w": 1600,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 900,
+           "w": 900,
+           "x": 230,
+           "y": 0
+          },
+          {
+           "h": 900,
+           "w": 789,
+           "x": 286,
+           "y": 0
+          },
+          {
+           "h": 900,
+           "w": 450,
+           "x": 455,
+           "y": 0
+          },
+          {
+           "h": 900,
+           "w": 1600,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 900,
+         "width": 1600
+        },
+        "sizes": {
+         "large": {
+          "h": 900,
+          "resize": "fit",
+          "w": 1600
+         },
+         "medium": {
+          "h": 675,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 383,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/bS8LgS98Ac"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2112905802633687481",
+    "url": "https://x.com/goyangwi/status/2112905802633687481",
+    "twitterUrl": "https://twitter.com/goyangwi/status/2112905802633687481",
+    "text": "@RecedingHare @CodeWeavers same, I can't launch it. if you look at their website they've closed it for security reasons... the PHP exploit PHP2Shell. im guessing that's the reason",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 258,
+    "createdAt": "Wed Oct 21 13:56:13 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2112905120555892933",
+    "conversationId": "2112182088686305744",
+    "displayTextRange": [
+     27,
+     179
+    ],
+    "inReplyToUserId": "1230147432635346945",
+    "inReplyToUsername": "RecedingHare",
+    "author": {
+     "type": "user",
+     "userName": "goyangwi",
+     "url": "https://x.com/goyangwi",
+     "twitterUrl": "https://twitter.com/goyangwi",
+     "id": "1419257678833102849",
+     "name": "nini",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2106379233668796418/M6a4T8bO_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1419257678833102849/1690199965",
+     "description": "",
+     "location": "she/her • españita",
+     "followers": 24,
+     "following": 80,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Jul 25 11:26:23 +0000 2021",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 10620,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 384,
+     "statusesCount": 5159,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "the apple’s rotten right to the core ࿐ ˚ . ✦",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1230147432635346945",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Mr Hare",
+       "screen_name": "RecedingHare"
+      },
+      {
+       "id_str": "34625529",
+       "indices": [
+        14,
+        26
+       ],
+       "name": "CodeWeavers",
+       "screen_name": "CodeWeavers"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2112872913816764719",
+    "url": "https://x.com/kevinerikjs/status/2112872913816764719",
+    "twitterUrl": "https://twitter.com/kevinerikjs/status/2112872913816764719",
+    "text": "GTA 5 port now also runs natively on ALL Apple Silicon Macs 🍎\n\nNo CrossOver or Wine or any emulator layer used. Same engine as the iPhone port, compiled for M-series chips and rendering through Metal.\n\noh and it’s FREE‼️\n\nDemo is running on MacBook Pro M5 with 24GB of RAM @ Max quality settings, but also tested on many other Macs with as low as M1 chip with 8GB of RAM, all of which comfortably run the game at lower quality presets at constant 60FPS+.",
+    "source": "",
+    "retweetCount": 78,
+    "replyCount": 33,
+    "likeCount": 1776,
+    "quoteCount": 9,
+    "viewCount": 257318,
+    "createdAt": "Wed Oct 21 11:45:32 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 1393,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2112872913816764719",
+    "displayTextRange": [
+     0,
+     278
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "kevinerikjs",
+     "url": "https://x.com/kevinerikjs",
+     "twitterUrl": "https://twitter.com/kevinerikjs",
+     "id": "4830745357",
+     "name": "kevin",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2047324957986717698/zy5ZIeoC_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/4830745357/1786052501",
+     "description": "",
+     "location": "Tallinn, Estonia",
+     "followers": 1303,
+     "following": 408,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jan 29 14:46:34 +0000 2016",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18436,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 83,
+     "statusesCount": 1000,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2108998836807209296"
+     ],
+     "profile_bio": {
+      "description": "10x rubberducking evangelist\nhttps://t.co/fY1Vf5kmEe\nhttps://t.co/qkK1PjmyoE\nhttps://t.co/Bs7TnhO64G",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "nativesoundmixer.com",
+          "expanded_url": "https://nativesoundmixer.com",
+          "indices": [
+           29,
+           52
+          ],
+          "url": "https://t.co/fY1Vf5kmEe"
+         },
+         {
+          "display_url": "beamscreen.app",
+          "expanded_url": "https://beamscreen.app",
+          "indices": [
+           53,
+           76
+          ],
+          "url": "https://t.co/qkK1PjmyoE"
+         },
+         {
+          "display_url": "fivestarport.site",
+          "expanded_url": "https://fivestarport.site",
+          "indices": [
+           77,
+           100
+          ],
+          "url": "https://t.co/Bs7TnhO64G"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "iliaster.ee",
+          "expanded_url": "http://iliaster.ee",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/C8eAXipeT6"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/G2vRpW9hON",
+       "expanded_url": "https://x.com/kevinerikjs/status/2112872913816764719/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2112872437473849344",
+       "indices": [
+        279,
+        302
+       ],
+       "media_key": "13_2112872437473849344",
+       "media_results": {
+        "result": {
+         "media_key": "13_2112872437473849344"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2112872437473849344/img/cjpSMe0gxru-whcy.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 3840,
+        "width": 2160
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1152
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 675
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 383
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/G2vRpW9hON",
+       "video_info": {
+        "aspect_ratio": [
+         9,
+         16
+        ],
+        "duration_millis": 33246,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2112872437473849344/pl/rR-xtxRMtU1IzSjl.m3u8?tag=29&v=cfc"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2112872437473849344/vid/avc1/320x568/_AW48TD4VVk3lQex.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2112872437473849344/vid/avc1/480x852/l2e329GnhO6EjCzz.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2112872437473849344/vid/avc1/720x1280/qV087FoQwV6Ybu3y.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2112872437473849344/vid/avc1/1080x1920/2zkqAI1vqV8SM1la.mp4?tag=29"
+         },
+         {
+          "bitrate": 25128000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2112872437473849344/vid/avc1/2160x3840/7uE3dGgG5nXzxB38.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "timestamps": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2109371247201042733",
+     "url": "https://x.com/kevinerikjs/status/2109371247201042733",
+     "twitterUrl": "https://twitter.com/kevinerikjs/status/2109371247201042733",
+     "text": "groundbreaking changes have happened in the iOS GTA 5 port scene over the last 24 hours, strap yourself in and read below 🧵⬇️\n\nfirst off, native iPad support, running at 60FPS with WAY better quality than in my videos before (thanks @TomerGamerTV  for the clip!)\n\nthis is running on an iPad Pro M5 with no paid developer cert, so it's limited to 3.5GB of RAM usage:",
+     "source": "",
+     "retweetCount": 29,
+     "replyCount": 16,
+     "likeCount": 699,
+     "quoteCount": 2,
+     "viewCount": 181266,
+     "createdAt": "Sun Oct 11 19:51:10 +0000 2026",
+     "lang": "en",
+     "bookmarkCount": 415,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2109371247201042733",
+     "displayTextRange": [
+      0,
+      279
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "kevinerikjs",
+      "url": "https://x.com/kevinerikjs",
+      "twitterUrl": "https://twitter.com/kevinerikjs",
+      "id": "4830745357",
+      "name": "kevin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2047324957986717698/zy5ZIeoC_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/4830745357/1786052501",
+      "description": "",
+      "location": "Tallinn, Estonia",
+      "followers": 1303,
+      "following": 408,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Fri Jan 29 14:46:34 +0000 2016",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 18436,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 83,
+      "statusesCount": 1000,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2108998836807209296"
+      ],
+      "profile_bio": {
+       "description": "10x rubberducking evangelist\nhttps://t.co/fY1Vf5kmEe\nhttps://t.co/qkK1PjmyoE\nhttps://t.co/Bs7TnhO64G",
+       "entities": {
+        "description": {
+         "urls": [
+          {
+           "display_url": "nativesoundmixer.com",
+           "expanded_url": "https://nativesoundmixer.com",
+           "indices": [
+            29,
+            52
+           ],
+           "url": "https://t.co/fY1Vf5kmEe"
+          },
+          {
+           "display_url": "beamscreen.app",
+           "expanded_url": "https://beamscreen.app",
+           "indices": [
+            53,
+            76
+           ],
+           "url": "https://t.co/qkK1PjmyoE"
+          },
+          {
+           "display_url": "fivestarport.site",
+           "expanded_url": "https://fivestarport.site",
+           "indices": [
+            77,
+            100
+           ],
+           "url": "https://t.co/Bs7TnhO64G"
+          }
+         ]
+        },
+        "url": {
+         "urls": [
+          {
+           "display_url": "iliaster.ee",
+           "expanded_url": "http://iliaster.ee",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/C8eAXipeT6"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "additional_media_info": {
+         "monetizable": false
+        },
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/xCTLtzMKOv",
+        "expanded_url": "https://x.com/kevinerikjs/status/2109371247201042733/video/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "id_str": "2109366723505741824",
+        "indices": [
+         280,
+         303
+        ],
+        "media_key": "13_2109366723505741824",
+        "media_results": {
+         "result": {
+          "media_key": "13_2109366723505741824"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2109366723505741824/img/bMhJcwc2XKFy7zUs.jpg",
+        "original_info": {
+         "focus_rects": [],
+         "height": 882,
+         "width": 1280
+        },
+        "sizes": {
+         "large": {
+          "h": 882,
+          "resize": "fit",
+          "w": 1280
+         },
+         "medium": {
+          "h": 827,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 469,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "video",
+        "url": "https://t.co/xCTLtzMKOv",
+        "video_info": {
+         "aspect_ratio": [
+          640,
+          441
+         ],
+         "duration_millis": 50256,
+         "variants": [
+          {
+           "content_type": "application/x-mpegURL",
+           "url": "https://video.twimg.com/amplify_video/2109366723505741824/pl/0JW9qT7VBdO3-zS9.m3u8?tag=29&v=6f1"
+          },
+          {
+           "bitrate": 256000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2109366723505741824/vid/avc1/390x270/0-giQE58ADV-EgQa.mp4?tag=29"
+          },
+          {
+           "bitrate": 832000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2109366723505741824/vid/avc1/522x360/b5rlydQP-Cdqb-B7.mp4?tag=29"
+          },
+          {
+           "bitrate": 2176000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2109366723505741824/vid/avc1/1044x720/T_7TuB_f6bs5W-1D.mp4?tag=29"
+          },
+          {
+           "bitrate": 10368000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2109366723505741824/vid/avc1/1280x882/c16IXcQg5Nt4HlYp.mp4?tag=29"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "card": null,
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "smarttags": [],
+      "symbols": [],
+      "timestamps": [],
+      "urls": [],
+      "user_mentions": [
+       {
+        "id_str": "956623075113566209",
+        "indices": [
+         233,
+         246
+        ],
+        "name": "TomerGamerTV",
+        "screen_name": "TomerGamerTV"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVKwQ-UWoQAKAAIdUm64e5fBLwAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_NQjcAnEAoABh1v81CNv9jwCwAHAAAASEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBUWRVcTJtL2xlQlJ4MVNicmg3bDhFdkhWS01vZ0hYc2JrZFVyQkQ1UmFoQUE9PQAA"
+ }
+}

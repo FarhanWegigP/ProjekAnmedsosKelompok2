@@ -1,0 +1,707 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113814399945527381",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113814399945527381",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T13:44:09Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113814399945527381",
+    "url": "https://x.com/ariaghora/status/2113814399945527381",
+    "twitterUrl": "https://twitter.com/ariaghora/status/2113814399945527381",
+    "text": "https://t.co/RYjqosx9j9",
+    "source": "",
+    "retweetCount": 3,
+    "replyCount": 2,
+    "likeCount": 19,
+    "quoteCount": 2,
+    "viewCount": 1132,
+    "createdAt": "Sat Oct 24 02:06:40 +0000 2026",
+    "lang": "zxx",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113814399945527381",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ariaghora",
+     "url": "https://x.com/ariaghora",
+     "twitterUrl": "https://twitter.com/ariaghora",
+     "id": "998978248477298688",
+     "name": "Aria",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2108870380035436544/7yf7GZ7E_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/998978248477298688/1790764206",
+     "description": "",
+     "location": "Tokyo",
+     "followers": 8205,
+     "following": 891,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue May 22 17:25:49 +0000 2018",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ghora.net",
+         "expanded_url": "http://ghora.net",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/V7P3MifvH8"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3856,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3665,
+     "statusesCount": 39222,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/RYjqosx9j9",
+       "expanded_url": "https://x.com/ariaghora/status/2113814399945527381/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113814396032155648",
+       "indices": [
+        0,
+        23
+       ],
+       "media_key": "3_2113814396032155648",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113814396032155648"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXG_mSagAAmbSK.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 279,
+          "w": 498,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 389,
+          "w": 389,
+          "x": 109,
+          "y": 0
+         },
+         {
+          "h": 389,
+          "w": 341,
+          "x": 157,
+          "y": 0
+         },
+         {
+          "h": 389,
+          "w": 195,
+          "x": 303,
+          "y": 0
+         },
+         {
+          "h": 389,
+          "w": 498,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 389,
+        "width": 498
+       },
+       "sizes": {
+        "large": {
+         "h": 389,
+         "resize": "fit",
+         "w": 498
+        },
+        "medium": {
+         "h": 389,
+         "resize": "fit",
+         "w": 498
+        },
+        "small": {
+         "h": 389,
+         "resize": "fit",
+         "w": 498
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/RYjqosx9j9"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/RYjqosx9j9",
+       "expanded_url": "https://x.com/ariaghora/status/2113814399945527381/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113814396032155648",
+       "indices": [
+        0,
+        23
+       ],
+       "media_key": "3_2113814396032155648",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113814396032155648"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXG_mSagAAmbSK.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 279,
+          "w": 498,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 389,
+          "w": 389,
+          "x": 109,
+          "y": 0
+         },
+         {
+          "h": 389,
+          "w": 341,
+          "x": 157,
+          "y": 0
+         },
+         {
+          "h": 389,
+          "w": 195,
+          "x": 303,
+          "y": 0
+         },
+         {
+          "h": 389,
+          "w": 498,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 389,
+        "width": 498
+       },
+       "sizes": {
+        "large": {
+         "h": 389,
+         "resize": "fit",
+         "w": 498
+        },
+        "medium": {
+         "h": 389,
+         "resize": "fit",
+         "w": 498
+        },
+        "small": {
+         "h": 389,
+         "resize": "fit",
+         "w": 498
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/RYjqosx9j9"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113863821098152285",
+    "url": "https://x.com/Pip1902/status/2113863821098152285",
+    "twitterUrl": "https://twitter.com/Pip1902/status/2113863821098152285",
+    "text": "@ariaghora https://t.co/v1dnHuCPzD",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 90,
+    "createdAt": "Sat Oct 24 05:23:03 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113814399945527381",
+    "conversationId": "2113814399945527381",
+    "inReplyToUserId": "998978248477298688",
+    "inReplyToUsername": "ariaghora",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Pip1902",
+     "url": "https://x.com/Pip1902",
+     "twitterUrl": "https://twitter.com/Pip1902",
+     "id": "826328089198096384",
+     "name": "🇵🇸🍉 قادينلر سلطنتى",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2076040851499958272/qhf5QrAn_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/826328089198096384/1776702374",
+     "description": "ᠹᠧᠪᠦᠷᠢ ᠾᠧᠷᠢᠢ ᠰᠡᠲᠢᠶᠶᠠᠸᠠᠨ |\nBeni hiçbir ateş yakamaz, çünkü ben ateşin ta kendisiyim\n(Kadınlar Saltanatı 👑🐦‍🔥)",
+     "location": "",
+     "followers": 205,
+     "following": 528,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Jan 31 07:15:43 +0000 2017",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2967,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 3553,
+     "statusesCount": 9070,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/v1dnHuCPzD",
+       "expanded_url": "https://x.com/Pip1902/status/2113863821098152285/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 47,
+           "w": 47,
+           "x": 699,
+           "y": 410
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 39,
+           "w": 39,
+           "x": 581,
+           "y": 340
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 47,
+           "w": 47,
+           "x": 699,
+           "y": 410
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 22,
+           "w": 22,
+           "x": 329,
+           "y": 193
+          }
+         ]
+        }
+       },
+       "id_str": "2113863810478194689",
+       "indices": [
+        11,
+        34
+       ],
+       "media_key": "3_2113863810478194689",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113863810478194689"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXz75cbQAECMyN.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 605,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1080,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1231,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1444,
+          "w": 722,
+          "x": 358,
+          "y": 0
+         },
+         {
+          "h": 1444,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1444,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1444,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 898
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 509
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/v1dnHuCPzD"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/v1dnHuCPzD",
+       "expanded_url": "https://x.com/Pip1902/status/2113863821098152285/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 47,
+           "w": 47,
+           "x": 699,
+           "y": 410
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 39,
+           "w": 39,
+           "x": 581,
+           "y": 340
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 47,
+           "w": 47,
+           "x": 699,
+           "y": 410
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 22,
+           "w": 22,
+           "x": 329,
+           "y": 193
+          }
+         ]
+        }
+       },
+       "id_str": "2113863810478194689",
+       "indices": [
+        11,
+        34
+       ],
+       "media_key": "3_2113863810478194689",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113863810478194689"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVXz75cbQAECMyN.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 605,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1080,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1231,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1444,
+          "w": 722,
+          "x": 358,
+          "y": 0
+         },
+         {
+          "h": 1444,
+          "w": 1080,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1444,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1444,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 898
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 509
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/v1dnHuCPzD"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "998978248477298688",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Aria",
+       "screen_name": "ariaghora"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113817215002874248",
+    "url": "https://x.com/AgenFinance/status/2113817215002874248",
+    "twitterUrl": "https://twitter.com/AgenFinance/status/2113817215002874248",
+    "text": "@ariaghora Mikir yg panjang yo lek",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 78,
+    "createdAt": "Sat Oct 24 02:17:51 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113814399945527381",
+    "conversationId": "2113814399945527381",
+    "inReplyToUserId": "998978248477298688",
+    "inReplyToUsername": "ariaghora",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AgenFinance",
+     "url": "https://x.com/AgenFinance",
+     "twitterUrl": "https://twitter.com/AgenFinance",
+     "id": "1374007358284701701",
+     "name": "Agen Finance Marketing Bank & Leasing",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1374007811101708289/_rc9otnc_normal.jpg",
+     "coverPicture": "",
+     "description": "Agen resmi dari Leasing dan Lembaga keuangan lainnya. membantu anda untuk mendapatkan modal usaha/ biaya pendidikan anak/ biaya renovasi rumah/ dana talangan",
+     "location": "",
+     "followers": 342,
+     "following": 2432,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 22 14:37:58 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2996,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 568,
+     "statusesCount": 20884,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "998978248477298688",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Aria",
+       "screen_name": "ariaghora"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAmcJG__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZjbU92Rm9SaUIxVjgvSVFHdkZkSFZYRy8wM2IwRlU9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

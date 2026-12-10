@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "crossover_wine_in_20261022T0000",
+  "label": "crossover_wine_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((crossover OR wine OR winecx) (mac OR macbook OR steam OR game OR gaming) lang:in) since_time:1792602000 until_time:1792688400",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:46:42Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113254188583203285",
+    "url": "https://x.com/Izzur/status/2113254188583203285",
+    "twitterUrl": "https://twitter.com/Izzur/status/2113254188583203285",
+    "text": "@raymondchins Bener yang lain, misleading kayak seakan new Proton/Fex/Wine untuk Mac, padahal cuma fork nya existing project yang sudah ada (NotProton)",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 95,
+    "quoteCount": 0,
+    "viewCount": 14281,
+    "createdAt": "Thu Oct 22 13:00:35 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2112734042231906525",
+    "conversationId": "2112734042231906525",
+    "displayTextRange": [
+     14,
+     151
+    ],
+    "inReplyToUserId": "3021558506",
+    "inReplyToUsername": "raymondchins",
+    "author": {
+     "type": "user",
+     "userName": "Izzur",
+     "url": "https://x.com/Izzur",
+     "twitterUrl": "https://twitter.com/Izzur",
+     "id": "65844431",
+     "name": "Izzur",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1467501483969024001/g_wLOvzj_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "🇮🇩",
+     "followers": 82,
+     "following": 319,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Aug 15 06:29:04 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 132112,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 29,
+     "statusesCount": 296,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "I use Arch out of spite btw",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3021558506",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVPJfO6bsdUKAAIdU8l87pux1QAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_3SZMAnEAoABh1v_dJkv9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRVOGw4N3B1eDFRPT0AAA"
+ }
+}

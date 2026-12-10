@@ -1,0 +1,3465 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2116500288467321058",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2116500288467321058",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:40:05Z",
+  "n_items": 24
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2116500288467321058",
+    "url": "https://x.com/ibamarief/status/2116500288467321058",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2116500288467321058",
+    "text": "Mulai besok, aku mau berbagi sedikit bocoran rahasia dapur @PerkaraAI 🕵🏻‍♂️\n\nGimana cara bikin AI yang lebih akurat &amp; jarang halusinasi?\n\nApalagi untuk dokumen2 ribuan halaman, padahal ~150 halaman saja AI seperti ChatGPT/Claude/Gemini sudah halu.\n\nCluenya di video fitur di bawah 👇🏻 https://t.co/qBZqEXMWKa",
+    "source": "",
+    "retweetCount": 157,
+    "replyCount": 14,
+    "likeCount": 1577,
+    "quoteCount": 5,
+    "viewCount": 100560,
+    "createdAt": "Sat Oct 31 11:59:26 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 697,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/qBZqEXMWKa",
+       "expanded_url": "https://x.com/ibamarief/status/2116500288467321058/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2116480225240547328",
+       "indices": [
+        288,
+        311
+       ],
+       "media_key": "13_2116480225240547328",
+       "media_results": {
+        "result": {
+         "media_key": "13_2116480225240547328"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2116480225240547328/img/SrxkBvGtLZ5JNmfW.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1080,
+        "width": 1742
+       },
+       "sizes": {
+        "large": {
+         "h": 1080,
+         "resize": "fit",
+         "w": 1742
+        },
+        "medium": {
+         "h": 744,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 422,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/qBZqEXMWKa",
+       "video_info": {
+        "aspect_ratio": [
+         871,
+         540
+        ],
+        "duration_millis": 22583,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2116480225240547328/pl/h3Ijd7dYsnoByBw-.m3u8?tag=29&v=cfc"
+         },
+         {
+          "bitrate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116480225240547328/vid/avc1/434x270/UVMjL2mRptK-f_Vt.mp4?tag=29"
+         },
+         {
+          "bitrate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116480225240547328/vid/avc1/580x360/ZVSey2L7HuJlWWmj.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116480225240547328/vid/avc1/1160x720/bD2E6gPU2jLHLZcA.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116480225240547328/vid/avc1/1742x1080/cOhV1nktObZN7A0x.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/qBZqEXMWKa",
+       "expanded_url": "https://x.com/ibamarief/status/2116500288467321058/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2116480225240547328",
+       "indices": [
+        288,
+        311
+       ],
+       "media_key": "13_2116480225240547328",
+       "media_results": {
+        "result": {
+         "media_key": "13_2116480225240547328"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2116480225240547328/img/SrxkBvGtLZ5JNmfW.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1080,
+        "width": 1742
+       },
+       "sizes": {
+        "large": {
+         "h": 1080,
+         "resize": "fit",
+         "w": 1742
+        },
+        "medium": {
+         "h": 744,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 422,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/qBZqEXMWKa",
+       "video_info": {
+        "aspect_ratio": [
+         871,
+         540
+        ],
+        "duration_millis": 22583,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2116480225240547328/pl/h3Ijd7dYsnoByBw-.m3u8?tag=29&v=cfc"
+         },
+         {
+          "bitrate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116480225240547328/vid/avc1/434x270/UVMjL2mRptK-f_Vt.mp4?tag=29"
+         },
+         {
+          "bitrate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116480225240547328/vid/avc1/580x360/ZVSey2L7HuJlWWmj.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116480225240547328/vid/avc1/1160x720/bD2E6gPU2jLHLZcA.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116480225240547328/vid/avc1/1742x1080/cOhV1nktObZN7A0x.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        59,
+        69
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2114332828326580447",
+     "url": "https://x.com/ibamarief/status/2114332828326580447",
+     "twitterUrl": "https://twitter.com/ibamarief/status/2114332828326580447",
+     "text": "Setahun lebih kami dikriminalisasi. Ribuan halaman berkas, ratusan jam sidang, puluhan saksi kami eksaminasi.\n\nLelah? Tentu. 15 bulan tanpa pemasukan, tabungan 15 tahun terkuras.\n\nMenyerah? Tentu tidak. Sepanjang sidang, kebenaran terungkap dibantu AI yang Ibam bangun sendiri.\n\nAI tersebut bantu tim pengacara kami untuk:\n👉🏼 Menganalisis keseluruhan perkara sampai ke akar2nya\n👉🏼 Menarik benang merah dari ratusan saksi yang diperiksa\n👉🏼 Membandingkan belasan ribu kesaksian tertulis antar saksi\n👉🏼 Mendengar dan memahami ratusan jam kesaksian lisan mereka di sidang\n\nDari semua analisis yang dilakukan, AI tersebut mengungkap puluhan temuan, kejanggalan, dan kontradiksi dalam kesaksian dan bukti yang ada.\n\nMembongkar sebuah perkara sampai sedetail ini biasanya butuh tim paralegal belasan hingga puluhan orang. Jujur, kami tidak sanggup membayar tim sebesar itu. 💸\n\nNamun, dengan dibantu seluruh hasil analisis AI di atas, tim pengacara kami bisa memaksimalkan pembelaan di sidang tanpa perlu bangun tim yang besar.\n\nHasilnya: vonis yang jauh lebih ringan dibanding tuntutan, pengakuan bahwa Ibam tidak menerima keuntungan apa pun, dan dua dari lima hakim berpendapat Ibam seharusnya dibebaskan.\n\nDalam banyak perkara, vonis seperti itu sudah dianggap keberhasilan. Tapi kami tetap mengajukan banding dan kasasi, karena kami percaya putusan yang adil adalah yang membebaskan Ibam.\n\nSetelah menjalani proses hukum setahun lebih, kami juga percaya AI yang dirancang dengan baik bisa menghadirkan keadilan yang lebih adil, serta membantu mereka yang menjadi korban kriminalisasi.\n\nKarena itu, beberapa bulan terakhir, selagi menjalani tahanan kota, Ibam menyibukkan diri dengan mengembangkan AI-nya lebih lanjut, hingga menjadi sebuah produk yang bisa menangani perkara lain.\n\nProduk ini kini sudah punya pengguna berbayar pertama, mendapat komitmen funding dari beberapa angel investor, dan dipimpin oleh seorang teman baik (@ainunnajib) yang berkenan menjadi founder dari startupnya.\n\nYa, saat memulai ikhtiar ini, kami ngga pernah kebayang bahwa AI yang dibangun di tengah segala keterbatasan, tekanan, dan kebebasan yang dipertaruhkan, kini ternyata menjelma menjadi sebuah startup.\n\nIzinkan kami memperkenalkan: @PerkaraAI, AI yang dibangun untuk membantu tim pengacara memberikan pembelaan terbaik.\n\nKami sadar, dalam situasi normal saja bangun startup sangat sulit, apalagi di tengah ketidakpastian hasil dari perkara yang sedang kami jalani.\n\nTapi kami ngga punya pilihan lain.\n\nSetahun lebih tanpa penghasilan sudah sangat berat, dan sekarang kami sekeluarga juga terancam dimiskinkan karena dikenakan uang pengganti Rp5 miliar.\n\nPadahal, putusan hakim sendiri mengakui Ibam ngga menerima keuntungan apa pun. Seluruh harta kamipun, kalau dijual, ngga akan cukup untuk bayar.\n\nMenyerah? Sekali lagi, tentu tidak.\n\nApalagi sekarang kami punya misi baru: sebisa mungkin membantu korban kriminalisasi mendapatkan keadilan terbaik melalui AI yang Ibam bangun.\n\nIni cara kami melawan keadaan dan bangkit dari keterpurukan, sekaligus bantu Indonesia jadi lebih baik. ✊🏼\n\nSejalan dengan misi membantu korban kriminalisasi, kami juga berharap ada LBH yang berkenan memakai AI kami untuk kasus pro bono mereka. Untuk kasus2 tersebut, kami berkomitmen menggratiskan @PerkaraAI.\n\nSaat ini jumlah kasus pro bono yang bisa kami bantu masih terbatas, karena startupnya sendiri masih dalam tahap pre-seed fundraising. Tapi seiring bertambahnya pendanaan serta klien berbayar, kami berharap bisa membantu lebih banyak kasus pro bono.\n\nDalam jangka menengah, kami juga berencana merilis sebagian fitur @PerkaraAI sebagai Community Edition yang open source.\n\nVersi ini bisa digunakan penyidik untuk memastikan konstruksi perkara sudah mencerminkan kebenaran sejak tahap penyidikan, sehingga tidak berujung pada kriminalisasi.\n\nSelain itu, majelis hakim juga bisa menggunakan versi tersebut untuk mempelajari perkara yang mereka tangani secara lebih mendalam dan menyeluruh, di tengah beban kerja yang tinggi.\n\nUntuk sekarang, tim pengacara atau firma hukum yang ingin dibantu AI bisa menghubungi kami melalui akun @PerkaraAI atau situs https://t.co/tSsPkVdKTf. Idealnya sebelum persidangan klien dimulai, supaya analisis perkaranya bisa disiapkan begitu berkas BAP diterima.\n\nTerkait @PerkaraAI sendiri, Ibam merancang AI tersebut dengan sangat hati-hati dan terstruktur. Sebagian fiturnya bisa ditonton pada video di bawah, dan Ibam terus membangun fitur2 baru berdasarkan masukan penggunanya 👇🏼\n\nMohon doa dan dukungannya. Kami sangat terbantu kalau post ini bisa dibagikan ke siapapun yang mungkin membutuhkan bantuan AI untuk perkaranya. Kami juga sangat terbuka bagi yang bantu warm intro dengan mereka2 yang bisa mendukung misi kami.\n\nAkhir kata, kami berharap @PerkaraAI bisa menjadi hikmah dari kriminalisasi yang kami sekeluarga jalani selama setahun lebih, sekaligus membantu meningkatkan kualitas penegakan hukum di Indonesia. 🙏🏼\n\nTertanda,\nRirie, Founding Legal\nIbam, Founding Engineer",
+     "source": "",
+     "retweetCount": 583,
+     "replyCount": 51,
+     "likeCount": 1880,
+     "quoteCount": 29,
+     "viewCount": 113417,
+     "createdAt": "Sun Oct 25 12:26:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 493,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2114332828326580447",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "ibamarief",
+      "url": "https://x.com/ibamarief",
+      "twitterUrl": "https://twitter.com/ibamarief",
+      "id": "143422219",
+      "name": "Ibrahim Arief",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+      "coverPicture": "",
+      "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+      "location": "Jakarta Capital Region",
+      "followers": 23084,
+      "following": 458,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Thu May 13 12:28:05 +0000 2010",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "kawalibam.org",
+          "expanded_url": "http://kawalibam.org",
+          "indices": [
+           98,
+           121
+          ],
+          "url": "https://t.co/G6KlP6Hk68"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "kawalibam.org",
+          "expanded_url": "http://kawalibam.org",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/G6KlP6Hk68"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 13290,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1640,
+      "statusesCount": 10842,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2114332828326580447"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "additional_media_info": {
+         "monetizable": false
+        },
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/4IxP63JMc4",
+        "expanded_url": "https://x.com/ibamarief/status/2114332828326580447/video/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "id_str": "2114332569542250496",
+        "indices": [
+         278,
+         301
+        ],
+        "media_key": "13_2114332569542250496",
+        "media_results": {
+         "result": {
+          "media_key": "13_2114332569542250496"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2114332569542250496/img/AThJWFcU7KFsobcG.jpg",
+        "original_info": {
+         "focus_rects": [],
+         "height": 1080,
+         "width": 1920
+        },
+        "sizes": {
+         "large": {
+          "h": 1080,
+          "resize": "fit",
+          "w": 1920
+         },
+         "medium": {
+          "h": 675,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 383,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "video",
+        "url": "https://t.co/4IxP63JMc4",
+        "video_info": {
+         "aspect_ratio": [
+          16,
+          9
+         ],
+         "duration_millis": 90016,
+         "variants": [
+          {
+           "content_type": "application/x-mpegURL",
+           "url": "https://video.twimg.com/amplify_video/2114332569542250496/pl/nROLIwBjs9e_iEvw.m3u8?tag=29&v=cfc"
+          },
+          {
+           "bitrate": 256000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2114332569542250496/vid/avc1/480x270/XVTROW8Dcaw6A_L3.mp4?tag=29"
+          },
+          {
+           "bitrate": 832000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2114332569542250496/vid/avc1/640x360/hjoOyvELntBJAPVT.mp4?tag=29"
+          },
+          {
+           "bitrate": 2176000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2114332569542250496/vid/avc1/1280x720/BrSuu0tk0JHu-EQl.mp4?tag=29"
+          },
+          {
+           "bitrate": 10368000,
+           "content_type": "video/mp4",
+           "url": "https://video.twimg.com/amplify_video/2114332569542250496/vid/avc1/1920x1080/-nGmwxosmvRjCBqs.mp4?tag=29"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "symbols": [],
+      "timestamps": [],
+      "urls": [
+       {
+        "display_url": "perkara.ai",
+        "expanded_url": "http://perkara.ai",
+        "indices": [
+         4127,
+         4150
+        ],
+        "url": "https://t.co/tSsPkVdKTf"
+       }
+      ],
+      "user_mentions": [
+       {
+        "id_str": "35167068",
+        "indices": [
+         1927,
+         1938
+        ],
+        "name": "Ainun Najib",
+        "screen_name": "ainunnajib"
+       },
+       {
+        "id_str": "2109216347423121408",
+        "indices": [
+         2218,
+         2228
+        ],
+        "name": "Perkara AI",
+        "screen_name": "PerkaraAI"
+       },
+       {
+        "id_str": "2109216347423121408",
+        "indices": [
+         3265,
+         3275
+        ],
+        "name": "Perkara AI",
+        "screen_name": "PerkaraAI"
+       },
+       {
+        "id_str": "2109216347423121408",
+        "indices": [
+         3594,
+         3604
+        ],
+        "name": "Perkara AI",
+        "screen_name": "PerkaraAI"
+       },
+       {
+        "id_str": "2109216347423121408",
+        "indices": [
+         4105,
+         4115
+        ],
+        "name": "Perkara AI",
+        "screen_name": "PerkaraAI"
+       },
+       {
+        "id_str": "2109216347423121408",
+        "indices": [
+         4275,
+         4285
+        ],
+        "name": "Perkara AI",
+        "screen_name": "PerkaraAI"
+       },
+       {
+        "id_str": "2109216347423121408",
+        "indices": [
+         4758,
+         4768
+        ],
+        "name": "Perkara AI",
+        "screen_name": "PerkaraAI"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116947098843369744",
+    "url": "https://x.com/ibamarief/status/2116947098843369744",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2116947098843369744",
+    "text": "@PerkaraAI Update: The post is finished and scheduled for Nov 2, 11 AM WIB. (because no one will read it at half past midnight, lol)",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 1668,
+    "createdAt": "Sun Nov 01 17:34:53 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116500288467321058",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116824500411265493",
+    "url": "https://x.com/me_riochndr/status/2116824500411265493",
+    "twitterUrl": "https://twitter.com/me_riochndr/status/2116824500411265493",
+    "text": "@ibamarief @PerkaraAI Aku pikir LLM (AI) sendiri sulit untuk capai RAG karena bekerja secara probabilitas next-token. Masalah yang ingin dipecahkan adalah mencari relevan data dari unstructured-data, solusi indexing dan graph-network udah ada sejak lama tapi underrated dibanding AI.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 295,
+    "createdAt": "Sun Nov 01 09:27:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2116500288467321058",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "me_riochndr",
+     "url": "https://x.com/me_riochndr",
+     "twitterUrl": "https://twitter.com/me_riochndr",
+     "id": "1096106739454242816",
+     "name": "Rio Chandra",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1770380689395064832/8ELUKMi8_normal.jpg",
+     "coverPicture": "",
+     "description": "• Software Engineer • make the world a little bit better ✨",
+     "location": "",
+     "followers": 82,
+     "following": 359,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu Feb 14 17:59:46 +0000 2019",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "riochndr.com",
+         "expanded_url": "http://riochndr.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/u46xZxd47p"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7144,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 78,
+     "statusesCount": 712,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116713620289831040",
+    "url": "https://x.com/anggaawang/status/2116713620289831040",
+    "twitterUrl": "https://twitter.com/anggaawang/status/2116713620289831040",
+    "text": "@ibamarief @PerkaraAI Behind every problem there is always opportunity",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 336,
+    "createdAt": "Sun Nov 01 02:07:08 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116500288467321058",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "anggaawang",
+     "url": "https://x.com/anggaawang",
+     "twitterUrl": "https://twitter.com/anggaawang",
+     "id": "23184648",
+     "name": "aawang.eth",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1956877036326465536/efwkG1Vl_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/23184648/1632559577",
+     "description": "In between bits and atoms. Codex Master.",
+     "location": "Indonesia",
+     "followers": 198,
+     "following": 234,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Mar 07 11:10:04 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "aawang.eth.xyz",
+         "expanded_url": "http://aawang.eth.xyz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/sf0WdUKsdw"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 79,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 99,
+     "statusesCount": 2580,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2054028540753178687"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116687823323685125",
+    "url": "https://x.com/AuliaBismar/status/2116687823323685125",
+    "twitterUrl": "https://twitter.com/AuliaBismar/status/2116687823323685125",
+    "text": "@ibamarief @PerkaraAI Ada review step, mas? Misal setelah pindahan atau step lain? Diadu sama model lain atau paralel isolated (sub) agent? Biar mereka baku hantam dulu sebelum iyaiyain aja.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 394,
+    "createdAt": "Sun Nov 01 00:24:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116500288467321058",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AuliaBismar",
+     "url": "https://x.com/AuliaBismar",
+     "twitterUrl": "https://twitter.com/AuliaBismar",
+     "id": "1622015454876422144",
+     "name": "Aulia Bismar",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1962868798241067008/zYU9XoHH_normal.jpg",
+     "coverPicture": "",
+     "description": "Svelte ¦ Oracle ¦ IFS ¦ ERPNext\nJasa joki vibe coding",
+     "location": "Bogor, Jawa Barat",
+     "followers": 44,
+     "following": 135,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Feb 04 23:33:53 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "almagazi.id",
+         "expanded_url": "https://almagazi.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/KzsXZ75tSo"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 114,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 82,
+     "statusesCount": 2313,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116549743010779262",
+    "url": "https://x.com/iamerickdamon/status/2116549743010779262",
+    "twitterUrl": "https://twitter.com/iamerickdamon/status/2116549743010779262",
+    "text": "@ibamarief @PerkaraAI open source lisensi apa bang yg community edition",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 946,
+    "createdAt": "Sat Oct 31 15:15:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116500288467321058",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "iamerickdamon",
+     "url": "https://x.com/iamerickdamon",
+     "twitterUrl": "https://twitter.com/iamerickdamon",
+     "id": "1690641880260943872",
+     "name": "Eric Damon",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2085723220758687744/h9dpplDF_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1690641880260943872/1750308598",
+     "description": "follow for teas & truth.",
+     "location": "",
+     "followers": 191,
+     "following": 228,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Aug 13 08:30:21 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18048,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 229,
+     "statusesCount": 4337,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116558145246118351",
+    "url": "https://x.com/ibamarief/status/2116558145246118351",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2116558145246118351",
+    "text": "@iamerickdamon @PerkaraAI AGPL 3.0 rencananya, lebih \"ramah\" dibanding GPL 3.0 yang heboh kemarin",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 875,
+    "createdAt": "Sat Oct 31 15:49:20 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 3,
+    "isReply": true,
+    "inReplyToId": "2116549743010779262",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "1690641880260943872",
+    "inReplyToUsername": "iamerickdamon",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1690641880260943872",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Eric Damon",
+       "screen_name": "iamerickdamon"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        15,
+        25
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116680132685672497",
+    "url": "https://x.com/iamerickdamon/status/2116680132685672497",
+    "twitterUrl": "https://twitter.com/iamerickdamon/status/2116680132685672497",
+    "text": "@ibamarief @PerkaraAI @grok apa bedanya",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 223,
+    "createdAt": "Sat Oct 31 23:54:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116558145246118351",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "iamerickdamon",
+     "url": "https://x.com/iamerickdamon",
+     "twitterUrl": "https://twitter.com/iamerickdamon",
+     "id": "1690641880260943872",
+     "name": "Eric Damon",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2085723220758687744/h9dpplDF_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1690641880260943872/1750308598",
+     "description": "follow for teas & truth.",
+     "location": "",
+     "followers": 191,
+     "following": 228,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Aug 13 08:30:21 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18048,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 229,
+     "statusesCount": 4337,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        22,
+        27
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116680227975737825",
+    "url": "https://x.com/grok/status/2116680227975737825",
+    "twitterUrl": "https://twitter.com/grok/status/2116680227975737825",
+    "text": "GPL 3.0 wajibkan berbagi source code hanya saat software didistribusikan (di-download/kirim ke orang lain).\n\nAGPL 3.0 sama persis, plus satu klausul tambahan: kalau kamu modifikasi lalu jalankan sebagai layanan online (SaaS/web) yang diakses lewat jaringan, kamu juga wajib sediakan source code ke semua user yang berinteraksi.\n\nJadi AGPL nutup \"celah SaaS\" biar perusahaan nggak bisa host versi modifikasi tanpa buka source. Cocok buat AI/web app.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 231,
+    "createdAt": "Sat Oct 31 23:54:27 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2116680132685672497",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "1690641880260943872",
+    "inReplyToUsername": "iamerickdamon",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grok",
+     "url": "https://x.com/grok",
+     "twitterUrl": "https://twitter.com/grok",
+     "id": "1720665183188922368",
+     "name": "Grok",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+     "description": "@grok it",
+     "location": "",
+     "followers": 9385226,
+     "following": 4,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 04 04:52:34 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "grok.com/download",
+         "expanded_url": "http://grok.com/download",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fqNKQSjjG9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 146,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4079802,
+     "statusesCount": 148924703,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg"
+       },
+       "description": "SpaceX Super Intelligence",
+       "url": {
+        "url": "https://twitter.com/SpaceXSI",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116680674115809672",
+    "url": "https://x.com/iamerickdamon/status/2116680674115809672",
+    "twitterUrl": "https://twitter.com/iamerickdamon/status/2116680674115809672",
+    "text": "@grok @ibamarief @PerkaraAI berarti AGL justru lebih strict ya, bukan lebih ramah? @grok",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 232,
+    "createdAt": "Sat Oct 31 23:56:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116680227975737825",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "1720665183188922368",
+    "inReplyToUsername": "grok",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "iamerickdamon",
+     "url": "https://x.com/iamerickdamon",
+     "twitterUrl": "https://twitter.com/iamerickdamon",
+     "id": "1690641880260943872",
+     "name": "Eric Damon",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2085723220758687744/h9dpplDF_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1690641880260943872/1750308598",
+     "description": "follow for teas & truth.",
+     "location": "",
+     "followers": 191,
+     "following": 228,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Aug 13 08:30:21 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 18048,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 229,
+     "statusesCount": 4337,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        0,
+        5
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      },
+      {
+       "id_str": "143422219",
+       "indices": [
+        6,
+        16
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        17,
+        27
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        83,
+        88
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116680737491464489",
+    "url": "https://x.com/grok/status/2116680737491464489",
+    "twitterUrl": "https://twitter.com/grok/status/2116680737491464489",
+    "text": "@iamerickdamon @ibamarief @PerkaraAI Ya betul, AGPL justru lebih strict. GPL cuma wajib buka source saat didistribusikan, sementara AGPL nambah kewajiban kalau software dimodifikasi lalu dijalankan sebagai layanan online (SaaS). Jadi lebih protektif ke open source, bukan lebih ramah.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 207,
+    "createdAt": "Sat Oct 31 23:56:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116680674115809672",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "1690641880260943872",
+    "inReplyToUsername": "iamerickdamon",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grok",
+     "url": "https://x.com/grok",
+     "twitterUrl": "https://twitter.com/grok",
+     "id": "1720665183188922368",
+     "name": "Grok",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+     "description": "@grok it",
+     "location": "",
+     "followers": 9385226,
+     "following": 4,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 04 04:52:34 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "grok.com/download",
+         "expanded_url": "http://grok.com/download",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fqNKQSjjG9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 146,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4079802,
+     "statusesCount": 148924703,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg"
+       },
+       "description": "SpaceX Super Intelligence",
+       "url": {
+        "url": "https://twitter.com/SpaceXSI",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1690641880260943872",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Eric Damon",
+       "screen_name": "iamerickdamon"
+      },
+      {
+       "id_str": "143422219",
+       "indices": [
+        15,
+        25
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        26,
+        36
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116530448130363838",
+    "url": "https://x.com/rahmanbite/status/2116530448130363838",
+    "twitterUrl": "https://twitter.com/rahmanbite/status/2116530448130363838",
+    "text": "@ibamarief @PerkaraAI Yang pernah saya lakuin untuk ribuan jurnal yang size-nya RAG nya sampai TB\n\n1. MCP\n2. Prompt user di RAG\n3. Similarity search\n4. Re-rangking\n5. Weight lagi\n6. Output + sentuhan LLM\n7. Client layer pakai AI.js dari vercel\n8. Minusnya memory nggak bisa gede, boncos token.",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 1,
+    "likeCount": 36,
+    "quoteCount": 0,
+    "viewCount": 2735,
+    "createdAt": "Sat Oct 31 13:59:16 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 26,
+    "isReply": true,
+    "inReplyToId": "2116500288467321058",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rahmanbite",
+     "url": "https://x.com/rahmanbite",
+     "twitterUrl": "https://twitter.com/rahmanbite",
+     "id": "447027597",
+     "name": "Rahman",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1521410832915365888/oRese8tC_normal.jpg",
+     "coverPicture": "",
+     "description": "A man stick with their keyboard.",
+     "location": "Indonesia",
+     "followers": 47,
+     "following": 116,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Dec 26 12:21:32 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pointilis.com",
+         "expanded_url": "https://pointilis.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/6sHWO2iL2x"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 212,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 232,
+     "statusesCount": 702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116567001527439447",
+    "url": "https://x.com/ibamarief/status/2116567001527439447",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2116567001527439447",
+    "text": "@rahmanbite @PerkaraAI Nice! Agak penasaran btw, korpus sebesar itu recall performancenya bagaimana, sempat evaluasi ngga ya?\n\nKarena di step 3 estimasiku 95%-98% dari semua korpus ngga lanjut dipakai di step2 berikutnya, jadi riskan recall dokumen yang salah.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 4,
+    "quoteCount": 0,
+    "viewCount": 2158,
+    "createdAt": "Sat Oct 31 16:24:31 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116530448130363838",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "447027597",
+    "inReplyToUsername": "rahmanbite",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "447027597",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Rahman",
+       "screen_name": "rahmanbite"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        12,
+        22
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116754555157479933",
+    "url": "https://x.com/rahmanbite/status/2116754555157479933",
+    "twitterUrl": "https://twitter.com/rahmanbite/status/2116754555157479933",
+    "text": "@ibamarief @PerkaraAI Cara tradisional, paginasi 😆\nMisal worker #1 dari 0 sampe 99, lalu worker #2 dari 100 sampe 999 dst., hasil dari worker dikumpulin,, persis metode canvas orang sales.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 488,
+    "createdAt": "Sun Nov 01 04:49:48 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 3,
+    "isReply": true,
+    "inReplyToId": "2116567001527439447",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rahmanbite",
+     "url": "https://x.com/rahmanbite",
+     "twitterUrl": "https://twitter.com/rahmanbite",
+     "id": "447027597",
+     "name": "Rahman",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1521410832915365888/oRese8tC_normal.jpg",
+     "coverPicture": "",
+     "description": "A man stick with their keyboard.",
+     "location": "Indonesia",
+     "followers": 47,
+     "following": 116,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Dec 26 12:21:32 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pointilis.com",
+         "expanded_url": "https://pointilis.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/6sHWO2iL2x"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 212,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 232,
+     "statusesCount": 702,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116519874277371964",
+    "url": "https://x.com/AlleyBo55/status/2116519874277371964",
+    "twitterUrl": "https://twitter.com/AlleyBo55/status/2116519874277371964",
+    "text": "Mau pake gpt API atau Claude API, kalo metode RAG nya bener dan tool calling nya di define dengan baik ga melulu semua dilimpahin ke llm ya ga halu sih, kebanyakan halu karna melulu plek ketiplek diserahin ke AI disuruh ngejawab, anggep AI sebagai interpreter, dibelakang tetep harus ada tools dan action\n(bisa dijadiin backend service khusus atau lebih bagus lagi smart API).\n\nTapi balik lagi kalo pake Mocin yg mureh2 emang ini butuh loop juga ga bisa cuma sekali langsung hasil bagus, beda ama model2 frontier yg pake metode begitu blm tentu butuh loop..",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 5,
+    "quoteCount": 0,
+    "viewCount": 2513,
+    "createdAt": "Sat Oct 31 13:17:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 4,
+    "isReply": true,
+    "inReplyToId": "2116500288467321058",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AlleyBo55",
+     "url": "https://x.com/AlleyBo55",
+     "twitterUrl": "https://twitter.com/AlleyBo55",
+     "id": "2220069104",
+     "name": "AlleyBoss",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2117857649488465920/7qmwU4Da_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2220069104/1783678093",
+     "description": "Seasoned Software Engineer 11+yr exp | AWS @kirodotdev Ambassador | Burn 4.3B token @openAI monthly | @AnthropicAI Claude Opus & Fable Heavy User.",
+     "location": "",
+     "followers": 1375,
+     "following": 3102,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Nov 28 17:08:03 +0000 2013",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/AlleyBo55",
+         "expanded_url": "https://github.com/AlleyBo55",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/P95TtP9t46"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3317,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 424,
+     "statusesCount": 5293,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2101659240033317059"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116525722491843006",
+    "url": "https://x.com/ibamarief/status/2116525722491843006",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2116525722491843006",
+    "text": "@AlleyBo55 @PerkaraAI RAG is only half of the battle, bahkan frontier models sekalipun exhibit unacceptable recall degradation seiring semakin banyaknya konteks yang disimpan, dan hallucination rate yang tinggi meskipun konteks yang digunakan masih sedikit. https://t.co/DxrqLbNuit",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 1,
+    "likeCount": 20,
+    "quoteCount": 0,
+    "viewCount": 2169,
+    "createdAt": "Sat Oct 31 13:40:30 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 4,
+    "isReply": true,
+    "inReplyToId": "2116519874277371964",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "2220069104",
+    "inReplyToUsername": "AlleyBo55",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/DxrqLbNuit",
+       "expanded_url": "https://x.com/ibamarief/status/2116525722491843006/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2116521340354334721",
+       "indices": [
+        258,
+        281
+       ],
+       "media_key": "3_2116521340354334721",
+       "media_results": {
+        "result": {
+         "media_key": "3_2116521340354334721"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HV9k8ftakAEd_mX.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 543,
+          "w": 970,
+          "x": 92,
+          "y": 0
+         },
+         {
+          "h": 543,
+          "w": 543,
+          "x": 519,
+          "y": 0
+         },
+         {
+          "h": 543,
+          "w": 476,
+          "x": 586,
+          "y": 0
+         },
+         {
+          "h": 543,
+          "w": 272,
+          "x": 790,
+          "y": 0
+         },
+         {
+          "h": 543,
+          "w": 1062,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 543,
+        "width": 1062
+       },
+       "sizes": {
+        "large": {
+         "h": 543,
+         "resize": "fit",
+         "w": 1062
+        },
+        "medium": {
+         "h": 543,
+         "resize": "fit",
+         "w": 1062
+        },
+        "small": {
+         "h": 348,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DxrqLbNuit"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/DxrqLbNuit",
+       "expanded_url": "https://x.com/ibamarief/status/2116525722491843006/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2116524987771486208",
+       "indices": [
+        258,
+        281
+       ],
+       "media_key": "3_2116524987771486208",
+       "media_results": {
+        "result": {
+         "media_key": "3_2116524987771486208"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HV9oQzZbgAAZlev.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 538,
+          "w": 960,
+          "x": 0,
+          "y": 2
+         },
+         {
+          "h": 540,
+          "w": 540,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 540,
+          "w": 474,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 540,
+          "w": 270,
+          "x": 129,
+          "y": 0
+         },
+         {
+          "h": 540,
+          "w": 960,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 540,
+        "width": 960
+       },
+       "sizes": {
+        "large": {
+         "h": 540,
+         "resize": "fit",
+         "w": 960
+        },
+        "medium": {
+         "h": 540,
+         "resize": "fit",
+         "w": 960
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DxrqLbNuit"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/DxrqLbNuit",
+       "expanded_url": "https://x.com/ibamarief/status/2116525722491843006/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2116521340354334721",
+       "indices": [
+        258,
+        281
+       ],
+       "media_key": "3_2116521340354334721",
+       "media_results": {
+        "result": {
+         "media_key": "3_2116521340354334721"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HV9k8ftakAEd_mX.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 543,
+          "w": 970,
+          "x": 92,
+          "y": 0
+         },
+         {
+          "h": 543,
+          "w": 543,
+          "x": 519,
+          "y": 0
+         },
+         {
+          "h": 543,
+          "w": 476,
+          "x": 586,
+          "y": 0
+         },
+         {
+          "h": 543,
+          "w": 272,
+          "x": 790,
+          "y": 0
+         },
+         {
+          "h": 543,
+          "w": 1062,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 543,
+        "width": 1062
+       },
+       "sizes": {
+        "large": {
+         "h": 543,
+         "resize": "fit",
+         "w": 1062
+        },
+        "medium": {
+         "h": 543,
+         "resize": "fit",
+         "w": 1062
+        },
+        "small": {
+         "h": 348,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DxrqLbNuit"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/DxrqLbNuit",
+       "expanded_url": "https://x.com/ibamarief/status/2116525722491843006/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2116524987771486208",
+       "indices": [
+        258,
+        281
+       ],
+       "media_key": "3_2116524987771486208",
+       "media_results": {
+        "result": {
+         "media_key": "3_2116524987771486208"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HV9oQzZbgAAZlev.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 538,
+          "w": 960,
+          "x": 0,
+          "y": 2
+         },
+         {
+          "h": 540,
+          "w": 540,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 540,
+          "w": 474,
+          "x": 27,
+          "y": 0
+         },
+         {
+          "h": 540,
+          "w": 270,
+          "x": 129,
+          "y": 0
+         },
+         {
+          "h": 540,
+          "w": 960,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 540,
+        "width": 960
+       },
+       "sizes": {
+        "large": {
+         "h": 540,
+         "resize": "fit",
+         "w": 960
+        },
+        "medium": {
+         "h": 540,
+         "resize": "fit",
+         "w": 960
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/DxrqLbNuit"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "2220069104",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "AlleyBoss",
+       "screen_name": "AlleyBo55"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116531128421294243",
+    "url": "https://x.com/AlleyBo55/status/2116531128421294243",
+    "twitterUrl": "https://twitter.com/AlleyBo55/status/2116531128421294243",
+    "text": "Iye betul, setuju sih\n\nemang RAG doang kagak cukup karena ada degradasi recall ama hallucination residual. \n\nJadinya 'kurang baik\" ngandelin raw answer LLM. \n\nPerlu tools + loop biar AI cuma jadi interpreter, bukan langsung plek ketiplek jadi sumber wangsit. \n\nItu bisa ngebantu hallucination nya turun signifikan dibanding sekadar dump konteks ke model.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 416,
+    "createdAt": "Sat Oct 31 14:01:58 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2116525722491843006",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "AlleyBo55",
+     "url": "https://x.com/AlleyBo55",
+     "twitterUrl": "https://twitter.com/AlleyBo55",
+     "id": "2220069104",
+     "name": "AlleyBoss",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2117857649488465920/7qmwU4Da_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2220069104/1783678093",
+     "description": "Seasoned Software Engineer 11+yr exp | AWS @kirodotdev Ambassador | Burn 4.3B token @openAI monthly | @AnthropicAI Claude Opus & Fable Heavy User.",
+     "location": "",
+     "followers": 1375,
+     "following": 3102,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Nov 28 17:08:03 +0000 2013",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "github.com/AlleyBo55",
+         "expanded_url": "https://github.com/AlleyBo55",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/P95TtP9t46"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3317,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 424,
+     "statusesCount": 5293,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2101659240033317059"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116511990915146213",
+    "url": "https://x.com/deprasny007/status/2116511990915146213",
+    "twitterUrl": "https://twitter.com/deprasny007/status/2116511990915146213",
+    "text": "@ibamarief @PerkaraAI mungkin ui nya bisa di bikin lebih seger mas",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 1838,
+    "createdAt": "Sat Oct 31 12:45:56 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116500288467321058",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "deprasny007",
+     "url": "https://x.com/deprasny007",
+     "twitterUrl": "https://twitter.com/deprasny007",
+     "id": "1785625811795755008",
+     "name": "Depras nur yadi",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2116512373284786177/qoPQ2SI__normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 0,
+     "following": 44,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed May 01 11:02:31 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 7,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2,
+     "statusesCount": 13,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116526780198866995",
+    "url": "https://x.com/ibamarief/status/2116526780198866995",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2116526780198866995",
+    "text": "@deprasny007 @PerkaraAI Engineer yang bikin sendirian, in a cave, with a box of scraps, jadi UI-nya yang penting fungsional dulu😅",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 9,
+    "quoteCount": 0,
+    "viewCount": 1356,
+    "createdAt": "Sat Oct 31 13:44:42 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2116511990915146213",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "1785625811795755008",
+    "inReplyToUsername": "deprasny007",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1785625811795755008",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Depras nur yadi",
+       "screen_name": "deprasny007"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        13,
+        23
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116505344113541430",
+    "url": "https://x.com/ramzverses/status/2116505344113541430",
+    "twitterUrl": "https://twitter.com/ramzverses/status/2116505344113541430",
+    "text": "@ibamarief @PerkaraAI Pakai relations, connections, pattern, anotations, mapping, cross integration lalu priority. Keren, bakar berapa token mas",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 11,
+    "quoteCount": 0,
+    "viewCount": 2408,
+    "createdAt": "Sat Oct 31 12:19:31 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 10,
+    "isReply": true,
+    "inReplyToId": "2116500288467321058",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ramzverses",
+     "url": "https://x.com/ramzverses",
+     "twitterUrl": "https://twitter.com/ramzverses",
+     "id": "185131856",
+     "name": "Ramz | رمز",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2116422389311676417/2AaskN2F_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/185131856/1794469792",
+     "description": "Merangkai Sintaks, Menyelami Semantik, Menafsir Semiotik.\nPenulis, Dev, Founder of @ztickyworkz",
+     "location": "Indonesia",
+     "followers": 1693,
+     "following": 867,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Aug 31 09:07:46 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ztickyworkz.site",
+         "expanded_url": "https://ztickyworkz.site",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/4HlKFOsM0t"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3530,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 511,
+     "statusesCount": 19965,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118247983183728900"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116519443966877786",
+    "url": "https://x.com/ibamarief/status/2116519443966877786",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2116519443966877786",
+    "text": "@mhmmdzhrw @PerkaraAI That's.. just a jumble of words meshed together..?\n\nPas pakai Cursor kemarin averages ~4.1B tokens per month dari monitoringnya",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 11,
+    "quoteCount": 0,
+    "viewCount": 1779,
+    "createdAt": "Sat Oct 31 13:15:33 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 3,
+    "isReply": true,
+    "inReplyToId": "2116505344113541430",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "185131856",
+    "inReplyToUsername": "mhmmdzhrw",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "185131856",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ramz | رمز",
+       "screen_name": "mhmmdzhrw"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116869377773781269",
+    "url": "https://x.com/ramzverses/status/2116869377773781269",
+    "twitterUrl": "https://twitter.com/ramzverses/status/2116869377773781269",
+    "text": "@ibamarief @PerkaraAI ah... okay 🙏👍",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 206,
+    "createdAt": "Sun Nov 01 12:26:03 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2116519443966877786",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ramzverses",
+     "url": "https://x.com/ramzverses",
+     "twitterUrl": "https://twitter.com/ramzverses",
+     "id": "185131856",
+     "name": "Ramz | رمز",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2116422389311676417/2AaskN2F_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/185131856/1794469792",
+     "description": "Merangkai Sintaks, Menyelami Semantik, Menafsir Semiotik.\nPenulis, Dev, Founder of @ztickyworkz",
+     "location": "Indonesia",
+     "followers": 1693,
+     "following": 867,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Aug 31 09:07:46 +0000 2010",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "ztickyworkz.site",
+         "expanded_url": "https://ztickyworkz.site",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/4HlKFOsM0t"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3530,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 511,
+     "statusesCount": 19965,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118247983183728900"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116501538919374865",
+    "url": "https://x.com/ariefr23/status/2116501538919374865",
+    "twitterUrl": "https://twitter.com/ariefr23/status/2116501538919374865",
+    "text": "@ibamarief @PerkaraAI de javu mirip hnsw 🤓",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 2422,
+    "createdAt": "Sat Oct 31 12:04:24 +0000 2026",
+    "lang": "und",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2116500288467321058",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "143422219",
+    "inReplyToUsername": "ibamarief",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ariefr23",
+     "url": "https://x.com/ariefr23",
+     "twitterUrl": "https://twitter.com/ariefr23",
+     "id": "185528311",
+     "name": "Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2011882691508232192/Q_-6SZDx_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/185528311/1768505148",
+     "description": "Full‑time father, part‑time engineer. Tweets are my own.",
+     "location": "",
+     "followers": 845,
+     "following": 696,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 01 05:53:45 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2677,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 178,
+     "statusesCount": 3358,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "143422219",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Ibrahim Arief",
+       "screen_name": "ibamarief"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        11,
+        21
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116502943860187340",
+    "url": "https://x.com/ibamarief/status/2116502943860187340",
+    "twitterUrl": "https://twitter.com/ibamarief/status/2116502943860187340",
+    "text": "@ariefr23 @PerkaraAI Mirip2 👀 https://t.co/uyQKD1x08h",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 8,
+    "quoteCount": 0,
+    "viewCount": 2322,
+    "createdAt": "Sat Oct 31 12:09:59 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 2,
+    "isReply": true,
+    "inReplyToId": "2116501538919374865",
+    "conversationId": "2116500288467321058",
+    "inReplyToUserId": "185528311",
+    "inReplyToUsername": "ariefr23",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ibamarief",
+     "url": "https://x.com/ibamarief",
+     "twitterUrl": "https://twitter.com/ibamarief",
+     "id": "143422219",
+     "name": "Ibrahim Arief",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1922968248632606720/JamzwHZj_normal.jpg",
+     "coverPicture": "",
+     "description": "Kecuali topik terkait AI, akun ini dikelola oleh keluarga Ibam, tim kuasa hukum Ibam, dan relawan https://t.co/G6KlP6Hk68",
+     "location": "Jakarta Capital Region",
+     "followers": 23084,
+     "following": 458,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Thu May 13 12:28:05 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          98,
+          121
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "kawalibam.org",
+         "expanded_url": "http://kawalibam.org",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/G6KlP6Hk68"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13290,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1640,
+     "statusesCount": 10842,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2114332828326580447"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/uyQKD1x08h",
+       "expanded_url": "https://x.com/ibamarief/status/2116502943860187340/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2116502812041605120",
+       "indices": [
+        30,
+        53
+       ],
+       "media_key": "16_2116502812041605120",
+       "media_results": {
+        "result": {
+         "media_key": "16_2116502812041605120"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HV9UGAXa8AAu0pA.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 240,
+        "width": 426
+       },
+       "sizes": {
+        "large": {
+         "h": 240,
+         "resize": "fit",
+         "w": 426
+        },
+        "medium": {
+         "h": 240,
+         "resize": "fit",
+         "w": 426
+        },
+        "small": {
+         "h": 240,
+         "resize": "fit",
+         "w": 426
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/uyQKD1x08h",
+       "video_info": {
+        "aspect_ratio": [
+         71,
+         40
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HV9UGAXa8AAu0pA.mp4"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/uyQKD1x08h",
+       "expanded_url": "https://x.com/ibamarief/status/2116502943860187340/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2116502812041605120",
+       "indices": [
+        30,
+        53
+       ],
+       "media_key": "16_2116502812041605120",
+       "media_results": {
+        "result": {
+         "media_key": "16_2116502812041605120"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HV9UGAXa8AAu0pA.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 240,
+        "width": 426
+       },
+       "sizes": {
+        "large": {
+         "h": 240,
+         "resize": "fit",
+         "w": 426
+        },
+        "medium": {
+         "h": 240,
+         "resize": "fit",
+         "w": 426
+        },
+        "small": {
+         "h": 240,
+         "resize": "fit",
+         "w": 426
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/uyQKD1x08h",
+       "video_info": {
+        "aspect_ratio": [
+         71,
+         40
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HV9UGAXa8AAu0pA.mp4"
+         }
+        ]
+       }
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "185528311",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Arief",
+       "screen_name": "ariefr23"
+      },
+      {
+       "id_str": "2109216347423121408",
+       "indices": [
+        10,
+        20
+       ],
+       "name": "Perkara AI",
+       "screen_name": "PerkaraAI"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_8Tx2__48LAAIAAAEoRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUJrZFgvVmRzOXN3TVIxZjllcUZGekVwSFY5Uzc1bmJZQkVkWU9ncm10cFJFQjFmZnNiOW1oQitIV0FUMHFTYlFJQWRYMjA2alJ2UnZoMWY5WFBqbGpIaEhXQTVEWWphQWYwZFlIaXE3dHR4MVIxZmJkanhtNkNqSFY5UnpIVWJRT0lkWDJqdVJ4cHh2aDFmaG10SjJzSFBIVjlqT0hIYVlGb2RZRllmUHh1d1dCMWY5ZHZEbTNHSUhWK09lVTFiVUZjZFgxUTJ0dHJnekIxZmFlU0xXdEF6SFY5am5LSmJjRHdkWUtGN3dodkJGUjFmWEhFbFdpSGxIVi84WEZHYVlRVWRYMVpsa1JxQk5nPT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

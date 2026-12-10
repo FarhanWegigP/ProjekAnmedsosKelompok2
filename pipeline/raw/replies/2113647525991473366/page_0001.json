@@ -1,0 +1,696 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113647525991473366",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113647525991473366",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:35:22Z",
+  "n_items": 5
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113644940366655836",
+    "url": "https://x.com/orpheuskaze/status/2113644940366655836",
+    "twitterUrl": "https://twitter.com/orpheuskaze/status/2113644940366655836",
+    "text": "Bahkan sekelas Raymon Chin overclaim😌 https://t.co/fRy97nFfht",
+    "source": "",
+    "retweetCount": 21,
+    "replyCount": 34,
+    "likeCount": 330,
+    "quoteCount": 10,
+    "viewCount": 56050,
+    "createdAt": "Fri Oct 23 14:53:18 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 69,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orpheuskaze",
+     "url": "https://x.com/orpheuskaze",
+     "twitterUrl": "https://twitter.com/orpheuskaze",
+     "id": "1915345296017727488",
+     "name": "orpheuzkaze | Crypto & AI",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081239137693396992/WvRAAZ-d_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1915345296017727488/1758366201",
+     "description": "CRYPTO & AI enthusiast. Admin : @StressCapitals !\n\nTeam : @lilstarrrs @ChogNFT BD : @4uaicrypto\n\nPrev : @KHUGAverse, @playSparkball @capricorn_tech",
+     "location": "",
+     "followers": 22282,
+     "following": 5676,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Apr 24 10:01:30 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "orpheuzkaze-portfolio.vercel.app",
+         "expanded_url": "https://orpheuzkaze-portfolio.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/vOYvaKURCw"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26235,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1955,
+     "statusesCount": 31659,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2079654135805153280/yNam7CTg_bigger.jpg"
+       },
+       "description": "Dirol",
+       "url": {
+        "url": "https://twitter.com/DirolLabsX",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2104756857831387288"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/fRy97nFfht",
+       "expanded_url": "https://x.com/orpheuskaze/status/2113644940366655836/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113644818048094208",
+       "indices": [
+        38,
+        61
+       ],
+       "media_key": "3_2113644818048094208",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113644818048094208"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVUsw3EaEAAv-Gt.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 340,
+          "w": 608,
+          "x": 0,
+          "y": 97
+         },
+         {
+          "h": 608,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 693,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 487,
+          "x": 24,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 974,
+        "width": 608
+       },
+       "sizes": {
+        "large": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "medium": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 424
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/fRy97nFfht"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/fRy97nFfht",
+       "expanded_url": "https://x.com/orpheuskaze/status/2113644940366655836/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113644818048094208",
+       "indices": [
+        38,
+        61
+       ],
+       "media_key": "3_2113644818048094208",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113644818048094208"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVUsw3EaEAAv-Gt.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 340,
+          "w": 608,
+          "x": 0,
+          "y": 97
+         },
+         {
+          "h": 608,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 693,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 487,
+          "x": 24,
+          "y": 0
+         },
+         {
+          "h": 974,
+          "w": 608,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 974,
+        "width": 608
+       },
+       "sizes": {
+        "large": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "medium": {
+         "h": 974,
+         "resize": "fit",
+         "w": 608
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 424
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/fRy97nFfht"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113647525991473366",
+    "url": "https://x.com/lenoteddy/status/2113647525991473366",
+    "twitterUrl": "https://twitter.com/lenoteddy/status/2113647525991473366",
+    "text": "@orpheuskaze sepertinya karena dia mulai kawanan sama \"si paling AI\" itu (clue: yang sempat viral karena weekend)",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 4,
+    "likeCount": 7,
+    "quoteCount": 0,
+    "viewCount": 2722,
+    "createdAt": "Fri Oct 23 15:03:34 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2113644940366655836",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "1915345296017727488",
+    "inReplyToUsername": "orpheuskaze",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lenoteddy",
+     "url": "https://x.com/lenoteddy",
+     "twitterUrl": "https://twitter.com/lenoteddy",
+     "id": "1675794093186883584",
+     "name": "Teddy Leno",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2099110893535776768/A9mdecKv_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1675794093186883584/1778231976",
+     "description": "Software Developer · Crypto Trader\nPerpdex trader on: Lighter · Paradex · Variational · Dango · RiseX · OndoPerps · Arcus",
+     "location": "Blockchain",
+     "followers": 201,
+     "following": 117,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Jul 03 09:10:27 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "lenoteddy.com",
+         "expanded_url": "https://lenoteddy.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/W8wQInLwJD"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 832,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 641,
+     "statusesCount": 2177,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2107133752715731132"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113648926066966540",
+    "url": "https://x.com/dimeowe/status/2113648926066966540",
+    "twitterUrl": "https://twitter.com/dimeowe/status/2113648926066966540",
+    "text": "@lenoteddy @orpheuskaze lucaxyz maksudnya kah?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 481,
+    "createdAt": "Fri Oct 23 15:09:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113647525991473366",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "1675794093186883584",
+    "inReplyToUsername": "lenoteddy",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "dimeowe",
+     "url": "https://x.com/dimeowe",
+     "twitterUrl": "https://twitter.com/dimeowe",
+     "id": "167191681",
+     "name": "dime",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1622860917766774784/BQG_SAyc_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 163,
+     "following": 1870,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Jul 16 00:00:23 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 226269,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 64,
+     "statusesCount": 3038,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1675794093186883584",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Teddy Leno",
+       "screen_name": "lenoteddy"
+      },
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        11,
+        23
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113648614321029126",
+    "url": "https://x.com/orpheuskaze/status/2113648614321029126",
+    "twitterUrl": "https://twitter.com/orpheuskaze/status/2113648614321029126",
+    "text": "@lenoteddy wahhhh siapa tuh",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 2354,
+    "createdAt": "Fri Oct 23 15:07:54 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113647525991473366",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "1675794093186883584",
+    "inReplyToUsername": "lenoteddy",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orpheuskaze",
+     "url": "https://x.com/orpheuskaze",
+     "twitterUrl": "https://twitter.com/orpheuskaze",
+     "id": "1915345296017727488",
+     "name": "orpheuzkaze | Crypto & AI",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081239137693396992/WvRAAZ-d_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1915345296017727488/1758366201",
+     "description": "CRYPTO & AI enthusiast. Admin : @StressCapitals !\n\nTeam : @lilstarrrs @ChogNFT BD : @4uaicrypto\n\nPrev : @KHUGAverse, @playSparkball @capricorn_tech",
+     "location": "",
+     "followers": 22282,
+     "following": 5676,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Apr 24 10:01:30 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "orpheuzkaze-portfolio.vercel.app",
+         "expanded_url": "https://orpheuzkaze-portfolio.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/vOYvaKURCw"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26235,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1955,
+     "statusesCount": 31659,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2079654135805153280/yNam7CTg_bigger.jpg"
+       },
+       "description": "Dirol",
+       "url": {
+        "url": "https://twitter.com/DirolLabsX",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2104756857831387288"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1675794093186883584",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Teddy Leno",
+       "screen_name": "lenoteddy"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113648230022234134",
+    "url": "https://x.com/hasanhanif97/status/2113648230022234134",
+    "twitterUrl": "https://twitter.com/hasanhanif97/status/2113648230022234134",
+    "text": "@lenoteddy @orpheuskaze siapa bang",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 474,
+    "createdAt": "Fri Oct 23 15:06:22 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113647525991473366",
+    "conversationId": "2113644940366655836",
+    "inReplyToUserId": "1675794093186883584",
+    "inReplyToUsername": "lenoteddy",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hasanhanif97",
+     "url": "https://x.com/hasanhanif97",
+     "twitterUrl": "https://twitter.com/hasanhanif97",
+     "id": "1720354087907307520",
+     "name": "hasan hanif",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2118721600501731328/KRa-9FMb_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720354087907307520/1794060056",
+     "description": "",
+     "location": "",
+     "followers": 615,
+     "following": 5263,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Nov 03 08:16:08 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 21994,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 265,
+     "statusesCount": 8860,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2090066406687826416"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1675794093186883584",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Teddy Leno",
+       "screen_name": "lenoteddy"
+      },
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        11,
+        23
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-2kFx__9ULAAIAAABQRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFVZFZTL2QycHZBRmgxVk1EZFVtZ0FHSFZVd2Yrb2JnQXdkVlM4NTd4cmcxaDFWTE4vcjJ6RmMIAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

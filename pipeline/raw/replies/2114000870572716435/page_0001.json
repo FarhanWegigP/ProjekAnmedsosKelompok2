@@ -1,0 +1,4099 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114000870572716435",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114000870572716435",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T02:05:01Z",
+  "n_items": 33
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114000870572716435",
+    "url": "https://x.com/bukanpamanmu/status/2114000870572716435",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114000870572716435",
+    "text": "Raymond Chin lagi kena sorotan karena Bridgeplay 😅\n\nkarena gatel jadi paman coba ceritain pelan-pelan walaupun jadi OOT dari postingan crypto biasa ahhahaha, biar jelas dulu apa yg sebenernya terjadi.\n\njadi gini. di Mac, main game Windows lewat Steam itu ribet. ada project namanya NotProton. dia bikin pengalaman mirip Proton (teknologi Valve biar game Windows jalan di Linux/Steam Deck), tapi di Mac. biar jalan, NotProton sengaja butuh CrossOver (aplikasi berbayar buat jalanin software Windows di Mac). \n\nterus muncul Bridgeplay, bikinan Raymond Chin. dia fork NotProton (fork = copy project open source terus diubah jadi versi sendiri). lisensinya GPL-3.0 (aturan open source yg memang ngizinin orang copy, ubah, dan bagi gratis), jadi secara hukum fork itu boleh. \n\nbedanya: Bridgeplay diganti biar bisa pake WineCX gratis (versi Wine yg CodeWeavers publish gratis). jadi user ga wajib beli CrossOver. one-click, gratis.\n\nmaintainer NotProton (orang yg jaga dan update project aslinya) ga senang. dia buka issue di GitHub judulnya \"This should not exist\". intinya kurang lebih: kamu boleh fork, lisensi ku sendiri yg ngasih hak itu. \n\ntapi menurut dia ini ga pantas. takutnya orang pilih yg gratis, CrossOver sepi, CodeWeavers ikut kena, terus Wine di Mac yg rugi.\n\nRaymond bales di issue itu. dia bilang iya, beberapa bagian emang kurang rapi. belum kontribusi balik ke upstream (upstream = project asli yg di-fork). sempet ambil 2 pull request (usulan perbaikan kode) yg belom di-merge (belom resmi dimasukin ke project asli). \n\nsempet klaim ada fix 32-bit, tapi ternyata itu bug di Bridgeplay sendiri, udah ditarik. dia tambah kredit buat NotProton sama CodeWeavers, dan minta user yg mampu beli CrossOver. \n\nprojectnya tetap jalan, tetap gratis. soal AI dia juga jujur: Bridgeplay banyak dibantu AI, bahkan ada file AGENTS.md di repo (file yg nerangin aturan buat AI coding assistant).\n\njadi intinya: secara hukum Raymond ga salah. tapi orang ribut karena caranya. credit kurang keliatan, upstream kurang diajak bicara dulu, ada klaim yg belom diuji, sama belum sempet bantu balik.\n\nini juga jadi pelajaran buat yg vibecode AI bikin copy project orang jadi gampang. tapi gampang bukan berarti langsung enak di komunitas. minimal: bilang dari mana kodenya, cek beneran jalan, sama usahain bantu balik.\n\nkamu sendiri kalo vibecode terus fork project orang, menurut kamu cukup legal aja, atau harus credit + test + kontribusi juga?",
+    "source": "",
+    "retweetCount": 25,
+    "replyCount": 17,
+    "likeCount": 277,
+    "quoteCount": 0,
+    "viewCount": 34284,
+    "createdAt": "Sat Oct 24 14:27:38 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 99,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/83UrxnCpBd",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2114000870572716435/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 53,
+           "w": 53,
+           "x": 224,
+           "y": 920
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 53,
+           "w": 53,
+           "x": 224,
+           "y": 920
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 53,
+           "w": 53,
+           "x": 224,
+           "y": 920
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 36,
+           "w": 36,
+           "x": 155,
+           "y": 638
+          }
+         ]
+        }
+       },
+       "id_str": "2113979076805586944",
+       "indices": [
+        274,
+        297
+       ],
+       "media_key": "3_2113979076805586944",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113979076805586944"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZcxR-a8AAvr7I.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 439,
+          "w": 784,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 784,
+          "w": 784,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 894,
+          "w": 784,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 980,
+          "w": 490,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 980,
+          "w": 784,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 980,
+        "width": 784
+       },
+       "sizes": {
+        "large": {
+         "h": 980,
+         "resize": "fit",
+         "w": 784
+        },
+        "medium": {
+         "h": 980,
+         "resize": "fit",
+         "w": 784
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 544
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/83UrxnCpBd"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/83UrxnCpBd",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2114000870572716435/photo/2",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 141,
+           "w": 141,
+           "x": 1541,
+           "y": 329
+          },
+          {
+           "h": 141,
+           "w": 141,
+           "x": 1607,
+           "y": 333
+          },
+          {
+           "h": 145,
+           "w": 145,
+           "x": 1383,
+           "y": 695
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 82,
+           "w": 82,
+           "x": 903,
+           "y": 192
+          },
+          {
+           "h": 82,
+           "w": 82,
+           "x": 941,
+           "y": 195
+          },
+          {
+           "h": 85,
+           "w": 85,
+           "x": 810,
+           "y": 407
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 175,
+           "w": 175,
+           "x": 1910,
+           "y": 408
+          },
+          {
+           "h": 175,
+           "w": 175,
+           "x": 1992,
+           "y": 413
+          },
+          {
+           "h": 180,
+           "w": 180,
+           "x": 1715,
+           "y": 862
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 46,
+           "w": 46,
+           "x": 511,
+           "y": 109
+          },
+          {
+           "h": 46,
+           "w": 46,
+           "x": 533,
+           "y": 110
+          },
+          {
+           "h": 48,
+           "w": 48,
+           "x": 459,
+           "y": 230
+          }
+         ]
+        }
+       },
+       "id_str": "2113999952733233152",
+       "indices": [
+        274,
+        297
+       ],
+       "media_key": "3_2113999952733233152",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113999952733233152"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZvwa3bYAAmBfX.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1421,
+          "w": 2538,
+          "x": 0,
+          "y": 211
+         },
+         {
+          "h": 1632,
+          "w": 1632,
+          "x": 906,
+          "y": 0
+         },
+         {
+          "h": 1632,
+          "w": 1432,
+          "x": 1106,
+          "y": 0
+         },
+         {
+          "h": 1632,
+          "w": 816,
+          "x": 1722,
+          "y": 0
+         },
+         {
+          "h": 1632,
+          "w": 2538,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1632,
+        "width": 2538
+       },
+       "sizes": {
+        "large": {
+         "h": 1317,
+         "resize": "fit",
+         "w": 2048
+        },
+        "medium": {
+         "h": 772,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 437,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/83UrxnCpBd"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/83UrxnCpBd",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2114000870572716435/photo/3",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114000761738960896",
+       "indices": [
+        274,
+        297
+       ],
+       "media_key": "3_2114000761738960896",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114000761738960896"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZwfgpbIAAR_8i.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1444,
+          "w": 2578,
+          "x": 0,
+          "y": 344
+         },
+         {
+          "h": 1788,
+          "w": 1788,
+          "x": 790,
+          "y": 0
+         },
+         {
+          "h": 1788,
+          "w": 1568,
+          "x": 1010,
+          "y": 0
+         },
+         {
+          "h": 1788,
+          "w": 894,
+          "x": 1550,
+          "y": 0
+         },
+         {
+          "h": 1788,
+          "w": 2578,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1788,
+        "width": 2578
+       },
+       "sizes": {
+        "large": {
+         "h": 1420,
+         "resize": "fit",
+         "w": 2048
+        },
+        "medium": {
+         "h": 832,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 472,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/83UrxnCpBd"
+      },
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/83UrxnCpBd",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2114000870572716435/photo/4",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114000860305051648",
+       "indices": [
+        274,
+        297
+       ],
+       "media_key": "3_2114000860305051648",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114000860305051648"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVZwlP1aUAAAIH6.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1144,
+          "w": 2043,
+          "x": 243,
+          "y": 0
+         },
+         {
+          "h": 1144,
+          "w": 1144,
+          "x": 1085,
+          "y": 0
+         },
+         {
+          "h": 1144,
+          "w": 1004,
+          "x": 1155,
+          "y": 0
+         },
+         {
+          "h": 1144,
+          "w": 572,
+          "x": 1371,
+          "y": 0
+         },
+         {
+          "h": 1144,
+          "w": 2286,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1144,
+        "width": 2286
+       },
+       "sizes": {
+        "large": {
+         "h": 1025,
+         "resize": "fit",
+         "w": 2048
+        },
+        "medium": {
+         "h": 601,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 340,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/83UrxnCpBd"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114919808101994981",
+    "url": "https://x.com/0x3ksion/status/2114919808101994981",
+    "twitterUrl": "https://twitter.com/0x3ksion/status/2114919808101994981",
+    "text": "dari awal gw ngikutin memang sebenernya yang bikin rame itu bukan soal \"legal\" nya tapi lebih ke ethical nya, dan buat kalangan developer ini emg disgusting dan bikin geram... seumur2 gw kalau fork project orang selalu ngasi credit / attribusi dan sebisa mungkin pakai fitur fork nya git kalau emang bener2 copy, bukan download terus reupload jadi repo baru.. kacau",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 10,
+    "createdAt": "Tue Oct 27 03:19:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0x3ksion",
+     "url": "https://x.com/0x3ksion",
+     "twitterUrl": "https://twitter.com/0x3ksion",
+     "id": "2052951121954795521",
+     "name": "Eksion",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2052952137701957632/4WgtsEoS_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/2052951121954795521/1780208543",
+     "description": "Dad ./ Nerd ./ Actual coder  ./ LEMMA ./ APESAFE  |  No hype. No fluff. No dream-selling.",
+     "location": "",
+     "followers": 98,
+     "following": 298,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat May 09 03:19:58 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 31,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 52,
+     "statusesCount": 600,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114521127808909572",
+    "url": "https://x.com/Cloud01122024/status/2114521127808909572",
+    "twitterUrl": "https://twitter.com/Cloud01122024/status/2114521127808909572",
+    "text": "@bukanpamanmu Kalau baca beberapa curhatan orang di sosmed, bahkan yang pernah kerja under dan bareng dia, geleng-geleng kepala semua, karena dia gak menghargai SDM sama sekali, dan cenderung Narcissistic Personality Disorder aka NPD.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 63,
+    "createdAt": "Mon Oct 26 00:54:57 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Cloud01122024",
+     "url": "https://x.com/Cloud01122024",
+     "twitterUrl": "https://twitter.com/Cloud01122024",
+     "id": "1863170224159330304",
+     "name": "Cloud Strife",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1867086928862121986/lweewLog_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Alaska, USA",
+     "followers": 6,
+     "following": 206,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sun Dec 01 10:36:32 +0000 2024",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1111,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 7,
+     "statusesCount": 1653,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114526876341514381",
+    "url": "https://x.com/bukanpamanmu/status/2114526876341514381",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114526876341514381",
+    "text": "@Cloud01122024 wah parah dong",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 79,
+    "createdAt": "Mon Oct 26 01:17:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114521127808909572",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "1863170224159330304",
+    "inReplyToUsername": "Cloud01122024",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1863170224159330304",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Cloud Strife",
+       "screen_name": "Cloud01122024"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114351446070325617",
+    "url": "https://x.com/volaryu/status/2114351446070325617",
+    "twitterUrl": "https://twitter.com/volaryu/status/2114351446070325617",
+    "text": "@bukanpamanmu Lmaoooo how I love the fearmongering dude to get his share of bad rep",
+    "source": "Twitter for iPad",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 53,
+    "createdAt": "Sun Oct 25 13:40:42 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "volaryu",
+     "url": "https://x.com/volaryu",
+     "twitterUrl": "https://twitter.com/volaryu",
+     "id": "1443935065449250826",
+     "name": "volar yu",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2066385747209596928/pty0VEYf_normal.png",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1443935065449250826/1701264189",
+     "description": "I talk in comics | Ex. Tech Startup | Trader - LLM - GenAI - Writing - Health - Fitness - Politics | Citizen of a Kingdom | Lots of sarcasm.",
+     "location": "Rugnation",
+     "followers": 2107,
+     "following": 1416,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Oct 01 13:45:25 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 44496,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4905,
+     "statusesCount": 34628,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2080617288647200821"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114342992316420453",
+    "url": "https://x.com/denny_depok/status/2114342992316420453",
+    "twitterUrl": "https://twitter.com/denny_depok/status/2114342992316420453",
+    "text": "@bukanpamanmu Gw gak ngerti kenapa pada ribut, winex-nya dinbuat gratis sama codeweaver ? Trus ada yg ngefork supaya default ke winex jadi salah ? Lah kan sama keluaran codeweaver ?\n\nTapi komunitas opensource emang lagi alergi sama AI",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 100,
+    "createdAt": "Sun Oct 25 13:07:06 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "denny_depok",
+     "url": "https://x.com/denny_depok",
+     "twitterUrl": "https://twitter.com/denny_depok",
+     "id": "35700162",
+     "name": "Denny Depok",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/433969275481518080/f2BSNyBD_normal.jpeg",
+     "coverPicture": "",
+     "description": "Maunya bilang sbg pakar IT, tapi nanti malah dibilang mirip Roy Suryo. Jadi ngaku Programmer aja deh..",
+     "location": "Depok",
+     "followers": 85,
+     "following": 80,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Mon Apr 27 08:19:13 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "bizentia.com",
+         "expanded_url": "http://www.bizentia.com",
+         "indices": [
+          0,
+          22
+         ],
+         "url": "http://t.co/qhDMPbV9vM"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 5,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1,
+     "statusesCount": 245,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114534413803614675",
+    "url": "https://x.com/bukanpamanmu/status/2114534413803614675",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114534413803614675",
+    "text": "@denny_depok pelan2 dibacanya bang https://t.co/RUvpnSkSib",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 57,
+    "createdAt": "Mon Oct 26 01:47:45 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114342992316420453",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "35700162",
+    "inReplyToUsername": "denny_depok",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/RUvpnSkSib",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2114534413803614675/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114534401547862016",
+       "indices": [
+        35,
+        58
+       ],
+       "media_key": "3_2114534401547862016",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114534401547862016"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVhV1b2agAAh6Rl.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 332,
+          "w": 593,
+          "x": 316,
+          "y": 0
+         },
+         {
+          "h": 332,
+          "w": 332,
+          "x": 446,
+          "y": 0
+         },
+         {
+          "h": 332,
+          "w": 291,
+          "x": 467,
+          "y": 0
+         },
+         {
+          "h": 332,
+          "w": 166,
+          "x": 529,
+          "y": 0
+         },
+         {
+          "h": 332,
+          "w": 1170,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 332,
+        "width": 1170
+       },
+       "sizes": {
+        "large": {
+         "h": 332,
+         "resize": "fit",
+         "w": 1170
+        },
+        "medium": {
+         "h": 332,
+         "resize": "fit",
+         "w": 1170
+        },
+        "small": {
+         "h": 193,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/RUvpnSkSib"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/RUvpnSkSib",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2114534413803614675/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114534401547862016",
+       "indices": [
+        35,
+        58
+       ],
+       "media_key": "3_2114534401547862016",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114534401547862016"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVhV1b2agAAh6Rl.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 332,
+          "w": 593,
+          "x": 316,
+          "y": 0
+         },
+         {
+          "h": 332,
+          "w": 332,
+          "x": 446,
+          "y": 0
+         },
+         {
+          "h": 332,
+          "w": 291,
+          "x": 467,
+          "y": 0
+         },
+         {
+          "h": 332,
+          "w": 166,
+          "x": 529,
+          "y": 0
+         },
+         {
+          "h": 332,
+          "w": 1170,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 332,
+        "width": 1170
+       },
+       "sizes": {
+        "large": {
+         "h": 332,
+         "resize": "fit",
+         "w": 1170
+        },
+        "medium": {
+         "h": 332,
+         "resize": "fit",
+         "w": 1170
+        },
+        "small": {
+         "h": 193,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/RUvpnSkSib"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "35700162",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Denny Depok",
+       "screen_name": "denny_depok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114270359499268584",
+    "url": "https://x.com/0xposa/status/2114270359499268584",
+    "twitterUrl": "https://twitter.com/0xposa/status/2114270359499268584",
+    "text": "@bukanpamanmu Ngapain ngasih creditc biji wowok gw lindesv",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 84,
+    "createdAt": "Sun Oct 25 08:18:29 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0xposa",
+     "url": "https://x.com/0xposa",
+     "twitterUrl": "https://twitter.com/0xposa",
+     "id": "1936560901064458240",
+     "name": "HARI-HARI BINTANG PERUBAHAN",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1979122237627064320/bEI2gNTT_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1936560901064458240/1790428964",
+     "description": "Sesungguhnya kami adalah milik Allah dan kepada nya kami kembali\nIndeed we belong to Allah and to Allh we will return \nhttps://t.co/yHfRTvusqQ",
+     "location": "",
+     "followers": 418,
+     "following": 1264,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Jun 21 23:04:55 +0000 2025",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "eqariin.vercel.app",
+         "expanded_url": "https://eqariin.vercel.app/",
+         "indices": [
+          119,
+          142
+         ],
+         "url": "https://t.co/yHfRTvusqQ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2988,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 923,
+     "statusesCount": 5393,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2101282238063411333"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114155584530641244",
+    "url": "https://x.com/danangrestuaji/status/2114155584530641244",
+    "twitterUrl": "https://twitter.com/danangrestuaji/status/2114155584530641244",
+    "text": "@bukanpamanmu Saya aja yang punya sertifikat agentic AI malah kalau coding mode manual + review saking malesnya pake agentic, singkatnya boros token dan perlu revisi berkali kali (memang by design demikian biar penjual token model untung, misal perbaikan string bisa 170 token padahal cukup 8)",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 680,
+    "createdAt": "Sun Oct 25 00:42:25 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "danangrestuaji",
+     "url": "https://x.com/danangrestuaji",
+     "twitterUrl": "https://twitter.com/danangrestuaji",
+     "id": "787140920",
+     "name": "Restu Aji",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2073972246289563648/6R9eGROf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/787140920/1756498662",
+     "description": "- 2040 Strategic Decision Minister\n- Peneliti AI (NLP) \n- Part time code reviewer\n- Full time pusing push kualitas dataset\n- Sekarang tambah mumet devops",
+     "location": "",
+     "followers": 97,
+     "following": 188,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Aug 28 14:32:40 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1028,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 463,
+     "statusesCount": 3687,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1980265234783957458"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114168006708449751",
+    "url": "https://x.com/bukanpamanmu/status/2114168006708449751",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114168006708449751",
+    "text": "hmm klo soal boros tidaknya token tergantung seberapa bagus struktur code mu sih\n\nyg gk paham struktur program dan sofware development life cycle terus gk paham seperti mekanisme MVC dan lainnya ya AI nya bakalan muter sana sini dan setiap controller akan berbeda, setiap model akan aneh2 sendiri \n\nlebih ke pemahaman sebagai seorang dev yg beneran pernah nulis manual sebelum era ai\n\nkek project kantor paman yg emg dari 2014 di build dgn basic MVC pakai laravel framework yg enforce metode coding kayak gini\n\njadi rapi, mana controller, mana model, mana view, mana router, mana middleware\n\ngk nyempil sana sini, yg paling sering di view kebayakkan function yg seharusnya di bereskan di controller\n\natau controllernya terlalu ribet sampai relation nya di libas disitu padahal itu role model\n\nterus struktur database juga gk paham gimana relationship antar tabel efeknya jadi berat di model dan rawan bug karena gk di jaga primary dan foreign key\n\nbelum lagi kalo data byk gk paham indexing tabel, efeknya jadi lambat query nya",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 567,
+    "createdAt": "Sun Oct 25 01:31:46 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114155584530641244",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "787140920",
+    "inReplyToUsername": "danangrestuaji",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114206583425204643",
+    "url": "https://x.com/danangrestuaji/status/2114206583425204643",
+    "twitterUrl": "https://twitter.com/danangrestuaji/status/2114206583425204643",
+    "text": "@bukanpamanmu Kalau agentic ga perlu read tiap kali dikasih instruksi (ala ala one way prompt) akan sangat membantu, program di tempat saya sangat kompleks dan dengan peta pun agentic sering gagal buat root cause analysis, padahal tinggal proses command malah ngide baca ulang page.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 41,
+    "createdAt": "Sun Oct 25 04:05:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114168006708449751",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "danangrestuaji",
+     "url": "https://x.com/danangrestuaji",
+     "twitterUrl": "https://twitter.com/danangrestuaji",
+     "id": "787140920",
+     "name": "Restu Aji",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2073972246289563648/6R9eGROf_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/787140920/1756498662",
+     "description": "- 2040 Strategic Decision Minister\n- Peneliti AI (NLP) \n- Part time code reviewer\n- Full time pusing push kualitas dataset\n- Sekarang tambah mumet devops",
+     "location": "",
+     "followers": 97,
+     "following": 188,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Aug 28 14:32:40 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1028,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 463,
+     "statusesCount": 3687,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1980265234783957458"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114154823448924253",
+    "url": "https://x.com/achmadrivaldi16/status/2114154823448924253",
+    "twitterUrl": "https://twitter.com/achmadrivaldi16/status/2114154823448924253",
+    "text": "@bukanpamanmu Ini mah masuknya etika gak nambahin credit yg jelas. saya juga kalo jadi developernya atau tim dibaliknya kesel juga. ngerjain cape cape malah di modifikasi dan klaim sepihak",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 588,
+    "createdAt": "Sun Oct 25 00:39:23 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "achmadrivaldi16",
+     "url": "https://x.com/achmadrivaldi16",
+     "twitterUrl": "https://twitter.com/achmadrivaldi16",
+     "id": "1042238412005097472",
+     "name": "achmad rivaldi",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2102106812095021057/jxGUrF0-_normal.jpg",
+     "coverPicture": "",
+     "description": "Cangkir kosong mau belajar banyak hal",
+     "location": "",
+     "followers": 215,
+     "following": 735,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Wed Sep 19 02:26:16 +0000 2018",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4033,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 186,
+     "statusesCount": 3050,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1876973770012835853"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114166561061965997",
+    "url": "https://x.com/bukanpamanmu/status/2114166561061965997",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114166561061965997",
+    "text": "@achmadrivaldi16 iya loh, seakan2 dia jago dan buat sendiri ground up",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 498,
+    "createdAt": "Sun Oct 25 01:26:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114154823448924253",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "1042238412005097472",
+    "inReplyToUsername": "achmadrivaldi16",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1042238412005097472",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "achmad rivaldi",
+       "screen_name": "achmadrivaldi16"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114130280340754502",
+    "url": "https://x.com/wewegomb/status/2114130280340754502",
+    "twitterUrl": "https://twitter.com/wewegomb/status/2114130280340754502",
+    "text": "@bukanpamanmu nder baca GPL license dulu sebelum nyimpulin, copyleft itu sama kuatnya dengan copyright. etik udah pasti tapi bukan berarti open source apalagi yg copyleft bisa lu ambil gitu aja.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 667,
+    "createdAt": "Sat Oct 24 23:01:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wewegomb",
+     "url": "https://x.com/wewegomb",
+     "twitterUrl": "https://twitter.com/wewegomb",
+     "id": "1247107238373642241",
+     "name": "Now_or_never",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1638777574196416514/jiX-xjTg_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "Mexico",
+     "followers": 339,
+     "following": 217,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Apr 06 10:21:59 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 40861,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 61,
+     "statusesCount": 23387,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1370348971885928449"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114168116792181176",
+    "url": "https://x.com/bukanpamanmu/status/2114168116792181176",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114168116792181176",
+    "text": "@wewegomb jgn2 GPL baru tau itu apa",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 444,
+    "createdAt": "Sun Oct 25 01:32:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114130280340754502",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "1247107238373642241",
+    "inReplyToUsername": "wewegomb",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1247107238373642241",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Now_or_never",
+       "screen_name": "wewegomb"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114128345822867942",
+    "url": "https://x.com/arvinwiyono/status/2114128345822867942",
+    "twitterUrl": "https://twitter.com/arvinwiyono/status/2114128345822867942",
+    "text": "@bukanpamanmu Lambat laun hampir semua software bakal bisa di reverse engineer berkat agentic coding tool. Raymond chin yang gugur akan digantikan dengan lebih banyak Raymond Chin yang lain.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 525,
+    "createdAt": "Sat Oct 24 22:54:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "arvinwiyono",
+     "url": "https://x.com/arvinwiyono",
+     "twitterUrl": "https://twitter.com/arvinwiyono",
+     "id": "75156137",
+     "name": "Arvin Wiyono",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1642313266532872194/Qs3iZGe1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/75156137/1624155651",
+     "description": "code maker @ https://t.co/rbpo286QUw\ncasual street and documentary shooter",
+     "location": "Melbourne, Victoria",
+     "followers": 274,
+     "following": 207,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Sep 18 00:25:45 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "jora.com",
+         "expanded_url": "http://jora.com",
+         "indices": [
+          13,
+          36
+         ],
+         "url": "https://t.co/rbpo286QUw"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "awiy1.com",
+         "expanded_url": "https://awiy1.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/m5MD3rWwid"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1988,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 412,
+     "statusesCount": 16237,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114113542916014262",
+    "url": "https://x.com/KelabangJantan/status/2114113542916014262",
+    "twitterUrl": "https://twitter.com/KelabangJantan/status/2114113542916014262",
+    "text": "@bukanpamanmu Ini hukumnya legal apa ngak om?",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 696,
+    "createdAt": "Sat Oct 24 21:55:21 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "KelabangJantan",
+     "url": "https://x.com/KelabangJantan",
+     "twitterUrl": "https://twitter.com/KelabangJantan",
+     "id": "561209870",
+     "name": "murloc?",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1959982210955800576/8K-yNriI_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/561209870/1756152682",
+     "description": "morloc",
+     "location": "Kuta, Indonesia",
+     "followers": 106,
+     "following": 1059,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Apr 23 15:08:15 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 20371,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1926,
+     "statusesCount": 8116,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114168427913113982",
+    "url": "https://x.com/bukanpamanmu/status/2114168427913113982",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114168427913113982",
+    "text": "@KelabangJantan kalo mau di usut hukum yg kek gitu sulit sih",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 533,
+    "createdAt": "Sun Oct 25 01:33:27 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114113542916014262",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "561209870",
+    "inReplyToUsername": "KelabangJantan",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "561209870",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "murloc?",
+       "screen_name": "KelabangJantan"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114076377154506756",
+    "url": "https://x.com/ZacharyIndy/status/2114076377154506756",
+    "twitterUrl": "https://twitter.com/ZacharyIndy/status/2114076377154506756",
+    "text": "@bukanpamanmu He's actually violated GPL-3 \n\nonly after NotProton complaining did RC put the attribution\n\nalso, instead of working on \"forked\" feature, he was just clone and alter everything labelled Notproton\n\nthats not how OSS works\n\nsimply unethical and disgusting",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 12,
+    "quoteCount": 0,
+    "viewCount": 1245,
+    "createdAt": "Sat Oct 24 19:27:40 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 3,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ZacharyIndy",
+     "url": "https://x.com/ZacharyIndy",
+     "twitterUrl": "https://twitter.com/ZacharyIndy",
+     "id": "852928428",
+     "name": "Zachary Indy",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1302589681867997184/Gac6f0j1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/852928428/1599396536",
+     "description": "Pro Bono Publicieo",
+     "location": "",
+     "followers": 120,
+     "following": 144,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Sep 29 14:02:09 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13921,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 793,
+     "statusesCount": 11853,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114168067664257187",
+    "url": "https://x.com/bukanpamanmu/status/2114168067664257187",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114168067664257187",
+    "text": "@ZacharyIndy and he proud of that",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 817,
+    "createdAt": "Sun Oct 25 01:32:01 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114076377154506756",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "852928428",
+    "inReplyToUsername": "ZacharyIndy",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "852928428",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "Zachary Indy",
+       "screen_name": "ZacharyIndy"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114634000929284459",
+    "url": "https://x.com/wahyu_rc/status/2114634000929284459",
+    "twitterUrl": "https://twitter.com/wahyu_rc/status/2114634000929284459",
+    "text": "@bukanpamanmu @ZacharyIndy NPD final boss, hahah\n\nya mau gimana, namanya juga influencer, dia malah senang dapat engagement dari kasus ini",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 23,
+    "createdAt": "Mon Oct 26 08:23:28 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114168067664257187",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "wahyu_rc",
+     "url": "https://x.com/wahyu_rc",
+     "twitterUrl": "https://twitter.com/wahyu_rc",
+     "id": "503100045",
+     "name": "d1vine.var ¦ On-chain Research",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2103613324139372546/q62B1ZoM_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/503100045/1790459938",
+     "description": "On-chain research; alpha token & project worth investment 💎 \n\ncurrently building  --70%-- 👇🏻",
+     "location": "Indonesia",
+     "followers": 601,
+     "following": 1297,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Feb 25 14:42:07 +0000 2012",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "wahyurc.github.io/easykripto/",
+         "expanded_url": "https://wahyurc.github.io/easykripto/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/aDwxzo1jmw"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1678,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 184,
+     "statusesCount": 1937,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2119055101700780535"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      },
+      {
+       "id_str": "852928428",
+       "indices": [
+        14,
+        26
+       ],
+       "name": "Zachary Indy",
+       "screen_name": "ZacharyIndy"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114643397613072849",
+    "url": "https://x.com/ZacharyIndy/status/2114643397613072849",
+    "twitterUrl": "https://twitter.com/ZacharyIndy/status/2114643397613072849",
+    "text": "@wahyu_rc @bukanpamanmu so ironic wasn't it? \n\nhe often softly criticize The Sawit guy ..\nbut he himself is being and acting like him \nwhether he realize it or not",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 18,
+    "createdAt": "Mon Oct 26 09:00:48 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114634000929284459",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "503100045",
+    "inReplyToUsername": "wahyu_rc",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ZacharyIndy",
+     "url": "https://x.com/ZacharyIndy",
+     "twitterUrl": "https://twitter.com/ZacharyIndy",
+     "id": "852928428",
+     "name": "Zachary Indy",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1302589681867997184/Gac6f0j1_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/852928428/1599396536",
+     "description": "Pro Bono Publicieo",
+     "location": "",
+     "followers": 120,
+     "following": 144,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Sep 29 14:02:09 +0000 2012",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13921,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 793,
+     "statusesCount": 11853,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "503100045",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "d1vine.var ¦ On-chain Research",
+       "screen_name": "wahyu_rc"
+      },
+      {
+       "id_str": "70912579",
+       "indices": [
+        10,
+        23
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114054836413190627",
+    "url": "https://x.com/derymars/status/2114054836413190627",
+    "twitterUrl": "https://twitter.com/derymars/status/2114054836413190627",
+    "text": "@bukanpamanmu gue narik open API untuk project non komersil aja etikanya kudu izin dulu wkwkwk\n\nasal trabas trobos aje sihh",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 887,
+    "createdAt": "Sat Oct 24 18:02:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "derymars",
+     "url": "https://x.com/derymars",
+     "twitterUrl": "https://twitter.com/derymars",
+     "id": "4652969478",
+     "name": "derymars",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2099882609195257856/nH22HucI_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/4652969478/1767604528",
+     "description": "BD guy @gmgnai 🐊\nPartnerships / KOLs / Trenches/ Cashback upgrade — DMs open\nex @nearprotocol @auroraisnear @archwayHQ\nViews are my own",
+     "location": "Singapore",
+     "followers": 5852,
+     "following": 5998,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Dec 26 03:58:09 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "t.me/dery_gmgn",
+         "expanded_url": "https://t.me/dery_gmgn",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/cRQvBrDOn7"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8444,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 325,
+     "statusesCount": 4474,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2117166771639865344/wWSHWa1i_bigger.jpg"
+       },
+       "description": "GMGN.Ai",
+       "url": {
+        "url": "https://twitter.com/gmgnai",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118251101367492976"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114166647372320861",
+    "url": "https://x.com/bukanpamanmu/status/2114166647372320861",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114166647372320861",
+    "text": "@derymars maklum bukan tech bro kali makanya gk tau ginian",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 444,
+    "createdAt": "Sun Oct 25 01:26:22 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114054836413190627",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "4652969478",
+    "inReplyToUsername": "derymars",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "4652969478",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "derymars",
+       "screen_name": "derymars"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114033386583159123",
+    "url": "https://x.com/orpheuskaze/status/2114033386583159123",
+    "twitterUrl": "https://twitter.com/orpheuskaze/status/2114033386583159123",
+    "text": "@bukanpamanmu This is how you forked btw\n\nDi repo hrsnya ads kliatan forked from bukan overclaim https://t.co/vl2RoQMZeX",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 1193,
+    "createdAt": "Sat Oct 24 16:36:50 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orpheuskaze",
+     "url": "https://x.com/orpheuskaze",
+     "twitterUrl": "https://twitter.com/orpheuskaze",
+     "id": "1915345296017727488",
+     "name": "orpheuzkaze | Crypto & AI",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081239137693396992/WvRAAZ-d_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1915345296017727488/1758366201",
+     "description": "CRYPTO & AI enthusiast. Admin : @StressCapitals !\n\nTeam : @lilstarrrs @ChogNFT BD : @4uaicrypto\n\nPrev : @KHUGAverse, @playSparkball @capricorn_tech",
+     "location": "",
+     "followers": 22283,
+     "following": 5675,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Apr 24 10:01:30 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "orpheuzkaze-portfolio.vercel.app",
+         "expanded_url": "https://orpheuzkaze-portfolio.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/vOYvaKURCw"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26213,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1953,
+     "statusesCount": 31648,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2079654135805153280/yNam7CTg_bigger.jpg"
+       },
+       "description": "Dirol",
+       "url": {
+        "url": "https://twitter.com/DirolLabsX",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2104756857831387288"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/vl2RoQMZeX",
+       "expanded_url": "https://x.com/orpheuskaze/status/2114033386583159123/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114033380199403521",
+       "indices": [
+        97,
+        120
+       ],
+       "media_key": "3_2114033380199403521",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114033380199403521"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVaOKJ4akAEmOJk.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 528,
+          "w": 943,
+          "x": 0,
+          "y": 1220
+         },
+         {
+          "h": 943,
+          "w": 943,
+          "x": 0,
+          "y": 1013
+         },
+         {
+          "h": 1075,
+          "w": 943,
+          "x": 0,
+          "y": 947
+         },
+         {
+          "h": 1886,
+          "w": 943,
+          "x": 0,
+          "y": 162
+         },
+         {
+          "h": 2048,
+          "w": 943,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2048,
+        "width": 943
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 943
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 553
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 313
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/vl2RoQMZeX"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/vl2RoQMZeX",
+       "expanded_url": "https://x.com/orpheuskaze/status/2114033386583159123/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114033380199403521",
+       "indices": [
+        97,
+        120
+       ],
+       "media_key": "3_2114033380199403521",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114033380199403521"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVaOKJ4akAEmOJk.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 528,
+          "w": 943,
+          "x": 0,
+          "y": 1220
+         },
+         {
+          "h": 943,
+          "w": 943,
+          "x": 0,
+          "y": 1013
+         },
+         {
+          "h": 1075,
+          "w": 943,
+          "x": 0,
+          "y": 947
+         },
+         {
+          "h": 1886,
+          "w": 943,
+          "x": 0,
+          "y": 162
+         },
+         {
+          "h": 2048,
+          "w": 943,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 2048,
+        "width": 943
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 943
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 553
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 313
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/vl2RoQMZeX"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114166948984656311",
+    "url": "https://x.com/bukanpamanmu/status/2114166948984656311",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114166948984656311",
+    "text": "@orpheuskaze klo fork yg beneran muncul kok disini https://t.co/erLuwS4DZ7",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 533,
+    "createdAt": "Sun Oct 25 01:27:34 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114033386583159123",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "1915345296017727488",
+    "inReplyToUsername": "orpheuskaze",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/erLuwS4DZ7",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2114166948984656311/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114166940663263232",
+       "indices": [
+        51,
+        74
+       ],
+       "media_key": "3_2114166940663263232",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114166940663263232"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVcHoZYbsAAt0wh.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 72,
+          "w": 129,
+          "x": 68,
+          "y": 0
+         },
+         {
+          "h": 72,
+          "w": 72,
+          "x": 96,
+          "y": 0
+         },
+         {
+          "h": 72,
+          "w": 63,
+          "x": 101,
+          "y": 0
+         },
+         {
+          "h": 72,
+          "w": 36,
+          "x": 114,
+          "y": 0
+         },
+         {
+          "h": 72,
+          "w": 252,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 72,
+        "width": 252
+       },
+       "sizes": {
+        "large": {
+         "h": 72,
+         "resize": "fit",
+         "w": 252
+        },
+        "medium": {
+         "h": 72,
+         "resize": "fit",
+         "w": 252
+        },
+        "small": {
+         "h": 72,
+         "resize": "fit",
+         "w": 252
+        },
+        "thumb": {
+         "h": 72,
+         "resize": "crop",
+         "w": 72
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/erLuwS4DZ7"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/erLuwS4DZ7",
+       "expanded_url": "https://x.com/bukanpamanmu/status/2114166948984656311/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2114166940663263232",
+       "indices": [
+        51,
+        74
+       ],
+       "media_key": "3_2114166940663263232",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114166940663263232"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVcHoZYbsAAt0wh.png",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 72,
+          "w": 129,
+          "x": 68,
+          "y": 0
+         },
+         {
+          "h": 72,
+          "w": 72,
+          "x": 96,
+          "y": 0
+         },
+         {
+          "h": 72,
+          "w": 63,
+          "x": 101,
+          "y": 0
+         },
+         {
+          "h": 72,
+          "w": 36,
+          "x": 114,
+          "y": 0
+         },
+         {
+          "h": 72,
+          "w": 252,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 72,
+        "width": 252
+       },
+       "sizes": {
+        "large": {
+         "h": 72,
+         "resize": "fit",
+         "w": 252
+        },
+        "medium": {
+         "h": 72,
+         "resize": "fit",
+         "w": 252
+        },
+        "small": {
+         "h": 72,
+         "resize": "fit",
+         "w": 252
+        },
+        "thumb": {
+         "h": 72,
+         "resize": "crop",
+         "w": 72
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/erLuwS4DZ7"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114244534603514221",
+    "url": "https://x.com/orpheuskaze/status/2114244534603514221",
+    "twitterUrl": "https://twitter.com/orpheuskaze/status/2114244534603514221",
+    "text": "@bukanpamanmu Betul pnya ku jg muncul paman",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 99,
+    "createdAt": "Sun Oct 25 06:35:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114166948984656311",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "orpheuskaze",
+     "url": "https://x.com/orpheuskaze",
+     "twitterUrl": "https://twitter.com/orpheuskaze",
+     "id": "1915345296017727488",
+     "name": "orpheuzkaze | Crypto & AI",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2081239137693396992/WvRAAZ-d_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1915345296017727488/1758366201",
+     "description": "CRYPTO & AI enthusiast. Admin : @StressCapitals !\n\nTeam : @lilstarrrs @ChogNFT BD : @4uaicrypto\n\nPrev : @KHUGAverse, @playSparkball @capricorn_tech",
+     "location": "",
+     "followers": 22283,
+     "following": 5675,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Thu Apr 24 10:01:30 +0000 2025",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "orpheuzkaze-portfolio.vercel.app",
+         "expanded_url": "https://orpheuzkaze-portfolio.vercel.app/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/vOYvaKURCw"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 26213,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 1953,
+     "statusesCount": 31648,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2079654135805153280/yNam7CTg_bigger.jpg"
+       },
+       "description": "Dirol",
+       "url": {
+        "url": "https://twitter.com/DirolLabsX",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2104756857831387288"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114254419479191702",
+    "url": "https://x.com/bukanpamanmu/status/2114254419479191702",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114254419479191702",
+    "text": "@orpheuskaze iya, cukup itu sih, gk perlu lah sampai shoutout gimana 😌\n\nemg uda ada fitur nya di github hahaha",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 92,
+    "createdAt": "Sun Oct 25 07:15:09 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114244534603514221",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "1915345296017727488",
+    "inReplyToUsername": "orpheuskaze",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1915345296017727488",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "orpheuzkaze | Crypto & AI",
+       "screen_name": "orpheuskaze"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114025306319421687",
+    "url": "https://x.com/0xkotaromiyabi/status/2114025306319421687",
+    "twitterUrl": "https://twitter.com/0xkotaromiyabi/status/2114025306319421687",
+    "text": "@bukanpamanmu nge-fork juga ada etikanya...",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1069,
+    "createdAt": "Sat Oct 24 16:04:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "0xkotaromiyabi",
+     "url": "https://x.com/0xkotaromiyabi",
+     "twitterUrl": "https://twitter.com/0xkotaromiyabi",
+     "id": "1814490368882462720",
+     "name": "kotarominami",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2035356052737413120/ELpKLNRj_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1814490368882462720/1781839348",
+     "description": "SF (science fiction) Reader || Mythologist, Folklorist & urban legend || AI trainer || Loverpudlian || Dreamer || Fucker",
+     "location": "Era Terra",
+     "followers": 2729,
+     "following": 2152,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat Jul 20 02:39:59 +0000 2024",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "kotarominami.xyz",
+         "expanded_url": "https://kotarominami.xyz/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/v6e2WVOQiX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 207,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 2440,
+     "statusesCount": 15821,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114166666078945506",
+    "url": "https://x.com/bukanpamanmu/status/2114166666078945506",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114166666078945506",
+    "text": "@0xkotaromiyabi yesss",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 474,
+    "createdAt": "Sun Oct 25 01:26:27 +0000 2026",
+    "lang": "und",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114025306319421687",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "1814490368882462720",
+    "inReplyToUsername": "0xkotaromiyabi",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1814490368882462720",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "kotarominami",
+       "screen_name": "0xkotaromiyabi"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114018255832797257",
+    "url": "https://x.com/bakwanlover/status/2114018255832797257",
+    "twitterUrl": "https://twitter.com/bakwanlover/status/2114018255832797257",
+    "text": "@bukanpamanmu Baca lisensi project yang di fork aja sih. Ga bisa disamaratakan juga, kan beda2 lisensinya.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1218,
+    "createdAt": "Sat Oct 24 15:36:43 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bakwanlover",
+     "url": "https://x.com/bakwanlover",
+     "twitterUrl": "https://twitter.com/bakwanlover",
+     "id": "1504844760946995200",
+     "name": "King Bakwan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1731479480202661889/O229OQVW_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1504844760946995200/1701597365",
+     "description": "",
+     "location": "",
+     "followers": 42,
+     "following": 121,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Mar 18 15:39:00 +0000 2022",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 261,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 323,
+     "statusesCount": 8634,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114031127812087910",
+    "url": "https://x.com/bukanpamanmu/status/2114031127812087910",
+    "twitterUrl": "https://twitter.com/bukanpamanmu/status/2114031127812087910",
+    "text": "@bakwanlover mungkin beliau basicna bukan dev jadi gk tau etikanya..",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1124,
+    "createdAt": "Sat Oct 24 16:27:52 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114018255832797257",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "1504844760946995200",
+    "inReplyToUsername": "bakwanlover",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "bukanpamanmu",
+     "url": "https://x.com/bukanpamanmu",
+     "twitterUrl": "https://twitter.com/bukanpamanmu",
+     "id": "70912579",
+     "name": "pamanberuang 🇮🇩",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1692110235836854272/941N8Hs8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/70912579/1736472971",
+     "description": "Bitcoiner since block 605,052.\nDeFi systems & structured yield.\nFull Stack Software Engineer.\nTech Nerd.",
+     "location": "Desolate #328",
+     "followers": 17859,
+     "following": 3282,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 02 08:05:08 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "pamanberuang.com",
+         "expanded_url": "https://pamanberuang.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/MVEyrgepGN"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4542,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 6445,
+     "statusesCount": 42212,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2120750940676579440"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1504844760946995200",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "King Bakwan",
+       "screen_name": "bakwanlover"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114008651413553201",
+    "url": "https://x.com/OfficialArk17/status/2114008651413553201",
+    "twitterUrl": "https://twitter.com/OfficialArk17/status/2114008651413553201",
+    "text": "@bukanpamanmu $UTCC @UtopianContrib Dev is Doxxed building his own Browser. Tech is Works!",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 43,
+    "createdAt": "Sat Oct 24 14:58:33 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114000870572716435",
+    "conversationId": "2114000870572716435",
+    "inReplyToUserId": "70912579",
+    "inReplyToUsername": "bukanpamanmu",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "OfficialArk17",
+     "url": "https://x.com/OfficialArk17",
+     "twitterUrl": "https://twitter.com/OfficialArk17",
+     "id": "1725442390285328384",
+     "name": "OfficialArk17",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1779151807698345984/jS8mQTRA_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 130,
+     "following": 1834,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Fri Nov 17 09:15:16 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 48977,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 40,
+     "statusesCount": 10287,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2111312313412452683"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "symbols": [
+      {
+       "indices": [
+        14,
+        19
+       ],
+       "text": "UTCC"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "70912579",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "pamanberuang 🇮🇩",
+       "screen_name": "bukanpamanmu"
+      },
+      {
+       "id_str": "1971598558609772544",
+       "indices": [
+        20,
+        35
+       ],
+       "name": "Utopian Contributors",
+       "screen_name": "UtopianContrib"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-GahV__10LAAIAAAF8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUNFZFZvQm5NNXJRU1IxV2ppb2FtdkZUSFZjSFhVeWJFRjBkV0VuRE5SdkJCQjFXMXhEMFdnQzJIVmNJKzkwYmNYNGRWdVNIaGxzeDVoMVlWZGlZR25IVEhWYm1TZkNia0VZZFZ3aW4vSm9nb3gxV2h0REZXd0QzSFZkbHNLa1hZZWdkVndpWnkxcFIxeDFXY0pkaFduR1RIVml3YTRkYVlXc2RXYlJjTWx0UjVSMVhyM0FaV3ZGeEhWY0hZYWViZ09JZFYxY3hWZHRnbGgxV2pCd3hXNkJtSFZhMVE2QlcwQVFkVjA0ejFWcUJiUjFZdVBkZFdqSFJIVmVudjg1YlVXVWRWd2RKTkJ1UXJSMVcvVTJIMjNGY0hWaE8vYVJhTUkwZFZ2eWNVOW9RWFIxWENMTnMyc0c0SFZhaHJFZ2EwZU1kVnl1dm90b0JveDFXZDZyL200QXhIVmNIbzRZYUViYz0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

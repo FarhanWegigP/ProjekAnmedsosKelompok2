@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2116947098843369744",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2116947098843369744",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:53:37Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "2463884612",
+    "name": "pid",
+    "userName": "pidname_",
+    "location": "Indonesia,Central Java",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 1229,
+    "following": 2598,
+    "favouritesCount": 2478,
+    "statusesCount": 3108,
+    "mediaCount": 26,
+    "createdAt": "2014-04-26T01:18:45.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/2463884612/1726653493",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1854523795459198977/kJ6KOaHt_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhRTI3K2MxSy9vbVRRQUFBPT0="
+ }
+}

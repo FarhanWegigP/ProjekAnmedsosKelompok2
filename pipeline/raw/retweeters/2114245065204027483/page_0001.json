@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114245065204027483",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114245065204027483",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:38:01Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1204204915230269440",
+    "name": "dr bayu",
+    "userName": "hbaBayu1",
+    "location": "",
+    "url": "",
+    "description": "hamba ALLAH",
+    "protected": false,
+    "verified": false,
+    "followers": 342,
+    "following": 4211,
+    "favouritesCount": 127355,
+    "statusesCount": 56728,
+    "mediaCount": 167,
+    "createdAt": "2019-12-10T01:03:30.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/1204204915230269440/1584681864",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1552433844808470528/3nNLKVhH_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJic204bXlpZUNYbHpRQUFBPT0="
+ }
+}

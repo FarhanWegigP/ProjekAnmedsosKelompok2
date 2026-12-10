@@ -1,0 +1,613 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114234145736196601",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114234145736196601",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T13:59:55Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114234145736196601",
+    "url": "https://x.com/gading_coder/status/2114234145736196601",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114234145736196601",
+    "text": "oh god, gw kecanduan sama harness engineering.\n\nternyata belajar trik2 babysitting LLM ini seru ya.",
+    "source": "",
+    "retweetCount": 12,
+    "replyCount": 4,
+    "likeCount": 354,
+    "quoteCount": 1,
+    "viewCount": 15930,
+    "createdAt": "Sun Oct 25 05:54:35 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 189,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114234145736196601",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8514,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23166,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1610,
+     "statusesCount": 17557,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114275555835351183",
+    "url": "https://x.com/jekeityplg/status/2114275555835351183",
+    "twitterUrl": "https://twitter.com/jekeityplg/status/2114275555835351183",
+    "text": "@gading_coder yang dilakuin lu apa aja bang sama herness ?",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 2069,
+    "createdAt": "Sun Oct 25 08:39:08 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114234145736196601",
+    "conversationId": "2114234145736196601",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "jekeityplg",
+     "url": "https://x.com/jekeityplg",
+     "twitterUrl": "https://twitter.com/jekeityplg",
+     "id": "3228128833",
+     "name": "Fariz ファリズ🌊 🍋💚",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1757217580308369408/PpRWAd-0_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3228128833/1723429797",
+     "description": "BackEnd Engineer at RAKUS Co., Ltd 🇯🇵🇮🇩| Sendenbuin Indonesia Aki-chan 🍋💛 | Hira power @hd_vinii 💚 | LinQ @arimura_minami 🌊 |Yuna Ebichu🤎｜#超ときめき",
+     "location": "インドネシア🇮🇩",
+     "followers": 1220,
+     "following": 5802,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed May 27 10:01:56 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "skilldeck.me/fariz",
+         "expanded_url": "http://skilldeck.me/fariz",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/R0cSogv74I"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 136043,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 3589,
+     "statusesCount": 81661,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1665051403939905537"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114329467925774383",
+    "url": "https://x.com/gading_coder/status/2114329467925774383",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114329467925774383",
+    "text": "@jekeityplg banyak, misal:\ngmn cara handle tool output biar ga context choking, gmn jaga prompt caching, gmn caranya harness bisa deteksi/negur LLM ketika dia stuck ngeloop, gimana harness ngehandle LLM halu dalam tool calling, gmn harness bisa dpt feedback dr LLM nya itu sendiri, gitu2 haha",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 18,
+    "quoteCount": 2,
+    "viewCount": 1442,
+    "createdAt": "Sun Oct 25 12:13:22 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 20,
+    "isReply": true,
+    "inReplyToId": "2114275555835351183",
+    "conversationId": "2114234145736196601",
+    "inReplyToUserId": "3228128833",
+    "inReplyToUsername": "jekeityplg",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8514,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23166,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1610,
+     "statusesCount": 17557,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3228128833",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Fariz ファリズ🌊 🍋💚",
+       "screen_name": "jekeityplg"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114236065582326103",
+    "url": "https://x.com/agro5d/status/2114236065582326103",
+    "twitterUrl": "https://twitter.com/agro5d/status/2114236065582326103",
+    "text": "@gading_coder Sharing2 🤣\nKayanya emang bottleneck saat ini harness kalo mau achieve 100% autonomy",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 2402,
+    "createdAt": "Sun Oct 25 06:02:13 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114234145736196601",
+    "conversationId": "2114234145736196601",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "agro5d",
+     "url": "https://x.com/agro5d",
+     "twitterUrl": "https://twitter.com/agro5d",
+     "id": "3287501",
+     "name": "R 🦇🔊",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1855541682961600512/twF8BBPV_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3287501/1732349004",
+     "description": "Software engineer 🇮🇩🇯🇵🇸🇬/Inventor with 5 🇯🇵 patents/founded several startups/📷️ a7iv/FAA private pilot🛫",
+     "location": "",
+     "followers": 1178,
+     "following": 5187,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Apr 03 05:02:24 +0000 2007",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4964,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 664,
+     "statusesCount": 3337,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1915809731270304096"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114244947922870635",
+    "url": "https://x.com/gading_coder/status/2114244947922870635",
+    "twitterUrl": "https://twitter.com/gading_coder/status/2114244947922870635",
+    "text": "@agro5d banyak pak, entah berapa biji yang ga terdokumentasi. kapan2 tak bikin blog wkwk\n\nseringnya selagi ngedevelop, kayak sambilan konsultasi/belajar gitu ke Claudenya:\n- \"bagusnya triknya gimana?\"\n- \"coba propose arsitektur terbaik menurut lu untuk case ini\"",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 25,
+    "quoteCount": 1,
+    "viewCount": 4043,
+    "createdAt": "Sun Oct 25 06:37:31 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 8,
+    "isReply": true,
+    "inReplyToId": "2114236065582326103",
+    "conversationId": "2114234145736196601",
+    "inReplyToUserId": "3287501",
+    "inReplyToUsername": "agro5d",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "gading_coder",
+     "url": "https://x.com/gading_coder",
+     "twitterUrl": "https://twitter.com/gading_coder",
+     "id": "1058332716209340416",
+     "name": "Gading ᵍⁿ | Indie Dev 👻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+     "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+     "location": "Blockchain Universe",
+     "followers": 8514,
+     "following": 881,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nouride.com",
+         "expanded_url": "http://nouride.com",
+         "indices": [
+          44,
+          67
+         ],
+         "url": "https://t.co/5gzSx01QJg"
+        },
+        {
+         "display_url": "pod.nouverse.tech",
+         "expanded_url": "http://pod.nouverse.tech",
+         "indices": [
+          68,
+          91
+         ],
+         "url": "https://t.co/JS1BJS2qOY"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "gading.dev",
+         "expanded_url": "https://gading.dev",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OVUqpLnrGZ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 23166,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1610,
+     "statusesCount": 17557,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2117629619159593281"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3287501",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "R 🦇🔊",
+       "screen_name": "agro5d"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114251547454681441",
+    "url": "https://x.com/agro5d/status/2114251547454681441",
+    "twitterUrl": "https://twitter.com/agro5d/status/2114251547454681441",
+    "text": "@gading_coder Mantepp ditunggu postingannya 🫡",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1051,
+    "createdAt": "Sun Oct 25 07:03:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114244947922870635",
+    "conversationId": "2114234145736196601",
+    "inReplyToUserId": "1058332716209340416",
+    "inReplyToUsername": "gading_coder",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "agro5d",
+     "url": "https://x.com/agro5d",
+     "twitterUrl": "https://twitter.com/agro5d",
+     "id": "3287501",
+     "name": "R 🦇🔊",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1855541682961600512/twF8BBPV_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3287501/1732349004",
+     "description": "Software engineer 🇮🇩🇯🇵🇸🇬/Inventor with 5 🇯🇵 patents/founded several startups/📷️ a7iv/FAA private pilot🛫",
+     "location": "",
+     "followers": 1178,
+     "following": 5187,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Apr 03 05:02:24 +0000 2007",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 4964,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 664,
+     "statusesCount": 3337,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1915809731270304096"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1058332716209340416",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Gading ᵍⁿ | Indie Dev 👻",
+       "screen_name": "gading_coder"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAqDLZ__98LAAIAAABcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFZZFYwWi8vRnFoVngxWFZKU2oyekZoSFZkcWFvYmJrSThkVjA2VUVSdGhheDFYUk1EOG00SDVIVmViY3VuYlFDOD0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

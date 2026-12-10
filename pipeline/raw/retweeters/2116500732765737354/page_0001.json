@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2116500732765737354",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2116500732765737354",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:39:24Z",
+  "n_items": 2
+ },
+ "response": {
+  "users": [
+   {
+    "id": "143336797",
+    "name": "✊️Bilhasry 🇮🇩 🇵🇸 🇲🇾",
+    "userName": "bilhasry",
+    "location": "Wilayah Persekutuan Kuala Lump",
+    "url": "",
+    "description": "Thinking .... 📷🏕⚾️💻",
+    "protected": false,
+    "verified": false,
+    "followers": 666,
+    "following": 737,
+    "favouritesCount": 8829,
+    "statusesCount": 22506,
+    "mediaCount": 334,
+    "createdAt": "2010-05-13T05:51:35.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/143336797/1756479930",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1986307891859759110/wL2GH_Ec_normal.jpg",
+    "canDm": false
+   },
+   {
+    "id": "2210127728",
+    "name": "Bhaskara",
+    "userName": "askaraaaaaaaaa",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 89,
+    "following": 385,
+    "favouritesCount": 9090,
+    "statusesCount": 9886,
+    "mediaCount": 177,
+    "createdAt": "2013-11-23T06:28:39.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/2210127728/1789886574",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2104045546579415040/20Lca623_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhV3BvS1lzTyt0bVRRQUFBPT0="
+ }
+}

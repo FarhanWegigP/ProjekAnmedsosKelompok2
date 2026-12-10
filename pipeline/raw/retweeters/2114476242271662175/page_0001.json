@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114476242271662175",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114476242271662175",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:45:16Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1480117699107713024",
+    "name": "Zkfdpf",
+    "userName": "Kalelfarrel97",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 197,
+    "following": 2068,
+    "favouritesCount": 150974,
+    "statusesCount": 105906,
+    "mediaCount": 6,
+    "createdAt": "2022-01-09T10:02:22.000000Z",
+    "coverPicture": "",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2055979964424658944/b_G6Y0_j_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiZWp2dmZsNFNwbHpRQUFBPT0="
+ }
+}

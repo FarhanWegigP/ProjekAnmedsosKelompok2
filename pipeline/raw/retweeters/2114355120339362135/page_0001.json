@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114355120339362135",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114355120339362135",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:25:56Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "1420615691695132684",
+    "name": "becamotorsby",
+    "userName": "becamotorsby",
+    "location": "",
+    "url": "",
+    "description": "",
+    "protected": false,
+    "verified": false,
+    "followers": 17,
+    "following": 102,
+    "favouritesCount": 3541,
+    "statusesCount": 14508,
+    "mediaCount": 51,
+    "createdAt": "2021-07-29T05:22:46.000000Z",
+    "coverPicture": "",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1758349696316362752/S9bWo7m5_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJiNnNhelFrK0tmbHpRQUFBPT0="
+ }
+}

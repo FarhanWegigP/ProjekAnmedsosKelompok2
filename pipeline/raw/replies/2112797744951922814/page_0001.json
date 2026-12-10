@@ -1,0 +1,412 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2112797744951922814",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2112797744951922814",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T02:09:04Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2112734042231906525",
+    "url": "https://x.com/raymondchins/status/2112734042231906525",
+    "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+    "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+    "source": "",
+    "retweetCount": 41,
+    "replyCount": 157,
+    "likeCount": 578,
+    "quoteCount": 129,
+    "viewCount": 322211,
+    "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 470,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2112734042231906525",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "raymondchins",
+     "url": "https://x.com/raymondchins",
+     "twitterUrl": "https://twitter.com/raymondchins",
+     "id": "3021558506",
+     "name": "Raymond Chin",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+     "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+     "location": "",
+     "followers": 75024,
+     "following": 71,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "genesis.ceo",
+         "expanded_url": "http://genesis.ceo",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/WodhkSPBdY"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 80,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 52,
+     "statusesCount": 534,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "bridgeplay.dev",
+       "expanded_url": "https://bridgeplay.dev",
+       "indices": [
+        135,
+        158
+       ],
+       "url": "https://t.co/6e4PKi8fDN"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2112797744951922814",
+    "url": "https://x.com/rendyznta/status/2112797744951922814",
+    "twitterUrl": "https://twitter.com/rendyznta/status/2112797744951922814",
+    "text": "@raymondchins nice work, tp overclaim &amp; misleading kaya:\n\n \"gw open source gratis\" padahal itu kewajiban krn original work pake GPL 3 yg wajib open source utk derivatif work \n\njalan native, padahal it runs on top of translation layer dan ga recompile the game to run natively on mac os",
+    "source": "",
+    "retweetCount": 10,
+    "replyCount": 1,
+    "likeCount": 396,
+    "quoteCount": 0,
+    "viewCount": 27469,
+    "createdAt": "Wed Oct 21 06:46:50 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 13,
+    "isReply": true,
+    "inReplyToId": "2112734042231906525",
+    "conversationId": "2112734042231906525",
+    "inReplyToUserId": "3021558506",
+    "inReplyToUsername": "raymondchins",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "rendyznta",
+     "url": "https://x.com/rendyznta",
+     "twitterUrl": "https://twitter.com/rendyznta",
+     "id": "1408845941604454400",
+     "name": "Rendy A.",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057667493301485568/cE9c2BHb_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1408845941604454400/1759218370",
+     "description": "Software Engineer at @bytedance",
+     "location": "Jakarta Capital Region",
+     "followers": 142,
+     "following": 407,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 26 17:53:59 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 29781,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 518,
+     "statusesCount": 5642,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2118711189719126109"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3021558506",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113661275003932824",
+    "url": "https://x.com/jengkolsifu/status/2113661275003932824",
+    "twitterUrl": "https://twitter.com/jengkolsifu/status/2113661275003932824",
+    "text": "@rendyznta @raymondchins https://t.co/znJv7rCHNm",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1879,
+    "createdAt": "Fri Oct 23 15:58:12 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 1,
+    "isReply": true,
+    "inReplyToId": "2112797744951922814",
+    "conversationId": "2112734042231906525",
+    "inReplyToUserId": "1408845941604454400",
+    "inReplyToUsername": "rendyznta",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "jengkolsifu",
+     "url": "https://x.com/jengkolsifu",
+     "twitterUrl": "https://twitter.com/jengkolsifu",
+     "id": "1886734920028205056",
+     "name": "Kesambet San",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1886735036655001600/_54LRTFI_normal.png",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 37,
+     "following": 6,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Feb 04 11:14:21 +0000 2025",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 17171,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 790,
+     "statusesCount": 11924,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/znJv7rCHNm",
+       "expanded_url": "https://x.com/jengkolsifu/status/2113661275003932824/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113661266086813696",
+       "indices": [
+        25,
+        48
+       ],
+       "media_key": "16_2113661266086813696",
+       "media_results": {
+        "result": {
+         "media_key": "16_2113661266086813696"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HVU7uQybYAAqCcy.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 370,
+        "width": 480
+       },
+       "sizes": {
+        "large": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "medium": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "small": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/znJv7rCHNm",
+       "video_info": {
+        "aspect_ratio": [
+         48,
+         37
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HVU7uQybYAAqCcy.mp4"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/znJv7rCHNm",
+       "expanded_url": "https://x.com/jengkolsifu/status/2113661275003932824/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2113661266086813696",
+       "indices": [
+        25,
+        48
+       ],
+       "media_key": "16_2113661266086813696",
+       "media_results": {
+        "result": {
+         "media_key": "16_2113661266086813696"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/tweet_video_thumb/HVU7uQybYAAqCcy.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 370,
+        "width": 480
+       },
+       "sizes": {
+        "large": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "medium": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "small": {
+         "h": 370,
+         "resize": "fit",
+         "w": 480
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "animated_gif",
+       "url": "https://t.co/znJv7rCHNm",
+       "video_info": {
+        "aspect_ratio": [
+         48,
+         37
+        ],
+        "variants": [
+         {
+          "bitrate": 0,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/tweet_video/HVU7uQybYAAqCcy.mp4"
+         }
+        ]
+       }
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1408845941604454400",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Rendy A.",
+       "screen_name": "rendyznta"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        11,
+        24
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-HV9Z__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFZUdTdJQnZRbUIxU0tscmVHeEIrSFZId2F1d2JvTjA9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

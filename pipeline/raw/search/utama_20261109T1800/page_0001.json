@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "kind": "search",
+  "job_id": "utama_20261109T1800",
+  "label": "utama",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "(bridgeplay OR notproton OR \"raymond chin\" OR raymondchins) since_time:1794222000 until_time:1794243600",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T06:15:59Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2119802303641420098",
+    "url": "https://x.com/scottjohnson/status/2119802303641420098",
+    "twitterUrl": "https://twitter.com/scottjohnson/status/2119802303641420098",
+    "text": "@Shmwil Playing both on my M3 with Bridgeplay. It’s awesome.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 22,
+    "createdAt": "Mon Nov 09 14:40:27 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2119610368695935354",
+    "conversationId": "2119598999338623220",
+    "displayTextRange": [
+     8,
+     60
+    ],
+    "inReplyToUserId": "166644140",
+    "inReplyToUsername": "Shmwil",
+    "author": {
+     "type": "user",
+     "userName": "scottjohnson",
+     "url": "https://x.com/scottjohnson",
+     "twitterUrl": "https://twitter.com/scottjohnson",
+     "id": "761290",
+     "name": "Scott Johnson",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1753973204580786176/SxTiShcd_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/761290/1692819197",
+     "description": "",
+     "location": "A very strange place.",
+     "followers": 47490,
+     "following": 1594,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Fri Feb 09 20:41:46 +0000 2007",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 37109,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 24290,
+     "statusesCount": 172851,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2116576920502681803"
+     ],
+     "profile_bio": {
+      "description": "Posting comics daily on https://t.co/OgM0thj7X6\n\nRecording podcasts daily on https://t.co/juuwsXgyRr",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "newduck.com",
+          "expanded_url": "http://newduck.com",
+          "indices": [
+           24,
+           47
+          ],
+          "url": "https://t.co/OgM0thj7X6"
+         },
+         {
+          "display_url": "frogpants.com",
+          "expanded_url": "http://frogpants.com",
+          "indices": [
+           77,
+           100
+          ],
+          "url": "https://t.co/juuwsXgyRr"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "frogpants.com",
+          "expanded_url": "http://frogpants.com",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/juuwsXgyRr"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "166644140",
+       "indices": [
+        0,
+        7
+       ],
+       "name": "Jack The Ripper aka (the lochness monster)",
+       "screen_name": "Shmwil"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHWsM9saaAUIKAAIdawz2xpoBQgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb7_cJgAnEAoABh1vv9wl_9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRhd3oyeHBvQlFnPT0AAA"
+ }
+}

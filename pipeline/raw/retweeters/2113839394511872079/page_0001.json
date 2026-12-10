@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2113839394511872079",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2113839394511872079",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:35:08Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "2101518134603894784",
+    "name": "Sif Noiraeth",
+    "userName": "SifNoiraeth",
+    "location": "beep boop",
+    "url": "",
+    "description": "sleeb",
+    "protected": false,
+    "verified": false,
+    "followers": 6,
+    "following": 40,
+    "favouritesCount": 174,
+    "statusesCount": 138,
+    "mediaCount": 28,
+    "createdAt": "2026-09-20T03:46:15.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/2101518134603894784/1789876530",
+    "profilePicture": "https://pbs.twimg.com/profile_images/2101518319421648896/R7l5c_W4_normal.jpg",
+    "canDm": false
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhOHpPK1lvZURobGpRQUFBPT0="
+ }
+}

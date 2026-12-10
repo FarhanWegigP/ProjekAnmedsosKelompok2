@@ -1,0 +1,707 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113922760749584747",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113922760749584747",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:47:09Z",
+  "n_items": 6
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113853435615551894",
+    "url": "https://x.com/turfaul/status/2113853435615551894",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113853435615551894",
+    "text": "Tldr keributan\n\n- Raymond Chin nge-fork sebuah project bernama NotProton yang \"enables Steam Play experience on Mac\" dan ngenamin Bridgeplay\n\n- NotProton requires Crossover (berbayar) untuk bisa jalan\n\n- Bridgeplay modifies agar cukup pakai Wine yang gratis\n\n- Developer NotProton bitter karena Bridgeplay gak punya keyakinan/value yang sama dengan dia\n\n- NotProton pakai license GPL3. Jadi gak ada masalah license sebenernya\n\nCMIIW\n\nI think banyak yang kontra Raymond Chin just because he's Raymond Chin wkwk (dan lawannya bule)",
+    "source": "",
+    "retweetCount": 33,
+    "replyCount": 34,
+    "likeCount": 289,
+    "quoteCount": 19,
+    "viewCount": 92476,
+    "createdAt": "Sat Oct 24 04:41:47 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 97,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322222,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+      "location": "",
+      "followers": 75020,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "genesis.ceo",
+          "expanded_url": "http://genesis.ceo",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/WodhkSPBdY"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113907123403039129",
+    "url": "https://x.com/ardhiaww/status/2113907123403039129",
+    "twitterUrl": "https://twitter.com/ardhiaww/status/2113907123403039129",
+    "text": "@turfaul ada yg bisa jelasin ke non tech",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 735,
+    "createdAt": "Sat Oct 24 08:15:07 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113853435615551894",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "298805140",
+    "inReplyToUsername": "turfaul",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ardhiaww",
+     "url": "https://x.com/ardhiaww",
+     "twitterUrl": "https://twitter.com/ardhiaww",
+     "id": "1234831993591853057",
+     "name": "jobseeker belajar finance,ai & politics",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1956297064851365890/M8HOHWMl_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1234831993591853057/1711815095",
+     "description": "College Student 22",
+     "location": "",
+     "followers": 215,
+     "following": 793,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Mar 03 13:25:28 +0000 2020",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 166669,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 78,
+     "statusesCount": 2490,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "298805140",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113922760749584747",
+    "url": "https://x.com/arieagung/status/2113922760749584747",
+    "twitterUrl": "https://twitter.com/arieagung/status/2113922760749584747",
+    "text": "@ardhiaww @turfaul Misal A bikin motor yg cuma bisa jalan kalau pakai Shell. Isi lisensi desain motornya itu bilang orang lain bebas copy n modif.\n\nSi RC ambil desain motornya trus modif biar motornya bs jalan pk air.\n\nSi A gk terima, dia pengen motor yg dibikin pk desain dia itu tetep pake Shell.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 118,
+    "createdAt": "Sat Oct 24 09:17:15 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113907123403039129",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1234831993591853057",
+    "inReplyToUsername": "ardhiaww",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "arieagung",
+     "url": "https://x.com/arieagung",
+     "twitterUrl": "https://twitter.com/arieagung",
+     "id": "1069029215155048448",
+     "name": "Arie Agung",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1842093295465615360/ETTk1xdz_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1069029215155048448/1725754588",
+     "description": "Old-school dev, now enjoying vibe coding | Data miner & Digital Hoarder.\n\nhttps://t.co/PQ9wjMKAjt",
+     "location": "Bandung",
+     "followers": 3365,
+     "following": 4755,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Dec 02 00:43:21 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "shop.kreasi.biz.id",
+         "expanded_url": "https://shop.kreasi.biz.id",
+         "indices": [
+          74,
+          97
+         ],
+         "url": "https://t.co/PQ9wjMKAjt"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "marketoptix.com",
+         "expanded_url": "https://marketoptix.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OXXz5cI4zK"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2072,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 500,
+     "statusesCount": 8160,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1234831993591853057",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "jobseeker belajar finance,ai & politics",
+       "screen_name": "ardhiaww"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113924811282170349",
+    "url": "https://x.com/abuaali__/status/2113924811282170349",
+    "twitterUrl": "https://twitter.com/abuaali__/status/2113924811282170349",
+    "text": "@arieagung @ardhiaww @turfaul Ada detail yang kurang.\n\nSi A mengharuskan pakai \"Shell\" karena \"Shell\" itu kontributor terbesar di ekosistem tsb.\n\nSi B yang membuang keharusan tsb, si A marah krn dianggap tidak memberi nilai tambahan dan tidak menghormati \"Shell\" sbg kontributor besar ekosistem tsb.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 64,
+    "createdAt": "Sat Oct 24 09:25:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113922760749584747",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1069029215155048448",
+    "inReplyToUsername": "arieagung",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "abuaali__",
+     "url": "https://x.com/abuaali__",
+     "twitterUrl": "https://twitter.com/abuaali__",
+     "id": "1664929334782726145",
+     "name": "Fulan",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2053307498548039680/bNsw5aMH_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 4,
+     "following": 103,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 03 09:38:21 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3511,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 21,
+     "statusesCount": 878,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1069029215155048448",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Arie Agung",
+       "screen_name": "arieagung"
+      },
+      {
+       "id_str": "1234831993591853057",
+       "indices": [
+        11,
+        20
+       ],
+       "name": "jobseeker belajar finance,ai & politics",
+       "screen_name": "ardhiaww"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        21,
+        29
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113923459504128052",
+    "url": "https://x.com/arieagung/status/2113923459504128052",
+    "twitterUrl": "https://twitter.com/arieagung/status/2113923459504128052",
+    "text": "@ardhiaww @turfaul Dr sisi lisensi si RC dan siapa pun berhak untuk copy n modif rancangan motornya.\n\nTp si RC dianggap gk beretika krn dia bikin post \"sekarang kamu bisa jalanin motor pake air secara gratis\".\n\nSi A khawatir nanti Shell bangkrut n gk bs produksi oli bagus lagi.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 77,
+    "createdAt": "Sat Oct 24 09:20:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113922760749584747",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1069029215155048448",
+    "inReplyToUsername": "arieagung",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "arieagung",
+     "url": "https://x.com/arieagung",
+     "twitterUrl": "https://twitter.com/arieagung",
+     "id": "1069029215155048448",
+     "name": "Arie Agung",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1842093295465615360/ETTk1xdz_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1069029215155048448/1725754588",
+     "description": "Old-school dev, now enjoying vibe coding | Data miner & Digital Hoarder.\n\nhttps://t.co/PQ9wjMKAjt",
+     "location": "Bandung",
+     "followers": 3365,
+     "following": 4755,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Dec 02 00:43:21 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "shop.kreasi.biz.id",
+         "expanded_url": "https://shop.kreasi.biz.id",
+         "indices": [
+          74,
+          97
+         ],
+         "url": "https://t.co/PQ9wjMKAjt"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "marketoptix.com",
+         "expanded_url": "https://marketoptix.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/OXXz5cI4zK"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2072,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 500,
+     "statusesCount": 8160,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1234831993591853057",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "jobseeker belajar finance,ai & politics",
+       "screen_name": "ardhiaww"
+      },
+      {
+       "id_str": "298805140",
+       "indices": [
+        10,
+        18
+       ],
+       "name": "dokter turfa",
+       "screen_name": "turfaul"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113924722736132194",
+    "url": "https://x.com/turfaul/status/2113924722736132194",
+    "twitterUrl": "https://twitter.com/turfaul/status/2113924722736132194",
+    "text": "@arieagung @ardhiaww Mungkin ada tambahan konteks:\n\nShell itu yang banyak kontribusi untuk sistem pemurnian air. \nKalau Shell bangkrut, bisa jadi ketersediaan air yang bisa dipakai berkurang atau hilang.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 62,
+    "createdAt": "Sat Oct 24 09:25:03 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113923459504128052",
+    "conversationId": "2113853435615551894",
+    "inReplyToUserId": "1069029215155048448",
+    "inReplyToUsername": "arieagung",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "turfaul",
+     "url": "https://x.com/turfaul",
+     "twitterUrl": "https://twitter.com/turfaul",
+     "id": "298805140",
+     "name": "dokter turfa",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2094296796411711488/Py2ILI8q_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/298805140/1614523640",
+     "description": "Software engineer. Tweets are personal and do not express the views or opinions of Kementerian Kehutanan.",
+     "location": "Sumedang, Jawa Barat",
+     "followers": 1044,
+     "following": 648,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sat May 14 23:57:44 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "turfa.id",
+         "expanded_url": "https://turfa.id/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/wPsM7iC5aX"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 505,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1261,
+     "statusesCount": 23010,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1812448132707270893"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1069029215155048448",
+       "indices": [
+        0,
+        10
+       ],
+       "name": "Arie Agung",
+       "screen_name": "arieagung"
+      },
+      {
+       "id_str": "1234831993591853057",
+       "indices": [
+        11,
+        20
+       ],
+       "name": "jobseeker belajar finance,ai & politics",
+       "screen_name": "ardhiaww"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-5Qjg__9ULAAIAAABcRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFZZFZpbU5CUmVSYXgxV0cxUXFteUdaSFZYcWdBRWFvWllkVml0VjFKcHdZaDFXSzJweVc4SHRIVllxTDdZYndEUT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

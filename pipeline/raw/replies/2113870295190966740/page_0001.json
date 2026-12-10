@@ -1,0 +1,597 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113870295190966740",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113870295190966740",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:06:40Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113870295190966740",
+    "url": "https://x.com/ImBIOS_Dev/status/2113870295190966740",
+    "twitterUrl": "https://twitter.com/ImBIOS_Dev/status/2113870295190966740",
+    "text": "Bro forgot something.\n\nOSS is mainly 2 reasons: belief (e.g. Linux) or marketing (e.g. Supabase).\n\nClosed-source is default.\n\nMAINTAINING OSS IS HARDER THAN CLOSED-SOURCE. I ALSO DON'T HAVE TIME FOR THAT LOW QUALITY ISSUE/PR.",
+    "source": "",
+    "retweetCount": 2,
+    "replyCount": 1,
+    "likeCount": 18,
+    "quoteCount": 1,
+    "viewCount": 2010,
+    "createdAt": "Sat Oct 24 05:48:46 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 3,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113870295190966740",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ImBIOS_Dev",
+     "url": "https://x.com/ImBIOS_Dev",
+     "twitterUrl": "https://twitter.com/ImBIOS_Dev",
+     "id": "944110752385732608",
+     "name": "ImBIOS ✨| imbios.dev",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1643087995652968449/AXU0-qBh_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/944110752385732608/1781875912",
+     "description": "Building beautiful software.",
+     "location": "Indonesia",
+     "followers": 363,
+     "following": 1517,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 22 07:41:58 +0000 2017",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "imbios.dev",
+         "expanded_url": "https://imbios.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/HS2QBEXhTT"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2680,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 283,
+     "statusesCount": 1629,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2113515494842274180"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113833086337331610",
+     "url": "https://x.com/gading_coder/status/2113833086337331610",
+     "twitterUrl": "https://twitter.com/gading_coder/status/2113833086337331610",
+     "text": "alasan gw ga mau open source https://t.co/fmU0jlpsoo utk sementara waktu, sampe boxnya udah ready di distribusi. https://t.co/dmXmfphc88",
+     "source": "",
+     "retweetCount": 3,
+     "replyCount": 6,
+     "likeCount": 83,
+     "quoteCount": 4,
+     "viewCount": 9404,
+     "createdAt": "Sat Oct 24 03:20:55 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 17,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113833086337331610",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "gading_coder",
+      "url": "https://x.com/gading_coder",
+      "twitterUrl": "https://twitter.com/gading_coder",
+      "id": "1058332716209340416",
+      "name": "Gading ᵍⁿ | Indie Dev 👻",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2120945162436354048/10gPK5_K_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1058332716209340416/1784482934",
+      "description": "👨‍💻 Battle-Tested Developer\n🛠️ Bootstrapper https://t.co/5gzSx01QJg https://t.co/JS1BJS2qOY",
+      "location": "Blockchain Universe",
+      "followers": 8507,
+      "following": 881,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Fri Nov 02 12:19:17 +0000 2018",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "nouride.com",
+          "expanded_url": "http://nouride.com",
+          "indices": [
+           44,
+           67
+          ],
+          "url": "https://t.co/5gzSx01QJg"
+         },
+         {
+          "display_url": "pod.nouverse.tech",
+          "expanded_url": "http://pod.nouverse.tech",
+          "indices": [
+           68,
+           91
+          ],
+          "url": "https://t.co/JS1BJS2qOY"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "gading.dev",
+          "expanded_url": "https://gading.dev",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/OVUqpLnrGZ"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 23156,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1609,
+      "statusesCount": 17556,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2117629619159593281"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/dmXmfphc88",
+        "expanded_url": "https://x.com/gading_coder/status/2113833086337331610/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 42,
+            "w": 42,
+            "x": 549,
+            "y": 22
+           },
+           {
+            "h": 42,
+            "w": 42,
+            "x": 549,
+            "y": 611
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 41,
+            "w": 41,
+            "x": 539,
+            "y": 21
+           },
+           {
+            "h": 41,
+            "w": 41,
+            "x": 539,
+            "y": 600
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 42,
+            "w": 42,
+            "x": 549,
+            "y": 22
+           },
+           {
+            "h": 42,
+            "w": 42,
+            "x": 549,
+            "y": 611
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 23,
+            "w": 23,
+            "x": 305,
+            "y": 12
+           },
+           {
+            "h": 23,
+            "w": 23,
+            "x": 305,
+            "y": 340
+           }
+          ]
+         }
+        },
+        "id_str": "2113833075247575040",
+        "indices": [
+         113,
+         136
+        ],
+        "media_key": "3_2113833075247575040",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113833075247575040"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXX-3yacAAB40J.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 660,
+           "w": 1179,
+           "x": 0,
+           "y": 372
+          },
+          {
+           "h": 1179,
+           "w": 1179,
+           "x": 0,
+           "y": 42
+          },
+          {
+           "h": 1221,
+           "w": 1071,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1221,
+           "w": 611,
+           "x": 91,
+           "y": 0
+          },
+          {
+           "h": 1221,
+           "w": 1179,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1221,
+         "width": 1179
+        },
+        "sizes": {
+         "large": {
+          "h": 1221,
+          "resize": "fit",
+          "w": 1179
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 1159
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 657
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/dmXmfphc88"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/dmXmfphc88",
+        "expanded_url": "https://x.com/gading_coder/status/2113833086337331610/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 42,
+            "w": 42,
+            "x": 549,
+            "y": 22
+           },
+           {
+            "h": 42,
+            "w": 42,
+            "x": 549,
+            "y": 611
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 41,
+            "w": 41,
+            "x": 539,
+            "y": 21
+           },
+           {
+            "h": 41,
+            "w": 41,
+            "x": 539,
+            "y": 600
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 42,
+            "w": 42,
+            "x": 549,
+            "y": 22
+           },
+           {
+            "h": 42,
+            "w": 42,
+            "x": 549,
+            "y": 611
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 23,
+            "w": 23,
+            "x": 305,
+            "y": 12
+           },
+           {
+            "h": 23,
+            "w": 23,
+            "x": 305,
+            "y": 340
+           }
+          ]
+         }
+        },
+        "id_str": "2113833075247575040",
+        "indices": [
+         113,
+         136
+        ],
+        "media_key": "3_2113833075247575040",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113833075247575040"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVXX-3yacAAB40J.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 660,
+           "w": 1179,
+           "x": 0,
+           "y": 372
+          },
+          {
+           "h": 1179,
+           "w": 1179,
+           "x": 0,
+           "y": 42
+          },
+          {
+           "h": 1221,
+           "w": 1071,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 1221,
+           "w": 611,
+           "x": 91,
+           "y": 0
+          },
+          {
+           "h": 1221,
+           "w": 1179,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 1221,
+         "width": 1179
+        },
+        "sizes": {
+         "large": {
+          "h": 1221,
+          "resize": "fit",
+          "w": 1179
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 1159
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 657
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/dmXmfphc88"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "nouride.com",
+        "expanded_url": "https://nouride.com",
+        "indices": [
+         29,
+         52
+        ],
+        "url": "https://t.co/fmU0jlpsoo"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": true,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113870299632734578",
+    "url": "https://x.com/ImBIOS_Dev/status/2113870299632734578",
+    "twitterUrl": "https://twitter.com/ImBIOS_Dev/status/2113870299632734578",
+    "text": "Remember bro, what matter is  \"How many users benefitted from our work?\"\n\nBoth Linux and Supabase are trashes if no one benefitted from it. No matter their License model.\n\nDon't invest your precious calories, into negative ROI activities.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 228,
+    "createdAt": "Sat Oct 24 05:48:47 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113870295190966740",
+    "conversationId": "2113870295190966740",
+    "inReplyToUserId": "944110752385732608",
+    "inReplyToUsername": "ImBIOS_Dev",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ImBIOS_Dev",
+     "url": "https://x.com/ImBIOS_Dev",
+     "twitterUrl": "https://twitter.com/ImBIOS_Dev",
+     "id": "944110752385732608",
+     "name": "ImBIOS ✨| imbios.dev",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1643087995652968449/AXU0-qBh_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/944110752385732608/1781875912",
+     "description": "Building beautiful software.",
+     "location": "Indonesia",
+     "followers": 363,
+     "following": 1517,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Fri Dec 22 07:41:58 +0000 2017",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "imbios.dev",
+         "expanded_url": "https://imbios.dev/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/HS2QBEXhTT"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2680,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 283,
+     "statusesCount": 1629,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2113515494842274180"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW_LdbY___MLAAIAAAAwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFJZFZmblZiaHVSMUIxVitkWjIyNUZ5CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

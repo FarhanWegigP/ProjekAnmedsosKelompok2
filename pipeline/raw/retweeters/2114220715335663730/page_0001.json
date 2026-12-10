@@ -1,0 +1,40 @@
+{
+ "meta": {
+  "kind": "retweeters",
+  "job_id": "2114220715335663730",
+  "label": "",
+  "endpoint": "/twitter/tweet/retweeters",
+  "params": {
+   "tweetId": "2114220715335663730",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T07:29:50Z",
+  "n_items": 1
+ },
+ "response": {
+  "users": [
+   {
+    "id": "376013344",
+    "name": "🍉 kos an deket mercu jogja kak ☀️",
+    "userName": "xxxx_xmkpx",
+    "location": "Yogyakarta, Indonesia",
+    "url": "",
+    "description": "blasteran 🐱 + 🦇 = 🐝",
+    "protected": false,
+    "verified": false,
+    "followers": 294,
+    "following": 1178,
+    "favouritesCount": 142713,
+    "statusesCount": 103609,
+    "mediaCount": 2562,
+    "createdAt": "2011-09-19T04:32:52.000000Z",
+    "coverPicture": "https://pbs.twimg.com/profile_banners/376013344/1589091000",
+    "profilePicture": "https://pbs.twimg.com/profile_images/1262573907392921601/E1z9NqqS_normal.jpg",
+    "canDm": true
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "SEJhZ284S200SWFibHpRQUFBPT0="
+ }
+}

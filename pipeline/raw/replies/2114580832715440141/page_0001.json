@@ -1,0 +1,521 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114580832715440141",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114580832715440141",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T14:36:05Z",
+  "n_items": 2
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114580832715440141",
+    "url": "https://x.com/dhanyindraswara/status/2114580832715440141",
+    "twitterUrl": "https://twitter.com/dhanyindraswara/status/2114580832715440141",
+    "text": "Tidak salah tapi gateli saja 😅\nSusah kasi tau nya.\n\nBaik, sekarang  aku kembali bekerja saja.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 941,
+    "createdAt": "Mon Oct 26 04:52:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114580832715440141",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "dhanyindraswara",
+     "url": "https://x.com/dhanyindraswara",
+     "twitterUrl": "https://twitter.com/dhanyindraswara",
+     "id": "97832742",
+     "name": "Dhany",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1993915948827602944/RDnit6J0_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/97832742/1764221593",
+     "description": "8+ years tech professional navigating data, corporate life, and fatherhood in real life.\n\nhttps://t.co/PxM9YIQ8Y9",
+     "location": "Jakarta Selatan, DKI Jakarta",
+     "followers": 12601,
+     "following": 6591,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Dec 19 05:46:56 +0000 2009",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "learn.insyntive.com",
+         "expanded_url": "http://learn.insyntive.com",
+         "indices": [
+          90,
+          113
+         ],
+         "url": "https://t.co/PxM9YIQ8Y9"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "learn.insyntive.com",
+         "expanded_url": "https://learn.insyntive.com/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/TwsJI1Etn9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 33320,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 4138,
+     "statusesCount": 59566,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1811390693291782567"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {},
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2114578254824882662",
+     "url": "https://x.com/boedyirh/status/2114578254824882662",
+     "twitterUrl": "https://twitter.com/boedyirh/status/2114578254824882662",
+     "text": "Nasib pengembang Opensource https://t.co/IKrBcHL9gQ",
+     "source": "",
+     "retweetCount": 1,
+     "replyCount": 2,
+     "likeCount": 5,
+     "quoteCount": 1,
+     "viewCount": 1134,
+     "createdAt": "Mon Oct 26 04:41:57 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 0,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2114578254824882662",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "boedyirh",
+      "url": "https://x.com/boedyirh",
+      "twitterUrl": "https://twitter.com/boedyirh",
+      "id": "197771656",
+      "name": "Boedy Irhadtanto",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1343734654004674560/NG8L4p86_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/197771656/1610860557",
+      "description": "Current Focus : Dad of two. He, Him.\nPosting yg receh receh saja.\nTenaga Pengajar",
+      "location": "Bojonegoro, Indonesia",
+      "followers": 407,
+      "following": 1005,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sat Oct 02 12:15:43 +0000 2010",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 13548,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 315,
+      "statusesCount": 2571,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "1897031823722713519"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/IKrBcHL9gQ",
+        "expanded_url": "https://x.com/boedyirh/status/2114578254824882662/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 51,
+            "w": 51,
+            "x": 68,
+            "y": 55
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 51,
+            "w": 51,
+            "x": 68,
+            "y": 55
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 51,
+            "w": 51,
+            "x": 68,
+            "y": 55
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 51,
+            "w": 51,
+            "x": 68,
+            "y": 55
+           }
+          ]
+         }
+        },
+        "id_str": "2114578222524588032",
+        "indices": [
+         28,
+         51
+        ],
+        "media_key": "3_2114578222524588032",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114578222524588032"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVh9sJta4AAYfDE.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 375,
+           "w": 670,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 423,
+           "w": 423,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 423,
+           "w": 371,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 423,
+           "w": 212,
+           "x": 78,
+           "y": 0
+          },
+          {
+           "h": 423,
+           "w": 670,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 423,
+         "width": 670
+        },
+        "sizes": {
+         "large": {
+          "h": 423,
+          "resize": "fit",
+          "w": 670
+         },
+         "medium": {
+          "h": 423,
+          "resize": "fit",
+          "w": 670
+         },
+         "small": {
+          "h": 423,
+          "resize": "fit",
+          "w": 670
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/IKrBcHL9gQ"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/IKrBcHL9gQ",
+        "expanded_url": "https://x.com/boedyirh/status/2114578254824882662/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 51,
+            "w": 51,
+            "x": 68,
+            "y": 55
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 51,
+            "w": 51,
+            "x": 68,
+            "y": 55
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 51,
+            "w": 51,
+            "x": 68,
+            "y": 55
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 51,
+            "w": 51,
+            "x": 68,
+            "y": 55
+           }
+          ]
+         }
+        },
+        "id_str": "2114578222524588032",
+        "indices": [
+         28,
+         51
+        ],
+        "media_key": "3_2114578222524588032",
+        "media_results": {
+         "result": {
+          "media_key": "3_2114578222524588032"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVh9sJta4AAYfDE.png",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 375,
+           "w": 670,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 423,
+           "w": 423,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 423,
+           "w": 371,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 423,
+           "w": 212,
+           "x": 78,
+           "y": 0
+          },
+          {
+           "h": 423,
+           "w": 670,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 423,
+         "width": 670
+        },
+        "sizes": {
+         "large": {
+          "h": 423,
+          "resize": "fit",
+          "w": 670
+         },
+         "medium": {
+          "h": 423,
+          "resize": "fit",
+          "w": 670
+         },
+         "small": {
+          "h": 423,
+          "resize": "fit",
+          "w": 670
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/IKrBcHL9gQ"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114581383532466452",
+    "url": "https://x.com/boedyirh/status/2114581383532466452",
+    "twitterUrl": "https://twitter.com/boedyirh/status/2114581383532466452",
+    "text": "@dhanyindraswara 😃😃😃😃😃",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 47,
+    "createdAt": "Mon Oct 26 04:54:23 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114580832715440141",
+    "conversationId": "2114580832715440141",
+    "inReplyToUserId": "97832742",
+    "inReplyToUsername": "dhanyindraswara",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "boedyirh",
+     "url": "https://x.com/boedyirh",
+     "twitterUrl": "https://twitter.com/boedyirh",
+     "id": "197771656",
+     "name": "Boedy Irhadtanto",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1343734654004674560/NG8L4p86_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/197771656/1610860557",
+     "description": "Current Focus : Dad of two. He, Him.\nPosting yg receh receh saja.\nTenaga Pengajar",
+     "location": "Bojonegoro, Indonesia",
+     "followers": 407,
+     "following": 1005,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Oct 02 12:15:43 +0000 2010",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 13548,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 315,
+     "statusesCount": 2571,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1897031823722713519"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "97832742",
+       "indices": [
+        0,
+        16
+       ],
+       "name": "Dhany",
+       "screen_name": "dhanyindraswara"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAyU3n___MLAAIAAAAwRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFJZFdJQ1FsaHRSRkIxWWdCQlcyb0FOCAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

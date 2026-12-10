@@ -1,0 +1,692 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113664033580810571",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113664033580810571",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T02:10:38Z",
+  "n_items": 7
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2112734042231906525",
+    "url": "https://x.com/raymondchins/status/2112734042231906525",
+    "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+    "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+    "source": "",
+    "retweetCount": 41,
+    "replyCount": 157,
+    "likeCount": 578,
+    "quoteCount": 129,
+    "viewCount": 322211,
+    "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 470,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2112734042231906525",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "raymondchins",
+     "url": "https://x.com/raymondchins",
+     "twitterUrl": "https://twitter.com/raymondchins",
+     "id": "3021558506",
+     "name": "Raymond Chin",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+     "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+     "location": "",
+     "followers": 75024,
+     "following": 71,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "genesis.ceo",
+         "expanded_url": "http://genesis.ceo",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/WodhkSPBdY"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 80,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 52,
+     "statusesCount": 534,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "bridgeplay.dev",
+       "expanded_url": "https://bridgeplay.dev",
+       "indices": [
+        135,
+        158
+       ],
+       "url": "https://t.co/6e4PKi8fDN"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113664033580810571",
+    "url": "https://x.com/anjasnat/status/2113664033580810571",
+    "twitterUrl": "https://twitter.com/anjasnat/status/2113664033580810571",
+    "text": "@raymondchins bang lu tuh nulis open source tuh sebenernya paham ga sih maksudnya apaan:(",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 5,
+    "likeCount": 168,
+    "quoteCount": 0,
+    "viewCount": 14185,
+    "createdAt": "Fri Oct 23 16:09:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2112734042231906525",
+    "conversationId": "2112734042231906525",
+    "inReplyToUserId": "3021558506",
+    "inReplyToUsername": "raymondchins",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "anjasnat",
+     "url": "https://x.com/anjasnat",
+     "twitterUrl": "https://twitter.com/anjasnat",
+     "id": "1455308360287285253",
+     "name": "Anjas Natrium",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1493424466487300097/CQ4MV2DR_normal.jpg",
+     "coverPicture": "",
+     "description": "cek hp pacarmu pasti ada aku",
+     "location": "",
+     "followers": 5,
+     "following": 11,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Mon Nov 01 22:59:07 +0000 2021",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1781,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 87,
+     "statusesCount": 1893,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "1715556755051258322"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "3021558506",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114115014273753209",
+    "url": "https://x.com/nzai27z/status/2114115014273753209",
+    "twitterUrl": "https://twitter.com/nzai27z/status/2114115014273753209",
+    "text": "@anjasnat @raymondchins Penimpa handal",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 2,
+    "quoteCount": 0,
+    "viewCount": 365,
+    "createdAt": "Sat Oct 24 22:01:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113664033580810571",
+    "conversationId": "2112734042231906525",
+    "inReplyToUserId": "1455308360287285253",
+    "inReplyToUsername": "anjasnat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "nzai27z",
+     "url": "https://x.com/nzai27z",
+     "twitterUrl": "https://twitter.com/nzai27z",
+     "id": "1575008665761087490",
+     "name": "ns π²",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1918904236940922880/dv8I3SIZ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1575008665761087490/1746337712",
+     "description": "check my gallery https://t.co/vqXpym4kZx",
+     "location": "",
+     "followers": 1354,
+     "following": 2421,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Sep 28 06:25:09 +0000 2022",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "nasnas.ai.id",
+         "expanded_url": "https://nasnas.ai.id/",
+         "indices": [
+          17,
+          40
+         ],
+         "url": "https://t.co/vqXpym4kZx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 8055,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 745,
+     "statusesCount": 29387,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1455308360287285253",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Anjas Natrium",
+       "screen_name": "anjasnat"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        10,
+        23
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113957281364865040",
+    "url": "https://x.com/Fairushit/status/2113957281364865040",
+    "twitterUrl": "https://twitter.com/Fairushit/status/2113957281364865040",
+    "text": "@anjasnat @raymondchins 🤣",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 654,
+    "createdAt": "Sat Oct 24 11:34:25 +0000 2026",
+    "lang": "qme",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113664033580810571",
+    "conversationId": "2112734042231906525",
+    "inReplyToUserId": "1455308360287285253",
+    "inReplyToUsername": "anjasnat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "Fairushit",
+     "url": "https://x.com/Fairushit",
+     "twitterUrl": "https://twitter.com/Fairushit",
+     "id": "995583650824577024",
+     "name": "Fairus Rushit",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2102330440015327232/267Qknv8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/995583650824577024/1791940771",
+     "description": "Solo Game Developer | @sweaty_grease\n+ Currently working on Buck the Duck",
+     "location": "Indonesia",
+     "followers": 493,
+     "following": 249,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sun May 13 08:36:54 +0000 2018",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "sweatygrease.com",
+         "expanded_url": "https://sweatygrease.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/ajVGwY7zd3"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 17188,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1035,
+     "statusesCount": 11963,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1455308360287285253",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Anjas Natrium",
+       "screen_name": "anjasnat"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        10,
+        23
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113861963122151844",
+    "url": "https://x.com/taufikherjanto/status/2113861963122151844",
+    "twitterUrl": "https://twitter.com/taufikherjanto/status/2113861963122151844",
+    "text": "@anjasnat @raymondchins Vibe codingnya cuma buat re-branding, kirain rewrite, or something else — for example adding new features, bug fixing.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 1314,
+    "createdAt": "Sat Oct 24 05:15:40 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113664033580810571",
+    "conversationId": "2112734042231906525",
+    "inReplyToUserId": "1455308360287285253",
+    "inReplyToUsername": "anjasnat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "taufikherjanto",
+     "url": "https://x.com/taufikherjanto",
+     "twitterUrl": "https://twitter.com/taufikherjanto",
+     "id": "62751162",
+     "name": "Taufik Herjanto",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1714180091679490048/xyHPf_1g_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/62751162/1701659577",
+     "description": "",
+     "location": "Yogyakarta - Jakarta | ID",
+     "followers": 700,
+     "following": 641,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": false,
+     "createdAt": "Tue Aug 04 07:45:01 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "taufikherjanto.medium.com",
+         "expanded_url": "http://taufikherjanto.medium.com",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/gynkymDrFJ"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 718,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 801,
+     "statusesCount": 15098,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1455308360287285253",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Anjas Natrium",
+       "screen_name": "anjasnat"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        10,
+        23
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113818070892626305",
+    "url": "https://x.com/ginseladipura/status/2113818070892626305",
+    "twitterUrl": "https://twitter.com/ginseladipura/status/2113818070892626305",
+    "text": "@anjasnat @raymondchins Clearly not",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 1550,
+    "createdAt": "Sat Oct 24 02:21:15 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113664033580810571",
+    "conversationId": "2112734042231906525",
+    "inReplyToUserId": "1455308360287285253",
+    "inReplyToUsername": "anjasnat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "ginseladipura",
+     "url": "https://x.com/ginseladipura",
+     "twitterUrl": "https://twitter.com/ginseladipura",
+     "id": "51658188",
+     "name": "Gin",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2074530918900060160/qc61WHKi_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/51658188/1703336402",
+     "description": "Just a regular guy exploring music, crafting beats and melodies, pop songs, blending modern tools with emotional storytelling.",
+     "location": "Jakarta - Jogja - Jakarta",
+     "followers": 770,
+     "following": 393,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun Jun 28 05:18:23 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "on.soundcloud.com/yq972Q1eDSjVvJ…",
+         "expanded_url": "https://on.soundcloud.com/yq972Q1eDSjVvJlm45",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/aFxAElhWYs"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 17272,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 609,
+     "statusesCount": 10514,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2087776735177892018"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1455308360287285253",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Anjas Natrium",
+       "screen_name": "anjasnat"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        10,
+        23
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113805076473221146",
+    "url": "https://x.com/__gimmelatte/status/2113805076473221146",
+    "twitterUrl": "https://twitter.com/__gimmelatte/status/2113805076473221146",
+    "text": "@anjasnat @raymondchins gapaham lah dia, org itu full slop. gak ada code yg dia tulis, isinya vibes code",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 23,
+    "quoteCount": 0,
+    "viewCount": 1786,
+    "createdAt": "Sat Oct 24 01:29:37 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113664033580810571",
+    "conversationId": "2112734042231906525",
+    "inReplyToUserId": "1455308360287285253",
+    "inReplyToUsername": "anjasnat",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "__gimmelatte",
+     "url": "https://x.com/__gimmelatte",
+     "twitterUrl": "https://twitter.com/__gimmelatte",
+     "id": "2055663012376428544",
+     "name": "📚🎮🧑‍💻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101272929845882881/ih4ge26R_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "127.0.0.1",
+     "followers": 4,
+     "following": 16,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat May 16 14:54:14 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1665,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 30,
+     "statusesCount": 1012,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2107893624432414880"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1455308360287285253",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Anjas Natrium",
+       "screen_name": "anjasnat"
+      },
+      {
+       "id_str": "3021558506",
+       "indices": [
+        10,
+        23
+       ],
+       "name": "Raymond Chin",
+       "screen_name": "raymondchins"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-HtCy__8ELAAIAAABoRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFjZFZ0aG5pQnRnZVIxVjhrRjRHeEdrSFZXK2hJT2FrQm9kVmNwV0ExdEJnUjFWUGoxb0dvRkxIVlpJOG5vYWNCQWRVZkJxN0J1ZzNRPT0IAAMAAAACCwAEAAAABkJvdHRvbQAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

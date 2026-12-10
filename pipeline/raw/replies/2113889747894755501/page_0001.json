@@ -1,0 +1,639 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113889747894755501",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113889747894755501",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T11:36:33Z",
+  "n_items": 4
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113877668408000891",
+    "url": "https://x.com/huben92/status/2113877668408000891",
+    "twitterUrl": "https://twitter.com/huben92/status/2113877668408000891",
+    "text": "Kalo aku sih mengartikan ini sebagai ambil plek ketiplek.\n\nContoh edb, itu postgres tapi dengan tambahan value yg emang solve problem, everybody happy. Tapi kalo ada orang fork pg terus ganti nama doang jd bangjodb misal, akan lain ceritanya https://t.co/no8qLewDdL",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 40,
+    "createdAt": "Sat Oct 24 06:18:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113877668408000891",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "huben92",
+     "url": "https://x.com/huben92",
+     "twitterUrl": "https://twitter.com/huben92",
+     "id": "61998229",
+     "name": "skadoosh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1748881214549950464/xiFyfEJG_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/61998229/1705800750",
+     "description": "To see the world, To see behind walls, To draw closer, To find each other, And to feel. That is the purpose of life",
+     "location": "Jakarta Capital Region",
+     "followers": 1986,
+     "following": 166,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Aug 01 08:57:34 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "storefront.id",
+         "expanded_url": "https://storefront.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/sGfF0psSp0"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 245,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 185,
+     "statusesCount": 2474,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/no8qLewDdL",
+       "expanded_url": "https://x.com/huben92/status/2113877668408000891/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113877661374464000",
+       "indices": [
+        242,
+        265
+       ],
+       "media_key": "3_2113877661374464000",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113877661374464000"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVYAiIDbwAAYuHN.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1043,
+          "w": 1862,
+          "x": 0,
+          "y": 25
+         },
+         {
+          "h": 1068,
+          "w": 1068,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1068,
+          "w": 937,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1068,
+          "w": 534,
+          "x": 58,
+          "y": 0
+         },
+         {
+          "h": 1068,
+          "w": 1862,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1068,
+        "width": 1862
+       },
+       "sizes": {
+        "large": {
+         "h": 1068,
+         "resize": "fit",
+         "w": 1862
+        },
+        "medium": {
+         "h": 688,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 390,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/no8qLewDdL"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/no8qLewDdL",
+       "expanded_url": "https://x.com/huben92/status/2113877668408000891/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113877661374464000",
+       "indices": [
+        242,
+        265
+       ],
+       "media_key": "3_2113877661374464000",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113877661374464000"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVYAiIDbwAAYuHN.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1043,
+          "w": 1862,
+          "x": 0,
+          "y": 25
+         },
+         {
+          "h": 1068,
+          "w": 1068,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1068,
+          "w": 937,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1068,
+          "w": 534,
+          "x": 58,
+          "y": 0
+         },
+         {
+          "h": 1068,
+          "w": 1862,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1068,
+        "width": 1862
+       },
+       "sizes": {
+        "large": {
+         "h": 1068,
+         "resize": "fit",
+         "w": 1862
+        },
+        "medium": {
+         "h": 688,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 390,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/no8qLewDdL"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113873964057723254",
+     "url": "https://x.com/__gimmelatte/status/2113873964057723254",
+     "twitterUrl": "https://twitter.com/__gimmelatte/status/2113873964057723254",
+     "text": "@huben92 @junwatu enggak kok, masalah utamanya itu emang ini slop project bisa ngancem Wine. bukan cuma soal timpa menimpa.",
+     "source": "Twitter for iPhone",
+     "retweetCount": 0,
+     "replyCount": 1,
+     "likeCount": 4,
+     "quoteCount": 1,
+     "viewCount": 187,
+     "createdAt": "Sat Oct 24 06:03:21 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 0,
+     "isReply": true,
+     "inReplyToId": "2113848301816856605",
+     "conversationId": "2113769218017792106",
+     "inReplyToUserId": "61998229",
+     "inReplyToUsername": "huben92",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "__gimmelatte",
+      "url": "https://x.com/__gimmelatte",
+      "twitterUrl": "https://twitter.com/__gimmelatte",
+      "id": "2055663012376428544",
+      "name": "📚🎮🧑‍💻",
+      "isVerified": false,
+      "isBlueVerified": false,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2101272929845882881/ih4ge26R_normal.jpg",
+      "coverPicture": "",
+      "description": "",
+      "location": "127.0.0.1",
+      "followers": 4,
+      "following": 16,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sat May 16 14:54:14 +0000 2026",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 1665,
+      "hasCustomTimelines": false,
+      "isTranslator": false,
+      "mediaCount": 30,
+      "statusesCount": 1014,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2107893624432414880"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {},
+     "place": {},
+     "entities": {
+      "user_mentions": [
+       {
+        "id_str": "61998229",
+        "indices": [
+         0,
+         8
+        ],
+        "name": "skadoosh",
+        "screen_name": "huben92"
+       },
+       {
+        "id_str": "339874062",
+        "indices": [
+         9,
+         17
+        ],
+        "name": "DΞV",
+        "screen_name": "junwatu"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113889747894755501",
+    "url": "https://x.com/__gimmelatte/status/2113889747894755501",
+    "twitterUrl": "https://twitter.com/__gimmelatte/status/2113889747894755501",
+    "text": "@huben92 lu baca dari awal enggak sampe selesai? notproton udah ngejelasin kalo fork slopnya raymond itu bisa ngancam keberlangsungannya Wine. semua fork yg pake Wine itu selalu behind codeweavers untuk versi Wine nya karna gak mau nyerang bisnisnya codeweavers",
+    "source": "Twitter for iPhone",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 14,
+    "createdAt": "Sat Oct 24 07:06:04 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113877668408000891",
+    "conversationId": "2113877668408000891",
+    "inReplyToUserId": "61998229",
+    "inReplyToUsername": "huben92",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "__gimmelatte",
+     "url": "https://x.com/__gimmelatte",
+     "twitterUrl": "https://twitter.com/__gimmelatte",
+     "id": "2055663012376428544",
+     "name": "📚🎮🧑‍💻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101272929845882881/ih4ge26R_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "127.0.0.1",
+     "followers": 4,
+     "following": 16,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat May 16 14:54:14 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1665,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 30,
+     "statusesCount": 1014,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2107893624432414880"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "61998229",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "skadoosh",
+       "screen_name": "huben92"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113891250290209067",
+    "url": "https://x.com/huben92/status/2113891250290209067",
+    "twitterUrl": "https://twitter.com/huben92/status/2113891250290209067",
+    "text": "@__gimmelatte Intro nya cuma alasan aja itu, ga mungkin lah tiba2 langsung bilang lo nyolong tanpa alasan yg jelas.\n\nIntinya lo ga bisa lah ambil punya orang lo ganti nama doang, seenganya buat nilai tambah lebih",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 12,
+    "createdAt": "Sat Oct 24 07:12:02 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113889747894755501",
+    "conversationId": "2113877668408000891",
+    "inReplyToUserId": "2055663012376428544",
+    "inReplyToUsername": "__gimmelatte",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "huben92",
+     "url": "https://x.com/huben92",
+     "twitterUrl": "https://twitter.com/huben92",
+     "id": "61998229",
+     "name": "skadoosh",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1748881214549950464/xiFyfEJG_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/61998229/1705800750",
+     "description": "To see the world, To see behind walls, To draw closer, To find each other, And to feel. That is the purpose of life",
+     "location": "Jakarta Capital Region",
+     "followers": 1986,
+     "following": 166,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Aug 01 08:57:34 +0000 2009",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "storefront.id",
+         "expanded_url": "https://storefront.id",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/sGfF0psSp0"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 245,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 185,
+     "statusesCount": 2474,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "2055663012376428544",
+       "indices": [
+        0,
+        13
+       ],
+       "name": "📚🎮🧑‍💻",
+       "screen_name": "__gimmelatte"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113892792460333374",
+    "url": "https://x.com/__gimmelatte/status/2113892792460333374",
+    "twitterUrl": "https://twitter.com/__gimmelatte/status/2113892792460333374",
+    "text": "@huben92 lu udah berapa lama sih di open source? banyak project yg kayak notproton atau fork forkan kayak gini yg ganti nama, tapi bukan itu inti permasalahannya. untuk project Wine dan codeweavers ini gak sembarangan main fork aja karna codeweavers sendiri big contributors Wine",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 8,
+    "createdAt": "Sat Oct 24 07:18:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113891250290209067",
+    "conversationId": "2113877668408000891",
+    "inReplyToUserId": "61998229",
+    "inReplyToUsername": "huben92",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "__gimmelatte",
+     "url": "https://x.com/__gimmelatte",
+     "twitterUrl": "https://twitter.com/__gimmelatte",
+     "id": "2055663012376428544",
+     "name": "📚🎮🧑‍💻",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101272929845882881/ih4ge26R_normal.jpg",
+     "coverPicture": "",
+     "description": "",
+     "location": "127.0.0.1",
+     "followers": 4,
+     "following": 16,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat May 16 14:54:14 +0000 2026",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 1665,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 30,
+     "statusesCount": 1014,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2107893624432414880"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "61998229",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "skadoosh",
+       "screen_name": "huben92"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAJO56__-kLAAIAAABIRW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFRZFZnemthMXF4S3gxV0RrdDcyMUUrSFZZQWlpUVhBWHNkVmd1R25adGdyUT09CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

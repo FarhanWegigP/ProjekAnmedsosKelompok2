@@ -1,0 +1,870 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2114406910455918879",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2114406910455918879",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T05:33:05Z",
+  "n_items": 3
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2114321375292985572",
+    "url": "https://x.com/txtpersahaman/status/2114321375292985572",
+    "twitterUrl": "https://twitter.com/txtpersahaman/status/2114321375292985572",
+    "text": "Raymond chin berhasil panen engagement dengan baik\n\npromosi produknya sukses\n\ntapi tapi siapa yang beli mac buat ngegame? https://t.co/rXhS6BHxBs",
+    "source": "",
+    "retweetCount": 9,
+    "replyCount": 11,
+    "likeCount": 155,
+    "quoteCount": 6,
+    "viewCount": 28167,
+    "createdAt": "Sun Oct 25 11:41:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 39,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114321375292985572",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "txtpersahaman",
+     "url": "https://x.com/txtpersahaman",
+     "twitterUrl": "https://twitter.com/txtpersahaman",
+     "id": "1132503272072212480",
+     "name": "Txt dari Saham",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2039334948008845312/85aJXMJO_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1132503272072212480/1775050628",
+     "description": "mau kaya dari saham",
+     "location": "",
+     "followers": 10798,
+     "following": 4625,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Sun May 26 04:26:35 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 71477,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1885,
+     "statusesCount": 14495,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/rXhS6BHxBs",
+       "expanded_url": "https://x.com/txtpersahaman/status/2114321375292985572/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 103,
+           "w": 103,
+           "x": 21,
+           "y": 45
+          },
+          {
+           "h": 425,
+           "w": 425,
+           "x": 419,
+           "y": 1401
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 60,
+           "w": 60,
+           "x": 12,
+           "y": 26
+          },
+          {
+           "h": 249,
+           "w": 249,
+           "x": 245,
+           "y": 821
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 168,
+           "w": 168,
+           "x": 35,
+           "y": 74
+          },
+          {
+           "h": 690,
+           "w": 690,
+           "x": 680,
+           "y": 2272
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 34,
+           "w": 34,
+           "x": 7,
+           "y": 15
+          },
+          {
+           "h": 141,
+           "w": 141,
+           "x": 139,
+           "y": 465
+          }
+         ]
+        }
+       },
+       "id_str": "2114321361833517056",
+       "indices": [
+        122,
+        145
+       ],
+       "media_key": "3_2114321361833517056",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114321361833517056"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVeUE5EbYAAcZhT.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1058,
+          "w": 1890,
+          "x": 0,
+          "y": 1546
+         },
+         {
+          "h": 1890,
+          "w": 1890,
+          "x": 0,
+          "y": 1130
+         },
+         {
+          "h": 2155,
+          "w": 1890,
+          "x": 0,
+          "y": 998
+         },
+         {
+          "h": 3320,
+          "w": 1660,
+          "x": 230,
+          "y": 0
+         },
+         {
+          "h": 3320,
+          "w": 1890,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 3320,
+        "width": 1890
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1166
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 683
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 387
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/rXhS6BHxBs"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "display_url": "pic.x.com/rXhS6BHxBs",
+       "expanded_url": "https://x.com/txtpersahaman/status/2114321375292985572/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": [
+          {
+           "h": 103,
+           "w": 103,
+           "x": 21,
+           "y": 45
+          },
+          {
+           "h": 425,
+           "w": 425,
+           "x": 419,
+           "y": 1401
+          }
+         ]
+        },
+        "medium": {
+         "faces": [
+          {
+           "h": 60,
+           "w": 60,
+           "x": 12,
+           "y": 26
+          },
+          {
+           "h": 249,
+           "w": 249,
+           "x": 245,
+           "y": 821
+          }
+         ]
+        },
+        "orig": {
+         "faces": [
+          {
+           "h": 168,
+           "w": 168,
+           "x": 35,
+           "y": 74
+          },
+          {
+           "h": 690,
+           "w": 690,
+           "x": 680,
+           "y": 2272
+          }
+         ]
+        },
+        "small": {
+         "faces": [
+          {
+           "h": 34,
+           "w": 34,
+           "x": 7,
+           "y": 15
+          },
+          {
+           "h": 141,
+           "w": 141,
+           "x": 139,
+           "y": 465
+          }
+         ]
+        }
+       },
+       "id_str": "2114321361833517056",
+       "indices": [
+        122,
+        145
+       ],
+       "media_key": "3_2114321361833517056",
+       "media_results": {
+        "result": {
+         "media_key": "3_2114321361833517056"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVeUE5EbYAAcZhT.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 1058,
+          "w": 1890,
+          "x": 0,
+          "y": 1546
+         },
+         {
+          "h": 1890,
+          "w": 1890,
+          "x": 0,
+          "y": 1130
+         },
+         {
+          "h": 2155,
+          "w": 1890,
+          "x": 0,
+          "y": 998
+         },
+         {
+          "h": 3320,
+          "w": 1660,
+          "x": 230,
+          "y": 0
+         },
+         {
+          "h": 3320,
+          "w": 1890,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 3320,
+        "width": 1890
+       },
+       "sizes": {
+        "large": {
+         "h": 2048,
+         "resize": "fit",
+         "w": 1166
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 683
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 387
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/rXhS6BHxBs"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113946530847535549",
+     "url": "https://x.com/txtpersahaman/status/2113946530847535549",
+     "twitterUrl": "https://twitter.com/txtpersahaman/status/2113946530847535549",
+     "text": "raymond chin lagi panen hujatan dari komunitas techbro gara-gara proyek bridgeplay yang dia klaim sebagai ai os\n\nmasalah bermula pas anak-anak developer ngecek repo github miliknya dan nemu kodenya plek ketiplek sama proyek bikinan notprotonnot\n\nbukan cuma perkara forking biasa, dia dituding nge-clone proyek terus nyuruh ai nimpah semua branding pengembang aslinya tanpa atribusi awal\n\nklaim built by me langsung rontok pas issue nomor 79 meledak di github dan nunjukin jejak pergantian lisensi yang baru ditambahin belakangan\n\nsecara hukum lisensi open source emang abu-abu buat dipidana, tapi comot mentah karya orang terus digratisin tanpa kontribusi balik jelas bikin komunitas di internet geram\n\nnetizen manfaatin isu ini dengan ngaitin citra dia yang selama ini getol ngomongin soal integritas dan keadilan pemerintah indo",
+     "source": "",
+     "retweetCount": 65,
+     "replyCount": 40,
+     "likeCount": 658,
+     "quoteCount": 11,
+     "viewCount": 207966,
+     "createdAt": "Sat Oct 24 10:51:42 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 157,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113946530847535549",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "txtpersahaman",
+      "url": "https://x.com/txtpersahaman",
+      "twitterUrl": "https://twitter.com/txtpersahaman",
+      "id": "1132503272072212480",
+      "name": "Txt dari Saham",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2039334948008845312/85aJXMJO_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1132503272072212480/1775050628",
+      "description": "mau kaya dari saham",
+      "location": "",
+      "followers": 10798,
+      "following": 4625,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Sun May 26 04:26:35 +0000 2019",
+      "entities": {
+       "description": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 71477,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 1885,
+      "statusesCount": 14495,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "display_url": "pic.x.com/PYO15yuNFT",
+        "expanded_url": "https://x.com/txtpersahaman/status/2113946530847535549/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 111,
+            "w": 111,
+            "x": 83,
+            "y": 27
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 65,
+            "w": 65,
+            "x": 49,
+            "y": 15
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 123,
+            "w": 123,
+            "x": 92,
+            "y": 30
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 37,
+            "w": 37,
+            "x": 27,
+            "y": 9
+           }
+          ]
+         }
+        },
+        "id_str": "2113946509805064192",
+        "indices": [
+         280,
+         303
+        ],
+        "media_key": "3_2113946509805064192",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113946509805064192"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVY_JocbkAAc3W7.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 1032,
+           "w": 1843,
+           "x": 0,
+           "y": 215
+          },
+          {
+           "h": 1843,
+           "w": 1843,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 2101,
+           "w": 1843,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 2251,
+           "w": 1126,
+           "x": 56,
+           "y": 0
+          },
+          {
+           "h": 2251,
+           "w": 1843,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 2251,
+         "width": 1843
+        },
+        "sizes": {
+         "large": {
+          "h": 2048,
+          "resize": "fit",
+          "w": 1677
+         },
+         "medium": {
+          "h": 1200,
+          "resize": "fit",
+          "w": 982
+         },
+         "small": {
+          "h": 680,
+          "resize": "fit",
+          "w": 557
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/PYO15yuNFT"
+       },
+       {
+        "display_url": "pic.x.com/PYO15yuNFT",
+        "expanded_url": "https://x.com/txtpersahaman/status/2113946530847535549/photo/2",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 188,
+            "w": 188,
+            "x": 348,
+            "y": 70
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 188,
+            "w": 188,
+            "x": 348,
+            "y": 70
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 188,
+            "w": 188,
+            "x": 348,
+            "y": 70
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 183,
+            "w": 183,
+            "x": 339,
+            "y": 68
+           }
+          ]
+         }
+        },
+        "id_str": "2113946524241821696",
+        "indices": [
+         280,
+         303
+        ],
+        "media_key": "3_2113946524241821696",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113946524241821696"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVY_KeObAAAbRe4.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 390,
+           "w": 697,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 440,
+           "w": 440,
+           "x": 215,
+           "y": 0
+          },
+          {
+           "h": 440,
+           "w": 386,
+           "x": 242,
+           "y": 0
+          },
+          {
+           "h": 440,
+           "w": 220,
+           "x": 325,
+           "y": 0
+          },
+          {
+           "h": 440,
+           "w": 697,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 440,
+         "width": 697
+        },
+        "sizes": {
+         "large": {
+          "h": 440,
+          "resize": "fit",
+          "w": 697
+         },
+         "medium": {
+          "h": 440,
+          "resize": "fit",
+          "w": 697
+         },
+         "small": {
+          "h": 429,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/PYO15yuNFT"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "hashtags": [],
+      "symbols": [],
+      "urls": [],
+      "user_mentions": []
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114406910455918879",
+    "url": "https://x.com/SuhindraS37666/status/2114406910455918879",
+    "twitterUrl": "https://twitter.com/SuhindraS37666/status/2114406910455918879",
+    "text": "@txtpersahaman Minimal udah pada tau bukan dia yang buat dan gak bisa di duit in",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 5,
+    "quoteCount": 0,
+    "viewCount": 2435,
+    "createdAt": "Sun Oct 25 17:21:05 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114321375292985572",
+    "conversationId": "2114321375292985572",
+    "inReplyToUserId": "1132503272072212480",
+    "inReplyToUsername": "txtpersahaman",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "SuhindraS37666",
+     "url": "https://x.com/SuhindraS37666",
+     "twitterUrl": "https://twitter.com/SuhindraS37666",
+     "id": "1653219275388366848",
+     "name": "Suhindra",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1653219362919305216/51P4kX77_normal.png",
+     "coverPicture": "",
+     "description": "",
+     "location": "",
+     "followers": 2,
+     "following": 32,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue May 02 02:06:25 +0000 2023",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3286,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4,
+     "statusesCount": 315,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1132503272072212480",
+       "indices": [
+        0,
+        14
+       ],
+       "name": "Txt dari Saham",
+       "screen_name": "txtpersahaman"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114433857827291612",
+    "url": "https://x.com/vaaaaaalllldddd/status/2114433857827291612",
+    "twitterUrl": "https://twitter.com/vaaaaaalllldddd/status/2114433857827291612",
+    "text": "@SuhindraS37666 @txtpersahaman lah justru projek gnian ujung ujungnya ya buka kelas",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 268,
+    "createdAt": "Sun Oct 25 19:08:10 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114406910455918879",
+    "conversationId": "2114321375292985572",
+    "inReplyToUserId": "1653219275388366848",
+    "inReplyToUsername": "SuhindraS37666",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "vaaaaaalllldddd",
+     "url": "https://x.com/vaaaaaalllldddd",
+     "twitterUrl": "https://twitter.com/vaaaaaalllldddd",
+     "id": "1142236659586441233",
+     "name": "R",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2115592042265079808/NG2-74V8_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1142236659586441233/1685661230",
+     "description": "",
+     "location": "",
+     "followers": 60,
+     "following": 26,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Sat Jun 22 01:03:36 +0000 2019",
+     "entities": {
+      "description": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3484,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 618,
+     "statusesCount": 6968,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1653219275388366848",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "Suhindra",
+       "screen_name": "SuhindraS37666"
+      },
+      {
+       "id_str": "1132503272072212480",
+       "indices": [
+        16,
+        30
+       ],
+       "name": "Txt dari Saham",
+       "screen_name": "txtpersahaman"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHW-2Cgo__-kLAAIAAAA8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFNZFYrSGg2RnN4SHgxWCttUVUyc0hjSFZlVUZyTmFrT1E9CAADAAAAAgsABAAAAAZCb3R0b20AAA",
+  "status": "success",
+  "msg": "success"
+ }
+}

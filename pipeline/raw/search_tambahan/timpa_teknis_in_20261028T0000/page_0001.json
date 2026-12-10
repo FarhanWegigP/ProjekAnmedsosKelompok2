@@ -1,0 +1,111 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "timpa_teknis_in_20261028T0000",
+  "label": "timpa_teknis_in",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((nimpa OR timpa OR ditimpa OR penimpa) (github OR repo OR fork OR commit OR kode OR code OR coding OR koding OR project OR projek OR proyek) lang:in) since_time:1793120400 until_time:1793206800",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:45:37Z",
+  "n_items": 1
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2115394075411230928",
+    "url": "https://x.com/proyeklancar/status/2115394075411230928",
+    "twitterUrl": "https://twitter.com/proyeklancar/status/2115394075411230928",
+    "text": "@Gi_N0ng Kesampingkan dulu cuma kontennya.\nYg punya tanah sah sah saja dia bangun selagi itu bidang tanah dia. Mepet mepet biarin. ORANG SAH KOK SELAGI DUDUKUNG SERTIFIKAT TANPA TIMPA.",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 4422,
+    "createdAt": "Wed Oct 28 10:43:44 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115181109017497628",
+    "conversationId": "2115181109017497628",
+    "displayTextRange": [
+     9,
+     184
+    ],
+    "inReplyToUserId": "1728366309828894720",
+    "inReplyToUsername": "Gi_N0ng",
+    "author": {
+     "type": "user",
+     "userName": "proyeklancar",
+     "url": "https://x.com/proyeklancar",
+     "twitterUrl": "https://twitter.com/proyeklancar",
+     "id": "1618270871222906881",
+     "name": "Pemain Proyek Abal",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2088855416205885440/ZHmlq4hJ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1618270871222906881/1786856915",
+     "description": "",
+     "location": "Pekan Baru, Riau",
+     "followers": 38,
+     "following": 313,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Wed Jan 25 15:33:49 +0000 2023",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 685,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 457,
+     "statusesCount": 7079,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1728366309828894720",
+       "indices": [
+        0,
+        8
+       ],
+       "name": "🌹 N0ng 🌹",
+       "screen_name": "Gi_N0ng"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHVtjtCjaMNAKAAIdW2O0KNow0AAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdb_2TKsAnEAoABh1v_ZMqv9jwCwAHAAAAKEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBRWRXMk8wS05vdzBBPT0AAA"
+ }
+}

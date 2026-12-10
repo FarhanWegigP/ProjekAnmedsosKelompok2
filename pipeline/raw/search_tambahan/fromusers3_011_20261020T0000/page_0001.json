@@ -1,0 +1,3656 @@
+{
+ "meta": {
+  "kind": "search_tambahan",
+  "job_id": "fromusers3_011_20261020T0000",
+  "label": "fromusers3_011",
+  "endpoint": "/twitter/tweet/advanced_search",
+  "params": {
+   "query": "((from:kolmteistov OR from:krisutou OR from:kroketkitu OR from:kuvs98 OR from:lemanzup OR from:lilodaonx OR from:linkenspheres OR from:littledxpe OR from:lluckymar OR from:luth_v_ OR from:madey_bog OR from:mefinity OR from:mesinimoet OR from:mhmmadazhari OR from:mnishi41 OR from:mojunel) (raymond OR rc OR timpa OR nimpa OR penimpa OR overclaim OR crossover OR codeweavers OR gpl OR lisensi OR rujak OR ngefork OR clone OR \"open source\")) since_time:1792429200 until_time:1793725200",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T14:25:28Z",
+  "n_items": 12
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2117491366154350768",
+    "url": "https://x.com/mojunel/status/2117491366154350768",
+    "twitterUrl": "https://twitter.com/mojunel/status/2117491366154350768",
+    "text": "@0xGeeGee Japanese coffee culture really is on another level, and the BAYC crossover makes it even more interesting.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 75,
+    "createdAt": "Tue Nov 03 05:37:37 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2117488939170922960",
+    "conversationId": "2117488939170922960",
+    "displayTextRange": [
+     10,
+     116
+    ],
+    "inReplyToUserId": "1500971484612902917",
+    "inReplyToUsername": "0xGeeGee",
+    "author": {
+     "type": "user",
+     "userName": "mojunel",
+     "url": "https://x.com/mojunel",
+     "twitterUrl": "https://twitter.com/mojunel",
+     "id": "127421801",
+     "name": "Mojunel.eth",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101104367445401600/YqIoOt7o_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/127421801/1789777151",
+     "description": "",
+     "location": "telegram: @MrMojunel",
+     "followers": 22999,
+     "following": 548,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 29 04:22:08 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3436,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 164,
+     "statusesCount": 8334,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "34 | research AI since 2021 | ex Binance",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "github.com/MojunelEth",
+          "expanded_url": "https://github.com/MojunelEth",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/XJUdXVM1b3"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1500971484612902917",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "0xGeeGee",
+       "screen_name": "0xGeeGee"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2116207676963041761",
+    "url": "https://x.com/mojunel/status/2116207676963041761",
+    "twitterUrl": "https://twitter.com/mojunel/status/2116207676963041761",
+    "text": "Madness that your coding agent still can't file a ticket\n\nClaude Code starts at $20 a month. every server below gives it hands outside the terminal. tickets, workflows, diagrams, live web. no more copy-paste.\n\nMicrosoft shipped the stable MCP C# SDK 2.0 this week on the new stateless HTTP spec.\n\n10 GitHub repos giving your coding agent hands:\n\n01 github-mcp-server → official GitHub server in Go. reads repos, runs issues, PRs and Actions so you stop switching tabs for a single ticket\nhttps://t.co/aVbNgHxyxz\n\n02 servers → 7 reference servers, 13 archived and 10 SDKs in one place. start here before building your own\nhttps://t.co/fnMki3dnfJ\n\n03 fastmcp → ships your own Python MCP server in a few lines. a million downloads a day. runs behind 70% of MCP servers\nhttps://t.co/e4tfYW51sm\n\n04 n8n-mcp → feeds the agent 3,143 n8n node docs and 2,352 workflow templates. it builds automations instead of you reading the docs by hand\nhttps://t.co/EizqZ2d7I1\n\n05 next-ai-draw-io → the agent draws and edits https://t.co/C77fgANCTQ diagrams from the chat. 25 model providers, runs as web, desktop or MCP server\nhttps://t.co/E9sK672yHj\n\n06 gitlab-mcp → 278 GitLab tools, 40 on by default at 12,671 tokens. the full set burns 71,420. keep it lean or context explodes\nhttps://t.co/w3cnaLxDlU\n\n07 mcp-atlassian → 98 tools for Jira and Confluence. your agent reads tickets, updates boards and pulls wiki pages. no more tab switching\nhttps://t.co/GyeV9eTn8z\n\n08 tavily-mcp → search, extract, map and crawl the live web. your agent pulls fresh data instead of guessing from stale training knowledge\nhttps://t.co/iQf9p34CjF\n\n09 exa-mcp-server → web search and full-page fetch in one connection. two tools by default, two optional, two skills for deeper research\nhttps://t.co/P9pR7CqkiX\n\n10 mcphub → self-hosted gateway for every server above. control panel on port 3000, five-minute setup, one entry point instead of ten\nhttps://t.co/AQcVrZXRGw\n\nStart with one. wire the ticket server into your session and file an issue from the terminal.\n\nagent asks → gateway routes the call → ticket server reads issues → workflow server builds the flow → search pulls live context → diagram server draws the result\n\nEvery server is open source and free to install. running them still uses your plan's tokens and any third-party API keys the server needs.\n\nOpen your config and add one server entry tonight.",
+    "source": "",
+    "retweetCount": 3,
+    "replyCount": 30,
+    "likeCount": 63,
+    "quoteCount": 0,
+    "viewCount": 1953,
+    "createdAt": "Fri Oct 30 16:36:42 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 32,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2116207676963041761",
+    "displayTextRange": [
+     0,
+     274
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "mojunel",
+     "url": "https://x.com/mojunel",
+     "twitterUrl": "https://twitter.com/mojunel",
+     "id": "127421801",
+     "name": "Mojunel.eth",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101104367445401600/YqIoOt7o_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/127421801/1789777151",
+     "description": "",
+     "location": "telegram: @MrMojunel",
+     "followers": 22999,
+     "following": 548,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 29 04:22:08 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3436,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 164,
+     "statusesCount": 8334,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "34 | research AI since 2021 | ex Binance",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "github.com/MojunelEth",
+          "expanded_url": "https://github.com/MojunelEth",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/XJUdXVM1b3"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "display_url": "pic.x.com/klJ26o0VkL",
+       "expanded_url": "https://x.com/mojunel/status/2116207676963041761/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2116207611536125952",
+       "indices": [
+        275,
+        298
+       ],
+       "media_key": "13_2116207611536125952",
+       "media_results": {
+        "result": {
+         "media_key": "13_2116207611536125952"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2116207611536125952/img/s872UhZRmGJ7fht0.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1350,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1350,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 960
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 544
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/klJ26o0VkL",
+       "video_info": {
+        "aspect_ratio": [
+         4,
+         5
+        ],
+        "duration_millis": 24000,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2116207611536125952/pl/WwGmc5DKWbi5zdQ0.m3u8?tag=29&v=f82"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116207611536125952/vid/avc1/320x400/oyPPuAZ1VcoRaYFU.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116207611536125952/vid/avc1/480x600/bOenAKE1-JrbbDAD.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116207611536125952/vid/avc1/720x900/HW_yReL9Ww4QZijA.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2116207611536125952/vid/avc1/1080x1350/qovsxAlbT6kr3H7j.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "timestamps": [],
+     "urls": [
+      {
+       "display_url": "github.com/github/github-…",
+       "expanded_url": "https://github.com/github/github-mcp-server",
+       "indices": [
+        488,
+        511
+       ],
+       "url": "https://t.co/aVbNgHxyxz"
+      },
+      {
+       "display_url": "github.com/modelcontextpr…",
+       "expanded_url": "https://github.com/modelcontextprotocol/servers",
+       "indices": [
+        621,
+        644
+       ],
+       "url": "https://t.co/fnMki3dnfJ"
+      },
+      {
+       "display_url": "github.com/PrefectHQ/fast…",
+       "expanded_url": "https://github.com/PrefectHQ/fastmcp",
+       "indices": [
+        766,
+        789
+       ],
+       "url": "https://t.co/e4tfYW51sm"
+      },
+      {
+       "display_url": "github.com/czlonkowski/n8…",
+       "expanded_url": "https://github.com/czlonkowski/n8n-mcp",
+       "indices": [
+        932,
+        955
+       ],
+       "url": "https://t.co/EizqZ2d7I1"
+      },
+      {
+       "display_url": "draw.io",
+       "expanded_url": "http://draw.io",
+       "indices": [
+        1004,
+        1027
+       ],
+       "url": "https://t.co/C77fgANCTQ"
+      },
+      {
+       "display_url": "github.com/DayuanJiang/ne…",
+       "expanded_url": "https://github.com/DayuanJiang/next-ai-draw-io",
+       "indices": [
+        1107,
+        1130
+       ],
+       "url": "https://t.co/E9sK672yHj"
+      },
+      {
+       "display_url": "github.com/zereight/gitla…",
+       "expanded_url": "https://github.com/zereight/gitlab-mcp",
+       "indices": [
+        1261,
+        1284
+       ],
+       "url": "https://t.co/w3cnaLxDlU"
+      },
+      {
+       "display_url": "github.com/sooperset/mcp-…",
+       "expanded_url": "https://github.com/sooperset/mcp-atlassian",
+       "indices": [
+        1424,
+        1447
+       ],
+       "url": "https://t.co/GyeV9eTn8z"
+      },
+      {
+       "display_url": "github.com/tavily-ai/tavi…",
+       "expanded_url": "https://github.com/tavily-ai/tavily-mcp",
+       "indices": [
+        1588,
+        1611
+       ],
+       "url": "https://t.co/iQf9p34CjF"
+      },
+      {
+       "display_url": "github.com/exa-labs/exa-m…",
+       "expanded_url": "https://github.com/exa-labs/exa-mcp-server",
+       "indices": [
+        1750,
+        1773
+       ],
+       "url": "https://t.co/P9pR7CqkiX"
+      },
+      {
+       "display_url": "github.com/samanhappy/mcp…",
+       "expanded_url": "https://github.com/samanhappy/mcphub",
+       "indices": [
+        1909,
+        1932
+       ],
+       "url": "https://t.co/AQcVrZXRGw"
+      }
+     ],
+     "user_mentions": []
+    },
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2115830289674973387",
+     "url": "https://x.com/0xKarmi/status/2115830289674973387",
+     "twitterUrl": "https://twitter.com/0xKarmi/status/2115830289674973387",
+     "text": "https://t.co/eUovqvajI4",
+     "source": "",
+     "retweetCount": 1,
+     "replyCount": 8,
+     "likeCount": 35,
+     "quoteCount": 2,
+     "viewCount": 7130,
+     "createdAt": "Thu Oct 29 15:37:05 +0000 2026",
+     "lang": "zxx",
+     "bookmarkCount": 28,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2115830289674973387",
+     "displayTextRange": [
+      0,
+      23
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "0xKarmi",
+      "url": "https://x.com/0xKarmi",
+      "twitterUrl": "https://twitter.com/0xKarmi",
+      "id": "1872038470266306560",
+      "name": "Karmi",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2084322756145889280/fUiWnUl8_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1872038470266306560/1785776246",
+      "description": "",
+      "location": "AI",
+      "followers": 1276,
+      "following": 533,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Wed Dec 25 21:55:35 +0000 2024",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 2781,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 145,
+      "statusesCount": 252,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2086863817170948242"
+      ],
+      "profile_bio": {
+       "description": "Ai researcher  & software engineer / vibe coder\n\nhttps://t.co/lR07UsfJxY",
+       "entities": {
+        "description": {
+         "urls": [
+          {
+           "display_url": "celebex.notpeople.ai/celebs/0xkarmi…",
+           "expanded_url": "https://celebex.notpeople.ai/celebs/0xkarmi-x?utm_source=0xkarmi-x&utm_medium=celeb&utm_campaign=profile-link",
+           "indices": [
+            49,
+            72
+           ],
+           "url": "https://t.co/lR07UsfJxY"
+          }
+         ]
+        },
+        "url": {
+         "urls": [
+          {
+           "display_url": "linktr.ee/0xKarmi",
+           "expanded_url": "https://linktr.ee/0xKarmi",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/Faw4bLoV6w"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "x.com/i/article/2115…",
+        "expanded_url": "https://x.com/i/article/2115828309313433600",
+        "indices": [
+         0,
+         23
+        ],
+        "url": "https://t.co/eUovqvajI4"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": {
+      "title": "An Open-Source Motion Studio, Layer by Layer",
+      "preview_text": "A complete motion pipeline lives in open repos right now. Twenty tools, five layers, brief to export. Almost every builder using them skips the structure.\n \nOne prompt to one model with no brief, no",
+      "cover_media_img_url": "https://pbs.twimg.com/media/HVzuxf3WAAAnqhm.jpg"
+     }
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115946102327501245",
+    "url": "https://x.com/mefinity/status/2115946102327501245",
+    "twitterUrl": "https://twitter.com/mefinity/status/2115946102327501245",
+    "text": "@notcharlieslaw since both ublock and clearurl is mv2, im gonna shill the helium browser https://t.co/HcFqfObwbV, open source, ublock baked in\n\nanywho, for android, you have apps like Leon\nhttps://t.co/DfrQt6RWS6\n\ndont really know anything about iOS, sorry\n\ntake care",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 20,
+    "createdAt": "Thu Oct 29 23:17:17 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115944346491215907",
+    "conversationId": "2115832677542547842",
+    "displayTextRange": [
+     16,
+     267
+    ],
+    "inReplyToUserId": "1320936302678659072",
+    "inReplyToUsername": "mefinity",
+    "author": {
+     "type": "user",
+     "userName": "mefinity",
+     "url": "https://x.com/mefinity",
+     "twitterUrl": "https://twitter.com/mefinity",
+     "id": "1320936302678659072",
+     "name": "MeFinity",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1898036871655260160/0wNyjfwM_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1320936302678659072/1774973422",
+     "description": "",
+     "location": "bebasid by KINI",
+     "followers": 160,
+     "following": 1,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Oct 27 03:52:20 +0000 2020",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 78023,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 114,
+     "statusesCount": 736,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2045474086852407700"
+     ],
+     "profile_bio": {
+      "description": "i code things i want | discor: @mefinity | Pfp by @ichisansfw",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "finiteti.me",
+          "expanded_url": "https://finiteti.me",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/lIzfQ3tB7k"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {
+     "binding_values": [
+      {
+       "key": "photo_image_full_size_large",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 419,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=800x419",
+         "width": 800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 147,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=280x150",
+         "width": 280
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "description",
+       "value": {
+        "string_value": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "domain",
+       "value": {
+        "string_value": "helium.computer",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_large",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 315,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=600x600",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_small",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 202,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=386x202",
+         "width": 386
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_original",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 945,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=orig",
+         "width": 1800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_small",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 202,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=386x202",
+         "width": 386
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_large",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 419,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=800x419",
+         "width": 800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_small",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 76,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=144x144",
+         "width": 144
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_x_large",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 945,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=png&name=2048x2048_2_exp",
+         "width": 1800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_original",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 945,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=orig",
+         "width": 1800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_alt_text",
+       "value": {
+        "string_value": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "vanity_url",
+       "value": {
+        "scribe_key": "vanity_url",
+        "string_value": "helium.computer",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "photo_image_full_size",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 314,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=600x314",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_alt_text",
+       "value": {
+        "string_value": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 90.99,
+           "rgb": {
+            "blue": 89,
+            "green": 41,
+            "red": 31
+           }
+          },
+          {
+           "percentage": 4.33,
+           "rgb": {
+            "blue": 167,
+            "green": 140,
+            "red": 133
+           }
+          },
+          {
+           "percentage": 4.17,
+           "rgb": {
+            "blue": 56,
+            "green": 54,
+            "red": 53
+           }
+          },
+          {
+           "percentage": 0.19,
+           "rgb": {
+            "blue": 123,
+            "green": 58,
+            "red": 44
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "title",
+       "value": {
+        "string_value": "Helium Browser",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "summary_photo_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 90.99,
+           "rgb": {
+            "blue": 89,
+            "green": 41,
+            "red": 31
+           }
+          },
+          {
+           "percentage": 4.33,
+           "rgb": {
+            "blue": 167,
+            "green": 140,
+            "red": 133
+           }
+          },
+          {
+           "percentage": 4.17,
+           "rgb": {
+            "blue": 56,
+            "green": 54,
+            "red": 53
+           }
+          },
+          {
+           "percentage": 0.19,
+           "rgb": {
+            "blue": 123,
+            "green": 58,
+            "red": 44
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "summary_photo_image_x_large",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 945,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=png&name=2048x2048_2_exp",
+         "width": 1800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 314,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=600x314",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 90.99,
+           "rgb": {
+            "blue": 89,
+            "green": 41,
+            "red": 31
+           }
+          },
+          {
+           "percentage": 4.33,
+           "rgb": {
+            "blue": 167,
+            "green": 140,
+            "red": 133
+           }
+          },
+          {
+           "percentage": 4.17,
+           "rgb": {
+            "blue": 56,
+            "green": 54,
+            "red": 53
+           }
+          },
+          {
+           "percentage": 0.19,
+           "rgb": {
+            "blue": 123,
+            "green": 58,
+            "red": 44
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "photo_image_full_size_x_large",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 945,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=png&name=2048x2048_2_exp",
+         "width": 1800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "card_url",
+       "value": {
+        "scribe_key": "card_url",
+        "string_value": "https://t.co/HcFqfObwbV",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "summary_photo_image_original",
+       "value": {
+        "image_value": {
+         "alt": "Helium is a privacy-first browser that blocks ads and trackers by default, has a clean, minimal interface, and puts you in control. No bloat, no noise, no interruptions. Just a better browser.",
+         "height": 945,
+         "url": "https://pbs.twimg.com/card_img/2118859280870752256/5PUms0kU?format=jpg&name=orig",
+         "width": 1800
+        },
+        "type": "IMAGE"
+       }
+      }
+     ],
+     "card_platform": {
+      "platform": {
+       "audience": {
+        "name": "production"
+       },
+       "device": {
+        "name": "Swift",
+        "version": "12"
+       }
+      }
+     },
+     "name": "summary_large_image",
+     "url": "https://t.co/HcFqfObwbV",
+     "user_refs_results": []
+    },
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "helium.computer",
+       "expanded_url": "https://helium.computer",
+       "indices": [
+        89,
+        112
+       ],
+       "url": "https://t.co/HcFqfObwbV"
+      },
+      {
+       "display_url": "github.com/leon-cleaning-…",
+       "expanded_url": "https://github.com/leon-cleaning-services/leon",
+       "indices": [
+        189,
+        212
+       ],
+       "url": "https://t.co/DfrQt6RWS6"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "881135112137695233",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "charlie",
+       "screen_name": "notcharlieslaw"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115920091749437631",
+    "url": "https://x.com/mojunel/status/2115920091749437631",
+    "twitterUrl": "https://twitter.com/mojunel/status/2115920091749437631",
+    "text": "Pure f*cking gold for ten dollars\n\nStockfish rates above 3,600 Elo. This pipeline puts it behind a pair of smart glasses and a WhatsApp call.\n\nYou want a board analyzer that works by sight. No typing positions, no copying FEN strings. The glasses watch the board, the engine speaks the best move back.\n\nOne Mac, one WhatsApp call, and Ray-Ban Meta glasses. Everything else runs on its own.\n\n1. The glasses stream the board to your Mac through a live video call\n2. The Mac grabs frames from the call window, about one per second\n3. A cheap filter checks every frame. Board readable, no hand in the way, piece moved\n4. Nothing changed, no model call fired. Only real moves hit the expensive step\n5. The vision model reads the new board state\n6. The app checks it against the last known position. Only legal moves pass\n7. Stockfish picks the best reply. About ten seconds from board change to spoken answer\n8. The Mac speaks it through a virtual mic into the call\n\nDefault model runs at 1.4 cents per frame. Opus 5.5 costs about 4 cents. The whole game sits under a ten dollar cap.\n\nThe full pipeline is open source. MIT licence.\n\nThe glasses camera runs through WhatsApp's built-in video share. No firmware, no jailbreak. But in any rated game against a human, this is cheating. Platforms ban for it.\n\nBookmark this.",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 8,
+    "likeCount": 37,
+    "quoteCount": 0,
+    "viewCount": 2872,
+    "createdAt": "Thu Oct 29 21:33:56 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 31,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2115920091749437631",
+    "displayTextRange": [
+     0,
+     274
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "mojunel",
+     "url": "https://x.com/mojunel",
+     "twitterUrl": "https://twitter.com/mojunel",
+     "id": "127421801",
+     "name": "Mojunel.eth",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101104367445401600/YqIoOt7o_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/127421801/1789777151",
+     "description": "",
+     "location": "telegram: @MrMojunel",
+     "followers": 22999,
+     "following": 548,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 29 04:22:08 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3436,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 164,
+     "statusesCount": 8334,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "34 | research AI since 2021 | ex Binance",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "github.com/MojunelEth",
+          "expanded_url": "https://github.com/MojunelEth",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/XJUdXVM1b3"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "display_url": "pic.x.com/jN9dl82b2z",
+       "expanded_url": "https://x.com/mojunel/status/2115920091749437631/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2115920036376276992",
+       "indices": [
+        275,
+        298
+       ],
+       "media_key": "13_2115920036376276992",
+       "media_results": {
+        "result": {
+         "media_key": "13_2115920036376276992"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2115920036376276992/img/jSKDEpEROY3W6ZH6.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1350,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1350,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 960
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 544
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/jN9dl82b2z",
+       "video_info": {
+        "aspect_ratio": [
+         4,
+         5
+        ],
+        "duration_millis": 24000,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2115920036376276992/pl/uAGEnkNeDfyi1RRv.m3u8?tag=29"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2115920036376276992/vid/avc1/320x400/sbaIgbVr97uPegIi.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2115920036376276992/vid/avc1/480x600/BTNw29bzjWpE_73K.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2115920036376276992/vid/avc1/720x900/fFR_NgfJ1wrNEVRe.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2115920036376276992/vid/avc1/1080x1350/qp3Tw8t4qG6eYqgO.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "timestamps": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2115815018637770972",
+     "url": "https://x.com/ridark_eth/status/2115815018637770972",
+     "twitterUrl": "https://twitter.com/ridark_eth/status/2115815018637770972",
+     "text": "https://t.co/9zfcxvi8yJ",
+     "source": "",
+     "retweetCount": 4,
+     "replyCount": 22,
+     "likeCount": 142,
+     "quoteCount": 9,
+     "viewCount": 141843,
+     "createdAt": "Thu Oct 29 14:36:25 +0000 2026",
+     "lang": "zxx",
+     "bookmarkCount": 217,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2115815018637770972",
+     "displayTextRange": [
+      0,
+      23
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "ridark_eth",
+      "url": "https://x.com/ridark_eth",
+      "twitterUrl": "https://twitter.com/ridark_eth",
+      "id": "1470496136553246720",
+      "name": "Ridark",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1961150036030455808/2thpdxOr_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/1470496136553246720/1761832804",
+      "description": "",
+      "location": "Ai",
+      "followers": 15683,
+      "following": 858,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": false,
+      "createdAt": "Mon Dec 13 20:49:44 +0000 2021",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 54218,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 941,
+      "statusesCount": 11517,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2086077414753362224"
+      ],
+      "profile_bio": {
+       "description": "Content Creator & Researcher | Ex Google\n\nhttps://t.co/Ohxxd297Jn | Dm open ✉️",
+       "entities": {
+        "description": {
+         "urls": [
+          {
+           "display_url": "celebex.notpeople.ai/celebs/ridark-…",
+           "expanded_url": "https://celebex.notpeople.ai/celebs/ridark-eth-x?utm_source=ridark-eth-x&utm_medium=celeb&utm_",
+           "indices": [
+            42,
+            65
+           ],
+           "url": "https://t.co/Ohxxd297Jn"
+          }
+         ]
+        },
+        "url": {
+         "urls": [
+          {
+           "display_url": "linktr.ee/Ridark_eth",
+           "expanded_url": "https://linktr.ee/Ridark_eth",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/OTZnzsH82u"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "x.com/i/article/2115…",
+        "expanded_url": "https://x.com/i/article/2115811944250679299",
+        "indices": [
+         0,
+         23
+        ],
+        "url": "https://t.co/9zfcxvi8yJ"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": {
+      "title": "One Gist Killed Manual Note-Linking",
+      "preview_text": "Linking notes by hand was never building a second brain.\nIt was killing one.\nKarpathy published one gist that puts the model in charge of every cross-reference, every summary, every contradiction",
+      "cover_media_img_url": "https://pbs.twimg.com/media/HVziYW6X0AAAX6x.jpg"
+     }
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115798977715356045",
+    "url": "https://x.com/mojunel/status/2115798977715356045",
+    "twitterUrl": "https://twitter.com/mojunel/status/2115798977715356045",
+    "text": "@papagiorgioXBT That's a rough realization, but open source still matters for transparency and trust.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 6,
+    "createdAt": "Thu Oct 29 13:32:40 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2115796875093942707",
+    "conversationId": "2115796875093942707",
+    "displayTextRange": [
+     16,
+     101
+    ],
+    "inReplyToUserId": "1385315694661619712",
+    "inReplyToUsername": "papagiorgioXBT",
+    "author": {
+     "type": "user",
+     "userName": "mojunel",
+     "url": "https://x.com/mojunel",
+     "twitterUrl": "https://twitter.com/mojunel",
+     "id": "127421801",
+     "name": "Mojunel.eth",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101104367445401600/YqIoOt7o_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/127421801/1789777151",
+     "description": "",
+     "location": "telegram: @MrMojunel",
+     "followers": 22999,
+     "following": 548,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 29 04:22:08 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3436,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 164,
+     "statusesCount": 8334,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "34 | research AI since 2021 | ex Binance",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "github.com/MojunelEth",
+          "expanded_url": "https://github.com/MojunelEth",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/XJUdXVM1b3"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1385315694661619712",
+       "indices": [
+        0,
+        15
+       ],
+       "name": "Nick Papagiorgio",
+       "screen_name": "papagiorgioXBT"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2115536080003068194",
+    "url": "https://x.com/mojunel/status/2115536080003068194",
+    "twitterUrl": "https://twitter.com/mojunel/status/2115536080003068194",
+    "text": "It is becoming f*cking dangerous: AI agents connected via MCP just turned an open-source world map and a paper brokerage into an automated geopolitical trading floor.\n\nWorld Events Agent wires an 89.4k GitHub star intelligence dashboard directly into Alpaca's trading system, giving a single LLM 160 real-time tools to trade global chaos on virtual money 24/7.\n\nThe setup constantly scans conflicts, shipping lanes, subsea cables, flights, and market feeds, evaluating trade opportunities every few minutes without human intervention.\n\nThe main danger lies in the fact that paper trading hides every real-market friction, latency, slippage, and liquidity don't exist in simulation, making early \"wins\" dangerously deceiving.\n\nHere is how this automated geopolitical trading stack is built:\n\n> analysts pull 469 news & OSINT feeds across 773 providers to track 29 scored hotspots and 31 instability indexes\n> mapping agents link global events to specific energy stocks, gold, or crypto assets\n> crowd gates check X chatter, Polymarket, and Kalshi odds to confirm if the market already priced the event in\n> execution tools push trade orders to an Alpaca paper account with $100k in virtual funds\n\nBefore any order lands, the system runs a three-step validation to filter out noise:\n\n> Written triggers: Plain-English rules (e.g., oil supply risk spikes → watch energy stocks).\n> Isolated mapping: A separate model identifies exactly which assets are affected.\n> Crowd gate: Passes on trades if public prediction markets already moved.\n\nThe real trap is the false sense of security. The dashboard is completely free to open, but running MCP data calls starts at $39.99/month, plus LLM API costs.\n\nMore importantly, setting ALPACA_PAPER_TRADE=false flips the entire 160-tool system directly to live, real-money execution without extra confirmations or cooldowns.\n\nIf you want to test this stack safely on paper, keep these key setup steps in mind:\n\n1. Connect the dual MCP servers: Load the 95 tools from World Monitor and 65 tools from Alpaca into your agent framework (uvx alpaca-mcp-server).\n2. Implement strict crowd gates: Force the agent to cross-reference X and prediction markets so it stops firing on stale, already-priced news.\n3. Audit the output, not the PnL: Evaluate performance purely by counting how many trades fired on absorbed events rather than paper profit.\n4. Scale carefully: Run the setup on virtual money for weeks to study false triggers before ever considering switching the environment flag.\n\nBefore this stack, event-driven trading required a bloomberg terminal, a news desk, and an entire research team. Today, it runs on two MCP servers, a prompt file, and a script.",
+    "source": "Twitter Web App",
+    "retweetCount": 0,
+    "replyCount": 13,
+    "likeCount": 55,
+    "quoteCount": 0,
+    "viewCount": 1984,
+    "createdAt": "Wed Oct 28 20:08:00 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 30,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2115536080003068194",
+    "displayTextRange": [
+     0,
+     275
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "mojunel",
+     "url": "https://x.com/mojunel",
+     "twitterUrl": "https://twitter.com/mojunel",
+     "id": "127421801",
+     "name": "Mojunel.eth",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101104367445401600/YqIoOt7o_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/127421801/1789777151",
+     "description": "",
+     "location": "telegram: @MrMojunel",
+     "followers": 22999,
+     "following": 548,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 29 04:22:08 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3436,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 164,
+     "statusesCount": 8334,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "34 | research AI since 2021 | ex Binance",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "github.com/MojunelEth",
+          "expanded_url": "https://github.com/MojunelEth",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/XJUdXVM1b3"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "display_url": "pic.x.com/VWWmcwQb64",
+       "expanded_url": "https://x.com/mojunel/status/2115536080003068194/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2115535388068466689",
+       "indices": [
+        276,
+        299
+       ],
+       "media_key": "13_2115535388068466689",
+       "media_results": {
+        "result": {
+         "media_key": "13_2115535388068466689"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2115535388068466689/img/q7_MEwd1Slc_fxUK.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 720,
+        "width": 1280
+       },
+       "sizes": {
+        "large": {
+         "h": 720,
+         "resize": "fit",
+         "w": 1280
+        },
+        "medium": {
+         "h": 675,
+         "resize": "fit",
+         "w": 1200
+        },
+        "small": {
+         "h": 383,
+         "resize": "fit",
+         "w": 680
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/VWWmcwQb64",
+       "video_info": {
+        "aspect_ratio": [
+         16,
+         9
+        ],
+        "duration_millis": 74800,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2115535388068466689/pl/1vpE06k0aCITK-1j.m3u8?tag=29&v=cfc"
+         },
+         {
+          "bitrate": 256000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2115535388068466689/vid/avc1/480x270/1kHWSAhPFP6Uidph.mp4?tag=29"
+         },
+         {
+          "bitrate": 832000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2115535388068466689/vid/avc1/640x360/lRmlrlVFVqrL9v9B.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2115535388068466689/vid/avc1/1280x720/jhVqYR7FgaeidMNe.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "timestamps": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114600731386974478",
+    "url": "https://x.com/krisutou/status/2114600731386974478",
+    "twitterUrl": "https://twitter.com/krisutou/status/2114600731386974478",
+    "text": "@CodeWeavers I’m asking because I dug deeper and found this post where @codeweavers supports free alternatives.\nhttps://t.co/PtbSPTERAI",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 85,
+    "createdAt": "Mon Oct 26 06:11:16 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2114600376347562444",
+    "conversationId": "2114600376347562444",
+    "displayTextRange": [
+     13,
+     135
+    ],
+    "inReplyToUserId": "1057296583350345728",
+    "inReplyToUsername": "krisutou",
+    "author": {
+     "type": "user",
+     "userName": "krisutou",
+     "url": "https://x.com/krisutou",
+     "twitterUrl": "https://twitter.com/krisutou",
+     "id": "1057296583350345728",
+     "name": "Kristian Utomo",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1862060592221257728/P9AyC6hy_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1057296583350345728/1732363860",
+     "description": "",
+     "location": "",
+     "followers": 217,
+     "following": 199,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Oct 30 15:42:03 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2335,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 175,
+     "statusesCount": 1096,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Building Games |\nGame Producer @stairwaygames |\nEx-Product Manager @playriftstorm @agateint |\nCo-founder @freemergency",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {
+     "binding_values": [
+      {
+       "key": "thumbnail_image",
+       "value": {
+        "image_value": {
+         "height": 144,
+         "url": "https://pbs.twimg.com/card_img/2118932790658154496/1vpsd7xY?format=jpg&name=144x144_2",
+         "width": 144
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "description",
+       "value": {
+        "string_value": "By James Ramey | Honoring a passion project.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "domain",
+       "value": {
+        "string_value": "www.codeweavers.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_large",
+       "value": {
+        "image_value": {
+         "height": 420,
+         "url": "https://pbs.twimg.com/card_img/2118932790658154496/1vpsd7xY?format=jpg&name=420x420_2",
+         "width": 420
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_original",
+       "value": {
+        "image_value": {
+         "height": 630,
+         "url": "https://pbs.twimg.com/card_img/2118932790658154496/1vpsd7xY?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_small",
+       "value": {
+        "image_value": {
+         "height": 100,
+         "url": "https://pbs.twimg.com/card_img/2118932790658154496/1vpsd7xY?format=jpg&name=100x100_2",
+         "width": 100
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_x_large",
+       "value": {
+        "image_value": {
+         "height": 630,
+         "url": "https://pbs.twimg.com/card_img/2118932790658154496/1vpsd7xY?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "vanity_url",
+       "value": {
+        "scribe_key": "vanity_url",
+        "string_value": "codeweavers.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 54,
+           "rgb": {
+            "blue": 11,
+            "green": 5,
+            "red": 6
+           }
+          },
+          {
+           "percentage": 10.42,
+           "rgb": {
+            "blue": 195,
+            "green": 133,
+            "red": 157
+           }
+          },
+          {
+           "percentage": 8.49,
+           "rgb": {
+            "blue": 75,
+            "green": 38,
+            "red": 30
+           }
+          },
+          {
+           "percentage": 4.34,
+           "rgb": {
+            "blue": 117,
+            "green": 22,
+            "red": 22
+           }
+          },
+          {
+           "percentage": 3.39,
+           "rgb": {
+            "blue": 34,
+            "green": 43,
+            "red": 67
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "title",
+       "value": {
+        "string_value": "Whisky’s Legacy, and the Spirit it Leaves Behind | CodeWeavers Blog",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "card_url",
+       "value": {
+        "scribe_key": "card_url",
+        "string_value": "https://t.co/PtbSPTERAI",
+        "type": "STRING"
+       }
+      }
+     ],
+     "card_platform": {
+      "platform": {
+       "audience": {
+        "name": "production"
+       },
+       "device": {
+        "name": "Swift",
+        "version": "12"
+       }
+      }
+     },
+     "name": "summary",
+     "url": "https://t.co/PtbSPTERAI",
+     "user_refs_results": []
+    },
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "codeweavers.com/blog/jramey/20…",
+       "expanded_url": "https://www.codeweavers.com/blog/jramey/2025/04/18/whisky-s-legacy-and-the-spirit-it-leaves-behind",
+       "indices": [
+        112,
+        135
+       ],
+       "url": "https://t.co/PtbSPTERAI"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "34625529",
+       "indices": [
+        0,
+        12
+       ],
+       "name": "CodeWeavers",
+       "screen_name": "CodeWeavers"
+      },
+      {
+       "id_str": "34625529",
+       "indices": [
+        71,
+        83
+       ],
+       "name": "CodeWeavers",
+       "screen_name": "codeweavers"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2114600376347562444",
+    "url": "https://x.com/krisutou/status/2114600376347562444",
+    "twitterUrl": "https://twitter.com/krisutou/status/2114600376347562444",
+    "text": "Hi @CodeWeavers\n\nThere's drama around Mac gaming\n\nAn influencer created a hard fork of NotProton called Bridgeplay, replacing the CrossOver license requirement with WineDK. Making it free.\nSome argue this could hurt your revenue big time.\nIs that true? I'd love to hear your take.",
+    "source": "",
+    "retweetCount": 1,
+    "replyCount": 2,
+    "likeCount": 3,
+    "quoteCount": 0,
+    "viewCount": 404,
+    "createdAt": "Mon Oct 26 06:09:51 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2114600376347562444",
+    "displayTextRange": [
+     0,
+     280
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "krisutou",
+     "url": "https://x.com/krisutou",
+     "twitterUrl": "https://twitter.com/krisutou",
+     "id": "1057296583350345728",
+     "name": "Kristian Utomo",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1862060592221257728/P9AyC6hy_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1057296583350345728/1732363860",
+     "description": "",
+     "location": "",
+     "followers": 217,
+     "following": 199,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Tue Oct 30 15:42:03 +0000 2018",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 2335,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 175,
+     "statusesCount": 1096,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Building Games |\nGame Producer @stairwaygames |\nEx-Product Manager @playriftstorm @agateint |\nCo-founder @freemergency",
+      "entities": {
+       "description": {}
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "34625529",
+       "indices": [
+        3,
+        15
+       ],
+       "name": "CodeWeavers",
+       "screen_name": "CodeWeavers"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113903873228513387",
+    "url": "https://x.com/mnishi41/status/2113903873228513387",
+    "twitterUrl": "https://twitter.com/mnishi41/status/2113903873228513387",
+    "text": "Mac版のSteamでWindows版ゲームを動かす「NotProton」の存在を知る。もちろんCrossoverは(実質)必須だけど、使い分ける必要はなくなって簡単に。確かにこれは便利だ。\nhttps://t.co/Xgv8BAzt19",
+    "source": "",
+    "retweetCount": 12,
+    "replyCount": 0,
+    "likeCount": 40,
+    "quoteCount": 0,
+    "viewCount": 3455,
+    "createdAt": "Sat Oct 24 08:02:12 +0000 2026",
+    "lang": "ja",
+    "bookmarkCount": 22,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113903873228513387",
+    "displayTextRange": [
+     0,
+     119
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "mnishi41",
+     "url": "https://x.com/mnishi41",
+     "twitterUrl": "https://twitter.com/mnishi41",
+     "id": "5626152",
+     "name": "Munechika Nishida",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1294815609/CIMG0139_normal.png",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/5626152/1775118450",
+     "description": "",
+     "location": "基本的には東京のどこか、時々アメリカ西海岸",
+     "followers": 36866,
+     "following": 2766,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sun Apr 29 07:17:27 +0000 2007",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 81316,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 12754,
+     "statusesCount": 233458,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2029706507122888754"
+     ],
+     "profile_bio": {
+      "description": "西田宗千佳、フリーライター/ジャーナリスト。連絡はhttps://t.co/G3UTsqfenK もしくはSNS経由で。 小寺信良氏とメルマガ発行中。 https://t.co/McrLg4xnuV note版 https://t.co/blOm7qEpjV",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "about.me/mnishi",
+          "expanded_url": "http://about.me/mnishi",
+          "indices": [
+           25,
+           48
+          ],
+          "url": "https://t.co/G3UTsqfenK"
+         },
+         {
+          "display_url": "yakan-hiko.com/kode-nishi.html",
+          "expanded_url": "http://yakan-hiko.com/kode-nishi.html",
+          "indices": [
+           76,
+           99
+          ],
+          "url": "https://t.co/McrLg4xnuV"
+         },
+         {
+          "display_url": "note.com/mnishi41/membe…",
+          "expanded_url": "https://note.com/mnishi41/membership/join",
+          "indices": [
+           106,
+           129
+          ],
+          "url": "https://t.co/blOm7qEpjV"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "about.me/mnishi",
+          "expanded_url": "https://about.me/mnishi",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/jDZUs4PW1t"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {
+     "binding_values": [
+      {
+       "key": "photo_image_full_size_large",
+       "value": {
+        "image_value": {
+         "height": 419,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=800x419",
+         "width": 800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image",
+       "value": {
+        "image_value": {
+         "height": 200,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=400x400",
+         "width": 400
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "description",
+       "value": {
+        "string_value": "Steam Play for macOS. Contribute to NotProtonNot/NotProton development by creating an account on GitHub.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "domain",
+       "value": {
+        "string_value": "github.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_large",
+       "value": {
+        "image_value": {
+         "height": 300,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=600x600",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_small",
+       "value": {
+        "image_value": {
+         "height": 202,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=386x202",
+         "width": 386
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_original",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "site",
+       "value": {
+        "scribe_key": "publisher_id",
+        "type": "USER",
+        "user_value": {
+         "id_str": "13334762",
+         "path": []
+        }
+       }
+      },
+      {
+       "key": "photo_image_full_size_small",
+       "value": {
+        "image_value": {
+         "height": 202,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=386x202",
+         "width": 386
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_large",
+       "value": {
+        "image_value": {
+         "height": 419,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=800x419",
+         "width": 800
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_small",
+       "value": {
+        "image_value": {
+         "height": 72,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=144x144",
+         "width": 144
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "thumbnail_image_x_large",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_original",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_alt_text",
+       "value": {
+        "string_value": "Steam Play for macOS. Contribute to NotProtonNot/NotProton development by creating an account on GitHub.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "vanity_url",
+       "value": {
+        "scribe_key": "vanity_url",
+        "string_value": "github.com",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "photo_image_full_size",
+       "value": {
+        "image_value": {
+         "height": 314,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=600x314",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image_alt_text",
+       "value": {
+        "string_value": "Steam Play for macOS. Contribute to NotProtonNot/NotProton development by creating an account on GitHub.",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "thumbnail_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 88.78,
+           "rgb": {
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          },
+          {
+           "percentage": 5.46,
+           "rgb": {
+            "blue": 60,
+            "green": 58,
+            "red": 58
+           }
+          },
+          {
+           "percentage": 1.95,
+           "rgb": {
+            "blue": 64,
+            "green": 45,
+            "red": 194
+           }
+          },
+          {
+           "percentage": 1,
+           "rgb": {
+            "blue": 142,
+            "green": 131,
+            "red": 219
+           }
+          },
+          {
+           "percentage": 0.98,
+           "rgb": {
+            "blue": 190,
+            "green": 185,
+            "red": 122
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "title",
+       "value": {
+        "string_value": "GitHub - NotProtonNot/NotProton: Steam Play for macOS",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "summary_photo_image_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 88.78,
+           "rgb": {
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          },
+          {
+           "percentage": 5.46,
+           "rgb": {
+            "blue": 60,
+            "green": 58,
+            "red": 58
+           }
+          },
+          {
+           "percentage": 1.95,
+           "rgb": {
+            "blue": 64,
+            "green": 45,
+            "red": 194
+           }
+          },
+          {
+           "percentage": 1,
+           "rgb": {
+            "blue": 142,
+            "green": 131,
+            "red": 219
+           }
+          },
+          {
+           "percentage": 0.98,
+           "rgb": {
+            "blue": 190,
+            "green": 185,
+            "red": 122
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "summary_photo_image_x_large",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "summary_photo_image",
+       "value": {
+        "image_value": {
+         "height": 314,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=600x314",
+         "width": 600
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "photo_image_full_size_color",
+       "value": {
+        "image_color_value": {
+         "palette": [
+          {
+           "percentage": 88.78,
+           "rgb": {
+            "blue": 255,
+            "green": 255,
+            "red": 255
+           }
+          },
+          {
+           "percentage": 5.46,
+           "rgb": {
+            "blue": 60,
+            "green": 58,
+            "red": 58
+           }
+          },
+          {
+           "percentage": 1.95,
+           "rgb": {
+            "blue": 64,
+            "green": 45,
+            "red": 194
+           }
+          },
+          {
+           "percentage": 1,
+           "rgb": {
+            "blue": 142,
+            "green": 131,
+            "red": 219
+           }
+          },
+          {
+           "percentage": 0.98,
+           "rgb": {
+            "blue": 190,
+            "green": 185,
+            "red": 122
+           }
+          }
+         ]
+        },
+        "type": "IMAGE_COLOR"
+       }
+      },
+      {
+       "key": "photo_image_full_size_x_large",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=png&name=2048x2048_2_exp",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      },
+      {
+       "key": "card_url",
+       "value": {
+        "scribe_key": "card_url",
+        "string_value": "https://t.co/Xgv8BAzt19",
+        "type": "STRING"
+       }
+      },
+      {
+       "key": "summary_photo_image_original",
+       "value": {
+        "image_value": {
+         "height": 600,
+         "url": "https://pbs.twimg.com/card_img/2120823576085581824/yPfDvA2o?format=jpg&name=orig",
+         "width": 1200
+        },
+        "type": "IMAGE"
+       }
+      }
+     ],
+     "card_platform": {
+      "platform": {
+       "audience": {
+        "name": "production"
+       },
+       "device": {
+        "name": "Swift",
+        "version": "12"
+       }
+      }
+     },
+     "name": "summary_large_image",
+     "url": "https://t.co/Xgv8BAzt19",
+     "user_refs_results": [
+      {
+       "result": {
+        "__typename": "User",
+        "action_counts": {
+         "favorites_count": 9113
+        },
+        "affiliates_highlighted_label": {},
+        "avatar": {
+         "image_url": "https://pbs.twimg.com/profile_images/2051404708766507008/ATxxTJXO_normal.jpg"
+        },
+        "banner": {
+         "image_url": "https://pbs.twimg.com/profile_banners/13334762/1780668208"
+        },
+        "core": {
+         "created_at": "Mon Feb 11 04:41:50 +0000 2008",
+         "name": "GitHub",
+         "screen_name": "github"
+        },
+        "dm_permissions": {
+         "can_dm": true
+        },
+        "follow_request_sent": false,
+        "grok_translated_bio_with_availability": {
+         "is_available": false
+        },
+        "has_graduated_access": true,
+        "id": "VXNlcjoxMzMzNDc2Mg==",
+        "is_blue_verified": true,
+        "location": {
+         "location": "San Francisco, CA"
+        },
+        "media_permissions": {
+         "can_media_tag": true
+        },
+        "notifications_settings": {
+         "notifications_enabled": false
+        },
+        "parody_commentary_fan_label": "None",
+        "pinned_items": {
+         "tweet_ids_str": [
+          "2115480207469560109"
+         ]
+        },
+        "possibly_sensitive": false,
+        "privacy": {
+         "protected": false
+        },
+        "profile_bio": {
+         "description": "The AI-powered developer platform to build, scale, and deliver secure software.",
+         "entities": {
+          "description": {},
+          "url": {
+           "urls": [
+            {
+             "display_url": "github.com",
+             "expanded_url": "http://github.com",
+             "indices": [
+              0,
+              23
+             ],
+             "url": "https://t.co/bbJgfyzKzp"
+            }
+           ]
+          }
+         }
+        },
+        "profile_description_language": "en",
+        "profile_image_shape": "Square",
+        "profile_metadata": {
+         "profile_interstitial_type": ""
+        },
+        "profile_translation": {
+         "translator_type": "none"
+        },
+        "relationship_counts": {
+         "followers": 2738440,
+         "following": 335
+        },
+        "relationship_perspectives": {
+         "blocked_by": false,
+         "blocking": false,
+         "followed_by": false,
+         "following": false,
+         "live_following": false,
+         "muting": false
+        },
+        "rest_id": "13334762",
+        "super_follow_eligible": false,
+        "super_followed_by": false,
+        "super_following": false,
+        "tweet_counts": {
+         "media_tweets": 3191,
+         "tweets": 11071
+        },
+        "verification": {
+         "verified": false,
+         "verified_type": "Business"
+        },
+        "website": {
+         "url": "https://t.co/bbJgfyzKzp"
+        }
+       }
+      }
+     ]
+    },
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "github.com/NotProtonNot/N…",
+       "expanded_url": "https://github.com/NotProtonNot/NotProton",
+       "indices": [
+        96,
+        119
+       ],
+       "url": "https://t.co/Xgv8BAzt19"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113899539224821940",
+    "url": "https://x.com/madey_bog/status/2113899539224821940",
+    "twitterUrl": "https://twitter.com/madey_bog/status/2113899539224821940",
+    "text": "@RayChris91 tbf, at the time of the fork and commits, neither the README nor the license said anything against this or mentioned preferences/goals. gpl license explicitly allows forks and forbids adding extra restrictions. its not about the \"open source ethics\" either at this point.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 358,
+    "createdAt": "Sat Oct 24 07:44:59 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113794267433074747",
+    "conversationId": "2113794267433074747",
+    "displayTextRange": [
+     12,
+     283
+    ],
+    "inReplyToUserId": "68310549",
+    "inReplyToUsername": "RayChris91",
+    "author": {
+     "type": "user",
+     "userName": "madey_bog",
+     "url": "https://x.com/madey_bog",
+     "twitterUrl": "https://twitter.com/madey_bog",
+     "id": "1289163080450969602",
+     "name": "Oga",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2112804313093586944/hcwpk8wT_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1289163080450969602/1791527888",
+     "description": "",
+     "location": "",
+     "followers": 13,
+     "following": 53,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Fri Jul 31 11:38:05 +0000 2020",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 21577,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 12,
+     "statusesCount": 182,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "Software Engineer | Maintainer of AuthEndpoints (ASP NET Core auth). Building with .NET, Nuxt, Cursor, and Grok bot.",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "madeyoga.harten.id",
+          "expanded_url": "https://madeyoga.harten.id",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/xth8MkvmC1"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "68310549",
+       "indices": [
+        0,
+        11
+       ],
+       "name": "Raymond Christopher",
+       "screen_name": "RayChris91"
+      }
+     ]
+    },
+    "quoted_tweet": null,
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113650755110650280",
+    "url": "https://x.com/mefinity/status/2113650755110650280",
+    "twitterUrl": "https://twitter.com/mefinity/status/2113650755110650280",
+    "text": "sok indo rupanya mental zionis\n\nfuck off from the open source ecosystem you leech",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 10,
+    "quoteCount": 0,
+    "viewCount": 901,
+    "createdAt": "Fri Oct 23 15:16:24 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 1,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113650755110650280",
+    "displayTextRange": [
+     0,
+     81
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "mefinity",
+     "url": "https://x.com/mefinity",
+     "twitterUrl": "https://twitter.com/mefinity",
+     "id": "1320936302678659072",
+     "name": "MeFinity",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/1898036871655260160/0wNyjfwM_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1320936302678659072/1774973422",
+     "description": "",
+     "location": "bebasid by KINI",
+     "followers": 160,
+     "following": 1,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Tue Oct 27 03:52:20 +0000 2020",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 78023,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 114,
+     "statusesCount": 736,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2045474086852407700"
+     ],
+     "profile_bio": {
+      "description": "i code things i want | discor: @mefinity | Pfp by @ichisansfw",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "finiteti.me",
+          "expanded_url": "https://finiteti.me",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/lIzfQ3tB7k"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": null,
+    "place": {},
+    "entities": {},
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2112734042231906525",
+     "url": "https://x.com/raymondchins/status/2112734042231906525",
+     "twitterUrl": "https://twitter.com/raymondchins/status/2112734042231906525",
+     "text": "Mac gabisa main game Windows? done ✅ Gw open source gratis cara paling seamless buat main Windows game di native Steam Macbook kalian. https://t.co/6e4PKi8fDN monggo di star, test, contribute kalo mau.",
+     "source": "",
+     "retweetCount": 41,
+     "replyCount": 157,
+     "likeCount": 578,
+     "quoteCount": 129,
+     "viewCount": 322270,
+     "createdAt": "Wed Oct 21 02:33:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 470,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2112734042231906525",
+     "displayTextRange": [
+      0,
+      201
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "raymondchins",
+      "url": "https://x.com/raymondchins",
+      "twitterUrl": "https://twitter.com/raymondchins",
+      "id": "3021558506",
+      "name": "Raymond Chin",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/1507044400169623554/8MRt_YXG_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/3021558506/1781447277",
+      "description": "",
+      "location": "",
+      "followers": 75014,
+      "following": 71,
+      "status": "",
+      "canDm": false,
+      "canMediaTag": true,
+      "createdAt": "Sun Feb 15 18:57:40 +0000 2015",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 80,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 52,
+      "statusesCount": 534,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {
+       "description": "Baru balik lagi ke X, tapi lebih aktif di threads..",
+       "entities": {
+        "description": {},
+        "url": {
+         "urls": [
+          {
+           "display_url": "genesis.ceo",
+           "expanded_url": "http://genesis.ceo",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/WodhkSPBdY"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": {
+      "binding_values": [
+       {
+        "key": "photo_image_full_size_large",
+        "value": {
+         "image_value": {
+          "height": 419,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=800x419",
+          "width": 800
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "thumbnail_image",
+        "value": {
+         "image_value": {
+          "height": 147,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=280x150",
+          "width": 280
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "description",
+        "value": {
+         "string_value": "Bridgeplay is a free, open-source app that runs Windows Steam games inside Steam on your Mac, DirectX 12 included. It needs Apple Silicon and macOS 26 or later.",
+         "type": "STRING"
+        }
+       },
+       {
+        "key": "domain",
+        "value": {
+         "string_value": "bridgeplay.dev",
+         "type": "STRING"
+        }
+       },
+       {
+        "key": "thumbnail_image_large",
+        "value": {
+         "image_value": {
+          "height": 315,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=600x600",
+          "width": 600
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "summary_photo_image_small",
+        "value": {
+         "image_value": {
+          "height": 202,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=386x202",
+          "width": 386
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "thumbnail_image_original",
+        "value": {
+         "image_value": {
+          "height": 630,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=orig",
+          "width": 1200
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "photo_image_full_size_small",
+        "value": {
+         "image_value": {
+          "height": 202,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=386x202",
+          "width": 386
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "summary_photo_image_large",
+        "value": {
+         "image_value": {
+          "height": 419,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=800x419",
+          "width": 800
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "thumbnail_image_small",
+        "value": {
+         "image_value": {
+          "height": 76,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=144x144",
+          "width": 144
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "thumbnail_image_x_large",
+        "value": {
+         "image_value": {
+          "height": 630,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=png&name=2048x2048_2_exp",
+          "width": 1200
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "photo_image_full_size_original",
+        "value": {
+         "image_value": {
+          "height": 630,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=orig",
+          "width": 1200
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "photo_image_full_size_alt_text",
+        "value": {
+         "string_value": "Bridgeplay: Windows games. In your Mac's Steam.",
+         "type": "STRING"
+        }
+       },
+       {
+        "key": "vanity_url",
+        "value": {
+         "scribe_key": "vanity_url",
+         "string_value": "bridgeplay.dev",
+         "type": "STRING"
+        }
+       },
+       {
+        "key": "photo_image_full_size",
+        "value": {
+         "image_value": {
+          "height": 314,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=600x314",
+          "width": 600
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "summary_photo_image_alt_text",
+        "value": {
+         "string_value": "Bridgeplay: Windows games. In your Mac's Steam.",
+         "type": "STRING"
+        }
+       },
+       {
+        "key": "thumbnail_image_color",
+        "value": {
+         "image_color_value": {
+          "palette": [
+           {
+            "percentage": 91.15,
+            "rgb": {
+             "blue": 6,
+             "green": 4,
+             "red": 4
+            }
+           },
+           {
+            "percentage": 3.81,
+            "rgb": {
+             "blue": 184,
+             "green": 182,
+             "red": 182
+            }
+           },
+           {
+            "percentage": 1.55,
+            "rgb": {
+             "blue": 162,
+             "green": 98,
+             "red": 79
+            }
+           },
+           {
+            "percentage": 0.45,
+            "rgb": {
+             "blue": 127,
+             "green": 79,
+             "red": 145
+            }
+           },
+           {
+            "percentage": 0.33,
+            "rgb": {
+             "blue": 234,
+             "green": 127,
+             "red": 139
+            }
+           }
+          ]
+         },
+         "type": "IMAGE_COLOR"
+        }
+       },
+       {
+        "key": "title",
+        "value": {
+         "string_value": "Bridgeplay: Windows Steam games on your Mac",
+         "type": "STRING"
+        }
+       },
+       {
+        "key": "summary_photo_image_color",
+        "value": {
+         "image_color_value": {
+          "palette": [
+           {
+            "percentage": 91.15,
+            "rgb": {
+             "blue": 6,
+             "green": 4,
+             "red": 4
+            }
+           },
+           {
+            "percentage": 3.81,
+            "rgb": {
+             "blue": 184,
+             "green": 182,
+             "red": 182
+            }
+           },
+           {
+            "percentage": 1.55,
+            "rgb": {
+             "blue": 162,
+             "green": 98,
+             "red": 79
+            }
+           },
+           {
+            "percentage": 0.45,
+            "rgb": {
+             "blue": 127,
+             "green": 79,
+             "red": 145
+            }
+           },
+           {
+            "percentage": 0.33,
+            "rgb": {
+             "blue": 234,
+             "green": 127,
+             "red": 139
+            }
+           }
+          ]
+         },
+         "type": "IMAGE_COLOR"
+        }
+       },
+       {
+        "key": "summary_photo_image_x_large",
+        "value": {
+         "image_value": {
+          "height": 630,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=png&name=2048x2048_2_exp",
+          "width": 1200
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "summary_photo_image",
+        "value": {
+         "image_value": {
+          "height": 314,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=600x314",
+          "width": 600
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "photo_image_full_size_color",
+        "value": {
+         "image_color_value": {
+          "palette": [
+           {
+            "percentage": 91.15,
+            "rgb": {
+             "blue": 6,
+             "green": 4,
+             "red": 4
+            }
+           },
+           {
+            "percentage": 3.81,
+            "rgb": {
+             "blue": 184,
+             "green": 182,
+             "red": 182
+            }
+           },
+           {
+            "percentage": 1.55,
+            "rgb": {
+             "blue": 162,
+             "green": 98,
+             "red": 79
+            }
+           },
+           {
+            "percentage": 0.45,
+            "rgb": {
+             "blue": 127,
+             "green": 79,
+             "red": 145
+            }
+           },
+           {
+            "percentage": 0.33,
+            "rgb": {
+             "blue": 234,
+             "green": 127,
+             "red": 139
+            }
+           }
+          ]
+         },
+         "type": "IMAGE_COLOR"
+        }
+       },
+       {
+        "key": "photo_image_full_size_x_large",
+        "value": {
+         "image_value": {
+          "height": 630,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=png&name=2048x2048_2_exp",
+          "width": 1200
+         },
+         "type": "IMAGE"
+        }
+       },
+       {
+        "key": "card_url",
+        "value": {
+         "scribe_key": "card_url",
+         "string_value": "https://t.co/6e4PKi8fDN",
+         "type": "STRING"
+        }
+       },
+       {
+        "key": "summary_photo_image_original",
+        "value": {
+         "image_value": {
+          "height": 630,
+          "url": "https://pbs.twimg.com/card_img/2120344420130410496/s3oxKbao?format=jpg&name=orig",
+          "width": 1200
+         },
+         "type": "IMAGE"
+        }
+       }
+      ],
+      "card_platform": {
+       "platform": {
+        "audience": {
+         "name": "production"
+        },
+        "device": {
+         "name": "Swift",
+         "version": "12"
+        }
+       }
+      },
+      "name": "summary_large_image",
+      "url": "https://t.co/6e4PKi8fDN",
+      "user_refs_results": []
+     },
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "bridgeplay.dev",
+        "expanded_url": "https://bridgeplay.dev",
+        "indices": [
+         135,
+         158
+        ],
+        "url": "https://t.co/6e4PKi8fDN"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": null
+    },
+    "retweeted_tweet": null,
+    "article": null
+   },
+   {
+    "type": "tweet",
+    "id": "2112231122096521414",
+    "url": "https://x.com/mojunel/status/2112231122096521414",
+    "twitterUrl": "https://twitter.com/mojunel/status/2112231122096521414",
+    "text": "agent code sat on bare metal long enough\n\nPerplexity open-sourced SPACE Oct 15. Millions of sandbox runs daily per Perplexity.\n\n10 open-source GitHub repos that jail your agent's code:\n\n96,151 stars, Oct 18. 9 Apache-2.0. All pushed since Oct 14.\n\nJAIL THE PROCESS\n\n01. sandbox-runtime ★5,577: https://t.co/zSI3arkjA6 → OS-level process limits\n02. bubblewrap ★9,104: https://t.co/sICuAxgZdL → unprivileged namespace sandbox\n03. gvisor ★19,702: https://t.co/h8MeMb2OUX → user-space kernel isolation\n\nBOOT A DISPOSABLE VM\n\n04. firecracker ★37,461: https://t.co/5ceaps6QlG → lightweight KVM microVMs\n05. kata-containers ★8,960: https://t.co/kXiA15eZ8C → VM-isolated container runtime\n06. libkrun ★2,794: https://t.co/aBgT3enVxz → embeddable in-process VM\n07. smolvm ★6,759: https://t.co/8BcBuXA2K2 → branchable microVMs, sub-second (README)\n\nSERVE SANDBOXES TO AGENTS\n\n08. SPACE ★1,470: https://t.co/xE5roziPGa → Firecracker sandbox HTTP API\n09. infra ★1,739: https://t.co/J2XHcjSWLT → E2B self-hosted runtime\n10. boxlite ★2,585: https://t.co/zYK7v7DDW8 → five-language micro-VM SDK\n\nthe stack:\ncode → jail → kernel → microVM → API → fork → resume\n\negress and credentials need their own layer\n\nnot the model. the jail under it ⭣",
+    "source": "",
+    "retweetCount": 7,
+    "replyCount": 8,
+    "likeCount": 53,
+    "quoteCount": 0,
+    "viewCount": 2129,
+    "createdAt": "Mon Oct 19 17:15:17 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 38,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2112231122096521414",
+    "displayTextRange": [
+     0,
+     269
+    ],
+    "inReplyToUserId": null,
+    "inReplyToUsername": null,
+    "author": {
+     "type": "user",
+     "userName": "mojunel",
+     "url": "https://x.com/mojunel",
+     "twitterUrl": "https://twitter.com/mojunel",
+     "id": "127421801",
+     "name": "Mojunel.eth",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "verifiedType": null,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2101104367445401600/YqIoOt7o_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/127421801/1789777151",
+     "description": "",
+     "location": "telegram: @MrMojunel",
+     "followers": 22999,
+     "following": 548,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": true,
+     "createdAt": "Mon Mar 29 04:22:08 +0000 2010",
+     "entities": {
+      "description": {
+       "urls": []
+      },
+      "url": {}
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 3436,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 164,
+     "statusesCount": 8334,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {
+      "description": "34 | research AI since 2021 | ex Binance",
+      "entities": {
+       "description": {},
+       "url": {
+        "urls": [
+         {
+          "display_url": "github.com/MojunelEth",
+          "expanded_url": "https://github.com/MojunelEth",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/XJUdXVM1b3"
+         }
+        ]
+       }
+      }
+     },
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "additional_media_info": {
+        "monetizable": false
+       },
+       "display_url": "pic.x.com/PPVdE4QXRW",
+       "expanded_url": "https://x.com/mojunel/status/2112231122096521414/video/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "id_str": "2112231003171196928",
+       "indices": [
+        270,
+        293
+       ],
+       "media_key": "13_2112231003171196928",
+       "media_results": {
+        "result": {
+         "media_key": "13_2112231003171196928"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2112231003171196928/img/lwuTbMPqvDwexKNT.jpg",
+       "original_info": {
+        "focus_rects": [],
+        "height": 1350,
+        "width": 1080
+       },
+       "sizes": {
+        "large": {
+         "h": 1350,
+         "resize": "fit",
+         "w": 1080
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 960
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 544
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "video",
+       "url": "https://t.co/PPVdE4QXRW",
+       "video_info": {
+        "aspect_ratio": [
+         4,
+         5
+        ],
+        "duration_millis": 24000,
+        "variants": [
+         {
+          "content_type": "application/x-mpegURL",
+          "url": "https://video.twimg.com/amplify_video/2112231003171196928/pl/6NI9UhMojpw3o1Ny.m3u8?tag=29&v=cfc"
+         },
+         {
+          "bitrate": 632000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2112231003171196928/vid/avc1/320x400/PUzNf1pOeAREOBH_.mp4?tag=29"
+         },
+         {
+          "bitrate": 950000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2112231003171196928/vid/avc1/480x600/OAKlapbaNr5ZK1xM.mp4?tag=29"
+         },
+         {
+          "bitrate": 2176000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2112231003171196928/vid/avc1/720x900/cLU4G-2mKcABD0K6.mp4?tag=29"
+         },
+         {
+          "bitrate": 10368000,
+          "content_type": "video/mp4",
+          "url": "https://video.twimg.com/amplify_video/2112231003171196928/vid/avc1/1080x1350/SxKEXVNe8pciGPi7.mp4?tag=29"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "card": null,
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "smarttags": [],
+     "symbols": [],
+     "timestamps": [],
+     "urls": [
+      {
+       "display_url": "github.com/anthropic-expe…",
+       "expanded_url": "https://github.com/anthropic-experimental/sandbox-runtime",
+       "indices": [
+        294,
+        317
+       ],
+       "url": "https://t.co/zSI3arkjA6"
+      },
+      {
+       "display_url": "github.com/containers/bub…",
+       "expanded_url": "https://github.com/containers/bubblewrap",
+       "indices": [
+        367,
+        390
+       ],
+       "url": "https://t.co/sICuAxgZdL"
+      },
+      {
+       "display_url": "github.com/google/gvisor",
+       "expanded_url": "https://github.com/google/gvisor",
+       "indices": [
+        444,
+        467
+       ],
+       "url": "https://t.co/h8MeMb2OUX"
+      },
+      {
+       "display_url": "github.com/firecracker-mi…",
+       "expanded_url": "https://github.com/firecracker-microvm/firecracker",
+       "indices": [
+        546,
+        569
+       ],
+       "url": "https://t.co/5ceaps6QlG"
+      },
+      {
+       "display_url": "github.com/kata-container…",
+       "expanded_url": "https://github.com/kata-containers/kata-containers",
+       "indices": [
+        625,
+        648
+       ],
+       "url": "https://t.co/kXiA15eZ8C"
+      },
+      {
+       "display_url": "github.com/containers/lib…",
+       "expanded_url": "https://github.com/containers/libkrun",
+       "indices": [
+        701,
+        724
+       ],
+       "url": "https://t.co/aBgT3enVxz"
+      },
+      {
+       "display_url": "github.com/smol-machines/…",
+       "expanded_url": "https://github.com/smol-machines/smolvm",
+       "indices": [
+        771,
+        794
+       ],
+       "url": "https://t.co/8BcBuXA2K2"
+      },
+      {
+       "display_url": "github.com/perplexityai/S…",
+       "expanded_url": "https://github.com/perplexityai/SPACE",
+       "indices": [
+        884,
+        907
+       ],
+       "url": "https://t.co/xE5roziPGa"
+      },
+      {
+       "display_url": "github.com/e2b-dev/infra",
+       "expanded_url": "https://github.com/e2b-dev/infra",
+       "indices": [
+        957,
+        980
+       ],
+       "url": "https://t.co/J2XHcjSWLT"
+      },
+      {
+       "display_url": "github.com/boxlite-ai/box…",
+       "expanded_url": "https://github.com/boxlite-ai/boxlite",
+       "indices": [
+        1027,
+        1050
+       ],
+       "url": "https://t.co/zYK7v7DDW8"
+      }
+     ],
+     "user_mentions": []
+    },
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2107556108319572352",
+     "url": "https://x.com/mojunel/status/2107556108319572352",
+     "twitterUrl": "https://twitter.com/mojunel/status/2107556108319572352",
+     "text": "https://t.co/Eld2yc5DJc",
+     "source": "",
+     "retweetCount": 1,
+     "replyCount": 1,
+     "likeCount": 37,
+     "quoteCount": 3,
+     "viewCount": 14501,
+     "createdAt": "Tue Oct 06 19:38:27 +0000 2026",
+     "lang": "zxx",
+     "bookmarkCount": 23,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2107556108319572352",
+     "displayTextRange": [
+      0,
+      23
+     ],
+     "inReplyToUserId": null,
+     "inReplyToUsername": null,
+     "author": {
+      "type": "user",
+      "userName": "mojunel",
+      "url": "https://x.com/mojunel",
+      "twitterUrl": "https://twitter.com/mojunel",
+      "id": "127421801",
+      "name": "Mojunel.eth",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "verifiedType": null,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2101104367445401600/YqIoOt7o_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/127421801/1789777151",
+      "description": "",
+      "location": "telegram: @MrMojunel",
+      "followers": 22999,
+      "following": 548,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": true,
+      "createdAt": "Mon Mar 29 04:22:08 +0000 2010",
+      "entities": {
+       "description": {
+        "urls": []
+       },
+       "url": {}
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 3436,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 164,
+      "statusesCount": 8334,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [],
+      "profile_bio": {
+       "description": "34 | research AI since 2021 | ex Binance",
+       "entities": {
+        "description": {},
+        "url": {
+         "urls": [
+          {
+           "display_url": "github.com/MojunelEth",
+           "expanded_url": "https://github.com/MojunelEth",
+           "indices": [
+            0,
+            23
+           ],
+           "url": "https://t.co/XJUdXVM1b3"
+          }
+         ]
+        }
+       }
+      },
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {},
+     "card": null,
+     "place": {},
+     "entities": {
+      "urls": [
+       {
+        "display_url": "x.com/i/article/2107…",
+        "expanded_url": "https://x.com/i/article/2107548317882142720",
+        "indices": [
+         0,
+         23
+        ],
+        "url": "https://t.co/Eld2yc5DJc"
+       }
+      ]
+     },
+     "quoted_tweet": null,
+     "retweeted_tweet": null,
+     "article": {
+      "title": "Claude Code Is Now Moddable: No Code, About 3 Minutes a Build ",
+      "preview_text": "A multiplayer Doom lobby running inside Claude Code pulled 435,606 views in a week.\nIt's a mod. Anthropic just shipped mods for Claude Code, and you build one by describing it.\nYou write no code. In",
+      "cover_media_img_url": "https://pbs.twimg.com/media/HT-Fqu5WAAAwpU8.jpg"
+     }
+    },
+    "retweeted_tweet": null,
+    "article": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAADDAABCgABHWLXLbaWMLAKAAIdUCcDtBaAxgAIAAIAAAACCAADAAAAAAgABAAAAAAKAAUdcC_kZcAnEAoABh1wL-Rlv9jwCwAHAAAAnEVtUEM2d0FBQWZRL2dHSk4wdkdwL0FBQUFBd2RWVElweFp0QnFCMVdGRzVXVzRDMEhXTFhMYmFXTUxBZFdKSXBYQm9SRGgxWWtkYXlHcEhNSFY1SHE0aFdNZUVkWFZuRThScGh2UjFiNU5zdUd2RWlIVllZWDIwYm9Hc2RYVUljNGRaUXZ4MVFKd08wRm9ER0hWelQ5ZExid1kwPQAA"
+ }
+}

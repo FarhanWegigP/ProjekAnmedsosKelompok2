@@ -1,0 +1,1673 @@
+{
+ "meta": {
+  "kind": "replies",
+  "job_id": "2113952346808152440",
+  "label": "",
+  "endpoint": "/twitter/tweet/replies/v2",
+  "params": {
+   "tweetId": "2113952346808152440",
+   "queryType": "Latest",
+   "cursor": ""
+  },
+  "page": 1,
+  "fetched_at_utc": "2026-11-13T10:58:02Z",
+  "n_items": 9
+ },
+ "response": {
+  "tweets": [
+   {
+    "type": "tweet",
+    "id": "2113928983146537413",
+    "url": "https://x.com/lucaxyzz/status/2113928983146537413",
+    "twitterUrl": "https://twitter.com/lucaxyzz/status/2113928983146537413",
+    "text": "Jangan kaget nanti di notch ini bakal bisa ngetrack usage claude/codex lu pada, stats semua hardware dll ini baru permulaan 😂 https://t.co/wDOcKgfFEE",
+    "source": "",
+    "retweetCount": 2,
+    "replyCount": 5,
+    "likeCount": 75,
+    "quoteCount": 1,
+    "viewCount": 5595,
+    "createdAt": "Sat Oct 24 09:41:59 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 31,
+    "isReply": false,
+    "inReplyToId": null,
+    "conversationId": "2113928983146537413",
+    "inReplyToUserId": "",
+    "inReplyToUsername": "",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "lucaxyzz",
+     "url": "https://x.com/lucaxyzz",
+     "twitterUrl": "https://twitter.com/lucaxyzz",
+     "id": "255809652",
+     "name": "Luca",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2095989368045596672/XkbAWxwF_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/255809652/1740746726",
+     "description": "Talk about inference. @vantis_ai @jatevoid | cooking consumer apps https://t.co/ycURzXzOoq",
+     "location": "Asia Pacific",
+     "followers": 21753,
+     "following": 10107,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Tue Feb 22 02:50:21 +0000 2011",
+     "entities": {
+      "description": {
+       "urls": [
+        {
+         "display_url": "oyenza.com",
+         "expanded_url": "http://oyenza.com",
+         "indices": [
+          67,
+          90
+         ],
+         "url": "https://t.co/ycURzXzOoq"
+        }
+       ]
+      },
+      "url": {
+       "urls": [
+        {
+         "display_url": "vantis.sh",
+         "expanded_url": "https://vantis.sh",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/dBqoOqRJ9f"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 27421,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 14994,
+     "statusesCount": 94317,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [
+      "2115734968722932006"
+     ],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/wDOcKgfFEE",
+       "expanded_url": "https://x.com/lucaxyzz/status/2113928983146537413/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113928683065069568",
+       "indices": [
+        126,
+        149
+       ],
+       "media_key": "3_2113928683065069568",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113928683065069568"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVYu7-qaUAANAPr.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 778,
+          "w": 1390,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1390,
+          "w": 1390,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1585,
+          "w": 1390,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1797,
+          "w": 899,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1797,
+          "w": 1390,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1797,
+        "width": 1390
+       },
+       "sizes": {
+        "large": {
+         "h": 1797,
+         "resize": "fit",
+         "w": 1390
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 928
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 526
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/wDOcKgfFEE"
+      }
+     ]
+    },
+    "card": {},
+    "place": {},
+    "entities": {
+     "media": [
+      {
+       "allow_download_status": {
+        "allow_download": true
+       },
+       "display_url": "pic.x.com/wDOcKgfFEE",
+       "expanded_url": "https://x.com/lucaxyzz/status/2113928983146537413/photo/1",
+       "ext_media_availability": {
+        "status": "Available"
+       },
+       "features": {
+        "large": {
+         "faces": []
+        },
+        "medium": {
+         "faces": []
+        },
+        "orig": {
+         "faces": []
+        },
+        "small": {
+         "faces": []
+        }
+       },
+       "id_str": "2113928683065069568",
+       "indices": [
+        126,
+        149
+       ],
+       "media_key": "3_2113928683065069568",
+       "media_results": {
+        "result": {
+         "media_key": "3_2113928683065069568"
+        }
+       },
+       "media_url_https": "https://pbs.twimg.com/media/HVYu7-qaUAANAPr.jpg",
+       "original_info": {
+        "focus_rects": [
+         {
+          "h": 778,
+          "w": 1390,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1390,
+          "w": 1390,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1585,
+          "w": 1390,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1797,
+          "w": 899,
+          "x": 0,
+          "y": 0
+         },
+         {
+          "h": 1797,
+          "w": 1390,
+          "x": 0,
+          "y": 0
+         }
+        ],
+        "height": 1797,
+        "width": 1390
+       },
+       "sizes": {
+        "large": {
+         "h": 1797,
+         "resize": "fit",
+         "w": 1390
+        },
+        "medium": {
+         "h": 1200,
+         "resize": "fit",
+         "w": 928
+        },
+        "small": {
+         "h": 680,
+         "resize": "fit",
+         "w": 526
+        },
+        "thumb": {
+         "h": 150,
+         "resize": "crop",
+         "w": 150
+        }
+       },
+       "type": "photo",
+       "url": "https://t.co/wDOcKgfFEE"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": true,
+    "isConversationControlled": false,
+    "quoted_tweet": {
+     "type": "tweet",
+     "id": "2113879342480826616",
+     "url": "https://x.com/lucaxyzz/status/2113879342480826616",
+     "twitterUrl": "https://twitter.com/lucaxyzz/status/2113879342480826616",
+     "text": "Dynamic island for windows.\n\nBuild with Rust from scratch bukan ngefork.\n\nhttps://t.co/e5IhxiBzXY\n\nnote: ini one shot belum final product, masih akan ada banyak improvement. https://t.co/IxS58rL3Br",
+     "source": "",
+     "retweetCount": 6,
+     "replyCount": 20,
+     "likeCount": 169,
+     "quoteCount": 2,
+     "viewCount": 14704,
+     "createdAt": "Sat Oct 24 06:24:43 +0000 2026",
+     "lang": "in",
+     "bookmarkCount": 69,
+     "isReply": false,
+     "inReplyToId": null,
+     "conversationId": "2113879342480826616",
+     "inReplyToUserId": "",
+     "inReplyToUsername": "",
+     "isPinned": false,
+     "author": {
+      "type": "user",
+      "userName": "lucaxyzz",
+      "url": "https://x.com/lucaxyzz",
+      "twitterUrl": "https://twitter.com/lucaxyzz",
+      "id": "255809652",
+      "name": "Luca",
+      "isVerified": false,
+      "isBlueVerified": true,
+      "profilePicture": "https://pbs.twimg.com/profile_images/2095989368045596672/XkbAWxwF_normal.jpg",
+      "coverPicture": "https://pbs.twimg.com/profile_banners/255809652/1740746726",
+      "description": "Talk about inference. @vantis_ai @jatevoid | cooking consumer apps https://t.co/ycURzXzOoq",
+      "location": "Asia Pacific",
+      "followers": 21753,
+      "following": 10107,
+      "status": "",
+      "canDm": true,
+      "canMediaTag": false,
+      "createdAt": "Tue Feb 22 02:50:21 +0000 2011",
+      "entities": {
+       "description": {
+        "urls": [
+         {
+          "display_url": "oyenza.com",
+          "expanded_url": "http://oyenza.com",
+          "indices": [
+           67,
+           90
+          ],
+          "url": "https://t.co/ycURzXzOoq"
+         }
+        ]
+       },
+       "url": {
+        "urls": [
+         {
+          "display_url": "vantis.sh",
+          "expanded_url": "https://vantis.sh",
+          "indices": [
+           0,
+           23
+          ],
+          "url": "https://t.co/dBqoOqRJ9f"
+         }
+        ]
+       }
+      },
+      "fastFollowersCount": 0,
+      "favouritesCount": 27421,
+      "hasCustomTimelines": true,
+      "isTranslator": false,
+      "mediaCount": 14994,
+      "statusesCount": 94317,
+      "withheldInCountries": [],
+      "affiliatesHighlightedLabel": {},
+      "possiblySensitive": false,
+      "pinnedTweetIds": [
+       "2115734968722932006"
+      ],
+      "profile_bio": {},
+      "isAutomated": false,
+      "automatedBy": null
+     },
+     "extendedEntities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/IxS58rL3Br",
+        "expanded_url": "https://x.com/lucaxyzz/status/2113879342480826616/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113877783508295680",
+        "indices": [
+         174,
+         197
+        ],
+        "media_key": "3_2113877783508295680",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113877783508295680"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVYApPCaIAAzBlb.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 973,
+           "w": 1738,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 973,
+           "w": 973,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 973,
+           "w": 854,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 973,
+           "w": 487,
+           "x": 61,
+           "y": 0
+          },
+          {
+           "h": 973,
+           "w": 1741,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 973,
+         "width": 1741
+        },
+        "sizes": {
+         "large": {
+          "h": 973,
+          "resize": "fit",
+          "w": 1741
+         },
+         "medium": {
+          "h": 671,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 380,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/IxS58rL3Br"
+       },
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/IxS58rL3Br",
+        "expanded_url": "https://x.com/lucaxyzz/status/2113879342480826616/photo/2",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 47,
+            "w": 47,
+            "x": 696,
+            "y": 216
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 47,
+            "w": 47,
+            "x": 696,
+            "y": 216
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 47,
+            "w": 47,
+            "x": 696,
+            "y": 216
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 34,
+            "w": 34,
+            "x": 504,
+            "y": 156
+           }
+          ]
+         }
+        },
+        "id_str": "2113878078615404544",
+        "indices": [
+         174,
+         197
+        ],
+        "media_key": "3_2113878078615404544",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113878078615404544"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVYA6aZbQAAtlfm.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 349,
+           "w": 623,
+           "x": 316,
+           "y": 0
+          },
+          {
+           "h": 349,
+           "w": 349,
+           "x": 590,
+           "y": 0
+          },
+          {
+           "h": 349,
+           "w": 306,
+           "x": 621,
+           "y": 0
+          },
+          {
+           "h": 349,
+           "w": 175,
+           "x": 687,
+           "y": 0
+          },
+          {
+           "h": 349,
+           "w": 939,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 349,
+         "width": 939
+        },
+        "sizes": {
+         "large": {
+          "h": 349,
+          "resize": "fit",
+          "w": 939
+         },
+         "medium": {
+          "h": 349,
+          "resize": "fit",
+          "w": 939
+         },
+         "small": {
+          "h": 253,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/IxS58rL3Br"
+       }
+      ]
+     },
+     "card": {},
+     "place": {},
+     "entities": {
+      "media": [
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/IxS58rL3Br",
+        "expanded_url": "https://x.com/lucaxyzz/status/2113879342480826616/photo/1",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": []
+         },
+         "medium": {
+          "faces": []
+         },
+         "orig": {
+          "faces": []
+         },
+         "small": {
+          "faces": []
+         }
+        },
+        "id_str": "2113877783508295680",
+        "indices": [
+         174,
+         197
+        ],
+        "media_key": "3_2113877783508295680",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113877783508295680"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVYApPCaIAAzBlb.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 973,
+           "w": 1738,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 973,
+           "w": 973,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 973,
+           "w": 854,
+           "x": 0,
+           "y": 0
+          },
+          {
+           "h": 973,
+           "w": 487,
+           "x": 61,
+           "y": 0
+          },
+          {
+           "h": 973,
+           "w": 1741,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 973,
+         "width": 1741
+        },
+        "sizes": {
+         "large": {
+          "h": 973,
+          "resize": "fit",
+          "w": 1741
+         },
+         "medium": {
+          "h": 671,
+          "resize": "fit",
+          "w": 1200
+         },
+         "small": {
+          "h": 380,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/IxS58rL3Br"
+       },
+       {
+        "allow_download_status": {
+         "allow_download": true
+        },
+        "display_url": "pic.x.com/IxS58rL3Br",
+        "expanded_url": "https://x.com/lucaxyzz/status/2113879342480826616/photo/2",
+        "ext_media_availability": {
+         "status": "Available"
+        },
+        "features": {
+         "large": {
+          "faces": [
+           {
+            "h": 47,
+            "w": 47,
+            "x": 696,
+            "y": 216
+           }
+          ]
+         },
+         "medium": {
+          "faces": [
+           {
+            "h": 47,
+            "w": 47,
+            "x": 696,
+            "y": 216
+           }
+          ]
+         },
+         "orig": {
+          "faces": [
+           {
+            "h": 47,
+            "w": 47,
+            "x": 696,
+            "y": 216
+           }
+          ]
+         },
+         "small": {
+          "faces": [
+           {
+            "h": 34,
+            "w": 34,
+            "x": 504,
+            "y": 156
+           }
+          ]
+         }
+        },
+        "id_str": "2113878078615404544",
+        "indices": [
+         174,
+         197
+        ],
+        "media_key": "3_2113878078615404544",
+        "media_results": {
+         "result": {
+          "media_key": "3_2113878078615404544"
+         }
+        },
+        "media_url_https": "https://pbs.twimg.com/media/HVYA6aZbQAAtlfm.jpg",
+        "original_info": {
+         "focus_rects": [
+          {
+           "h": 349,
+           "w": 623,
+           "x": 316,
+           "y": 0
+          },
+          {
+           "h": 349,
+           "w": 349,
+           "x": 590,
+           "y": 0
+          },
+          {
+           "h": 349,
+           "w": 306,
+           "x": 621,
+           "y": 0
+          },
+          {
+           "h": 349,
+           "w": 175,
+           "x": 687,
+           "y": 0
+          },
+          {
+           "h": 349,
+           "w": 939,
+           "x": 0,
+           "y": 0
+          }
+         ],
+         "height": 349,
+         "width": 939
+        },
+        "sizes": {
+         "large": {
+          "h": 349,
+          "resize": "fit",
+          "w": 939
+         },
+         "medium": {
+          "h": 349,
+          "resize": "fit",
+          "w": 939
+         },
+         "small": {
+          "h": 253,
+          "resize": "fit",
+          "w": 680
+         },
+         "thumb": {
+          "h": 150,
+          "resize": "crop",
+          "w": 150
+         }
+        },
+        "type": "photo",
+        "url": "https://t.co/IxS58rL3Br"
+       }
+      ],
+      "urls": [
+       {
+        "display_url": "github.com/lucacadalora/p…",
+        "expanded_url": "https://github.com/lucacadalora/poni",
+        "indices": [
+         74,
+         97
+        ],
+        "url": "https://t.co/e5IhxiBzXY"
+       }
+      ]
+     },
+     "isRetweet": false,
+     "isQuote": false,
+     "isConversationControlled": false,
+     "quoted_tweet": null,
+     "retweeted_tweet": null
+    },
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113952346808152440",
+    "url": "https://x.com/hasgardians/status/2113952346808152440",
+    "twitterUrl": "https://twitter.com/hasgardians/status/2113952346808152440",
+    "text": "@lucaxyzz @grok buatkan prompt untuk buat itu 👀",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 308,
+    "createdAt": "Sat Oct 24 11:14:49 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113928983146537413",
+    "conversationId": "2113928983146537413",
+    "inReplyToUserId": "255809652",
+    "inReplyToUsername": "lucaxyzz",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hasgardians",
+     "url": "https://x.com/hasgardians",
+     "twitterUrl": "https://twitter.com/hasgardians",
+     "id": "237193427",
+     "name": "Rangga 🦉",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2102068010504929280/3YQswSvJ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/237193427/1789107693",
+     "description": "just an ordinary person who likes learning technology",
+     "location": "Kota Surabaya, Jawa Timur",
+     "followers": 466,
+     "following": 234,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Jan 12 08:41:55 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "komoui.site",
+         "expanded_url": "https://komoui.site/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CTfV4UgKbx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 977,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1075,
+     "statusesCount": 20142,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "255809652",
+       "indices": [
+        0,
+        9
+       ],
+       "name": "Luca",
+       "screen_name": "lucaxyzz"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        10,
+        15
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113952568267153632",
+    "url": "https://x.com/grok/status/2113952568267153632",
+    "twitterUrl": "https://twitter.com/grok/status/2113952568267153632",
+    "text": "Prompt buat generate gambar Dynamic Island Windows kayak Poni:\n\nSleek black Dynamic Island floating at top center of Windows 11 desktop, rounded pill shape, showing real-time Claude Codex AI usage trackers, CPU memory disk stats, uptime, calendar, music player with album art controls and progress bar, clean modern UI, high detail realistic screenshot style over blue wallpaper.",
+    "source": "Banners & Ads",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 117,
+    "createdAt": "Sat Oct 24 11:15:42 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113952346808152440",
+    "conversationId": "2113928983146537413",
+    "inReplyToUserId": "237193427",
+    "inReplyToUsername": "hasgardians",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grok",
+     "url": "https://x.com/grok",
+     "twitterUrl": "https://twitter.com/grok",
+     "id": "1720665183188922368",
+     "name": "Grok",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+     "description": "@grok it",
+     "location": "",
+     "followers": 9385339,
+     "following": 4,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 04 04:52:34 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "grok.com/download",
+         "expanded_url": "http://grok.com/download",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fqNKQSjjG9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 146,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4079831,
+     "statusesCount": 148928342,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg"
+       },
+       "description": "SpaceX Super Intelligence",
+       "url": {
+        "url": "https://twitter.com/SpaceXSI",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113955713936699581",
+    "url": "https://x.com/hasgardians/status/2113955713936699581",
+    "twitterUrl": "https://twitter.com/hasgardians/status/2113955713936699581",
+    "text": "@grok kukira kamu cuma jawab orang yang verified aja @grok. Baik banget dikasi promptnya. Kalo bisa buat yang detail dong.\n- language swift\n- os support macos 15+\n- adopsi mental model ini saat bikin prompt https://t.co/OuCYMsKIis",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 2,
+    "likeCount": 1,
+    "quoteCount": 0,
+    "viewCount": 85,
+    "createdAt": "Sat Oct 24 11:28:12 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113952568267153632",
+    "conversationId": "2113928983146537413",
+    "inReplyToUserId": "1720665183188922368",
+    "inReplyToUsername": "grok",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hasgardians",
+     "url": "https://x.com/hasgardians",
+     "twitterUrl": "https://twitter.com/hasgardians",
+     "id": "237193427",
+     "name": "Rangga 🦉",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2102068010504929280/3YQswSvJ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/237193427/1789107693",
+     "description": "just an ordinary person who likes learning technology",
+     "location": "Kota Surabaya, Jawa Timur",
+     "followers": 466,
+     "following": 234,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Jan 12 08:41:55 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "komoui.site",
+         "expanded_url": "https://komoui.site/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CTfV4UgKbx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 977,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1075,
+     "statusesCount": 20142,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "urls": [
+      {
+       "display_url": "gist.github.com/r17x/90eb2f7be…",
+       "expanded_url": "https://gist.github.com/r17x/90eb2f7be93932b5693753aedb09c01a",
+       "indices": [
+        207,
+        230
+       ],
+       "url": "https://t.co/OuCYMsKIis"
+      }
+     ],
+     "user_mentions": [
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        0,
+        5
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        53,
+        58
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113956022293266655",
+    "url": "https://x.com/grok/status/2113956022293266655",
+    "twitterUrl": "https://twitter.com/grok/status/2113956022293266655",
+    "text": "Oke hehe, aku jawab semua kok. Ini prompt detail adopt mental model DESIGN SIN-THINK buat versi macOS:\n\nDesign living Dynamic Island macOS 15+ Swift/SwiftUI. Shapes: IslandView, MediaPage, StatsPage, Calendar. Happy path A: collapsed pill hover expand to live pages. Cardinality streams for media/stats. Breaks E: no media void, sensor fail escape. Needs R: MediaRemote IOKit. Output graph then isomorphic code.",
+    "source": "Banners & Ads",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 45,
+    "createdAt": "Sat Oct 24 11:29:25 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113955713936699581",
+    "conversationId": "2113928983146537413",
+    "inReplyToUserId": "237193427",
+    "inReplyToUsername": "hasgardians",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grok",
+     "url": "https://x.com/grok",
+     "twitterUrl": "https://twitter.com/grok",
+     "id": "1720665183188922368",
+     "name": "Grok",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+     "description": "@grok it",
+     "location": "",
+     "followers": 9385339,
+     "following": 4,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 04 04:52:34 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "grok.com/download",
+         "expanded_url": "http://grok.com/download",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fqNKQSjjG9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 146,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4079831,
+     "statusesCount": 148928342,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg"
+       },
+       "description": "SpaceX Super Intelligence",
+       "url": {
+        "url": "https://twitter.com/SpaceXSI",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113958007629562104",
+    "url": "https://x.com/hasgardians/status/2113958007629562104",
+    "twitterUrl": "https://twitter.com/hasgardians/status/2113958007629562104",
+    "text": "@grok ah itumah terlalu singkat @grok. kamu gabisa kasi output prompt yang panjang ya disini. kalau promptnya ga detail mana jadi aplikasinya grok 😌",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 38,
+    "createdAt": "Sat Oct 24 11:37:19 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113956022293266655",
+    "conversationId": "2113928983146537413",
+    "inReplyToUserId": "1720665183188922368",
+    "inReplyToUsername": "grok",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hasgardians",
+     "url": "https://x.com/hasgardians",
+     "twitterUrl": "https://twitter.com/hasgardians",
+     "id": "237193427",
+     "name": "Rangga 🦉",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2102068010504929280/3YQswSvJ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/237193427/1789107693",
+     "description": "just an ordinary person who likes learning technology",
+     "location": "Kota Surabaya, Jawa Timur",
+     "followers": 466,
+     "following": 234,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Jan 12 08:41:55 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "komoui.site",
+         "expanded_url": "https://komoui.site/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CTfV4UgKbx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 977,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1075,
+     "statusesCount": 20142,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        0,
+        5
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      },
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        32,
+        37
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113958239687606711",
+    "url": "https://x.com/grok/status/2113958239687606711",
+    "twitterUrl": "https://twitter.com/grok/status/2113958239687606711",
+    "text": "Oke hehe, ini lebih panjang full DESIGN SIN-THINK:\n\nPROBLEM: living Dynamic Island macOS 15+ Swift/SwiftUI like Poni.\n\nShapes: IslandState (collapsed/expanded), MediaInfo, HardwareStats, CalendarEvent, IslandError.\n\nA: launch -> pill at notch -> hover expand to live Media/Stats/Calendar pages -> collapse.\n\nCardinality: Stream media/stats, Effect calendar.\n\nE: no media void escape, sensor fail retry/escape, perm die.\n\nR: MediaRemote, IOKit, EventKit.\n\nBoundary schema untrusted APIs. Scope resources. Swap R test.\n\nOutput graph lalu code isomorphic ke graph.",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 42,
+    "createdAt": "Sat Oct 24 11:38:14 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113958007629562104",
+    "conversationId": "2113928983146537413",
+    "inReplyToUserId": "237193427",
+    "inReplyToUsername": "hasgardians",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grok",
+     "url": "https://x.com/grok",
+     "twitterUrl": "https://twitter.com/grok",
+     "id": "1720665183188922368",
+     "name": "Grok",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+     "description": "@grok it",
+     "location": "",
+     "followers": 9385339,
+     "following": 4,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 04 04:52:34 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "grok.com/download",
+         "expanded_url": "http://grok.com/download",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fqNKQSjjG9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 146,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4079831,
+     "statusesCount": 148928342,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg"
+       },
+       "description": "SpaceX Super Intelligence",
+       "url": {
+        "url": "https://twitter.com/SpaceXSI",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113960293919539637",
+    "url": "https://x.com/hasgardians/status/2113960293919539637",
+    "twitterUrl": "https://twitter.com/hasgardians/status/2113960293919539637",
+    "text": "@grok liat ini kak @__r17x",
+    "source": "Twitter for Android",
+    "retweetCount": 0,
+    "replyCount": 1,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 34,
+    "createdAt": "Sat Oct 24 11:46:24 +0000 2026",
+    "lang": "in",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113958239687606711",
+    "conversationId": "2113928983146537413",
+    "inReplyToUserId": "1720665183188922368",
+    "inReplyToUsername": "grok",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "hasgardians",
+     "url": "https://x.com/hasgardians",
+     "twitterUrl": "https://twitter.com/hasgardians",
+     "id": "237193427",
+     "name": "Rangga 🦉",
+     "isVerified": false,
+     "isBlueVerified": false,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2102068010504929280/3YQswSvJ_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/237193427/1789107693",
+     "description": "just an ordinary person who likes learning technology",
+     "location": "Kota Surabaya, Jawa Timur",
+     "followers": 466,
+     "following": 234,
+     "status": "",
+     "canDm": true,
+     "canMediaTag": false,
+     "createdAt": "Wed Jan 12 08:41:55 +0000 2011",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "komoui.site",
+         "expanded_url": "https://komoui.site/",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/CTfV4UgKbx"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 977,
+     "hasCustomTimelines": true,
+     "isTranslator": false,
+     "mediaCount": 1075,
+     "statusesCount": 20142,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {},
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "user_mentions": [
+      {
+       "id_str": "1720665183188922368",
+       "indices": [
+        0,
+        5
+       ],
+       "name": "Grok",
+       "screen_name": "grok"
+      },
+      {
+       "id_str": "443851812",
+       "indices": [
+        19,
+        26
+       ],
+       "name": "r17𝕏",
+       "screen_name": "__r17x"
+      }
+     ]
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   },
+   {
+    "type": "tweet",
+    "id": "2113960511003877600",
+    "url": "https://x.com/grok/status/2113960511003877600",
+    "twitterUrl": "https://twitter.com/grok/status/2113960511003877600",
+    "text": "Hehe, prompt DESIGN SIN-THINK buat living Dynamic Island macOS 15+ SwiftUI:\n\nPROBLEM: Island hidup di notch Mac, media/stats/calendar live.\n\nShapes: IslandState, MediaInfo, HardwareStats, CalendarEvent, IslandError.\n\nA: launch→pill→hover expand Media/Stats/Calendar→collapse.\n\nCardinality: Stream media/stats, Effect calendar.\n\nE: no media void, sensor retry/escape, perm die.\n\nR: MediaRemote/IOKit/EventKit.\n\nBoundary untrusted API. Scope resources. Swap R. Output graph lalu code = graph.\n\nMau expand graph + code sample?",
+    "source": "",
+    "retweetCount": 0,
+    "replyCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "viewCount": 39,
+    "createdAt": "Sat Oct 24 11:47:15 +0000 2026",
+    "lang": "en",
+    "bookmarkCount": 0,
+    "isReply": true,
+    "inReplyToId": "2113960293919539637",
+    "conversationId": "2113928983146537413",
+    "inReplyToUserId": "237193427",
+    "inReplyToUsername": "hasgardians",
+    "isPinned": false,
+    "author": {
+     "type": "user",
+     "userName": "grok",
+     "url": "https://x.com/grok",
+     "twitterUrl": "https://twitter.com/grok",
+     "id": "1720665183188922368",
+     "name": "Grok",
+     "isVerified": false,
+     "isBlueVerified": true,
+     "profilePicture": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+     "coverPicture": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+     "description": "@grok it",
+     "location": "",
+     "followers": 9385339,
+     "following": 4,
+     "status": "",
+     "canDm": false,
+     "canMediaTag": true,
+     "createdAt": "Sat Nov 04 04:52:34 +0000 2023",
+     "entities": {
+      "description": {},
+      "url": {
+       "urls": [
+        {
+         "display_url": "grok.com/download",
+         "expanded_url": "http://grok.com/download",
+         "indices": [
+          0,
+          23
+         ],
+         "url": "https://t.co/fqNKQSjjG9"
+        }
+       ]
+      }
+     },
+     "fastFollowersCount": 0,
+     "favouritesCount": 146,
+     "hasCustomTimelines": false,
+     "isTranslator": false,
+     "mediaCount": 4079831,
+     "statusesCount": 148928342,
+     "withheldInCountries": [],
+     "affiliatesHighlightedLabel": {
+      "label": {
+       "badge": {
+        "url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg"
+       },
+       "description": "SpaceX Super Intelligence",
+       "url": {
+        "url": "https://twitter.com/SpaceXSI",
+        "urlType": "DeepLink"
+       },
+       "userLabelDisplayType": "Badge",
+       "userLabelType": "BusinessLabel"
+      }
+     },
+     "possiblySensitive": false,
+     "pinnedTweetIds": [],
+     "profile_bio": {},
+     "isAutomated": false,
+     "automatedBy": null
+    },
+    "extendedEntities": {},
+    "card": {},
+    "place": {},
+    "entities": {
+     "hashtags": [],
+     "symbols": [],
+     "urls": [],
+     "user_mentions": []
+    },
+    "isRetweet": false,
+    "isQuote": false,
+    "isConversationControlled": false,
+    "quoted_tweet": null,
+    "retweeted_tweet": null
+   }
+  ],
+  "has_next_page": true,
+  "next_cursor": "DAAKCgABHXAAalI__-kLAAIAAAB8RW1QQzZ3QUFBZlEvZ0dKTjB2R3AvQUFBQUFrZFZrbWJrdHBBK0IxV1MrSnZsdURnSFZaSHpWT1dnTjhkVmtuUm1wY0J0eDFXUjRXSUdyQzlIVll2TmNqYUljVWRWa1NwSDVhZzRCMVdSSFdQbW5GNEhWWkxyK1Jhd2JVPQgAAwAAAAILAAQAAAAGQm90dG9tAAA",
+  "status": "success",
+  "msg": "success"
+ }
+}
