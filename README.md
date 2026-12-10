@@ -11,8 +11,6 @@ Program Studi Sains Data, Fakultas Teknologi Informasi dan Sains Data, Universit
 | Regina Aurellia Tsaqif | L0223037 |
 | Risquina Angelica Arvintyani | L0223038 |
 
-![Jaringan percakapan lapis reply, quote, dan mention yang diwarnai per komunitas Leiden](gambar/graf_komunitas_gephi.png)
-
 ## Rumusan masalah
 
 1. Komunitas apa saja yang terbentuk dalam percakapan tentang Bridgeplay di X berdasarkan jaringan interaksi, dan akun mana yang menjembatani antarkomunitas?
@@ -27,13 +25,9 @@ Program Studi Sains Data, Fakultas Teknologi Informasi dan Sains Data, Universit
 | 2 | Dari 2.532 tweet yang memiliki label mayoritas framing, etika pemberian kredit menjadi framing spesifik terbanyak (24,6%). Sentimennya 48,0% negatif, 43,4% netral, dan 8,6% positif. Sebaran framing berbeda antarkomunitas (χ² = 644,19, df = 60, p < 0,001, Cramér's V = 0,226). |
 | 3 | Jaringan berisi 952 akun dan 2.645 edge dengan densitas 0,0029, dan tergolong tipe *clustered* menurut Himelboim. Pengaruh terpusat pada sedikit akun, terutama raymondchins (PageRank 0,074), dan 9 dari 10 akun dengan PageRank tertinggi juga termasuk 10 akun dengan jangkauan Independent Cascade terluas. |
 
-Pembahasan lengkap ada di [laporan/Laporan_Final_Project_Kelompok2.docx](laporan/Laporan_Final_Project_Kelompok2.docx).
-
 ## Struktur repositori
 
 ```
-laporan/        laporan akhir (.docx)
-gambar/         graf komunitas dari Gephi dan diagram alur penelitian
 pipeline/       seluruh kode, konfigurasi, dan hasil olahan
   prompt/       prompt pelabelan LLM (v0 awal, v1 final)
   anotasi/      label anotator manusia, label akhir, dan Fleiss' kappa
